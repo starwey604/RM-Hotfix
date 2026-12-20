@@ -1,0 +1,4 @@
+# Optional CPU retrieval. No model runtime is required to build the reader.
+numpy>=2,<3
+onnxruntime>=1.20,<2
+tokenizers>=0.21,<1

@@ -1,8 +1,8 @@
 # RM-Hotfix
 
-将 RoboMaster 中文规则手册解析为可检索、可追溯的 JSON，并将公开规则答疑作为独立注释关联到原文。当前固定版本为 RMUC、RMUL 2027 比赛规则手册和共用的机器人制作规范手册 V1.0.0，共 303 页、299 个目录节点、271 个编号条款。
+将 RoboMaster 中文规则手册解析为可检索、可追溯的 JSON，并将公开规则答疑作为独立注释关联到原文。当前固定版本为 RMUC、RMUL 2027 比赛规则手册、共用的机器人制作规范手册和通信协议 V1.0.0，共 388 页、348 个目录节点、271 个编号条款。
 
-[服务器到前端的发布流程](docs/workflow.md) · [手册数据格式](docs/book-format.md) · [采集和更新](docs/collection.md) · [手册 Schema](schemas/book-v1.schema.json) · [答疑 Schema](schemas/qa-v1.schema.json)
+[服务器到前端的发布流程](docs/workflow.md) · [批量复核](docs/workflow.md#批量生成-gpt-复核队列) · [实测结果](eval/2027/README.md) · [手册数据格式](docs/book-format.md) · [采集和更新](docs/collection.md) · [手册 Schema](schemas/book-v1.schema.json) · [答疑快照](schemas/qa-v1.schema.json) · [单元级注释](schemas/change-v3.schema.json)
 
 ## 本地重建
 
@@ -38,13 +38,14 @@ pnpm --dir apps/web install --frozen-lockfile
 pnpm --dir apps/web dev
 ```
 
-首页展示 RMUC 战场概述。按 Ctrl+K 或 ⌘K 搜索三本手册，点击条款编号即可打开可分享的独立链接。方向键翻页，数字输入框按印刷页码跳转，0 对应封面。书签按浏览器和手册版本保存在本地。
+首页展示 RMUC 战场概述。按 Ctrl+K 或 ⌘K 搜索四本手册，点击条款编号即可打开可分享的独立链接。方向键翻页，数字输入框按印刷页码跳转，0 对应封面。书签按浏览器和手册版本保存在本地。
 
 | 示例路径 | 展示内容 |
 | --- | --- |
 | `/2027/rmuc/rules/R31` | 超级对抗赛操作间规范和答疑 #580 |
 | `/2027/rmul/rules/R31` | 高校联盟赛同编号条款及跨页判罚 |
 | `/2027/specs/rules/S153` | 机器人制作规范及两条关联答疑 |
+| `/2027/protocol/pages/46?block=p47.b17` | 通信协议表 2-1，键鼠输入指令的 QoS 和频率 |
 | `/2027/rmuc/pages/28?block=p29.b10` | 印刷第 28 页，定位到自定义终端段落 |
 
 生产构建和本地静态预览使用以下命令。测试使用系统 Chromium，默认路径为 `/usr/bin/chromium`，也可以通过 `CHROMIUM` 指定。加上 `--layout` 会在禁用 JavaScript 的浏览器中逐页验证桌面和手机排版。测试截图保存在 `apps/web/.cache/shots/`。
@@ -62,7 +63,7 @@ pnpm --dir apps/web preview
 | `apps/web/` | 阅读器源码、静态构建配置、pnpm 锁文件和浏览器测试 | 是 |
 | `rm_hotfix/` | 轻流答疑、手册下载、PDF 版面提取、结构解析与构建入口 | 是 |
 | `schemas/` | 版本化 JSON Schema，供数据生产者和前端共用 | 是 |
-| `data/manuals/2027/` | [固定清单](data/manuals/2027/manifest.json)与三份来源 PDF | 清单用 Git，PDF 用 LFS |
+| `data/manuals/2027/` | [固定清单](data/manuals/2027/manifest.json)与四份来源 PDF | 清单用 Git，PDF 用 LFS |
 | `tests/` | 采集与全书完整性测试，含人工确认的答疑定位摘要 | 是 |
 | `docs/` | 数据格式、采集、版本迁移说明 | 是 |
 | `data/changes/2027/` | 经过校验的答疑关联，每条答疑一个 JSON | 是 |
@@ -70,6 +71,8 @@ pnpm --dir apps/web preview
 | `data/books/` | 按手册输出的 JSON 和 `layout/` 原始文字片段 | 本地重建 |
 | `data/assets/` | 前端静态数据、发布索引与原页 JPEG | 本地重建 |
 | `.cache/geometry/` | 书签、表格线和图片坐标缓存 | 本地重建 |
+
+每条答疑可以拆成多个单元，每个发布单元有一个主要位置和最多两个参考位置。主要位置显示注释，参考位置仅提供跳转。阅读器按公示编号分组展示已发布单元及完整问答。
 
 前端只依赖已发布的 `data/assets/`，日常答疑更新只需提交 `data/changes/2027/` 下的变更记录。CI 重新生成数据和网页，部署目录为 `apps/web/dist/client/`。
 

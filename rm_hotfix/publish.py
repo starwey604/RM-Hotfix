@@ -8,7 +8,7 @@ from pathlib import Path
 from jsonschema import Draft202012Validator, ValidationError
 
 from .fetch_qa import SOURCE, atomic_write
-from .layout import BASE
+from .layout import BASE, SHARED_BOOKS
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -34,9 +34,35 @@ def validate_change(change, stem, blocks, snapshot=None):
         expected = {"RMUC": "超级对抗赛", "RMUL": "高校联盟赛"}[change["event"]]
         if not source["competition"].startswith(expected):
             raise ValueError("公示快照中的赛项与变更不符")
-    for target in change["targets"]:
+    if change["schema_version"] in (2, 3):
+        ids = set()
+        for unit in change["units"]:
+            if unit["id"] in ids:
+                raise ValueError("重复单元编号")
+            ids.add(unit["id"])
+            start = unit["start"]
+            if (
+                not qa["answer"].startswith(unit["answer"], start)
+                or unit["evidence"] not in unit["answer"]
+            ):
+                raise ValueError("单元答复或引文与官方原文不符")
+            if unit["status"] != "withdrawn":
+                if change["schema_version"] == 3:
+                    primary = unit["primary_target"]
+                    targets = ([primary] if primary else []) + unit["related_targets"]
+                    if len({(t["book"], t["block"]) for t in targets}) != len(targets):
+                        raise ValueError("主要位置与参考位置不能重复")
+                else:
+                    targets = unit["targets"]
+                validate_targets(targets, change["event"], blocks)
+    else:
+        validate_targets(change["targets"], change["event"], blocks)
+
+
+def validate_targets(targets, event, blocks):
+    for target in targets:
         code, key = target["book"], target["block"]
-        if code not in (change["event"], "RMU"):
+        if code not in (event, *SHARED_BOOKS):
             raise ValueError("赛项与手册不符")
         if target["base_pdf_md5"] != BASE[code]:
             raise ValueError(f"{code} 手册已换版，请重新定位")
@@ -44,7 +70,7 @@ def validate_change(change, stem, blocks, snapshot=None):
             raise ValueError(f"{code} {key} 目标缺失或原文已改变")
 
 
-def compile_data(data=DATA, qa_path=None):
+def load_books(data=DATA):
     books, blocks = {}, {}
     for code, digest in BASE.items():
         book = read(data / "books" / f"{code}.json")
@@ -56,10 +82,18 @@ def compile_data(data=DATA, qa_path=None):
                 blocks[code, block["id"]] = hashlib.sha256(
                     block["text"].encode()
                 ).hexdigest()
+    return books, blocks
+
+
+def compile_data(data=DATA, qa_path=None):
+    books, blocks = load_books(data)
     snapshot = None
     if qa_path:
         snapshot = {q["id"]: q for q in read(qa_path)["records"]}
-    validator = Draft202012Validator(read(ROOT / "schemas/change-v1.schema.json"))
+    validators = {
+        i: Draft202012Validator(read(ROOT / f"schemas/change-v{i}.schema.json"))
+        for i in (1, 2, 3)
+    }
     changes = []
     directory = data / "changes/2027"
     if not directory.is_dir():
@@ -67,15 +101,24 @@ def compile_data(data=DATA, qa_path=None):
     for path in sorted(directory.glob("*.json")):
         try:
             change = read(path)
-            validator.validate(change)
+            version = change.get("schema_version") if isinstance(change, dict) else None
+            if type(version) is not int or version not in validators:
+                raise ValueError("不支持的变更版本")
+            validators[version].validate(change)
             validate_change(change, path.stem, blocks, snapshot)
         except (ValidationError, ValueError) as e:
             raise ValueError(f"{path.name} 校验失败，{e}") from e
         if change["status"] == "published":
+            if version in (2, 3):
+                change["units"] = [
+                    u for u in change["units"] if u["status"] == "published"
+                ]
+                if not change["units"]:
+                    continue
             changes.append(change)
     changes.sort(key=lambda c: c["qa"]["number"], reverse=True)
     return books, {
-        "schema_version": 1,
+        "schema_version": 3,
         "season": 2027,
         "qa_url": SOURCE,
         "books": {

@@ -1,0 +1,661 @@
+{
+  "books": {
+    "RMUC": "4ff71c2945d578c444ae5b9620e43dfb",
+    "RMUL": "d75e932a7d69dd2fa53906dfc67512be",
+    "RMU": "39175fdc1c263b10ec44727c5689c329",
+    "RMUP": "1ce2ec4322d6eb989122f6b651ef96a1"
+  },
+  "cases": [
+    {
+      "number": 335,
+      "qa_sha256": "778413d9d6933f481e61c9abf6b438f614f898139101e6946b76b93f56f666be",
+      "units": [
+        {
+          "start": 1,
+          "end": 5,
+          "kind": "skip",
+          "accepted_primaries": [],
+          "label": "空中考核分数"
+        }
+      ]
+    },
+    {
+      "number": 336,
+      "qa_sha256": "7f8b897ea3b12d3b469b7a78f78cfaf8730149e182d111e4c386be57a4eac634",
+      "units": [
+        {
+          "start": 1,
+          "end": 13,
+          "kind": "skip",
+          "accepted_primaries": [],
+          "label": "技术评审计分"
+        }
+      ]
+    },
+    {
+      "number": 642,
+      "qa_sha256": "410ca24b51effd0e1ab709b96f85a7a7af014657ee40dd34521f1471bb0fdb66",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "skip",
+          "accepted_primaries": [],
+          "label": "完整形态必做项"
+        }
+      ]
+    },
+    {
+      "number": 397,
+      "qa_sha256": "89aba89aeadb85844dc377b2ffcb9aa0f07c903310159d35cf0f6e19fefe6a74",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUC:p108.b4"
+          ],
+          "label": "补给区无敌现状未宣布将调整"
+        },
+        {
+          "start": 3,
+          "end": 3,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUC:p73.b10",
+            "RMUC:p73.b11"
+          ],
+          "label": "命中率与散布累积",
+          "reason": "两项统计均被解释"
+        },
+        {
+          "start": 4,
+          "end": 4,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUP:p17.b3"
+          ],
+          "label": "命中判定与实际伤害"
+        }
+      ]
+    },
+    {
+      "number": 297,
+      "qa_sha256": "3a2c631345ff1634cb01ee6f4ccd3bde8096d4bca49465a4dd44b7e09c4e3657",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "under_review",
+          "accepted_primaries": [
+            "RMU:S22",
+            "RMU:p33.b2"
+          ],
+          "label": "近场通信规范待更新",
+          "reason": "通信限制和在库运行均直接相关"
+        }
+      ]
+    },
+    {
+      "number": 240,
+      "qa_sha256": "af1473ef80d6a19c336c08e5512f707ef61d2e2027b5f9c8edc8073ed896b027",
+      "units": [
+        {
+          "start": 1,
+          "end": 3,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUC:p120.b4",
+            "RMUC:R44"
+          ],
+          "label": "发射机构可按等效部件更换",
+          "reason": "定义和更换条款"
+        },
+        {
+          "start": 4,
+          "end": 6,
+          "kind": "under_review",
+          "accepted_primaries": [
+            "RMUC:p120.b4",
+            "RMUC:p21.b5",
+            "RMUC:p22.b1"
+          ],
+          "label": "更换数量将限制",
+          "reason": "等效部件和阵容数量两类规定均可补充"
+        }
+      ]
+    },
+    {
+      "number": 132,
+      "qa_sha256": "63443319b84a67ca96e7b671a1965cf54a97f401bd7de44b68f0d30ddec1ece2",
+      "units": [
+        {
+          "start": 1,
+          "end": 4,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p46.b8",
+            "RMU:S151"
+          ],
+          "label": "隧道短暂遮挡",
+          "reason": "官方回答为遮挡例外和定位遮挡规范"
+        },
+        {
+          "start": 5,
+          "end": 5,
+          "kind": "under_review",
+          "accepted_primaries": [
+            "RMU:p46.b8"
+          ],
+          "label": "增加通过隧道例外的需求"
+        }
+      ]
+    },
+    {
+      "number": 174,
+      "qa_sha256": "8dc02911058316cf2f361d14bfbb3ad34820a0017697af5f8399e9a2d3c78d7d",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUP:p58.b20"
+          ],
+          "label": "自定义终端发射机构安装事件"
+        }
+      ]
+    },
+    {
+      "number": 445,
+      "qa_sha256": "151bda90be19dfd47740128ca06e58ff08e940447b4c21ce4f4dfef12b326cef",
+      "units": [
+        {
+          "start": 1,
+          "end": 3,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S66"
+          ],
+          "label": "展开连接方式"
+        },
+        {
+          "start": 4,
+          "end": 4,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S29",
+            "RMU:S66",
+            "RMU:S82"
+          ],
+          "label": "标定板作为机库结构",
+          "reason": "视觉特征及结构归属均可收录"
+        }
+      ]
+    },
+    {
+      "number": 529,
+      "qa_sha256": "f814aff0f9bac60f168d756a5e405661512c1ccae77278e910fa1302a644059f",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p28.b1"
+          ],
+          "label": "外缘几何定义"
+        },
+        {
+          "start": 2,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p28.b1"
+          ],
+          "label": "所有机械机构"
+        }
+      ]
+    },
+    {
+      "number": 440,
+      "qa_sha256": "3223a67a598fa621951390cebfdc9aa0d562be7b6b9397aa83c0f3b1075d9712",
+      "units": [
+        {
+          "start": 1,
+          "end": 3,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUC:R45",
+            "RMU:S129",
+            "RMU:S130"
+          ],
+          "label": "遮挡与检录",
+          "reason": "问题没有指定兵种，比赛禁止遮挡与对应安装规范均直接适用"
+        }
+      ]
+    },
+    {
+      "number": 184,
+      "qa_sha256": "686a4beab5f559c2fff7b8bc98b6963850e7492f141beb94a687f7df2d2b8852",
+      "units": [
+        {
+          "start": 1,
+          "end": 3,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S24"
+          ],
+          "label": "指示灯照度按答复引用"
+        }
+      ]
+    },
+    {
+      "number": 154,
+      "qa_sha256": "9df56cdee461a019bd41d04ac2162156122f2ecf70f21290defaf58011a3be6d",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S66",
+            "RMU:S59"
+          ],
+          "label": "机库整体性",
+          "reason": "禁止拆分和分解均约束该行为"
+        },
+        {
+          "start": 2,
+          "end": 5,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S59"
+          ],
+          "label": "子系统不得离开"
+        }
+      ]
+    },
+    {
+      "number": 507,
+      "qa_sha256": "bb25ef61e1149ae31788f2b694414e492a784cf739c4244f5f49d3c2c7b86288",
+      "units": [
+        {
+          "start": 1,
+          "end": 4,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUC:R48"
+          ],
+          "label": "战场上方空间"
+        }
+      ]
+    },
+    {
+      "number": 140,
+      "qa_sha256": "a593f7539de28608efba9c23b9ca7a1563536c79396e91e3f43a77e25276e262",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S22"
+          ],
+          "label": "适用对象"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S22",
+            "RMU:p33.b2"
+          ],
+          "label": "库内外通信区别",
+          "reason": "通信方式与运行表均直接相关"
+        }
+      ]
+    },
+    {
+      "number": 138,
+      "qa_sha256": "643b4030c7ddf7e349e90159fef623ec083c821208729ddb5667371f678d7608",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S21"
+          ],
+          "label": "遥控器高频头"
+        }
+      ]
+    },
+    {
+      "number": 489,
+      "qa_sha256": "330db9f0eded052adc57e9701dd949b9e63e645315b74de5dd17462226b64ebe",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S85",
+            "RMU:p37.b7"
+          ],
+          "label": "电池数量",
+          "reason": "条款和对应参数表均可使用"
+        }
+      ]
+    },
+    {
+      "number": 117,
+      "qa_sha256": "2734ef710783bf73c40b333ea3823c77e5bb00d9f61adaa290bd5c961fe2b71c",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p27.b2",
+            "RMU:p36.b1"
+          ],
+          "label": "收纳尺寸姿态",
+          "reason": "收纳定义和具体机库表均直接对应"
+        }
+      ]
+    },
+    {
+      "number": 556,
+      "qa_sha256": "9fcdf6a9d3aa59d0e3a43650b4fa158645475bac2a19b689b5f80af0c91b5a55",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUL:p39.b2",
+            "RMUL:R39"
+          ],
+          "label": "支架固定",
+          "reason": "工作台安装及离台限制均相关"
+        },
+        {
+          "start": 2,
+          "end": 4,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUL:R39"
+          ],
+          "label": "工作台投影"
+        },
+        {
+          "start": 5,
+          "end": 5,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p30.b3"
+          ],
+          "label": "支架尺寸"
+        },
+        {
+          "start": 6,
+          "end": 6,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUL:R39",
+            "RMUL:p39.b2"
+          ],
+          "label": "安装后支架留置",
+          "reason": "工作台范围与安装均涉及"
+        },
+        {
+          "start": 7,
+          "end": 7,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUL:R39"
+          ],
+          "label": "赛中可部分伸出"
+        },
+        {
+          "start": 8,
+          "end": 8,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUL:R39",
+            "RMUL:p25.b4"
+          ],
+          "label": "补给区边界",
+          "reason": "工作台及所属区域范围均相关"
+        },
+        {
+          "start": 9,
+          "end": 9,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUL:p25.b4",
+            "RMUL:p39.b2"
+          ],
+          "label": "工作台表面与安装",
+          "reason": "工作台位置说明与安装方式"
+        }
+      ]
+    },
+    {
+      "number": 89,
+      "qa_sha256": "cef5f87a1b0284798cd90b352dca1987db0888a294758020a11a73333b13e222",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p33.b2",
+            "RMU:S77"
+          ],
+          "label": "空中机器人伸展",
+          "reason": "参数表和检录条文均解释伸展限制"
+        },
+        {
+          "start": 2,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S77"
+          ],
+          "label": "容器检验"
+        }
+      ]
+    },
+    {
+      "number": 729,
+      "qa_sha256": "103a77e6dd9da75bf25867e39bb5f8bdfcd3535393ba76444962dd0c344acc97",
+      "units": [
+        {
+          "start": 1,
+          "end": 3,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUC:R51",
+            "RMUC:R49",
+            "RMUC:p136.b3"
+          ],
+          "label": "停桨后被碾压",
+          "reason": "冲撞判罚、战损及恶意损坏规定都直接相关"
+        }
+      ]
+    },
+    {
+      "number": 746,
+      "qa_sha256": "534151d51b72780f176ddcb19c903c681c18cb137bdedd22af1754b1be654232",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p28.b1"
+          ],
+          "label": "重装重量限制"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "kind": "under_review",
+          "accepted_primaries": [
+            "RMU:p61.b6",
+            "RMU:S118",
+            "RMU:p28.b1"
+          ],
+          "label": "装甲模块含支架重量待发布",
+          "reason": "组件与整机计重均可容纳该补充"
+        }
+      ]
+    },
+    {
+      "number": 395,
+      "qa_sha256": "f298ad442e6d5b0fae751d9e02092571705ed390812675ff851d9d45760311a5",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUP:p69.b5",
+            "RMUP:p69.b6",
+            "RMUC:p115.b10",
+            "RMUP:p69.b4"
+          ],
+          "label": "雷达转发受击信息",
+          "reason": "数据流定义与雷达受击信息均直接相关"
+        }
+      ]
+    },
+    {
+      "number": 501,
+      "qa_sha256": "869b7c9ec379f924f071f22d0973ae2a5b4920d4e55fc0d36c0c2342cf248aaf",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUC:R29",
+            "RMUC:p29.b10"
+          ],
+          "label": "操作设备配置及通信",
+          "reason": "控制设备要求和有线互联均是原答复主题"
+        }
+      ]
+    },
+    {
+      "number": 720,
+      "qa_sha256": "a53c54ff1e1abbe9210e25b8d1cabb436d092d88cbc4df628f608f971a7d4b75",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p28.b1",
+            "RMU:p27.b3"
+          ],
+          "label": "重装伸展机械限位",
+          "reason": "实际检录条件和伸展定义均直接相关"
+        }
+      ]
+    },
+    {
+      "number": 67,
+      "qa_sha256": "ab5c17ed6e0293b73e64653bc6106e4b5417cc44956c17d6b3291f7e20655f2b",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUC:p97.b7",
+            "RMUC:p97.b9",
+            "RMUC:p97.b12"
+          ],
+          "label": "前哨阵地控制",
+          "reason": "两种状态的定义及对应表格"
+        }
+      ]
+    },
+    {
+      "number": 233,
+      "qa_sha256": "36f21667cc0c4813ffef48ffe5b8582ae0e984c3904629f7f82b26d20e698012",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p60.b2",
+            "RMU:S118",
+            "RMU:p61.b11",
+            "RMU:S117"
+          ],
+          "label": "支架灯条安装孔",
+          "reason": "灯条安装方法与装甲支架外形安装位置均可容纳"
+        }
+      ]
+    },
+    {
+      "number": 564,
+      "qa_sha256": "c10a2188ea54db0364559103e370cf52dfa8aba6cc2689c25554e449ce915a5f",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S5"
+          ],
+          "label": "空中超级电容许可与现有条文相反需核对"
+        }
+      ]
+    },
+    {
+      "number": 326,
+      "qa_sha256": "f6fcb54b15c5a250d7fd60bcf45949e171591c02afda98134d4b01d0ce2758ff",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "review",
+          "accepted_primaries": [],
+          "label": "身份信息问题未作答"
+        }
+      ]
+    },
+    {
+      "number": 394,
+      "qa_sha256": "9fcb9fe95cd70e59c22d0eaad1f1e6be04fb9eb6672cc2f338137ec5bb9f43bf",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUC:p62.b8"
+          ],
+          "label": "操作间物理隔离"
+        },
+        {
+          "start": 2,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUC:p29.b10"
+          ],
+          "label": "自定义终端连接"
+        }
+      ]
+    }
+  ]
+}

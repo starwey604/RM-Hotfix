@@ -1,9 +1,8 @@
 {
-  "schema_version": 1,
+  "schema_version": 3,
   "id": "qa-804149208",
   "status": "published",
   "event": "RMUC",
-  "kind": "clarification",
   "qa": {
     "id": "804149208",
     "number": 580,
@@ -12,12 +11,86 @@
     "answer": "1、电脑\n2、不允许\n3、不限制搭建服务器，不允许拔除耳机，不允许自带耳机\n4、可以，不得影响正常比赛进行和比赛转播\n5、不提供，但适用"
   },
   "qa_sha256": "381f8944691f9e462761d05d65fad2fcdb15abbf5e5abde3432aba7af6503490",
-  "targets": [
+  "units": [
     {
-      "book": "RMUC",
-      "block": "R31",
-      "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
-      "target_sha256": "a790b6e93054aaf165ed5bb1577fe0215b5274703b526632a2c65fe61afa0689"
+      "id": "u1",
+      "status": "published",
+      "focus": "自定义终端的例外指哪类设备？",
+      "start": 0,
+      "answer": "1、电脑",
+      "evidence": "1、电脑",
+      "kind": "clarification",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R31",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "a790b6e93054aaf165ed5bb1577fe0215b5274703b526632a2c65fe61afa0689"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "官方耳机能否改接自定义终端？",
+      "start": 5,
+      "answer": "2、不允许",
+      "evidence": "2、不允许",
+      "kind": "clarification",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R31",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "a790b6e93054aaf165ed5bb1577fe0215b5274703b526632a2c65fe61afa0689"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "能否搭建语音服务器并使用耳机？",
+      "start": 11,
+      "answer": "3、不限制搭建服务器，不允许拔除耳机，不允许自带耳机",
+      "evidence": "3、不限制搭建服务器，不允许拔除耳机，不允许自带耳机",
+      "kind": "clarification",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R31",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "a790b6e93054aaf165ed5bb1577fe0215b5274703b526632a2c65fe61afa0689"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "自定义终端可以外放音频吗？",
+      "start": 38,
+      "answer": "4、可以，不得影响正常比赛进行和比赛转播",
+      "evidence": "4、可以，不得影响正常比赛进行和比赛转播",
+      "kind": "clarification",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R31",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "a790b6e93054aaf165ed5bb1577fe0215b5274703b526632a2c65fe61afa0689"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u5",
+      "status": "published",
+      "focus": "相关限制是否适用于联盟赛 3v3？",
+      "start": 59,
+      "answer": "5、不提供，但适用",
+      "evidence": "5、不提供，但适用",
+      "kind": "clarification",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R31",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "a790b6e93054aaf165ed5bb1577fe0215b5274703b526632a2c65fe61afa0689"
+      },
+      "related_targets": []
     }
   ]
 }

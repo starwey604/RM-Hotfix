@@ -8,8 +8,10 @@ BASE = {
     "RMUC": "4ff71c2945d578c444ae5b9620e43dfb",
     "RMUL": "d75e932a7d69dd2fa53906dfc67512be",
     "RMU": "39175fdc1c263b10ec44727c5689c329",
+    "RMUP": "1ce2ec4322d6eb989122f6b651ef96a1",
 }
-COUNTS = {"RMUC": 64, "RMUL": 47, "RMU": 160}
+SHARED_BOOKS = ("RMU", "RMUP")
+COUNTS = {"RMUC": 64, "RMUL": 47, "RMU": 160, "RMUP": 0}
 
 
 def layout(pdf, code):

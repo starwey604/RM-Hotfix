@@ -28,6 +28,12 @@ export function References({
   )
   const rules = page.blocks.filter((b) => b.type === 'rule')
   const notes = page.blocks.flatMap((b) => notesFor(book, b))
+  const groups = new Map<string, typeof notes>()
+  for (const note of notes) {
+    const group = groups.get(note.qa.id) ?? []
+    if (!group.some((n) => n.unit.id === note.unit.id)) group.push(note)
+    groups.set(note.qa.id, group)
+  }
   const figures = all
     .filter(
       (h) => h.book === book && h.block.type === 'caption' && h.block.section === active.section,
@@ -53,21 +59,49 @@ export function References({
       {notes.length > 0 && (
         <div className="notes">
           <h3>关联答疑</h3>
-          {notes.map((a) => (
-            <details key={a.qa.id + a.block} open>
-              <summary>
-                #{a.qa.number}　{kinds[a.kind]}
-              </summary>
-              <p>{a.qa.answer}</p>
-              <small>
-                {a.qa.created_at.slice(0, 10)} · {a.event}
-              </small>
-              <details className="question">
-                <summary>查看提问</summary>
-                <p>{a.qa.question}</p>
+          {[...groups.values()].map((items) => {
+            const { qa, event } = items[0]
+            const sameKind = items.every((n) => n.unit.kind === items[0].unit.kind)
+            return (
+              <details key={qa.id} open>
+                <summary>
+                  #{qa.number}　{sameKind ? kinds[items[0].unit.kind] : `${items.length} 项答疑`}
+                </summary>
+                {items.map(({ unit, related }) => (
+                  <div className="qa-unit" key={unit.id}>
+                    {!sameKind && <small>{kinds[unit.kind]}</small>}
+                    {unit.focus && <b>{unit.focus}</b>}
+                    <p>{unit.answer}</p>
+                    {related.length > 0 && (
+                      <div className="qa-related">
+                        <small>参考原文</small>
+                        {related.map(({ book: other, page: targetPage, block }) => (
+                          <Link
+                            key={other.code + ':' + block.id}
+                            {...destination(other, targetPage.pdf_page, block.id)}
+                            onClick={close}
+                            title={block.text}
+                          >
+                            {other.code} ·{' '}
+                            {block.label ||
+                              '第 ' + targetPage.printed_page + ' 页 · ' + block.text.slice(0, 18)}
+                          </Link>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                ))}
+                <small>
+                  {qa.created_at.slice(0, 10)} · {event}
+                </small>
+                <details className="question">
+                  <summary>查看完整问答</summary>
+                  <p>{qa.question}</p>
+                  <p>{qa.answer}</p>
+                </details>
               </details>
-            </details>
-          ))}
+            )
+          })}
           <a href={sourceQA} rel="noopener" target="_blank">
             查看公示面板 ↗
           </a>

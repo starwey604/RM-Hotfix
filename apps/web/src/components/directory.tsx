@@ -62,7 +62,10 @@ export function Directory({
       query
         ? lookup(query)
         : panel === '条款'
-          ? all.filter((h) => h.book === book && h.block.type === 'rule')
+          ? all.filter(
+              (h) =>
+                h.book === book && h.block.type === (book.code === 'RMUP' ? 'caption' : 'rule'),
+            )
           : [],
     [query, panel, book],
   )
@@ -102,8 +105,8 @@ export function Directory({
         <input
           ref={input}
           value={query}
-          aria-label="搜索三本手册"
-          placeholder="搜索三本手册"
+          aria-label="搜索全部手册"
+          placeholder="搜索全部手册"
           onChange={(e) => setQuery(e.target.value)}
           onKeyDown={(e) => {
             if (e.key === 'Enter' && !e.nativeEvent.isComposing && query && hits[0]) {
@@ -140,7 +143,7 @@ export function Directory({
               className={panel === t ? 'on' : ''}
               onClick={() => setPanel(t)}
             >
-              {t}
+              {t === '条款' && book.code === 'RMUP' ? '表格' : t}
             </button>
           ))}
         </div>
@@ -155,7 +158,9 @@ export function Directory({
             {...destination(b, p.pdf_page, block.id)}
             className={cn(
               'hit',
-              book === b && block.id === (query ? focus : active.rule) && 'active',
+              book === b &&
+                block.id === (query || book.code === 'RMUP' ? focus : active.rule) &&
+                'active',
             )}
             onClick={close}
           >
@@ -163,7 +168,9 @@ export function Directory({
               {query ? b.code : block.label}　·　第 {p.printed_page} 页
             </small>
             <span>
-              {query ? excerpt({ book: b, block, page: p }, query) : b.rules[block.id].body}
+              {query
+                ? excerpt({ book: b, block, page: p }, query)
+                : (b.rules[block.id]?.body ?? block.text)}
             </span>
           </Link>
         ))}

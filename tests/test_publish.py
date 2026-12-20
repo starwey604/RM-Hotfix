@@ -82,3 +82,96 @@ class PublicationTests(unittest.TestCase):
         self.change["qa"]["email"] = "not-for-publication"
         with self.assertRaisesRegex(ValueError, "Additional properties"):
             self.compile()
+
+    def v2(self):
+        self.change["schema_version"] = 2
+        unit = {
+            "id": "u1",
+            "kind": self.change.pop("kind"),
+            "focus": "测试",
+            "answer": "A",
+            "start": 0,
+            "evidence": "A",
+            "status": "published",
+            "targets": self.change.pop("targets"),
+        }
+        review = unit | {
+            "id": "u2",
+            "kind": "review",
+            "targets": [],
+            "evidence": "",
+            "status": "draft",
+        }
+        self.change["units"] = [unit, review]
+        return unit, review
+
+    def test_units_filter_before_export(self):
+        unit, review = self.v2()
+        self.assertEqual(self.compile()["changes"][0]["units"], [unit])
+        review["status"] = "published"
+        with self.assertRaises(ValueError):
+            self.compile()
+        review["status"] = "draft"
+        unit["status"] = "draft"
+        self.assertEqual(self.compile()["changes"], [])
+        unit["status"] = "published"
+        self.change["status"] = "draft"
+        self.assertEqual(self.compile()["changes"], [])
+
+    def test_units_reject_invalid_location_and_duplicates(self):
+        unit, _ = self.v2()
+        for field, value in (
+            ("start", 1),
+            ("evidence", "B"),
+            ("answer", "Z"),
+            ("id", "u2"),
+        ):
+            old = unit[field]
+            unit[field] = value
+            with self.assertRaises(ValueError):
+                self.compile()
+            unit[field] = old
+        unit["targets"][0]["block"] = "R99"
+        with self.assertRaisesRegex(ValueError, "目标缺失"):
+            self.compile()
+        unit["status"] = "withdrawn"
+        self.assertEqual(self.compile()["changes"], [])
+
+    def v3(self):
+        unit, review = self.v2()
+        self.change["schema_version"] = 3
+        for item in (unit, review):
+            targets = item.pop("targets")
+            item.update(
+                primary_target=targets[0] if targets else None, related_targets=[]
+            )
+        return unit, review
+
+    def test_v3_primary_required_for_publication(self):
+        unit, review = self.v3()
+        index = self.compile()
+        self.assertEqual(index["schema_version"], 3)
+        self.assertEqual(index["changes"][0]["units"], [unit])
+        review["primary_target"] = unit["primary_target"]
+        with self.assertRaises(ValueError):
+            self.compile()
+        review["primary_target"] = None
+        unit["primary_target"] = None
+        with self.assertRaises(ValueError):
+            self.compile()
+
+    def test_v3_related_targets_validated(self):
+        unit, review = self.v3()
+        primary = unit["primary_target"]
+        for other, error in [
+            (primary, "重复"),
+            (primary | {"block": "R99"}, "目标缺失"),
+            (primary | {"book": "RMUL"}, "赛项"),
+        ]:
+            unit["related_targets"] = [other]
+            with self.assertRaisesRegex(ValueError, error):
+                self.compile()
+        unit["related_targets"] = []
+        review["related_targets"] = [primary]
+        with self.assertRaises(ValueError):
+            self.compile()

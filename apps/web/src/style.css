@@ -524,6 +524,7 @@ footer span + span {
   font: 1.24em Georgia;
 }
 .paper h2 {
+  overflow-wrap: anywhere;
   color: #303493;
   font-size: 1.5em;
   line-height: 1.5;
@@ -1019,6 +1020,27 @@ h3 small {
 }
 .mini .crop {
   flex: 1;
+}
+.qa-unit b {
+  display: block;
+  margin: 10px 0 4px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.notes .qa-unit p {
+  margin: 4px 0 10px;
+}
+.qa-related {
+  display: grid;
+  gap: 4px;
+  margin: 0 0 12px;
+}
+.notes .qa-related a {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.qa-unit + .qa-unit {
+  border-top: 1px solid var(--edge);
 }
 .notes .question {
   margin: 8px 0;

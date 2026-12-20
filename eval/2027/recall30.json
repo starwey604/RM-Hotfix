@@ -1,0 +1,570 @@
+{
+  "books": {
+    "RMUC": "4ff71c2945d578c444ae5b9620e43dfb",
+    "RMUL": "d75e932a7d69dd2fa53906dfc67512be",
+    "RMU": "39175fdc1c263b10ec44727c5689c329",
+    "RMUP": "1ce2ec4322d6eb989122f6b651ef96a1"
+  },
+  "cases": [
+    {
+      "number": 40,
+      "qa_sha256": "b7c2d08d47b1c1084f06821b962c6db04cc8f704d9f81b4de8df33a2a403491f",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "skip",
+          "accepted_primaries": [],
+          "label": "参赛资格主奖项"
+        }
+      ]
+    },
+    {
+      "number": 439,
+      "qa_sha256": "7055ad706e4d2098fd68e829ef08b7095f340e83b321b557a6fc33cb7cb4554c",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "skip",
+          "accepted_primaries": [],
+          "label": "赛季规划材料"
+        }
+      ]
+    },
+    {
+      "number": 332,
+      "qa_sha256": "0e87a8ac9f4a9b811af1e5e8ed3b4916dce9a9ec3e8623d6cc0249a95f85bda0",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "skip",
+          "accepted_primaries": [],
+          "label": "技术考核原理图未追加检录要求"
+        }
+      ]
+    },
+    {
+      "number": 86,
+      "qa_sha256": "0d8c35ab9bebd14ac46cda4bc434b9b84cdb73e4a7affad67fbae37a830605dc",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "under_review",
+          "accepted_primaries": [
+            "RMU:S30"
+          ],
+          "label": "装甲模块视觉特征待发布"
+        }
+      ]
+    },
+    {
+      "number": 358,
+      "qa_sha256": "73532bdc2af28f4bce33be39e4c281f4995b20a422da330047a6b89906a85cc9",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "under_review",
+          "accepted_primaries": [
+            "RMUC:R21"
+          ],
+          "label": "战场外指定区域人员移动待更新"
+        }
+      ]
+    },
+    {
+      "number": 568,
+      "qa_sha256": "2129408ab7f602195d42676216a1da8b374c3179124a2142910ba9d55db7c0e7",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S145"
+          ],
+          "label": "电气隔离的CAN转发"
+        },
+        {
+          "start": 3,
+          "end": 6,
+          "kind": "under_review",
+          "accepted_primaries": [
+            "RMU:S145"
+          ],
+          "label": "短接测试将更新"
+        }
+      ]
+    },
+    {
+      "number": 265,
+      "qa_sha256": "158051db2557637158f0108bbbdcbde4ab94941d01cc3e115c6cec532bfad523",
+      "units": [
+        {
+          "start": 1,
+          "end": 3,
+          "kind": "under_review",
+          "accepted_primaries": [
+            "RMU:S82"
+          ],
+          "label": "机库提供初始动力后续补入"
+        },
+        {
+          "start": 4,
+          "end": 4,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p33.b2"
+          ],
+          "label": "空中机器人供电与无线充电"
+        }
+      ]
+    },
+    {
+      "number": 452,
+      "qa_sha256": "469ac4c0b259124221edbe7785df0390660395f253d9c1965924600b3c8cfee5",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S145"
+          ],
+          "label": "四芯航空线数量"
+        }
+      ]
+    },
+    {
+      "number": 630,
+      "qa_sha256": "9926fae1b815fc48300f14da7d31895ead1f371477d16b93ababa5e4bfecf068",
+      "units": [
+        {
+          "start": 1,
+          "end": 3,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S145"
+          ],
+          "label": "隔离模块自制与拆包"
+        },
+        {
+          "start": 4,
+          "end": 6,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S145"
+          ],
+          "label": "自定义接口短接测试"
+        },
+        {
+          "start": 7,
+          "end": 7,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S145"
+          ],
+          "label": "测速模块隔离接口降压供电"
+        },
+        {
+          "start": 8,
+          "end": 8,
+          "kind": "skip",
+          "accepted_primaries": [],
+          "label": "规则手册发布时间"
+        }
+      ]
+    },
+    {
+      "number": 369,
+      "qa_sha256": "5e625fb3af04eb6ad50ba49715dc3931b3ed1800988b1322895e1a2ccc086f19",
+      "units": [
+        {
+          "start": 1,
+          "end": 3,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S29"
+          ],
+          "label": "模拟视觉特征限制"
+        }
+      ]
+    },
+    {
+      "number": 560,
+      "qa_sha256": "3ff766888f1bef8670715788b178ac86cece47e6272e2b6d8571934f5cb6cefe",
+      "units": [
+        {
+          "start": 1,
+          "end": 10,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p28.b1",
+            "RMU:p30.b9",
+            "RMU:p32.b1",
+            "RMU:p33.b2",
+            "RMU:p36.b1",
+            "RMU:p37.b7"
+          ],
+          "label": "机器人最大工作电压与内部瞬时电位",
+          "reason": "未限定具体兵种，六张参数表对机器人最大工作电压和测量基准的规定相同。"
+        }
+      ]
+    },
+    {
+      "number": 598,
+      "qa_sha256": "a526a7dc9d4926de6d47a3a646543a553df40c4935a0b3b5c2cbd6520f3abb8f",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S21"
+          ],
+          "label": "遥控器固件修改"
+        }
+      ]
+    },
+    {
+      "number": 187,
+      "qa_sha256": "ef59cc1efee322ddc03e183f18940b83b0a7eb9730fb70f73dce880d570e3659",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUC:R46"
+          ],
+          "label": "工作台投影范围"
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUC:p124.b4"
+          ],
+          "label": "对方导致违规"
+        }
+      ]
+    },
+    {
+      "number": 255,
+      "qa_sha256": "6d1aa2c6a732b7130d4f20fd5ba05ca9e1baba17ea0a34cee0d8141d7c290a7b",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S80"
+          ],
+          "label": "航灯颜色切换"
+        },
+        {
+          "start": 3,
+          "end": 3,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S80"
+          ],
+          "label": "未起飞时关闭航灯"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S145"
+          ],
+          "label": "隔离接口选型"
+        }
+      ]
+    },
+    {
+      "number": 116,
+      "qa_sha256": "ef6ef861d040c2122e978f010f953eb9e4a969ab320aa2da9fb0bfbb217ddc6b",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S22"
+          ],
+          "label": "近场无线通信"
+        }
+      ]
+    },
+    {
+      "number": 534,
+      "qa_sha256": "7ac37664d898e63e218a8681a1a08bb4333fc1156286b845e6cb08f721e28839",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S69"
+          ],
+          "label": "仅测速与对接"
+        },
+        {
+          "start": 2,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S69"
+          ],
+          "label": "发射机构加速"
+        },
+        {
+          "start": 3,
+          "end": 3,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S69"
+          ],
+          "label": "含弹仓弹链"
+        }
+      ]
+    },
+    {
+      "number": 524,
+      "qa_sha256": "285988fd5da1ec5495b0d3e204f493c49b84144421a9d87f9d6638a75d4f10bc",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUC:R48"
+          ],
+          "label": "雷达基座属战场外"
+        }
+      ]
+    },
+    {
+      "number": 158,
+      "qa_sha256": "80bacc549b66a3014f6050c3f1d13ded2377232fcf40080eac7b591e72a43380",
+      "units": [
+        {
+          "start": 1,
+          "end": 3,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p30.b3"
+          ],
+          "label": "工作台固连辅助机构计入重量尺寸"
+        }
+      ]
+    },
+    {
+      "number": 691,
+      "qa_sha256": "d613edd3d73763df24db10102fd251fba5eb877300b1ba4af0128410b8af5061",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUL:p39.b2"
+          ],
+          "label": "装配后辅助支架留在工作台"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p30.b3"
+          ],
+          "label": "辅助支架收纳和重量"
+        }
+      ]
+    },
+    {
+      "number": 490,
+      "qa_sha256": "7f87424d334dc1ace1d2f870d545fac2b702a82d48bf472ca5234870e31c994d",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p81.b9"
+          ],
+          "label": "图传锥体遮挡"
+        }
+      ]
+    },
+    {
+      "number": 339,
+      "qa_sha256": "ceeb4ebdb43fa78caac887de321bc9d24f76f73451950a249297e1307ad27cbf",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S130"
+          ],
+          "label": "重装装甲遮挡"
+        }
+      ]
+    },
+    {
+      "number": 499,
+      "qa_sha256": "76fdf9a18da84dd9dc93745223815eeff2177540611ea07812b7561c70e9489a",
+      "units": [
+        {
+          "start": 1,
+          "end": 10,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p28.b1",
+            "RMU:p30.b9",
+            "RMU:p32.b1",
+            "RMU:p33.b2",
+            "RMU:p36.b1",
+            "RMU:p37.b7"
+          ],
+          "label": "机器人最大工作电压与瞬时电位",
+          "reason": "未限定具体兵种，六张参数表对机器人最大工作电压和测量基准的规定相同。"
+        }
+      ]
+    },
+    {
+      "number": 584,
+      "qa_sha256": "c93d9c886c3c386f443d5cb1354f2a7cf716f0888f8c77fbd0b5e084cb855c50",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S60"
+          ],
+          "label": "开源操作系统"
+        }
+      ]
+    },
+    {
+      "number": 697,
+      "qa_sha256": "498d00513fadf9c8de9888c4e9228bbf6f16e19085002bd6b97f1c00f7d34e4b",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p60.b2"
+          ],
+          "label": "灯条固定架"
+        }
+      ]
+    },
+    {
+      "number": 173,
+      "qa_sha256": "fcb59a68465bbd7a40299c2f3be8cd501e0f394299131c41a81cbec9ec32a2ec",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUC:p109.b7"
+          ],
+          "label": "子系统分解状态"
+        }
+      ]
+    },
+    {
+      "number": 382,
+      "qa_sha256": "9ab07cc456d7263aa313e6d5bc1f253f64518765e921f403d35d9d97b8dd20b1",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUL:p39.b2"
+          ],
+          "label": "装配无需托举"
+        },
+        {
+          "start": 2,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUL:p39.b2"
+          ],
+          "label": "拖拽装配"
+        }
+      ]
+    },
+    {
+      "number": 259,
+      "qa_sha256": "ae39001359331e1183df5358ccd68052979698d5fb724ece222fb47960a9a09a",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUC:p29.b10"
+          ],
+          "label": "指挥手通过终端通信取得画面"
+        }
+      ]
+    },
+    {
+      "number": 487,
+      "qa_sha256": "f97a2a0f3bb1322830842de161c34ede1835b5c64cdc10b88a0c7b572d37a61b",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S22"
+          ],
+          "label": "机库可见光通信"
+        }
+      ]
+    },
+    {
+      "number": 119,
+      "qa_sha256": "b199d7b5ba4b33c762a7b2de5c6ffcdf7cca128317b52211b3494037e035cf4d",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUP:p45.b1"
+          ],
+          "label": "对方加固区域的无线数据字段"
+        }
+      ]
+    },
+    {
+      "number": 141,
+      "qa_sha256": "e9f825aad1102dc85458f49c9e6aa8ad885a843ad3f6e42febd27e1161176be6",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "review",
+          "accepted_primaries": [],
+          "label": "未理解需附图"
+        }
+      ]
+    }
+  ]
+}

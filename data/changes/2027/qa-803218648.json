@@ -1,9 +1,8 @@
 {
-  "schema_version": 1,
+  "schema_version": 3,
   "id": "qa-803218648",
   "status": "published",
   "event": "RMUC",
-  "kind": "clarification",
   "qa": {
     "id": "803218648",
     "number": 485,
@@ -12,12 +11,54 @@
     "answer": "1.最短距离\n2.属于\n3.依据规则手册进行判罚"
   },
   "qa_sha256": "b02fd3ae3dee79feb65a2d492877dcedcc05f63eda2c3d3cce749a82ed1db680",
-  "targets": [
+  "units": [
     {
-      "book": "RMU",
-      "block": "S153",
-      "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
-      "target_sha256": "3b5fce302ec834f1c25f90c89c27b074ade32842d206461c97fb3b43f2f25394"
+      "id": "u1",
+      "status": "published",
+      "focus": "100 mm 从哪里量起？",
+      "start": 0,
+      "answer": "1.最短距离",
+      "evidence": "1.最短距离",
+      "kind": "clarification",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S153",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3b5fce302ec834f1c25f90c89c27b074ade32842d206461c97fb3b43f2f25394"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "装甲板、舵机和 NUC 是否属于干扰部件？",
+      "start": 7,
+      "answer": "2.属于",
+      "evidence": "2.属于",
+      "kind": "clarification",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S153",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3b5fce302ec834f1c25f90c89c27b074ade32842d206461c97fb3b43f2f25394"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "折叠后进入干涉范围如何判罚？",
+      "start": 12,
+      "answer": "3.依据规则手册进行判罚",
+      "evidence": "3.依据规则手册进行判罚",
+      "kind": "clarification",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S153",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3b5fce302ec834f1c25f90c89c27b074ade32842d206461c97fb3b43f2f25394"
+      },
+      "related_targets": []
     }
   ]
 }

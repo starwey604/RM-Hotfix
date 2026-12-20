@@ -1,9 +1,8 @@
 {
-  "schema_version": 1,
+  "schema_version": 3,
   "id": "qa-805804810",
   "status": "published",
   "event": "RMUC",
-  "kind": "under_review",
   "qa": {
     "id": "805804810",
     "number": 655,
@@ -12,12 +11,22 @@
     "answer": "S153 的相关要求正在评估，后续可能调整或取消。在新版手册或正式增补发布并生效前，仍按现行条文执行；更新生效后，以届时适用的规则文件为准。"
   },
   "qa_sha256": "50d169eb39dd7c8ee3f705095af9ed033919d68c43e251e1654616cf174904bc",
-  "targets": [
+  "units": [
     {
-      "book": "RMU",
-      "block": "S153",
-      "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
-      "target_sha256": "3b5fce302ec834f1c25f90c89c27b074ade32842d206461c97fb3b43f2f25394"
+      "id": "u1",
+      "status": "published",
+      "focus": "定位模块周边 100 mm 的干扰限制是否调整？",
+      "start": 0,
+      "answer": "S153 的相关要求正在评估，后续可能调整或取消。在新版手册或正式增补发布并生效前，仍按现行条文执行；更新生效后，以届时适用的规则文件为准。",
+      "evidence": "S153 的相关要求正在评估，后续可能调整或取消。在新版手册或正式增补发布并生效前，仍按现行条文执行；更新生效后，以届时适用的规则文件为准。",
+      "kind": "under_review",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S153",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3b5fce302ec834f1c25f90c89c27b074ade32842d206461c97fb3b43f2f25394"
+      },
+      "related_targets": []
     }
   ]
 }

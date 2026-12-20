@@ -1,11 +1,11 @@
-"""从 RoboMaster 资料中心查找和下载最新正式中文比赛规则及制作规范。"""
+"""从 RoboMaster 资料中心查找和下载最新正式中文比赛规则、制作规范及通信协议。"""
 
 import argparse
 import hashlib
 import json
 import re
 import sys
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from http.client import IncompleteRead
 from pathlib import Path
 from tempfile import NamedTemporaryFile
@@ -19,7 +19,11 @@ HOSTS = {
     "hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com",
     "bbs-web-static.robomaster.com",
 }
-TITLES = {"rules": "比赛规则手册", "specs": "机器人制作规范手册"}
+TITLES = {
+    "rules": "比赛规则手册",
+    "specs": "机器人制作规范手册",
+    "protocol": "通信协议",
+}
 MAX_SIZE = 128 * 1024 * 1024
 
 
@@ -42,7 +46,13 @@ def discover(html, season=None):
         raise ValueError(
             f"{season} 赛季缺少 {'、'.join(missing)} 规则页，请核对或用 --season 指定赛季"
         )
-    return season, {event: pages[season, event] for event in EVENTS}
+    result = {event: pages[season, event] for event in EVENTS}
+    for post in re.findall(
+        rf'title:\s*"RMU\s*{season}\s*通信协议[^"]*",\s*postsId:\s*(\d+)', html
+    ):
+        if result.setdefault("RMU", post) != post:
+            raise ValueError(f"{season} 赛季有多个通信协议页，请核对目录")
+    return season, result
 
 
 def select(files, event, season, kind):
@@ -57,7 +67,9 @@ def select(files, event, season, kind):
             continue
         if kind == "rules" and EVENTS[event] not in name:
             raise ValueError(f"请核对赛项 {name}")
-        match = re.search(r"V(\d+\.\d+\.\d+)\s*[（(](\d{8})[）)]\.pdf$", name, re.IGNORECASE)
+        match = re.search(
+            r"V(\d+\.\d+\.\d+)\s*[（(](\d{8})[）)]\.pdf$", name, re.IGNORECASE
+        )
         if not match:
             raise ValueError(f"无法确认手册版本或日期 {name}")
         version, stamp = match.groups()
@@ -95,6 +107,8 @@ def select(files, event, season, kind):
 def lookup(season):
     with urlopen(HUB, timeout=25) as response:
         season, pages = discover(response.read().decode("utf-8"), season)
+    if season >= 2026 and "RMU" not in pages:
+        raise ValueError(f"{season} 赛季未找到 RMU 通信协议页")
     manuals = []
     for event, post in pages.items():
         req = Request(BBS + "/developers-server/rest/posts/info/" + post, data=b"")
@@ -104,7 +118,8 @@ def lookup(season):
             f"{event} {season} "
         ):
             raise ValueError(f"{event} 规则页返回异常")
-        for kind, title in TITLES.items():
+        for kind in ("protocol",) if event == "RMU" else ("rules", "specs"):
+            title = TITLES[kind]
             info = select(result["data"]["fileItems"], event, season, kind)
             manuals.append(
                 {
@@ -152,7 +167,7 @@ def download(path, info):
 def sync(index, directory):
     directory.mkdir(parents=True, exist_ok=True)
     for info in index["manuals"]:
-        # 同一份制作规范可能在两个赛项中使用不同地址。
+        # 两赛项的制作规范和通信协议使用共用文件名。
         label = info["event"] if info["kind"] == "rules" else "RMU"
         info["file"] = f"{label}-{info['kind']}-{info['version']}-{info['md5']}.pdf"
         download(directory / info["file"], info)
@@ -167,7 +182,7 @@ def sync(index, directory):
             "index-" + previous["saved_at"].replace(":", "-") + ".json"
         )
         archive.write_bytes(latest.read_bytes())
-    index["saved_at"] = datetime.now(timezone.utc).isoformat()
+    index["saved_at"] = datetime.now(UTC).isoformat()
     with NamedTemporaryFile(
         "w", encoding="utf-8", dir=directory, delete=False
     ) as stream:

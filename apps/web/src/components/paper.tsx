@@ -145,7 +145,7 @@ export function Paper({ book, page, focus, zoom, raw, showNotes }: PaperProps) {
                   {content(b, source)}
                   {notes.length > 0 && (
                     <button onClick={showNotes} className="footnote">
-                      答疑 {notes.map((n) => '#' + n.qa.number).join(' · ')}
+                      答疑 {[...new Set(notes.map((n) => '#' + n.qa.number))].join(' · ')}
                       <ArrowUpRight />
                     </button>
                   )}

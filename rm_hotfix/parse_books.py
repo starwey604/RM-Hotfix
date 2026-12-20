@@ -1,4 +1,4 @@
-"""Structure the three Chinese 2027 manuals, preserving the original page and run provenance."""
+"""Structure the Chinese 2027 manuals, preserving the original page and run provenance."""
 
 import hashlib
 import itertools
@@ -12,7 +12,7 @@ from .layout import BASE, layout
 from .pdf_assets import CACHE, PDFS, ROOT, sources
 
 OUT = ROOT / "data/books"
-CONTENTS = {"RMUC": (4, 12), "RMUL": (4, 9), "RMU": (3, 9)}
+CONTENTS = {"RMUP": (3, 3), "RMUC": (4, 12), "RMUL": (4, 9), "RMU": (3, 9)}
 CAP = re.compile(r"^((?:图|表)\s*\d+-\d+|附录图\s*\d+)")
 RULE = re.compile(r"^([RS]\d+)\b")
 
@@ -177,7 +177,11 @@ def parts(page, fonts, geo, contents, back, code):
             x, y, w, h, _, t = runs[i]
             # Some adjacent numbers share a single PDF text run. Preserve the original when ambiguous.
             cell = min(cells, key=lambda c: distance(c["bbox"], x + 2, y + h / 2))
-            cell["text"] = join([cell["text"], t])
+            if code == "RMUP" and n in range(47, 52) and cell["col"] == 0:
+                # Word sometimes switches fonts mid-identifier, even inside a topic name.
+                cell["text"] += clean(t)
+            else:
+                cell["text"] = join([cell["text"], t])
             if x + w > cell["bbox"][2] + 4:
                 grid["facsimile"] = True
         grid["runs"] = ids
@@ -326,6 +330,9 @@ def distance(box, x, y):
 def parse(code, m, raw):
     cache = CACHE / m["md5"]
     toc = load(cache / "toc.json")
+    # Protocol bookmarks also include table captions, indexed separately below.
+    if code == "RMUP":
+        toc = [t for t in toc if not t[1].startswith("表 ")]
     section = rule = prior_table = prev = None
     rules = {}
     stack, sections, pages = [], [], []
@@ -419,6 +426,16 @@ def parse(code, m, raw):
                 if b.get("continues") and prev["type"] in ("rule", "penalty"):
                     field = "body" if prev["type"] == "rule" else "penalty"
                     record[field] += b["text"]
+            if (
+                code == "RMUP"
+                and typ not in ("heading", "caption")
+                and (
+                    n in range(76, 80)
+                    or n >= 82
+                    or re.search(r"typedef |message [a-zA-Z]|[{};]", b["text"])
+                )
+            ):
+                b["facsimile"] = True
             b["sha256"] = hashlib.sha256(b["text"].encode()).hexdigest()
         prev = blocks[-1]
         prior_table = blocks[-1] if blocks[-1]["type"] == "table" else None

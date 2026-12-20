@@ -1,0 +1,225 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RM Hotfix Q&A units v3",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "status",
+    "event",
+    "qa",
+    "qa_sha256",
+    "units"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 3
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^qa-[0-9]+$"
+    },
+    "status": {
+      "enum": [
+        "published",
+        "withdrawn",
+        "draft"
+      ]
+    },
+    "event": {
+      "enum": [
+        "RMUC",
+        "RMUL"
+      ]
+    },
+    "qa_sha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "qa": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "number",
+        "created_at",
+        "question",
+        "answer"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[0-9]+$"
+        },
+        "number": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "created_at": {
+          "type": "string",
+          "minLength": 10
+        },
+        "question": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "answer": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      }
+    },
+    "units": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/unit"
+      }
+    }
+  },
+  "$defs": {
+    "hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "unit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "status",
+        "focus",
+        "start",
+        "answer",
+        "evidence",
+        "kind",
+        "primary_target",
+        "related_targets"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^u[1-9][0-9]*$"
+        },
+        "status": {
+          "enum": [
+            "draft",
+            "published",
+            "withdrawn"
+          ]
+        },
+        "focus": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "answer": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "evidence": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "clarification",
+            "under_review",
+            "amendment",
+            "review",
+            "skip"
+          ]
+        },
+        "primary_target": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/target"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "related_targets": {
+          "type": "array",
+          "uniqueItems": true,
+          "maxItems": 2,
+          "items": {
+            "$ref": "#/$defs/target"
+          }
+        }
+      },
+      "if": {
+        "properties": {
+          "kind": {
+            "enum": [
+              "review",
+              "skip"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "status": {
+            "not": {
+              "const": "published"
+            }
+          },
+          "evidence": {
+            "const": ""
+          },
+          "primary_target": {
+            "type": "null"
+          },
+          "related_targets": {
+            "maxItems": 0
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "evidence": {
+            "pattern": "\\S"
+          },
+          "primary_target": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "book",
+        "block",
+        "base_pdf_md5",
+        "target_sha256"
+      ],
+      "properties": {
+        "book": {
+          "enum": [
+            "RMUC",
+            "RMUL",
+            "RMU",
+            "RMUP"
+          ]
+        },
+        "block": {
+          "type": "string",
+          "minLength": 1
+        },
+        "base_pdf_md5": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{32}$"
+        },
+        "target_sha256": {
+          "$ref": "#/$defs/hash"
+        }
+      }
+    }
+  }
+}

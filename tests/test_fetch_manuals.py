@@ -72,3 +72,24 @@ class ManualTests(unittest.TestCase):
             manuals.download(target, info)
             self.assertEqual(request.call_count, 2)
             self.assertEqual(target.read_bytes(), content)
+
+    def test_protocol_has_own_season_page_and_chinese_pdf(self):
+        html = "".join(
+            f'title:"{event} 2027 比赛规则文件",postsId:{i},'
+            for i, event in enumerate(("RMUC", "RMUL"))
+        )
+        html += 'title:"RMU 2026 通信协议",postsId:2,title:"RMU 2027 通信协议 Communication Protocol",postsId:3,'
+        season, pages = manuals.discover(html)
+        self.assertEqual(pages["RMU"], "3")
+        pdf = attachment("1.0.0") | {
+            "name": "RoboMaster 2027 机甲大师高校系列赛通信协议 V1.0.0（20261029）.pdf"
+        }
+        info = manuals.select(
+            [pdf, {"name": "2027 Communication Protocol V2.0.0（20261102）.pdf"}],
+            "RMU",
+            season,
+            "protocol",
+        )
+        self.assertEqual(info["name"], pdf["name"])
+        with self.assertRaises(ValueError):
+            manuals.discover(html + 'title:"RMU 2027 通信协议",postsId:4,')

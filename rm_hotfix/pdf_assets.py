@@ -16,7 +16,7 @@ def sources():
     index = json.loads((PDFS / "manifest.json").read_bytes())
     seen = {}
     for m in index["manuals"]:
-        code = m["event"] if m["kind"] == "rules" else "RMU"
+        code = {"protocol": "RMUP", "rules": m["event"], "specs": "RMU"}[m["kind"]]
         if code in seen and seen[code]["md5"] != m["md5"]:
             raise ValueError("不同赛项的制作规范不同，请拆分文档标识")
         seen.setdefault(code, m)
@@ -62,7 +62,7 @@ def extract(code):
                 for drawing in p.get_cdrawings():
                     x, y, x1, y1 = drawing["rect"]
                     if (
-                        y >= 67
+                        y >= (65 if code == "RMUP" else 67)
                         and min(x1 - x, y1 - y) < 1.5
                         and max(x1 - x, y1 - y) > 5
                         and drawing.get("fill") == (0, 0, 0)

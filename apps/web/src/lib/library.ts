@@ -1,11 +1,25 @@
 import { codes, manuals, type Code } from './catalog'
 
-interface Change {
-  event: string
+type Target = { book: Code; block: string; base_pdf_md5: string; target_sha256: string }
+interface Unit {
+  id: string
+  focus?: string
+  answer: string
   kind: 'under_review' | 'amendment' | 'clarification'
-  qa: { id: string; number: number; question: string; answer: string; created_at: string }
-  targets: { book: Code; block: string; base_pdf_md5: string; target_sha256: string }[]
+  primary_target: Target
+  related_targets: Target[]
 }
+type Change = {
+  event: string
+  qa: { id: string; number: number; question: string; answer: string; created_at: string }
+} & (
+  | { schema_version: 1; kind: Unit['kind']; targets: Target[] }
+  | {
+      schema_version: 2
+      units: (Omit<Unit, 'primary_target' | 'related_targets'> & { targets: Target[] })[]
+    }
+  | { schema_version: 3; units: Unit[] }
+)
 interface Index {
   season: number
   qa_url: string
@@ -74,8 +88,40 @@ export const all: Hit[] = books.flatMap((book) =>
 )
 export const compact = (s: string) => s.toLowerCase().replace(/\s/g, '')
 export const blockName = (b: Block) => [b.type === 'rule' ? b.label : '', b.text].join(' ').trim()
+// Legacy records attached a note at every target. Keep those placements on old indexes.
+function publishedUnits(change: Change): Unit[] {
+  if (change.schema_version === 3) return change.units
+  const legacy =
+    change.schema_version === 2
+      ? change.units
+      : [{ id: 'u1', kind: change.kind, targets: change.targets, answer: change.qa.answer }]
+  return legacy.flatMap(({ targets, ...unit }) =>
+    targets.map((primary_target) => ({
+      ...unit,
+      primary_target,
+      related_targets: [],
+    })),
+  )
+}
+
+function relatedHit(target: Target) {
+  return all.find(
+    ({ book, block }) =>
+      book.code === target.book &&
+      block.id === target.block &&
+      book.source.md5 === target.base_pdf_md5 &&
+      block.sha256 === target.target_sha256,
+  )
+}
+
 export const annotations = feed.changes.flatMap((change) =>
-  change.targets.map((target) => ({ ...change, ...target })),
+  publishedUnits(change).map((unit) => ({
+    qa: change.qa,
+    event: change.event,
+    unit,
+    ...unit.primary_target,
+    related: unit.related_targets.map(relatedHit).filter((hit): hit is Hit => !!hit),
+  })),
 )
 export const sourceQA = feed.qa_url
 export function lookup(q: string) {

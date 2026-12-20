@@ -1,0 +1,614 @@
+{
+  "books": {
+    "RMUC": "4ff71c2945d578c444ae5b9620e43dfb",
+    "RMUL": "d75e932a7d69dd2fa53906dfc67512be",
+    "RMU": "39175fdc1c263b10ec44727c5689c329",
+    "RMUP": "1ce2ec4322d6eb989122f6b651ef96a1"
+  },
+  "cases": [
+    {
+      "number": 246,
+      "qa_sha256": "5dca1850f4c8fc248fc16b76ba1b4211193d42662e58ed1f6284ec3e2346fbe9",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUC:p23.b5",
+            "RMUC:p24.b3",
+            "RMU:p28.b1"
+          ],
+          "label": "未安装发射机构归属",
+          "reason": "重装、发射机构的关键特征和制作参数均涉及"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUC:R51",
+            "RMUC:R46",
+            "RMUC:R53"
+          ],
+          "label": "击中工作台发射机构暂不罚",
+          "reason": "冲撞边界、工作台限制和保护对象均相关"
+        }
+      ]
+    },
+    {
+      "number": 181,
+      "qa_sha256": "07cacac914147254dbf344066d9612bc36b1196b609b07880ef31e59fb2d1654",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S30",
+            "RMUC:p73.b3",
+            "RMUC:p65.b9"
+          ],
+          "label": "前哨站和基地装甲一致",
+          "reason": "视觉规范、加固范围和检测表均直接涉及"
+        }
+      ]
+    },
+    {
+      "number": 228,
+      "qa_sha256": "e2878b5cf504b72574afae9df50077a350efacfcfc809a7686ef1beb7b72ca73",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "under_review",
+          "accepted_primaries": [
+            "RMU:S80"
+          ],
+          "label": "航行灯角度待更新"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S80"
+          ],
+          "label": "顶面中心位置"
+        },
+        {
+          "start": 5,
+          "end": 5,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S80"
+          ],
+          "label": "灯珠可视角度"
+        }
+      ]
+    },
+    {
+      "number": 711,
+      "qa_sha256": "1f1ef95c64df8afeeea48f44bd2b36ca57ff143918d63493c33effc5cf2711e1",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "skip",
+          "accepted_primaries": [],
+          "label": "评审预留位置"
+        }
+      ]
+    },
+    {
+      "number": 43,
+      "qa_sha256": "ec98b1cbddb206b2e352403fb7dff02d13f013489b8a0d4ce2be48404fce63b4",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUP:p50.b1",
+            "RMUC:p29.b11"
+          ],
+          "label": "雷达单向发送",
+          "reason": "终端接收说明和协议方向表"
+        },
+        {
+          "start": 2,
+          "end": 4,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUC:p29.b12",
+            "RMUC:p110.b4"
+          ],
+          "label": "不能主动发送及指挥手干预",
+          "reason": "主动指令及其消耗"
+        }
+      ]
+    },
+    {
+      "number": 459,
+      "qa_sha256": "d6698bc76220d6606c0b6948c814e8e28976df87cd5a6a60086db121e10c3adf",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S77"
+          ],
+          "label": "刚性容器检录"
+        }
+      ]
+    },
+    {
+      "number": 137,
+      "qa_sha256": "7010c6d31710c39d557c15bc9619d19c494cca9158988f826f29ef5e2f305559",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S65"
+          ],
+          "label": "成品价格按购买时间"
+        }
+      ]
+    },
+    {
+      "number": 104,
+      "qa_sha256": "5a98f3f20fcb27e1c05a972159438af41eb809b45de59e2433f7bd9eeb08d3fc",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p27.b3",
+            "RMU:p28.b1"
+          ],
+          "label": "伸展极限姿态",
+          "reason": "通用定义及重装要求二"
+        }
+      ]
+    },
+    {
+      "number": 659,
+      "qa_sha256": "765cd42b1ea13377e28a6aa236b0e307d1026e055ec47ffab8a68cd530b327fe",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S122"
+          ],
+          "label": "刚性连接测试姿态"
+        }
+      ]
+    },
+    {
+      "number": 125,
+      "qa_sha256": "fb331921adf1ce44e24f1571735c2ebef6a7f87966ac907ec36d03733eede986",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p28.b1"
+          ],
+          "label": "收纳尺寸不含模块"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p28.b1",
+            "RMU:p27.b3"
+          ],
+          "label": "伸展尺寸始终满足",
+          "reason": "具体参数和任意时刻尺寸要求"
+        }
+      ]
+    },
+    {
+      "number": 673,
+      "qa_sha256": "ee3b751e6e5d924a1b6dc6096fbc15a29e60c65039f965c5290a1757f838a423",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p60.b2",
+            "RMU:p59.b5"
+          ],
+          "label": "灯条支架拆卸",
+          "reason": "固定步骤和支架图"
+        }
+      ]
+    },
+    {
+      "number": 681,
+      "qa_sha256": "ee37fdca89c160116b0c8928e881667ccb9eef5e568304d67b2f94f546b5fc1e",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p27.b3",
+            "RMU:p28.b1"
+          ],
+          "label": "装配时计入尺寸",
+          "reason": "通用定义及具体重装要求"
+        },
+        {
+          "start": 2,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p27.b3",
+            "RMU:p28.b1"
+          ],
+          "label": "装配不豁免",
+          "reason": "通用定义及具体重装要求"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p27.b3"
+          ],
+          "label": "展示变形姿态"
+        }
+      ]
+    },
+    {
+      "number": 639,
+      "qa_sha256": "d699f192f77a9c02c8684b0532c661840151c0dbf32d58d1d82f957b0a400846",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "skip",
+          "accepted_primaries": [],
+          "label": "完整形态自制道具考核"
+        }
+      ]
+    },
+    {
+      "number": 109,
+      "qa_sha256": "012cacb570e27f2bc77e8fdcddbce8e31b02e04a20f79a66de731ab8fc513f7f",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUC:p74.b3",
+            "RMUC:R52"
+          ],
+          "label": "空中机器人复活概念",
+          "reason": "复活适用范围和不可复活例外"
+        }
+      ]
+    },
+    {
+      "number": 118,
+      "qa_sha256": "0b73abccd09ceca98d0c77605a4021158f5cf3542b2ef5669eb28a6fa41b18e9",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "under_review",
+          "accepted_primaries": [
+            "RMU:S30"
+          ],
+          "label": "装甲显示待公布"
+        }
+      ]
+    },
+    {
+      "number": 427,
+      "qa_sha256": "c95ee4229b307162254b73e12e1d1db135bb99989832db08650019991c62161c",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUL:R39"
+          ],
+          "label": "工作台投影限制"
+        }
+      ]
+    },
+    {
+      "number": 290,
+      "qa_sha256": "0236ce0d0533d3cf39ce199a21648d9468aa7371c5640035ad064fe3e2be9fd5",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S30",
+            "RMU:p89.b5",
+            "RMU:p90.b4",
+            "RMU:p89.b3",
+            "RMU:p90.b2"
+          ],
+          "label": "贴纸适用对象",
+          "reason": "视觉特征说明及附录所问贴纸对应图注"
+        }
+      ]
+    },
+    {
+      "number": 254,
+      "qa_sha256": "f656794aaf11dbb93ed1a41f8d270914b8a02a214f5ba0e8735095a0fc432f19",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S130",
+            "RMUC:R45"
+          ],
+          "label": "重装装甲遮挡",
+          "reason": "具体遮挡规范及比赛违规判定"
+        }
+      ]
+    },
+    {
+      "number": 710,
+      "qa_sha256": "7744c9b6c8031f983f51b653b24afc3440dad4836aaab4196924ed9c02f04faa",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p28.b1",
+            "RMU:p27.b3"
+          ],
+          "label": "整机尺寸与平移",
+          "reason": "重装要求及最大尺寸定义"
+        }
+      ]
+    },
+    {
+      "number": 215,
+      "qa_sha256": "66f5c990f8c6e28ba29abe38900d1c5218f19804e50e4fadf532c4fc110a3164",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUC:p22.b5",
+            "RMUC:p22.b8",
+            "RMUC:R29",
+            "RMUC:p28.b5"
+          ],
+          "label": "指挥手控制空中系统",
+          "reason": "人员权限、操作配置与空中运行方式"
+        }
+      ]
+    },
+    {
+      "number": 374,
+      "qa_sha256": "33d3d170d31e7ece4a5787cf1b4a25ab8ad4efda17773d37429301e55b057b3f",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p36.b1"
+          ],
+          "label": "机库伸展"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S66",
+            "RMU:S59"
+          ],
+          "label": "不得独立分离",
+          "reason": "禁止单体及分解"
+        }
+      ]
+    },
+    {
+      "number": 316,
+      "qa_sha256": "2d32c2696093eb013423abee41158f6665d224c179d65c9ce900d3312e047719",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUC:p95.b5"
+          ],
+          "label": "基地防御增益"
+        },
+        {
+          "start": 2,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUC:p97.b12"
+          ],
+          "label": "控制权转化"
+        },
+        {
+          "start": 3,
+          "end": 3,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUC:p97.b12",
+            "RMUC:p95.b6"
+          ],
+          "label": "前哨重建条件",
+          "reason": "转化表和重建说明"
+        }
+      ]
+    },
+    {
+      "number": 37,
+      "qa_sha256": "d464bfe806a23d76d6f3a0006c085ae23ccb5d326ba0c0a9cdc6296058e8261c",
+      "units": [
+        {
+          "start": 1,
+          "end": 3,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S69",
+            "RMU:p18.b3"
+          ],
+          "label": "发射机构定义",
+          "reason": "直接定义和模块功能"
+        }
+      ]
+    },
+    {
+      "number": 582,
+      "qa_sha256": "c55e89f3c0f163c8db47798f9cc9373200045929f8e1f3d262f8b91fbbda1899",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p62.b4"
+          ],
+          "label": "机体坐标系X轴"
+        }
+      ]
+    },
+    {
+      "number": 465,
+      "qa_sha256": "077bc2676484441696f9d7524def55af77a6f0fab2e3a041ebd9f68aef5f99c9",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p38.b1"
+          ],
+          "label": "飞镖框架刚性"
+        }
+      ]
+    },
+    {
+      "number": 226,
+      "qa_sha256": "a41d2da8380c6bad8e21140f38b7f026629d3e36311d011141b973b1d8f9e130",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S78"
+          ],
+          "label": "侧面跌落"
+        }
+      ]
+    },
+    {
+      "number": 605,
+      "qa_sha256": "228cfb3bada4dada24df9d1feef7430a978f1d0035ff7552c2e65fe898aeede5",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S130",
+            "RMUC:R45"
+          ],
+          "label": "机械臂遮挡条件",
+          "reason": "检录和比赛遮挡条件均相关"
+        },
+        {
+          "start": 3,
+          "end": 6,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:S130",
+            "RMUC:R45"
+          ],
+          "label": "抓取或存储结构限制",
+          "reason": "检录和比赛遮挡条件均相关"
+        }
+      ]
+    },
+    {
+      "number": 601,
+      "qa_sha256": "5666623216a1bdde23f8c3189595ffce930aeff5a0fd8880d81a6671ac01fcbb",
+      "units": [
+        {
+          "start": 1,
+          "end": 1,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMUC:p18.b1"
+          ],
+          "label": "战亡断电"
+        }
+      ]
+    },
+    {
+      "number": 239,
+      "qa_sha256": "8d980b1caf8cacb0e1af35a52689c8e15b7155128986ec7dd840709389c478d7",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p60.b2",
+            "RMU:p59.b5"
+          ],
+          "label": "自制支架保留原装",
+          "reason": "灯条固定说明及图"
+        }
+      ]
+    },
+    {
+      "number": 170,
+      "qa_sha256": "b83ba5dc5d89ca4749ab1921738610a415d07a3b984b5e5fd9469595411ddadf",
+      "units": [
+        {
+          "start": 1,
+          "end": 2,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p46.b8"
+          ],
+          "label": "隧道遮挡"
+        },
+        {
+          "start": 3,
+          "end": 3,
+          "kind": "clarification",
+          "accepted_primaries": [
+            "RMU:p81.b9"
+          ],
+          "label": "哨兵图传锥体"
+        }
+      ]
+    }
+  ]
+}

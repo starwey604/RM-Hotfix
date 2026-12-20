@@ -170,7 +170,7 @@ export function Reader({ book, page, focus }: LocationProps) {
                   close()
                 }}
               >
-                {b.code !== 'RMU' && <b>{b.code}</b>}
+                {(b.code === 'RMUC' || b.code === 'RMUL') && <b>{b.code}</b>}
                 {manuals[b.code].title}
               </Link>
             )

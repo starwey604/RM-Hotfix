@@ -33,7 +33,7 @@
         "additionalProperties": false,
         "required": ["book", "block", "base_pdf_md5", "target_sha256"],
         "properties": {
-          "book": { "enum": ["RMUC", "RMUL", "RMU"] },
+          "book": { "enum": ["RMUC", "RMUL", "RMU", "RMUP"] },
           "block": { "type": "string", "minLength": 1 },
           "base_pdf_md5": { "type": "string", "pattern": "^[a-f0-9]{32}$" },
           "target_sha256": { "$ref": "#/$defs/hash" }

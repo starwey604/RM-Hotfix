@@ -1,9 +1,8 @@
 {
-  "schema_version": 1,
+  "schema_version": 3,
   "id": "qa-808089643",
   "status": "published",
   "event": "RMUC",
-  "kind": "clarification",
   "qa": {
     "id": "808089643",
     "number": 760,
@@ -12,12 +11,22 @@
     "answer": "自定义终端之间的相互通信没有要求和限制，可以使用任意满足规范的硬件或中转设备，只要和官方RJ45接口的通信满足通信协议即可。"
   },
   "qa_sha256": "2e2963086a4ab5a3446296982b7cde6a4cdea52685bfcd1950da6ec766f88ac8",
-  "targets": [
+  "units": [
     {
-      "book": "RMUC",
-      "block": "p29.b10",
-      "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
-      "target_sha256": "2be8a9adc42ca012dad1d413702114198b34baf342fa27baefbd8e47f93bae88"
+      "id": "u1",
+      "status": "published",
+      "focus": "自定义终端间能否通过交换机通信？",
+      "start": 0,
+      "answer": "自定义终端之间的相互通信没有要求和限制，可以使用任意满足规范的硬件或中转设备，只要和官方RJ45接口的通信满足通信协议即可。",
+      "evidence": "自定义终端之间的相互通信没有要求和限制，可以使用任意满足规范的硬件或中转设备，只要和官方RJ45接口的通信满足通信协议即可。",
+      "kind": "clarification",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p29.b10",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "2be8a9adc42ca012dad1d413702114198b34baf342fa27baefbd8e47f93bae88"
+      },
+      "related_targets": []
     }
   ]
 }

@@ -20,7 +20,7 @@
     "id": { "type": "string" },
     "title": { "type": "string" },
     "version": { "type": "string" },
-    "code": { "enum": ["RMUC", "RMUL", "RMU"] },
+    "code": { "enum": ["RMUC", "RMUL", "RMU", "RMUP"] },
     "source": {
       "type": "object",
       "required": ["md5", "file", "url", "date", "page"],
