@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RM Hotfix · 图标选稿</title>
+<link rel="icon" href="../../apps/web/src/logo.svg">
+<style>
+  :root {
+    --blue: #1662d1;
+    --edge: #dfe5ed;
+    --muted: #586a82;
+    font: 14px/1.5 MiSans, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    color: #18253a;
+    background: #f1f4f8;
+  }
+  body { margin: 0 }
+  header { background: white; border-bottom: 1px solid var(--edge) }
+  .rail, main { width: min(1080px, 94%); margin: auto }
+  .rail, .brand, .sizes, .sizes span, .caption { display: flex; align-items: center }
+  .rail { height: 65px; gap: 26px; flex-wrap: wrap; align-content: flex-start; overflow: hidden; white-space: nowrap }
+  .rail .brand { margin-right: 22px; height: 65px }
+  .rail strong { color: var(--blue); line-height: 62px; border-bottom: 3px solid }
+  .brand { gap: 11px; font: italic 900 23px/1 Arial, sans-serif; letter-spacing: -.9px }
+  .brand img { width: 38px; height: 27px }
+  .caption { justify-content: space-between; margin: 28px 0 17px; gap: 8px; flex-wrap: wrap }
+  h1 { font-size: 23px; margin: 0 }
+  .caption span, a { color: var(--muted) }
+  section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 302px), 1fr));
+    gap: 1px;
+    background: var(--edge);
+    border: 1px solid var(--edge);
+    margin-bottom: 32px;
+  }
+  article { position: relative; background: white }
+  button {
+    display: grid;
+    width: 100%;
+    text-align: left;
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: 0;
+    cursor: pointer;
+    padding: 21px 24px 24px;
+  }
+  button:hover { background: #f8fbff }
+  button:focus-visible, button[aria-pressed=true] { outline: 2px solid var(--blue); outline-offset: -2px }
+  b { font-size: 16px }
+  b span { color: var(--blue); margin-right: 10px }
+  .mark { width: 158px; height: 105px; margin: 30px auto 36px }
+  .sizes { justify-content: space-between; gap: 10px }
+  .tabs { gap: 4px }
+  .tabs span { width: 34px; height: 34px; background: #eef1f5; justify-content: center; border-radius: 7px }
+  .tabs span + span { background: #262a31 }
+  .tabs img { width: 16px; height: 16px }
+  a { position: absolute; right: 20px; top: 20px; padding: 3px 5px; font: 13px/18px Arial, sans-serif; text-underline-offset: 3px }
+  a:hover { color: var(--blue) }
+  @media (max-width: 690px) {
+    .rail { gap: 16px; font-size: 13px }
+    .rail .brand { margin-right: 0; gap: 6px; font-size: 18px }
+    .rail img { width: 28px }
+    .caption { margin-top: 18px }
+    .caption span { font-size: 13px }
+    header { position: sticky; top: 0; z-index: 1 }
+  }
+</style>
+<header>
+  <div class="rail">
+    <span class="brand"><img src="../../apps/web/src/logo.svg" alt="">RM Hotfix</span>
+    <strong>RMUC 超级对抗赛</strong><span>RMUL 高校联盟赛</span><span>机器人制作规范</span><span>通信协议</span>
+    <span>RMUC 参赛手册</span><span>RMUL 参赛手册</span>
+  </div>
+</header>
+<main>
+  <div class="caption">
+    <h1>图标选稿</h1>
+    <span>点击图标试用，右下角为 16 px 标签页预览</span>
+  </div>
+  <section aria-label="图标对比"></section>
+</main>
+<script>
+  const choices = [
+    ['原版', '', 'original.svg'],
+    ['A', '竞速 R', 'a-racer.svg'],
+    ['B', '双字母 RM', 'b-rm.svg'],
+    ['C', '斜切 H', 'c-h.svg'],
+    ['D', '闪电手册', 'd-manual.svg'],
+    ['E', '维修机器人', 'e-bot.svg'],
+  ]
+  const grid = document.querySelector('section')
+  for (const [id, name, src] of choices) {
+    const item = document.createElement('article')
+    item.innerHTML = `
+      <button type="button" aria-pressed="${id === 'D'}" aria-label="预览${id} ${name}">
+        <b><span>${id}</span>${name}</b>
+        <img class="mark" src="${src}" alt="">
+        <span class="sizes">
+          <span class="brand"><img src="${src}" alt="">RM Hotfix</span>
+          <span class="tabs">
+            <span><img src="${src}" alt=""></span>
+            <span><img src="${src}" alt=""></span>
+          </span>
+        </span>
+      </button>
+      <a href="${src}" target="_blank" rel="noopener" aria-label="打开${id} ${name} SVG">SVG ↗</a>`
+    const button = item.querySelector('button')
+    button.onclick = () => {
+      grid.querySelector('[aria-pressed=true]').setAttribute('aria-pressed', 'false')
+      button.setAttribute('aria-pressed', 'true')
+      document.querySelector('header img').src = src
+      document.querySelector('link[rel=icon]').href = src
+    }
+    grid.append(item)
+  }
+</script>
+</html>
