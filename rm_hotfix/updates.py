@@ -135,7 +135,7 @@ def project(event, previous, books, pages):
     return result
 
 
-def timeline(data, books, index):
+def timeline(data, books, index, pairs=()):
     season = index["season"]
     events = load_events(data, season)
     if pending(data, books, index, events):
@@ -153,6 +153,34 @@ def timeline(data, books, index):
     ):
         source = event["source"]
         item = project(event, latest.get(source), books, pages)
+        if "book" in item and source in latest:
+            before, after = latest[source]["snapshot"], event["snapshot"]
+            for pair in pairs:
+                if (
+                    pair["season"],
+                    pair["code"],
+                    pair["old"]["md5"],
+                    pair["new"]["md5"],
+                ) != (season, item["book"], before["md5"], after["md5"]):
+                    continue
+                item["comparison"] = "/versions#" + pair["id"]
+                counts = pair["review"]
+                names = {
+                    "incorporated": "已覆盖",
+                    "partial": "部分覆盖",
+                    "supplemental": "仍需补充",
+                    "superseded": "已被取代",
+                    "unresolved": "待核对",
+                }
+                item["migration"] = (
+                    "答疑迁移 "
+                    + str(sum(counts.values()))
+                    + " 个单元，"
+                    + "、".join(
+                        f"{name} {counts.get(k, 0)}" for k, name in names.items()
+                    )
+                )
+                break
         latest[source] = event
         if not (item["type"] == "baseline" and "book" in item):
             items.append(item)
@@ -205,6 +233,11 @@ def rss(updates, key, origin):
         )
         ET.SubElement(item, "category").text = entry["label"]
         parts = []
+        if "comparison" in entry:
+            link = html.escape(origin + entry["comparison"])
+            parts.append(
+                f'<p>{html.escape(entry["migration"])}</p><a href="{link}">查看版本对比</a>'
+            )
         for unit in entry["units"]:
             parts.append(
                 f"<p><b>{unit['label']} · {html.escape(unit['focus'])}</b></p>"
@@ -228,8 +261,8 @@ def rss(updates, key, origin):
     return xml
 
 
-def artifacts(data, books, index):
-    updates = timeline(data, books, index)
+def artifacts(data, books, index, pairs=()):
+    updates = timeline(data, books, index, pairs)
     origin = site_origin()
     return updates, {
         path.lstrip("/"): rss(updates, key, origin) for key, (_, path) in FEEDS.items()

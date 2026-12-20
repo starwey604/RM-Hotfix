@@ -1,0 +1,203 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RM Hotfix reviewed edition migration",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "season",
+    "from",
+    "to",
+    "units"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "season": {
+      "type": "integer"
+    },
+    "from": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "enum": [
+          "RMUC",
+          "RMUL",
+          "RMU",
+          "RMUP"
+        ]
+      },
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{32}$"
+      }
+    },
+    "to": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "enum": [
+          "RMUC",
+          "RMUL",
+          "RMU",
+          "RMUP"
+        ]
+      },
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{32}$"
+      }
+    },
+    "units": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "qa_id",
+          "number",
+          "unit",
+          "competition",
+          "focus",
+          "answer",
+          "answer_sha256",
+          "qa_sha256",
+          "old",
+          "new",
+          "state",
+          "quote",
+          "reason",
+          "kind"
+        ],
+        "properties": {
+          "qa_id": {
+            "type": "string",
+            "pattern": "^[0-9]+$"
+          },
+          "number": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "unit": {
+            "type": "string",
+            "pattern": "^u[1-9][0-9]*$"
+          },
+          "competition": {
+            "enum": [
+              "RMUC",
+              "RMUL"
+            ]
+          },
+          "focus": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "answer": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "answer_sha256": {
+            "$ref": "#/$defs/hash"
+          },
+          "qa_sha256": {
+            "$ref": "#/$defs/hash"
+          },
+          "old": {
+            "type": "array",
+            "maxItems": 3,
+            "items": {
+              "$ref": "#/$defs/target"
+            }
+          },
+          "new": {
+            "type": "array",
+            "maxItems": 3,
+            "items": {
+              "$ref": "#/$defs/target"
+            }
+          },
+          "state": {
+            "enum": [
+              "incorporated",
+              "partial",
+              "supplemental",
+              "superseded",
+              "unresolved"
+            ]
+          },
+          "quote": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "remaining": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "kind": {
+            "enum": [
+              "clarification",
+              "amendment",
+              "under_review"
+            ]
+          },
+          "reviewed_on": {
+            "type": "string",
+            "format": "date"
+          },
+          "coverage": {
+            "enum": [
+              "new",
+              "existing",
+              "unknown"
+            ]
+          },
+          "removed_basis": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "book",
+        "block",
+        "base_pdf_md5",
+        "target_sha256"
+      ],
+      "properties": {
+        "book": {
+          "enum": [
+            "RMUC",
+            "RMUL",
+            "RMU",
+            "RMUP"
+          ]
+        },
+        "block": {
+          "type": "string",
+          "minLength": 1
+        },
+        "base_pdf_md5": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{32}$"
+        },
+        "target_sha256": {
+          "$ref": "#/$defs/hash"
+        }
+      }
+    },
+    "hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  }
+}

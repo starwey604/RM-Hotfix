@@ -1,0 +1,159 @@
+{
+  "season": 2026,
+  "from": "V1.0.0",
+  "to": "V1.1.0",
+  "manuals": [
+    {
+      "version": "V1.0.0",
+      "date": "2025-10-21",
+      "name": "RoboMaster 2026 机甲大师超级对抗赛比赛规则手册V1.0.0（20251021）.pdf",
+      "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/5219296920da4fbfbf3eeac77977d2321761039213930/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E6%AF%94%E8%B5%9B%E8%A7%84%E5%88%99%E6%89%8B%E5%86%8CV1.0.0%EF%BC%8820251021%EF%BC%89.pdf",
+      "md5": "3703113bf8f1f7a49f61e9793932b929",
+      "size": 13084146,
+      "page": "https://bbs.robomaster.com/wiki/20204847/809871?source=7",
+      "kind": "rules",
+      "event": "RMUC",
+      "title": "比赛规则手册",
+      "file": "RMUC-rules-V1.0.0-3703113bf8f1f7a49f61e9793932b929.pdf",
+      "code": "RMUC",
+      "rule_count": 63,
+      "contents": [
+        4,
+        13
+      ]
+    },
+    {
+      "version": "V1.1.0",
+      "date": "2025-12-25",
+      "name": "RoboMaster 2026 机甲大师超级对抗赛比赛规则手册V1.1.0（20251225）.pdf",
+      "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/bdf1bc7d3c2c4aaea86846fa05603dec1766654221432/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E6%AF%94%E8%B5%9B%E8%A7%84%E5%88%99%E6%89%8B%E5%86%8CV1.1.0%EF%BC%8820251225%EF%BC%89.pdf",
+      "md5": "2194516c8421e83eddca84a1c2146ab9",
+      "size": 13877641,
+      "page": "https://bbs.robomaster.com/wiki/20204847/809871?source=7",
+      "kind": "rules",
+      "event": "RMUC",
+      "title": "比赛规则手册",
+      "file": "RMUC-rules-V1.1.0-2194516c8421e83eddca84a1c2146ab9.pdf",
+      "code": "RMUC",
+      "rule_count": 64,
+      "contents": [
+        5,
+        14
+      ]
+    },
+    {
+      "version": "V1.0.0",
+      "date": "2025-10-21",
+      "name": "RoboMaster 2026 机甲大师高校联盟赛比赛规则手册 V1.0.0（20251021）.pdf",
+      "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/e241d31a73b54ea5b81920fb6d1fa3a41761039370120/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%E6%AF%94%E8%B5%9B%E8%A7%84%E5%88%99%E6%89%8B%E5%86%8C%20V1.0.0%EF%BC%8820251021%EF%BC%89.pdf",
+      "md5": "6344751dd86bcca63812da43e9ee05ff",
+      "size": 3630772,
+      "page": "https://bbs.robomaster.com/wiki/20204847/809872?source=7",
+      "kind": "rules",
+      "event": "RMUL",
+      "title": "比赛规则手册",
+      "file": "RMUL-rules-V1.0.0-6344751dd86bcca63812da43e9ee05ff.pdf",
+      "code": "RMUL",
+      "rule_count": 46,
+      "contents": [
+        3,
+        8
+      ]
+    },
+    {
+      "version": "V1.1.0",
+      "date": "2025-12-08",
+      "name": "RoboMaster 2026 机甲大师高校联盟赛比赛规则手册 V1.1.0（20251208）.pdf",
+      "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/073961674d05447bb9b8b9160d97fb921765166210881/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%E6%AF%94%E8%B5%9B%E8%A7%84%E5%88%99%E6%89%8B%E5%86%8C%20V1.1.0%EF%BC%8820251208%EF%BC%89.pdf",
+      "md5": "a572d5a05a8c93805b05bf153336f25a",
+      "size": 4060088,
+      "page": "https://bbs.robomaster.com/wiki/20204847/809872?source=7",
+      "kind": "rules",
+      "event": "RMUL",
+      "title": "比赛规则手册",
+      "file": "RMUL-rules-V1.1.0-a572d5a05a8c93805b05bf153336f25a.pdf",
+      "code": "RMUL",
+      "rule_count": 47,
+      "contents": [
+        4,
+        9
+      ]
+    },
+    {
+      "version": "V1.0.0",
+      "date": "2025-11-27",
+      "name": "RoboMaster 2026 机甲大师高校系列赛通信协议 V1.0.0（20251127）.pdf",
+      "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/be708495d31c4737b3c80b832b701f161764246686747/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E7%B3%BB%E5%88%97%E8%B5%9B%E9%80%9A%E4%BF%A1%E5%8D%8F%E8%AE%AE%20V1.0.0%EF%BC%8820251127%EF%BC%89.pdf",
+      "md5": "11a388e7b791addac20fb51376594798",
+      "size": 1313313,
+      "page": "https://bbs.robomaster.com/wiki/20204847/811363?source=7",
+      "kind": "protocol",
+      "event": "RMU",
+      "title": "通信协议",
+      "file": "RMUP-protocol-V1.0.0-11a388e7b791addac20fb51376594798.pdf",
+      "code": "RMUP",
+      "rule_count": 0,
+      "contents": [
+        3,
+        3
+      ]
+    },
+    {
+      "version": "V1.1.0",
+      "date": "2025-12-17",
+      "name": "RoboMaster 2026 机甲大师高校系列赛通信协议 V1.1.0（20251217）.pdf",
+      "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/502f6389eb64439c942327f56c8289cc1766051819355/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E7%B3%BB%E5%88%97%E8%B5%9B%E9%80%9A%E4%BF%A1%E5%8D%8F%E8%AE%AE%20V1.1.0%EF%BC%8820251217%EF%BC%89.pdf",
+      "md5": "468c0da4168f5214d0d632ee40bebbc4",
+      "size": 1331178,
+      "page": "https://bbs.robomaster.com/wiki/20204847/811363?source=7",
+      "kind": "protocol",
+      "event": "RMU",
+      "title": "通信协议",
+      "file": "RMUP-protocol-V1.1.0-468c0da4168f5214d0d632ee40bebbc4.pdf",
+      "code": "RMUP",
+      "rule_count": 0,
+      "contents": [
+        3,
+        3
+      ]
+    },
+    {
+      "version": "V1.0.0",
+      "date": "2025-10-21",
+      "name": "RoboMaster 2026 机甲大师高校系列赛机器人制作规范手册V1.0.0（20251021）.pdf",
+      "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/57e95b804bd0428da573a67932c7f1831761039232691/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E7%B3%BB%E5%88%97%E8%B5%9B%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%88%B6%E4%BD%9C%E8%A7%84%E8%8C%83%E6%89%8B%E5%86%8CV1.0.0%EF%BC%8820251021%EF%BC%89.pdf",
+      "md5": "0ab051a93df94019b1dc12afdcdac52a",
+      "size": 7366105,
+      "page": "https://bbs.robomaster.com/wiki/20204847/809871?source=7",
+      "kind": "specs",
+      "event": "RMUC",
+      "title": "机器人制作规范手册",
+      "file": "RMU-specs-V1.0.0-0ab051a93df94019b1dc12afdcdac52a.pdf",
+      "code": "RMU",
+      "rule_count": 185,
+      "contents": [
+        3,
+        10
+      ]
+    },
+    {
+      "version": "V1.1.0",
+      "date": "2025-12-25",
+      "name": "RoboMaster 2026 机甲大师高校系列赛机器人制作规范手册V1.1.0（20251225）.pdf",
+      "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/0d7cee7fbbb04e55ab5539e0110fcb7c1766654238232/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E7%B3%BB%E5%88%97%E8%B5%9B%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%88%B6%E4%BD%9C%E8%A7%84%E8%8C%83%E6%89%8B%E5%86%8CV1.1.0%EF%BC%8820251225%EF%BC%89.pdf",
+      "md5": "e7a71605f1502a3b4f12ee7fee67df4e",
+      "size": 7382739,
+      "page": "https://bbs.robomaster.com/wiki/20204847/809871?source=7",
+      "kind": "specs",
+      "event": "RMUC",
+      "title": "机器人制作规范手册",
+      "file": "RMU-specs-V1.1.0-e7a71605f1502a3b4f12ee7fee67df4e.pdf",
+      "code": "RMU",
+      "rule_count": 190,
+      "contents": [
+        4,
+        11
+      ]
+    }
+  ]
+}

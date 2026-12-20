@@ -11,6 +11,7 @@ from .fetch_qa import SOURCE, atomic_write
 from .layout import BASE, SHARED_BOOKS
 from .statistics import statistics
 from .updates import artifacts
+from .versions import build_versions
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -133,7 +134,8 @@ def compile_data(data=DATA, qa_path=None):
 
 def publish(check=False, qa_path=None):
     books, index = compile_data(qa_path=qa_path)
-    updates, feeds = artifacts(DATA, books, index)
+    pairs = build_versions(check=check)
+    updates, feeds = artifacts(DATA, books, index, pairs)
     stats = statistics(DATA, books, updates)
     if not check:
         dest = DATA / "assets/data"

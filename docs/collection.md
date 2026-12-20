@@ -46,6 +46,16 @@ python -m rm_hotfix.fetch_manuals --season 2027
 - 默认清单位于 `data/manuals/<赛季>/latest.json`，可用 `--output` 更换根目录。用 `manuals` 中的 `event` 和 `kind` 查找对应赛项的 `rules` 或 `specs`。通信协议使用 `event=RMU` 和 `kind=protocol`，解析器与答疑的手册代号为 `RMUP`，供两赛项共用。每条提供官网页、PDF 地址、版本、日期、该页列出的版本号、文件大小、MD5 和相对清单的文件路径。
 - 脚本按资料中心提供的大小、MD5 和 PDF 文件头校验下载，复用已校验的本地文件。清单变化时归档旧清单并保留旧 PDF。首次运行只下载各类最新版。清单的 `saved_at` 表示清单写入时间，不代表手册生效时间。
 
+### 指定历史版本
+
+```sh
+python -m rm_hotfix.fetch_manuals --season 2026 --version V1.0.0
+python -m rm_hotfix.fetch_manuals --season 2026 --version V1.1.0
+python -m rm_hotfix.fetch_qa --season 2026
+```
+
+指定版次时，要求各册都有该版本，缺失时停止。下载写入 `data/manuals/2026/versions/<版本>/`，保留已有的最新清单、历史清单和 LFS 原件。历史公示使用独立的字段映射与 `.cache/qa/2026/`，默认采集仍使用 2027。见[历史样本与迁移复核](updates.md#第三阶段使用指南)。
+
 ### 从最新手册切换解析版本
 
 `latest.json` 记录在线同步结果，`manifest.json` 固定当前解析版本。同步不会改动后者。准备支持新版本时，先保留旧版 PDF，比较两份清单的文件摘要、赛项和发布日期。核对并调整以下内容后再更新固定清单。

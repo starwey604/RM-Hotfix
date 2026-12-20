@@ -40,6 +40,8 @@ type Entry = {
   current: boolean
   scopes: string[]
   book?: Code
+  migration?: string
+  comparison?: string
   units: Unit[]
 }
 type Feed = { id: string; name: string; path: string }
@@ -170,6 +172,17 @@ function RecordItem({ item }: { item: Entry }) {
             </div>
           ))}
         </details>
+      )}
+      {item.comparison && (
+        <>
+          <p>{item.migration}</p>
+          <div className="news-links">
+            <a href={item.comparison}>
+              查看版本对比
+              <ArrowUpRight />
+            </a>
+          </div>
+        </>
       )}
       {manual && item.current && (
         <div className="news-links">
@@ -403,6 +416,10 @@ function Updates() {
                   </span>
                 </a>
               ))}
+              <a className="news-book" href="/versions">
+                历史版本对比
+                <ArrowUpRight />
+              </a>
               <a className="news-book" href={sourceQA}>
                 官方答疑面板
                 <ArrowUpRight />

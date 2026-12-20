@@ -14,7 +14,7 @@ SHARED_BOOKS = ("RMU", "RMUP")
 COUNTS = {"RMUC": 64, "RMUL": 47, "RMU": 160, "RMUP": 0}
 
 
-def layout(pdf, code):
+def layout(pdf, code, *, rule_count=None, split_footer=False):
     raw = subprocess.check_output(
         ["pdftohtml", "-xml", "-i", "-zoom", "1", "-stdout", pdf]
     )
@@ -24,11 +24,22 @@ def layout(pdf, code):
         for f in page.findall("fontspec"):
             fonts[f.get("id")] = f.attrib
         runs, printed = [], None
+        if split_footer and n > 1:
+            footer = "".join(
+                "".join(t.itertext())
+                for t in page.findall("text")
+                if int(t.get("top")) >= 765
+            )
+            match = re.search(r"^(\d+)\s*©|版权所有\s*(\d+)\s*$", footer.strip())
+            if match:
+                printed = int(match[1] or match[2])
         for t in page.findall("text"):
             text = "".join(t.itertext()).strip()
             if not text:
                 continue
             x, y, w, h = (int(t.get(k)) for k in ("left", "top", "width", "height"))
+            if split_footer and y >= 765:
+                continue
             if y > 740 and "©" in text:
                 match = re.search(r"^(\d+)\s+©|版权所有\s+(\d+)$", text)
                 if match:
@@ -56,10 +67,10 @@ def layout(pdf, code):
                 "runs": runs,
             }
         )
+    if rule_count is None:
+        rule_count = COUNTS[code]
     prefix = "S" if code == "RMU" else "R"
-    if [s["label"] for s in starts] != [
-        prefix + str(i + 1) for i in range(COUNTS[code])
-    ]:
+    if [s["label"] for s in starts] != [prefix + str(i + 1) for i in range(rule_count)]:
         raise ValueError(f"{code} 编号检查未通过")
     if any(p["printed_page"] is None for p in pages[1:]):
         raise ValueError(f"{code} 页码检查未通过")

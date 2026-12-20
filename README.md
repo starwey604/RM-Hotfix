@@ -47,6 +47,7 @@ pnpm --dir apps/web dev
 | 示例路径 | 展示内容 |
 | --- | --- |
 | `/updates` | 更新动态、基础统计、历史答疑和 RSS 订阅 |
+| `/versions` | [2026 历史版本对比](docs/updates.md#第三阶段使用指南)、原页核对与答疑迁移样本 |
 | `/stats` | 每周动态、活动日历、答疑分布、变动排行和生效依据 |
 | `/rss.xml` | 全部新发布的更新，首次导入的历史问答不推送 |
 | `/2027/rmuc/rules/R31` | 超级对抗赛操作间规范和答疑 #580 |
@@ -71,6 +72,8 @@ pnpm --dir apps/web preview
 | `rm_hotfix/` | 轻流答疑、手册下载、PDF 版面提取、结构解析与构建入口 | 是 |
 | `schemas/` | 版本化 JSON Schema，供数据生产者和前端共用 | 是 |
 | `data/manuals/2027/` | [固定清单](data/manuals/2027/manifest.json)与四份来源 PDF | 清单用 Git，PDF 用 LFS |
+| `data/manuals/2026/` | [历史清单](data/manuals/2026/history.json)与两版四册原件 | 清单用 Git，8 份 PDF 用 LFS |
+| `data/migrations/2026/` | 按[单元迁移格式](schemas/migration-v1.schema.json)核对的历史样本 | 是 |
 | `eval/2027/` | 参考标注、逐题评分和实验报告 | 是 |
 | `.cache/review/` | 分阶段响应、复核队列和本地审阅意见 | 本地 |
 | `tests/` | 采集与全书完整性测试，含人工确认的答疑定位摘要 | 是 |

@@ -1,11 +1,11 @@
-"""抓取 RMU 2027 规则答疑公开视图，保留有变化的历史快照。"""
+"""抓取 RMU 规则答疑公开视图，保留有变化的历史快照。"""
 
 import argparse
 import hashlib
 import json
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from http.client import IncompleteRead
 from pathlib import Path
 from tempfile import NamedTemporaryFile
@@ -30,6 +30,26 @@ TEXT_FIELDS = {
 }
 ATTACHMENTS = {"question_files": 479990956, "answer_files": 479990960}
 PINNED = 479990966
+
+
+# 2026 公示 URL 来自该赛季 RMUC 手册「关于答疑」。新赛季不要复用旧字段 ID。
+VIEWS = {
+    2027: (APP, VIEW, TEXT_FIELDS, ATTACHMENTS, PINNED),
+    2026: (
+        "c5rf6rkkbs02",
+        "c5rf6slgbs02",
+        {
+            "university": 399539844,
+            "team": 399539845,
+            "competition": 399539849,
+            "source": 399539850,
+            "question": 399539852,
+            "answer": 399539856,
+        },
+        {"question_files": 399539853, "answer_files": 399539857},
+        402524954,
+    ),
+}
 
 
 def request(path, headers=None, payload=None):
@@ -61,7 +81,8 @@ def request(path, headers=None, payload=None):
     return result["data"]
 
 
-def normalize(row):
+def normalize(row, season=2027):
+    _, _, text_fields, attachments, pinned = VIEWS[season]
     fields = {q["queId"]: q["values"] for q in row["answers"]}
     info = row["applyBaseInfo"]
     record = {
@@ -70,13 +91,13 @@ def normalize(row):
         "created_at": info["applyTime"],
         "updated_at": info["lastUpdateTime"],
     }
-    for name, key in TEXT_FIELDS.items():
+    for name, key in text_fields.items():
         record[name] = "\n".join(
             v["value"] for v in fields.get(key, []) if v.get("value")
         )
-    pins = fields.get(PINNED) or []
+    pins = fields.get(pinned) or []
     record["pinned"] = pins[0]["value"] == "是" if pins else None
-    for name, key in ATTACHMENTS.items():
+    for name, key in attachments.items():
         record[name] = [
             {"name": v.get("otherInfo"), "path": urlsplit(v["value"]).path}
             for v in fields.get(key, [])
@@ -110,17 +131,18 @@ def save_answer_image(url, directory):
     atomic_write(dest, content)
 
 
-def fetch(image_directory=None):
-    ws = request(f"ws/workspaceAndMemberInfo?type=FORM&key={APP}")
+def fetch(image_directory=None, *, season=2027):
+    app, view_id, text_fields, attachments, pinned = VIEWS[season]
+    ws = request(f"ws/workspaceAndMemberInfo?type=FORM&key={app}")
     # 与分享页一致的公开路由配置。缺少 qfVersion 时可能返回成功但总数为零。
     headers = {
         "wsId": str(ws["wsId"]),
         "Cookie": f"qfVersion={ws['qfVersion']}; prodwsId={ws['wsId']}",
     }
-    view = f"view/{VIEW}/apply/"
+    view = f"view/{view_id}/apply/"
     config = request(view + "baseInfo", headers)
     visible = {q["queId"] for q in config["queBaseInfos"] if q["beingVisible"]}
-    if not {0, PINNED, *TEXT_FIELDS.values(), *ATTACHMENTS.values()} <= visible:
+    if not {0, pinned, *text_fields.values(), *attachments.values()} <= visible:
         raise ValueError("公示字段有变，请核对字段映射")
 
     records = []
@@ -156,14 +178,14 @@ def fetch(image_directory=None):
         if len(data["list"]) != min(PAGE_SIZE, total - len(records)):
             raise ValueError(f"第 {page} 页记录数异常")
         for row in data["list"]:
-            item = normalize(row)
+            item = normalize(row, season)
             if item["id"] in seen or not row["applyId"]:
                 raise ValueError(f"第 {page} 页记录 ID 重复或为空")
             seen.add(item["id"])
             records.append(item)
             if image_directory is not None:
                 for field in row["answers"]:
-                    if field["queId"] == ATTACHMENTS["answer_files"]:
+                    if field["queId"] == attachments["answer_files"]:
                         for value in field["values"]:
                             if value.get("value"):
                                 save_answer_image(value["value"], image_directory)
@@ -177,8 +199,8 @@ def fetch(image_directory=None):
         raise ValueError("未读取到问题或反馈正文")
     return {
         "title": config["formTitle"],
-        "url": SOURCE,
-        "fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "url": f"{HOST}/appView/{app}/shareView/{view_id}",
+        "fetched_at": datetime.now(UTC).isoformat(timespec="seconds"),
         "total": total,
         "records": records,
     }
@@ -225,14 +247,18 @@ def save(snapshot, directory):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--season", type=int, choices=sorted(VIEWS), default=2027)
     parser.add_argument(
-        "--output", type=Path, default=Path("data/qa"), help="保存目录，默认 data/qa"
+        "--output", type=Path, help="保存目录，历史赛季默认 .cache/qa/<赛季>"
     )
     parser.add_argument(
         "--answer-images", action="store_true", help="另存组委会反馈图片"
     )
     args = parser.parse_args()
+    output = args.output or (
+        Path("data/qa") if args.season == 2027 else Path(".cache/qa") / str(args.season)
+    )
     try:
-        save(fetch(args.output if args.answer_images else None), args.output)
+        save(fetch(output if args.answer_images else None, season=args.season), output)
     except (OSError, IncompleteRead, ValueError, KeyError, TypeError) as exc:
         sys.exit(f"抓取失败，未替换最新快照。{exc}")

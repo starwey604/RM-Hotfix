@@ -112,7 +112,7 @@ CHARTS = {
 }
 
 
-def parts(page, fonts, geo, contents, back, code):
+def parts(page, fonts, geo, contents, back, code, *, charts=CHARTS):
     n = page["pdf_page"]
     runs = page["runs"]
     boxes = [[x, y, x + w, y + h] for x, y, w, h, f, t in runs]
@@ -148,7 +148,7 @@ def parts(page, fonts, geo, contents, back, code):
     def math(i):
         return "Math" in fonts[runs[i][4]]["family"]
 
-    chart_top = CHARTS.get(code, {}).get(n)
+    chart_top = charts.get(code, {}).get(n)
     if chart_top:
         bottom = (
             next(
@@ -327,19 +327,21 @@ def distance(box, x, y):
     return max(box[0] - x, 0, x - box[2]) ** 2 + max(box[1] - y, 0, y - box[3]) ** 2
 
 
-def parse(code, m, raw):
+def parse(code, m, raw, *, season=2027, contents=None, charts=CHARTS):
     cache = CACHE / m["md5"]
     toc = load(cache / "toc.json")
     # Protocol bookmarks also include table captions, indexed separately below.
-    if code == "RMUP":
+    if season == 2026:
+        toc = [t for t in toc if not re.match(r"^(?:表|图|附录图)\s*\d", t[1])]
+    elif code == "RMUP":
         toc = [t for t in toc if not t[1].startswith("表 ")]
     section = rule = prior_table = prev = None
     rules = {}
     stack, sections, pages = [], [], []
-    book_id = f"2027-{code}-{m['version']}-{m['md5']}"
+    book_id = f"{season}-{code}-{m['version']}-{m['md5']}"
     for p in raw["pages"]:
         n = p["pdf_page"]
-        start, end = CONTENTS[code]
+        start, end = contents or CONTENTS[code]
         blocks = parts(
             p,
             raw["fonts"],
@@ -347,6 +349,7 @@ def parse(code, m, raw):
             start <= n <= end,
             n == len(raw["pages"]),
             code,
+            charts=charts,
         )
         assert sorted(i for b in blocks for i in b["runs"]) == list(
             range(len(p["runs"]))
@@ -398,11 +401,12 @@ def parse(code, m, raw):
                     b["label"] = blocks[j - 1]["label"]
                 elif "continues" in b and "label" in prior_table:
                     b["label"] = prior_table["label"]
-                if (code == "RMUC" and 17 <= n <= 20) or (
-                    code == "RMUL" and 13 <= n <= 16
+                if season == 2027 and (
+                    (code == "RMUC" and 17 <= n <= 20)
+                    or (code == "RMUL" and 13 <= n <= 16)
                 ):
                     b["label"] = "表2-1"
-                if code == "RMUL" and n == 18:
+                if season == 2027 and code == "RMUL" and n == 18:
                     b["label"] = "表3-2"
             if typ == "figure":
                 for a in blocks[j + 1 :]:
@@ -456,7 +460,7 @@ def parse(code, m, raw):
     return {
         "schema_version": 1,
         "id": book_id,
-        "season": 2027,
+        "season": season,
         "code": code,
         "version": m["version"],
         "title": m["title"],

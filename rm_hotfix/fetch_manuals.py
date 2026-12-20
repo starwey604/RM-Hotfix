@@ -55,7 +55,7 @@ def discover(html, season=None):
     return season, result
 
 
-def select(files, event, season, kind):
+def select(files, event, season, kind, *, version_filter=None):
     candidates = {}
     for item in files:
         name = item["name"]
@@ -95,7 +95,14 @@ def select(files, event, season, kind):
         }
     if not candidates:
         raise ValueError(f"未找到 {event} {season} 中文{TITLES[kind]}")
-    latest = candidates[max(candidates)]
+    wanted = [
+        k
+        for k, v in candidates.items()
+        if not version_filter or v["version"] == version_filter
+    ]
+    if not wanted:
+        raise ValueError(f"未找到 {event} {season} {TITLES[kind]} {version_filter}")
+    latest = candidates[max(wanted)]
     return {
         **latest,
         "versions": [
@@ -104,7 +111,7 @@ def select(files, event, season, kind):
     }
 
 
-def lookup(season):
+def lookup(season, version=None):
     with urlopen(HUB, timeout=25) as response:
         season, pages = discover(response.read().decode("utf-8"), season)
     if season >= 2026 and "RMU" not in pages:
@@ -120,7 +127,9 @@ def lookup(season):
             raise ValueError(f"{event} 规则页返回异常")
         for kind in ("protocol",) if event == "RMU" else ("rules", "specs"):
             title = TITLES[kind]
-            info = select(result["data"]["fileItems"], event, season, kind)
+            info = select(
+                result["data"]["fileItems"], event, season, kind, version_filter=version
+            )
             manuals.append(
                 {
                     "event": event,
@@ -201,14 +210,20 @@ if __name__ == "__main__":
     parser.add_argument(
         "--output", type=Path, default=Path("data/manuals"), help="手册根目录"
     )
+    parser.add_argument(
+        "--version", help="选择指定的历史版本，如 V1.1.0，单独保存到 versions 子目录"
+    )
     args = parser.parse_args()
     try:
-        index = lookup(args.season)
+        index = lookup(args.season, args.version)
         for entry in index["manuals"]:
             print(entry["event"], entry["name"])
             if args.list:
                 print(entry["url"])
         if not args.list:
-            sync(index, args.output / str(index["season"]))
+            directory = args.output / str(index["season"])
+            if args.version:
+                directory = directory / "versions" / args.version
+            sync(index, directory)
     except (OSError, IncompleteRead, ValueError, KeyError, TypeError) as exc:
         sys.exit(f"手册获取失败，未替换版本清单。{exc}")

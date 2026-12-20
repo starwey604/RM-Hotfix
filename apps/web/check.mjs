@@ -13,6 +13,21 @@ assert.equal(stats.views.all.totals.question, index.changes.length)
 assert(read('updates.html').includes('更新动态'))
 assert.equal(updates.feeds.length, 6)
 for (const feed of updates.feeds) assert(read(feed.path.slice(1)).includes('<rss version="2.0">'))
+assert(read('versions.html').includes('历史版本对比'))
+const history = JSON.parse(read('versions/index.json')).pairs
+for (const pair of history) {
+  const archive = JSON.parse(read(pair.path))
+  assert.equal(archive.id, pair.id)
+  assert.equal(
+    archive.cases.length,
+    Object.values(pair.review).reduce((a, b) => a + b, 0),
+  )
+  for (const side of ['old', 'new']) {
+    const edition = pair[side]
+    for (let n = 1; n <= edition.length; n++)
+      assert(readFileSync('dist/client/pages/' + edition.md5 + '/' + n + '.jpg').length > 500)
+  }
+}
 const images = []
 const pagePaths = []
 let ruleCount = 0
@@ -112,6 +127,38 @@ try {
   await p.setViewportSize({ width: 390, height: 844 })
   await shot('stats-mobile')
   assert(await p.evaluate(() => document.documentElement.scrollWidth <= 390))
+  await p.setViewportSize({ width: 1440, height: 930 })
+  await p.getByRole('link', { name: '历史版本对比' }).click()
+  await p.waitForURL('**/versions')
+  const detail = p.locator('.compare-detail')
+  await detail.getByText('#464 · u1').waitFor()
+  assert.deepEqual(await p.locator('.passage h3').allTextContents(), ['S137', 'S141'])
+  await shot('versions')
+  await p.getByRole('button', { name: '查看原页' }).click()
+  await p.locator('.passage img').first().waitFor()
+  await p
+    .locator('.passage img')
+    .evaluateAll((images) => Promise.all(images.map((img) => img.decode())))
+  await p.getByRole('button', { name: '查看文字' }).click()
+  await p.locator('.compare-list a').filter({ hasText: '#335' }).click()
+  await detail.getByText('待核对').waitFor()
+  await p.reload()
+  await detail.getByText('#335 · u1').waitFor()
+  const pickBook = async (code) =>
+    p.getByLabel('历史手册').selectOption(history.find((h) => h.code === code).id)
+  await pickBook('RMUC')
+  await detail.locator('.remaining').waitFor()
+  await p.setViewportSize({ width: 390, height: 844 })
+  await shot('versions-mobile')
+  assert(await p.evaluate(() => document.documentElement.scrollWidth <= 390))
+  await p.getByRole('button', { name: /手册对比/ }).click()
+  await p.getByLabel('内容类型').selectOption('rule')
+  await p.getByLabel('搜索对比记录').fill('R28 → R29')
+  await detail.getByText('R28 → R29').waitFor()
+  await pickBook('RMUP')
+  await detail.getByText('#377 · u1').waitFor()
+  await pickBook('RMUL')
+  await detail.getByText('#28 · u1').waitFor()
   await p.setViewportSize({ width: 1440, height: 930 })
   await open('/updates')
   await p.context().grantPermissions(['clipboard-read', 'clipboard-write'])

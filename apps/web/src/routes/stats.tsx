@@ -421,6 +421,10 @@ function Dashboard({ scope }: { scope: Scope }) {
         <h2>
           <History />
           手册版本记录
+          <a className="stats-link" href="/versions">
+            历史版本对比
+            <ArrowUpRight />
+          </a>
         </h2>
         <div>
           {books

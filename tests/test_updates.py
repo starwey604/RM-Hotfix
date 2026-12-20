@@ -103,6 +103,31 @@ class UpdateTests(unittest.TestCase):
         self.assertEqual(self.feed("rss/rmul.xml"), [])
         self.assertEqual(self.feed("rss/protocol.xml"), [])
 
+    def test_manual_link_only_for_exact_edition_pair(self):
+        self.index["changes"].clear()
+        self.books["RMUP"]["version"] = "V1.1.0"
+        self.books["RMUP"]["source"]["md5"] = "b" * 32
+        (event,) = self.record()
+        pair = {
+            "season": 2027,
+            "code": "RMUP",
+            "old": {"md5": "a" * 32},
+            "new": {"md5": "b" * 32},
+            "id": "pair",
+            "review": {"partial": 1},
+        }
+        updates, feeds = artifacts(self.data, self.books, self.index, [pair])
+        self.assertEqual(updates["items"][0]["comparison"], "/versions#pair")
+        (entry,) = ET.fromstring(feeds["rss.xml"]).findall("channel/item")
+        self.assertEqual(entry.findtext("guid"), event["id"])
+        self.assertIn("/versions#pair", entry.findtext("description"))
+        self.assertIn("部分覆盖 1", entry.findtext("description"))
+        pair["old"]["md5"] = "c" * 32
+        self.assertNotIn(
+            "comparison",
+            timeline(self.data, self.books, self.index, [pair])["items"][0],
+        )
+
     def test_manual_release_replacement_and_competition_scope(self):
         self.index["changes"].clear()
         self.books["RMUP"]["source"]["md5"] = "b" * 32

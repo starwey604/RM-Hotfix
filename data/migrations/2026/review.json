@@ -1,0 +1,460 @@
+{
+  "schema_version": 1,
+  "season": 2026,
+  "from": {
+    "RMU": "0ab051a93df94019b1dc12afdcdac52a",
+    "RMUC": "3703113bf8f1f7a49f61e9793932b929",
+    "RMUL": "6344751dd86bcca63812da43e9ee05ff",
+    "RMUP": "11a388e7b791addac20fb51376594798"
+  },
+  "to": {
+    "RMU": "e7a71605f1502a3b4f12ee7fee67df4e",
+    "RMUC": "2194516c8421e83eddca84a1c2146ab9",
+    "RMUL": "a572d5a05a8c93805b05bf153336f25a",
+    "RMUP": "468c0da4168f5214d0d632ee40bebbc4"
+  },
+  "units": [
+    {
+      "qa_id": "683124622",
+      "number": 464,
+      "competition": "RMUC",
+      "unit": "u1",
+      "focus": "底盘断电时哪些用电器必须立即断电？",
+      "answer": "接入Chassis接口的用电器在Chassis接口断电时应立即断电，该描述将于下个版本进行更新",
+      "answer_sha256": "b0a89fed13e3a911b881933484f35396d9fc50ff0daefcc3363966b2814bdc7c",
+      "qa_sha256": "e5eb40b51f79f4045777d0fda68936d42f1aa05e1b830e1ea8a4e76aa8ba2d8d",
+      "old": [
+        {
+          "book": "RMU",
+          "base_pdf_md5": "0ab051a93df94019b1dc12afdcdac52a",
+          "block": "p61.b2",
+          "target_sha256": "9fb4c94218b5dacf96a0eb2796418dee4affc996f49c399849e19dc7ae5e0420"
+        }
+      ],
+      "new": [
+        {
+          "book": "RMU",
+          "base_pdf_md5": "e7a71605f1502a3b4f12ee7fee67df4e",
+          "block": "p65.b2",
+          "target_sha256": "4bf9426ee3ef804e7d7a330140feed719b67a787ef1684e3369d709d66d3fae5"
+        }
+      ],
+      "state": "incorporated",
+      "quote": "•接入Chassis接口的用电器在Chassis接口断电时应立即断电。",
+      "reason": "S137 移至 S141。新版的范围明确限定为接入 Chassis 接口的用电器。",
+      "kind": "clarification",
+      "reviewed_on": "2026-12-20",
+      "coverage": "new"
+    },
+    {
+      "qa_id": "658908434",
+      "number": 96,
+      "competition": "RMUC",
+      "unit": "u1",
+      "focus": "雷达传感器的最大伸展尺寸如何判定？",
+      "answer": "该处实际为最大伸展尺寸的要求，即任意时刻均不得超出1200*1200*1500，该处错误将在后续进行更新",
+      "answer_sha256": "304da1e09ecac2dd80f410d73e4a1f09c56fead896aa01f8b913e1554a1dec40",
+      "qa_sha256": "d2539b80a4605280ed9653628be930238d954994348a6bf99c6fb06add7f7364",
+      "old": [
+        {
+          "book": "RMU",
+          "base_pdf_md5": "0ab051a93df94019b1dc12afdcdac52a",
+          "block": "p46.b5",
+          "target_sha256": "233d5b8293419de79db0f4519e74a09d6e702fcc60735fb6e3d75a83986b5fb4"
+        }
+      ],
+      "new": [
+        {
+          "book": "RMU",
+          "base_pdf_md5": "e7a71605f1502a3b4f12ee7fee67df4e",
+          "block": "p50.b5",
+          "target_sha256": "3b88ccf2abc7a378c2829808bdd8e6987b8d58f4d4125da477714fb203f8a67b"
+        }
+      ],
+      "state": "superseded",
+      "quote": "雷达传感器端的长、宽不得超出雷达传感器端放置平台，其高度任意情况下不得大于1500",
+      "reason": "表 2-14 改用放置平台边界约束长宽，旧答复中的固定长宽上限不能继续套用。",
+      "kind": "clarification",
+      "reviewed_on": "2026-12-20"
+    },
+    {
+      "qa_id": "672847413",
+      "number": 335,
+      "competition": "RMUC",
+      "unit": "u1",
+      "focus": "灯条高度在特定姿态下能否例外？",
+      "answer": "需求已收到，会进行慎重评估",
+      "answer_sha256": "9d122222dea324824bce58faca5b19e09a53c6808b0efe33d46e60a5013f8cdf",
+      "qa_sha256": "03f414d9bcf11ad4ffb5ace1681b4394736c8ca7e9b3561b527749150540c8cf",
+      "old": [
+        {
+          "book": "RMU",
+          "base_pdf_md5": "0ab051a93df94019b1dc12afdcdac52a",
+          "block": "S141",
+          "target_sha256": "bb0039b221b34b082a3f69631bc7788ca94b3fae636b2b520e55fdbb72ba5354"
+        }
+      ],
+      "new": [
+        {
+          "book": "RMU",
+          "base_pdf_md5": "e7a71605f1502a3b4f12ee7fee67df4e",
+          "block": "p68.b7",
+          "target_sha256": "ebc45a51502a9d96e5ed9d5f4bb591638e7b674bf07743363d49112ac94889e2"
+        }
+      ],
+      "state": "unresolved",
+      "quote": "灯条模块的安装需满足以下要求：",
+      "reason": "旧 S141 的 200 mm 限制在本节未找到。旧答复仅表示评估中，不能由此认定所有姿态均获准。",
+      "kind": "under_review",
+      "reviewed_on": "2026-12-20"
+    },
+    {
+      "qa_id": "666799536",
+      "number": 268,
+      "competition": "RMUC",
+      "unit": "u1",
+      "focus": "S7 的电容限制适用于哪个接口？",
+      "answer": "1.S7仅限制chassis接口的电容",
+      "answer_sha256": "a3a905d5a5df37ee61d0db8c2536d7c09cd3f15f9d0708f51a299c5c2d333bdd",
+      "qa_sha256": "a6f38d6d2881b1bba168d4f56123c2fb472f6740b4a7710a370b23cb63aee0ce",
+      "old": [
+        {
+          "book": "RMU",
+          "base_pdf_md5": "0ab051a93df94019b1dc12afdcdac52a",
+          "block": "S7",
+          "target_sha256": "630c7334fee06cec11acfb957480faa7d9024666f4015ce038b66eddd3ad0712"
+        }
+      ],
+      "new": [
+        {
+          "book": "RMU",
+          "base_pdf_md5": "e7a71605f1502a3b4f12ee7fee67df4e",
+          "block": "S7",
+          "target_sha256": "67098149bc2601416fcc3ec18b450d5962765a88420cd64e931b3cb21d92d977"
+        }
+      ],
+      "state": "incorporated",
+      "quote": "对于受功率限制的机器人的底盘动力能源，接入Chassis接口但不参与底盘功率的电容标称容量之和不大于10mF。",
+      "reason": "新版 S7 直接限定接入 Chassis 且不参与底盘功率的电容，并写明标称容量。",
+      "kind": "clarification",
+      "reviewed_on": "2026-12-20",
+      "coverage": "new"
+    },
+    {
+      "qa_id": "666799536",
+      "number": 268,
+      "competition": "RMUC",
+      "unit": "u2",
+      "focus": "关节电机不受 Chassis 接口控制时如何处理？",
+      "answer": "2.关节电机若不受chassis接口控制则无此要求限制",
+      "answer_sha256": "28bc69b43c81b93cf176e1177c3d7935acf5f857c5cee9aec6fe1392a51888c9",
+      "qa_sha256": "a6f38d6d2881b1bba168d4f56123c2fb472f6740b4a7710a370b23cb63aee0ce",
+      "old": [
+        {
+          "book": "RMU",
+          "base_pdf_md5": "0ab051a93df94019b1dc12afdcdac52a",
+          "block": "S7",
+          "target_sha256": "630c7334fee06cec11acfb957480faa7d9024666f4015ce038b66eddd3ad0712"
+        }
+      ],
+      "new": [
+        {
+          "book": "RMU",
+          "base_pdf_md5": "e7a71605f1502a3b4f12ee7fee67df4e",
+          "block": "S7",
+          "target_sha256": "67098149bc2601416fcc3ec18b450d5962765a88420cd64e931b3cb21d92d977"
+        }
+      ],
+      "state": "incorporated",
+      "quote": "对于受功率限制的机器人的底盘动力能源，接入Chassis接口但不参与底盘功率的电容标称容量之和不大于10mF。",
+      "reason": "新版 S7 直接限定接入 Chassis 且不参与底盘功率的电容，并写明标称容量。",
+      "kind": "clarification",
+      "reviewed_on": "2026-12-20",
+      "coverage": "new"
+    },
+    {
+      "qa_id": "666799536",
+      "number": 268,
+      "competition": "RMUC",
+      "unit": "u3",
+      "focus": "电容容量按标称值还是实测值？",
+      "answer": "3.以标称容量为准",
+      "answer_sha256": "e7aa1839faaeead07ed2bab52d87afa21c9ff5e4787e7e766b68cf2b58e204ed",
+      "qa_sha256": "a6f38d6d2881b1bba168d4f56123c2fb472f6740b4a7710a370b23cb63aee0ce",
+      "old": [
+        {
+          "book": "RMU",
+          "base_pdf_md5": "0ab051a93df94019b1dc12afdcdac52a",
+          "block": "S7",
+          "target_sha256": "630c7334fee06cec11acfb957480faa7d9024666f4015ce038b66eddd3ad0712"
+        }
+      ],
+      "new": [
+        {
+          "book": "RMU",
+          "base_pdf_md5": "e7a71605f1502a3b4f12ee7fee67df4e",
+          "block": "S7",
+          "target_sha256": "67098149bc2601416fcc3ec18b450d5962765a88420cd64e931b3cb21d92d977"
+        }
+      ],
+      "state": "incorporated",
+      "quote": "对于受功率限制的机器人的底盘动力能源，接入Chassis接口但不参与底盘功率的电容标称容量之和不大于10mF。",
+      "reason": "新版 S7 直接限定接入 Chassis 且不参与底盘功率的电容，并写明标称容量。",
+      "kind": "clarification",
+      "reviewed_on": "2026-12-20",
+      "coverage": "new"
+    },
+    {
+      "qa_id": "675611114",
+      "number": 363,
+      "competition": "RMUC",
+      "unit": "u1",
+      "focus": "部署时能否发送自定义数据和额外工业相机的图像？",
+      "answer": "以下回复均假设问题是关于自定义客户端的（自定义UI属于传统裁判系统串口范畴）\n\n可以通过图传链路向自定义客户端发送自定义数据包，该数据包与图传画面的传输相互独立，在部署模式下图传画面不传输，但不影响该自定义数据包的传输。故如机器人上有除图传外的额外工业相机，则其图像可以经过一定处理后通过该链路发送给自定义客户端",
+      "answer_sha256": "d46c93a5ac142f721fd5762284e0d4ae7f2dd86c9598a76f17d4f6f11c69b45e",
+      "qa_sha256": "9be09f0cd13ebb4bace0f5d0643e18a69f23829c8dc47e9d3f92a2054b2f850b",
+      "old": [
+        {
+          "book": "RMUC",
+          "base_pdf_md5": "3703113bf8f1f7a49f61e9793932b929",
+          "block": "p105.b3",
+          "target_sha256": "6c708dc20127cc3f76bf0e4e510481a6a1f39872433e79a38b48bc845c7a3204"
+        }
+      ],
+      "new": [
+        {
+          "book": "RMUC",
+          "base_pdf_md5": "2194516c8421e83eddca84a1c2146ab9",
+          "block": "p111.b6",
+          "target_sha256": "f39e450d281e69240edb0e5ff6c17bb7d9b270d700aeee600be8bd2a3b414b46"
+        }
+      ],
+      "state": "partial",
+      "quote": "•在英雄部署模式下，官方客户端与自定义客户端的图传视频流都将被切断，但自定义客户端的自定义数据流不受影响。",
+      "reason": "新增条文明示自定义数据流不受影响。额外工业相机图像经处理后的传输方式仍需结合答复理解。",
+      "remaining": "故如机器人上有除图传外的额外工业相机，则其图像可以经过一定处理后通过该链路发送给自定义客户端",
+      "kind": "clarification",
+      "reviewed_on": "2026-12-20",
+      "coverage": "new"
+    },
+    {
+      "qa_id": "657082993",
+      "number": 14,
+      "competition": "RMUC",
+      "unit": "u1",
+      "focus": "英雄进入部署模式后，自定义客户端是否失去图传画面？",
+      "answer": "同样会失去。",
+      "answer_sha256": "f6a2ab552b82fe2d58a4a71bfc01ebdfbe3ae7879584b2cdefc6b897f4bf99e5",
+      "qa_sha256": "fb2784a98618ef9d2fb08dd38ea1e4e3740e2376868b5424363c0ba3b4b3030c",
+      "old": [
+        {
+          "book": "RMUC",
+          "base_pdf_md5": "3703113bf8f1f7a49f61e9793932b929",
+          "block": "p105.b3",
+          "target_sha256": "6c708dc20127cc3f76bf0e4e510481a6a1f39872433e79a38b48bc845c7a3204"
+        }
+      ],
+      "new": [
+        {
+          "book": "RMUC",
+          "base_pdf_md5": "2194516c8421e83eddca84a1c2146ab9",
+          "block": "p111.b6",
+          "target_sha256": "f39e450d281e69240edb0e5ff6c17bb7d9b270d700aeee600be8bd2a3b414b46"
+        }
+      ],
+      "state": "incorporated",
+      "quote": "•在英雄部署模式下，官方客户端与自定义客户端的图传视频流都将被切断，但自定义客户端的自定义数据流不受影响。",
+      "reason": "新版同时点名官方与自定义客户端，区分图传视频流和自定义数据流。",
+      "kind": "clarification",
+      "reviewed_on": "2026-12-20",
+      "coverage": "new"
+    },
+    {
+      "qa_id": "657510035",
+      "number": 27,
+      "competition": "RMUC",
+      "unit": "u1",
+      "focus": "英雄进入部署模式后，自定义客户端是否失去图传画面？",
+      "answer": "部署模式下，英雄机器人同样会失去图传画面。",
+      "answer_sha256": "230504dd023ae8d52c36a1b1581cc876c695fc93561d723427f488a1cf04abc1",
+      "qa_sha256": "755b2e45174088ff1262e3dc41129e570da3f8644c8e672754f6ddd52e3c5526",
+      "old": [
+        {
+          "book": "RMUC",
+          "base_pdf_md5": "3703113bf8f1f7a49f61e9793932b929",
+          "block": "p105.b3",
+          "target_sha256": "6c708dc20127cc3f76bf0e4e510481a6a1f39872433e79a38b48bc845c7a3204"
+        }
+      ],
+      "new": [
+        {
+          "book": "RMUC",
+          "base_pdf_md5": "2194516c8421e83eddca84a1c2146ab9",
+          "block": "p111.b6",
+          "target_sha256": "f39e450d281e69240edb0e5ff6c17bb7d9b270d700aeee600be8bd2a3b414b46"
+        }
+      ],
+      "state": "incorporated",
+      "quote": "•在英雄部署模式下，官方客户端与自定义客户端的图传视频流都将被切断，但自定义客户端的自定义数据流不受影响。",
+      "reason": "新版同时点名官方与自定义客户端，区分图传视频流和自定义数据流。",
+      "kind": "clarification",
+      "reviewed_on": "2026-12-20",
+      "coverage": "new"
+    },
+    {
+      "qa_id": "660019333",
+      "number": 140,
+      "competition": "RMUC",
+      "unit": "u1",
+      "focus": "自定义客户端之间能否直接通信？",
+      "answer": "自定义客户端之间无法直接通讯。",
+      "answer_sha256": "46eb51430bc96815d06b4f1c991c4513f770ecd6c346efde9845fd9a03a32749",
+      "qa_sha256": "c74fb415b3fd08e2f4620ebc6eec31ff5019118035eba23aa662c81c2a79f357",
+      "old": [
+        {
+          "book": "RMUC",
+          "base_pdf_md5": "3703113bf8f1f7a49f61e9793932b929",
+          "block": "p112.b16",
+          "target_sha256": "d56ce9700dfcbab834113924be3e6d29ecc114d9e040dd0d94692d109b8e834c"
+        }
+      ],
+      "new": [
+        {
+          "book": "RMUC",
+          "base_pdf_md5": "2194516c8421e83eddca84a1c2146ab9",
+          "block": "p118.b16",
+          "target_sha256": "d56ce9700dfcbab834113924be3e6d29ecc114d9e040dd0d94692d109b8e834c"
+        }
+      ],
+      "state": "supplemental",
+      "quote": "自定义客户端可以通过操作间设置的RJ45接口有线接入赛事引擎服务器并收发相关内容，且可以自行与自定义控制器有线通信。",
+      "reason": "本节仍说明客户端与服务器、控制器的连接。客户端间能否直连由该赛季答复补充。",
+      "kind": "clarification",
+      "reviewed_on": "2026-12-20"
+    },
+    {
+      "qa_id": "657512804",
+      "number": 28,
+      "competition": "RMUL",
+      "unit": "u1",
+      "focus": "可否临时搭斜坡改变比赛场地？",
+      "answer": "不允许改变场地。",
+      "answer_sha256": "2f407aec6c47c540ca06c9ef0bf40c7994d527d60a6354a5cc85eefb52571d76",
+      "qa_sha256": "35811092163457414472603e3199450e1c5893f5be74b054bf9720d1bcb9170b",
+      "old": [
+        {
+          "book": "RMUL",
+          "base_pdf_md5": "6344751dd86bcca63812da43e9ee05ff",
+          "block": "R46",
+          "target_sha256": "0a3bb869a00981f040946e72a239b15544645d5ea5aaed97275f7082cc3405b5"
+        }
+      ],
+      "new": [
+        {
+          "book": "RMUL",
+          "base_pdf_md5": "a572d5a05a8c93805b05bf153336f25a",
+          "block": "R47",
+          "target_sha256": "0a3bb869a00981f040946e72a239b15544645d5ea5aaed97275f7082cc3405b5"
+        }
+      ],
+      "state": "supplemental",
+      "quote": "比赛过程中，机器人不得破坏场地道具或弹丸，亦不可影响场地道具的正常功能。",
+      "reason": "R46 顺延为 R47，条文约束道具损坏和功能影响。临时改变场地的具体场景仍见答复。",
+      "kind": "clarification",
+      "reviewed_on": "2026-12-20"
+    },
+    {
+      "qa_id": "677793344",
+      "number": 377,
+      "competition": "RMUC",
+      "unit": "u1",
+      "focus": "当前帧总字节数是否包含 8 字节包头？",
+      "answer": "不包含",
+      "answer_sha256": "5f60ffcf600ae19c65ca380c0f484469ba553da7148500ac1e4fc104f26c66f8",
+      "qa_sha256": "492a7025855657d56701c4b381ffeaabca631ef1110b77c567e33d3f5eee4f4e",
+      "old": [
+        {
+          "book": "RMUP",
+          "base_pdf_md5": "11a388e7b791addac20fb51376594798",
+          "block": "p45.b12",
+          "target_sha256": "dc79e699a65dc630c0f6e871631e9a99862884356c6bcef315de1a9a665ddfe0"
+        }
+      ],
+      "new": [
+        {
+          "book": "RMUP",
+          "base_pdf_md5": "468c0da4168f5214d0d632ee40bebbc4",
+          "block": "p49.b12",
+          "target_sha256": "dc79e699a65dc630c0f6e871631e9a99862884356c6bcef315de1a9a665ddfe0"
+        }
+      ],
+      "state": "supplemental",
+      "quote": "当前帧总字节数：4 byte",
+      "reason": "新版仍只列出字段长度，包头是否计入见原答复。",
+      "kind": "clarification",
+      "reviewed_on": "2026-12-20"
+    },
+    {
+      "qa_id": "677793640",
+      "number": 378,
+      "competition": "RMUC",
+      "unit": "u1",
+      "focus": "帧编号的起始值和溢出行为是什么？",
+      "answer": "从0开始，溢出后会重置从头开始计数",
+      "answer_sha256": "f6cc9106f69599b8e6bbc5528bb50bc5ae31e3ccb32047871c0425189c0d1696",
+      "qa_sha256": "3e83164a7fa59c38631dc67b838c59779428e86187b20ddddf1bce250f95d68f",
+      "old": [
+        {
+          "book": "RMUP",
+          "base_pdf_md5": "11a388e7b791addac20fb51376594798",
+          "block": "p45.b10",
+          "target_sha256": "40dad6d9ca8e214356485be2d2dbfb8c69b94eb3da8e2046480413daa1ec880f"
+        }
+      ],
+      "new": [
+        {
+          "book": "RMUP",
+          "base_pdf_md5": "468c0da4168f5214d0d632ee40bebbc4",
+          "block": "p49.b10",
+          "target_sha256": "40dad6d9ca8e214356485be2d2dbfb8c69b94eb3da8e2046480413daa1ec880f"
+        }
+      ],
+      "state": "supplemental",
+      "quote": "帧编号（递增）：2 byte",
+      "reason": "新版仍写明递增及字段长度，未写入起始值和溢出行为。",
+      "kind": "clarification",
+      "reviewed_on": "2026-12-20"
+    },
+    {
+      "qa_id": "678465456",
+      "number": 397,
+      "competition": "RMUC",
+      "unit": "u1",
+      "focus": "自定义客户端如何发送买活、买弹等操作？",
+      "answer": "后续将补充说明",
+      "answer_sha256": "5ba445dd9b10cd7f0c8d7bc788818553bc89e362fe92d0a667410a819d30c12c",
+      "qa_sha256": "5f237c62547573206fc73dc1b2f1cdc290be2378abb6bd5c8ef53db70f4f6261",
+      "old": [
+        {
+          "book": "RMUP",
+          "base_pdf_md5": "11a388e7b791addac20fb51376594798",
+          "block": "p45.b1",
+          "target_sha256": "77a0353b992a6ade9dc7ef81d6d1e953d4a38f5a7657f7a2ec1d9898d16a2faa"
+        }
+      ],
+      "new": [
+        {
+          "book": "RMUP",
+          "base_pdf_md5": "468c0da4168f5214d0d632ee40bebbc4",
+          "block": "p49.b1",
+          "target_sha256": "77a0353b992a6ade9dc7ef81d6d1e953d4a38f5a7657f7a2ec1d9898d16a2faa"
+        }
+      ],
+      "state": "unresolved",
+      "quote": "2. 自定义客户端协议",
+      "reason": "原答复只承诺后续说明，不能据此推断操作接口已开放。",
+      "kind": "under_review",
+      "reviewed_on": "2026-12-20"
+    }
+  ]
+}

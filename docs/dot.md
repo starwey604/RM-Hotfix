@@ -1,6 +1,6 @@
 # 在 Dot 云电脑试跑规则答疑复核
 
-首次验收只做三件事。用仓库里的四份 PDF 重建阅读器数据，抓取公开答疑并生成小批量复核队列，最后由 GPT 对照手册逐题给出意见。试跑结果留在本地，保持已发布的注释和远端分支不变。
+首次验收只做三件事。用仓库里的现行与历史 PDF 重建阅读器数据，抓取公开答疑并生成小批量复核队列，最后由 GPT 对照手册逐题给出意见。试跑结果留在本地，保持已发布的注释和远端分支不变。
 
 ## 1. 从干净检出开始
 
@@ -19,7 +19,7 @@ python -m rm_hotfix.build
 python -m unittest discover -s tests
 ```
 
-确认四份 PDF 均已下载，`git lfs ls-files` 的四行都标有星号。构建使用固定版本的 [manifest.json](../data/manuals/2027/manifest.json)，生成 `data/books/` 和 `data/assets/`。新会话重用工作区时，先激活虚拟环境。切换手册或解析器版本后重新构建。上游手册更新见[版本迁移](collection.md#从最新手册切换解析版本)。
+确认 4 份 2027 固定版与 8 份 2026 历史 PDF 均已下载，`git lfs ls-files` 的 12 行都标有星号。构建使用固定版本的 [manifest.json](../data/manuals/2027/manifest.json)，生成 `data/books/` 和 `data/assets/`。新会话重用工作区时，先激活虚拟环境。切换手册或解析器版本后重新构建。上游手册更新见[版本迁移](collection.md#从最新手册切换解析版本)。
 
 ## 2. 先验证检索，再试跑模型
 

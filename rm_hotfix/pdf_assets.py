@@ -29,7 +29,10 @@ def rect(r):
 
 def extract(code):
     m = sources()[code]
-    path = PDFS / m["file"]
+    extract_file(code, m, PDFS / m["file"])
+
+
+def extract_file(code, m, path, *, render=True):
     with path.open("rb") as stream:
         if stream.read(5) != b"%PDF-":
             raise ValueError(f"{path.name} 缺少 PDF 内容，请先运行 git lfs pull")
@@ -38,7 +41,8 @@ def extract(code):
     cache = CACHE / m["md5"]
     cache.mkdir(parents=True, exist_ok=True)
     pages = PAGES / m["md5"]
-    pages.mkdir(parents=True, exist_ok=True)
+    if render:
+        pages.mkdir(parents=True, exist_ok=True)
     with pymupdf.open(path) as doc:
         toc = [
             [level, title, n, round(target["to"].y, 2)]
@@ -47,7 +51,7 @@ def extract(code):
         (cache / "toc.json").write_text(json.dumps(toc, ensure_ascii=False))
         for i, p in enumerate(doc, 1):
             jpg = pages / f"{i}.jpg"
-            if not jpg.exists():
+            if render and not jpg.exists():
                 pix = p.get_pixmap(matrix=pymupdf.Matrix(2.25, 2.25))
                 pix.save(str(jpg), jpg_quality=90)
             dest = cache / f"{i}.json"
