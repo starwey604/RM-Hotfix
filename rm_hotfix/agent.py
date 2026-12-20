@@ -7,8 +7,10 @@ import os
 import re
 import time
 from collections import Counter
-from http.client import HTTPException, HTTPSConnection
+from http.client import HTTPException
 from json import JSONDecodeError
+from urllib.error import HTTPError, URLError
+from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 from jsonschema import Draft202012Validator, ValidationError
 
@@ -161,26 +163,34 @@ class APIError(ValueError):
     """Transport or model mismatch must not be scored as a review decision."""
 
 
+class _NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
+# Keep the redirect policy local to authenticated DeepSeek requests.
+urlopen = build_opener(_NoRedirect).open
+
+
 def complete(body):
     key = api_key()
-    conn = HTTPSConnection(
-        "api.deepseek.com",
-        timeout=180 if body.get("thinking", {}).get("type") == "enabled" else 60,
+    timeout = 180 if body.get("thinking", {}).get("type") == "enabled" else 60
+    req = Request(
+        "https://api.deepseek.com/chat/completions",
+        data=json.dumps(body, ensure_ascii=False).encode(),
+        headers={"Content-Type": "application/json", "Authorization": "Bearer " + key},
+        method="POST",
     )
     try:
-        conn.request(
-            "POST",
-            "/chat/completions",
-            json.dumps(body, ensure_ascii=False).encode(),
-            {"Content-Type": "application/json", "Authorization": "Bearer " + key},
-        )
-        response = conn.getresponse()
-        if response.status != 200:
-            raise APIError(f"DeepSeek HTTP {response.status}，本次未重试")
-        result = json.load(response)
-    finally:
-        conn.close()
-    return result
+        with urlopen(req, timeout=timeout) as response:
+            if response.status != 200:
+                raise APIError(f"DeepSeek HTTP {response.status}，本次未重试")
+            return json.load(response)
+    except HTTPError as exc:
+        exc.close()
+        raise APIError(f"DeepSeek HTTP {exc.code}，本次未重试") from None
+    except URLError:
+        raise APIError("DeepSeek 网络请求失败，本次未重试") from None
 
 
 def request(body):

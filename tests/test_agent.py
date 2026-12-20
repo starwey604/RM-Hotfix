@@ -2,8 +2,11 @@
 
 import io
 import json
+import traceback
 import unittest
 from unittest.mock import patch
+from urllib.error import HTTPError, URLError
+from urllib.request import Request
 
 from jsonschema import ValidationError
 
@@ -67,8 +70,66 @@ class AgentTests(unittest.TestCase):
         self.assertIsNone(self.change(kind="review", targets=[], evidence=""))
 
     @patch.object(agent, "api_key", return_value="test-token")
-    @patch.object(agent, "HTTPSConnection")
-    def test_response_checks(self, connection, _key):
+    @patch.object(agent, "urlopen")
+    def test_request_bytes_and_timeouts(self, open_url, _key):
+        for thinking, timeout in [("enabled", 180), ("disabled", 60)]:
+            body = {"thinking": {"type": thinking}, "question": "通信协议"}
+            response = io.BytesIO(b'{"ok":true}')
+            response.status = 200
+            open_url.return_value = response
+            self.assertEqual(agent.complete(body), {"ok": True})
+            self.assertTrue(response.closed)
+            (req,) = open_url.call_args.args
+            self.assertIsInstance(req, Request)
+            self.assertEqual(req.full_url, "https://api.deepseek.com/chat/completions")
+            self.assertEqual(req.get_method(), "POST")
+            self.assertEqual(req.data, json.dumps(body, ensure_ascii=False).encode())
+            self.assertEqual(req.get_header("Content-type"), "application/json")
+            self.assertEqual(req.get_header("Authorization"), "Bearer test-token")
+            self.assertEqual(open_url.call_args.kwargs, {"timeout": timeout})
+        self.assertEqual(open_url.call_count, 2)
+
+    @patch.object(agent, "api_key", return_value="test-token")
+    @patch.object(agent, "urlopen")
+    def test_transport_errors_are_redacted_and_not_retried(self, open_url, _key):
+        secret = "Authorization: Bearer test-token"
+        stream = io.BytesIO(secret.encode())
+        for error, expected in [
+            (
+                HTTPError("https://api.deepseek.com", 429, secret, {}, stream),
+                "HTTP 429",
+            ),
+            (URLError(secret), "网络请求失败"),
+        ]:
+            open_url.reset_mock()
+            open_url.side_effect = error
+            with self.assertRaisesRegex(agent.APIError, expected) as caught:
+                agent.complete({})
+            open_url.assert_called_once()
+            message = "".join(traceback.format_exception(caught.exception))
+            self.assertNotIn("test-token", message)
+            self.assertNotIn("Authorization", message)
+        self.assertTrue(stream.closed)
+
+    @patch.object(agent, "api_key", return_value="test-token")
+    @patch("urllib.request.HTTPSHandler.https_open")
+    def test_authenticated_request_never_follows_redirects(self, send, _key):
+        for code in (301, 302, 303, 307, 308):
+            with self.subTest(code=code):
+                response = io.BytesIO()
+                response.code = code
+                response.msg = "Redirect"
+                response.info = lambda: {"location": "https://example.org/other"}
+                send.reset_mock()
+                send.side_effect = [response, AssertionError("redirect followed")]
+                with self.assertRaisesRegex(agent.APIError, f"HTTP {code}"):
+                    agent.complete({})
+                send.assert_called_once()
+                self.assertTrue(response.closed)
+
+    @patch.object(agent, "api_key", return_value="test-token")
+    @patch.object(agent, "urlopen")
+    def test_response_checks(self, open_url, _key):
         for stop, content in [
             ("length", "{}"),
             ("stop", "  "),
@@ -78,10 +139,17 @@ class AgentTests(unittest.TestCase):
                 choice = {"finish_reason": stop, "message": {"content": content}}
                 response = io.BytesIO(json.dumps({"choices": [choice]}).encode())
                 response.status = 200
-                connection.return_value.getresponse.return_value = response
+                open_url.return_value = response
                 with self.assertRaises(ValueError):
                     agent.request({})
-        self.assertEqual(connection.return_value.request.call_count, 3)
+        self.assertEqual(open_url.call_count, 3)
+        response = io.BytesIO(b"{}")
+        response.status = 204
+        open_url.return_value = response
+        with self.assertRaisesRegex(agent.APIError, "HTTP 204"):
+            agent.complete({})
+        self.assertTrue(response.closed)
+        self.assertEqual(open_url.call_args.kwargs, {"timeout": 60})
 
     def library(self):
         return agent.Library(
