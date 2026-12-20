@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986994",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986994",
+    "number": 275,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "此处\"拆装动作需全程在工作台上完成\",是否指子系统与重装机器人的连接和分离全过程，包括接近、对接、锁定/解锁、脱离等动作，必须在工作台台面的水平正投影范围内完成(如按图示方向450 mm × 750 mm范围),即不得将子系统移出该投影范围后，在重装机器人车身范围内进行连接或分离?",
+    "answer": "整个过程不需全部落在正投影范围内，但不可在仍存在子系统/子机构时完全脱离工作台。"
+  },
+  "qa_sha256": "6b82235f5f4b423897f1247c95bc30bb26e3b982c74660dfe045a5b28378b3c8",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "拆装全过程是否都要位于工作台的正投影范围内？",
+      "start": 0,
+      "answer": "整个过程不需全部落在正投影范围内，但不可在仍存在子系统/子机构时完全脱离工作台。",
+      "kind": "clarification",
+      "evidence": "整个过程不需全部落在正投影范围内，但不可在仍存在子系统/子机构时完全脱离工作台。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p109.b6",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "003dc919e03533b51796dc2947cedbe9b06f4a7a6ecfaf289663a559f7fe2a0d"
+      },
+      "related_targets": [
+        {
+          "book": "RMUC",
+          "block": "R46",
+          "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+          "target_sha256": "28385e6a319acd53667a44e1c5a3b1bdb00cea49cb20b4e4902cc51487f3dd25"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-805805484",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "805805484",
+    "number": 658,
+    "created_at": "2026-12-03T17:59:29",
+    "question": "对于重装机器人的第二尺寸标准，规范要求”以机器人机体坐标系 X 轴负方向机体外的边缘为 Y'轴，在 Y'轴上任选一个点为 O 点建立 X'Y'Z'坐标系“，这个原点是不是仅限制在相应轴上即可，即：允许选定一个位于机器人本体投影以外的原点，把机器人底盘结构固定在如图所示的位置，然后在该状态下保证满足伸展尺寸的要求？然后在换边进行第二步检录时，做同样操作选定原点并保证符合要求",
+    "answer": "是的"
+  },
+  "qa_sha256": "6fd52b239b44f628421f3e35aeaba31de2da0c06edf69dbfeb7289aeb2f9f4c9",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "在按外边缘建立的 Y′ 轴上能否自行选择原点？",
+      "start": 0,
+      "answer": "是的",
+      "kind": "clarification",
+      "evidence": "是的",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S68",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e04586f46461ce5095cb827a263d876d422a9de03cd165b48683fdb42d25e75d"
+      },
+      "related_targets": []
+    }
+  ]
+}

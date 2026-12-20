@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801394387",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801394387",
+    "number": 310,
+    "created_at": "2026-11-02T18:39:59",
+    "question": "通过起伏路段的履带，如果在底盘上所处的位置较低，可能会面临通过角问题，在通过场地的斜坡过程中场地可能会与履带发生剐蹭\n如图所示，槽口为履带示意，下方中央的钝角为坡度示意\n请问如果想要让履带电机免受底盘功率限制，是否需要避免此类剐蹭？还是说只要在平地行驶过程履带不触及地面即可？",
+    "answer": "需避免"
+  },
+  "qa_sha256": "6998d455f201561eeee35fdfb5c47d18c08558f4cc680772747c2e5a74e2a8d8",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "履带是否需要避免在普通斜坡接触地面？",
+      "start": 0,
+      "answer": "需避免",
+      "kind": "clarification",
+      "evidence": "需避免",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p46.b6",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "604051b98c0de6dcc74600f9249cf4ec3cb7ec80e084b9e931e90aab3e9fafd1"
+      },
+      "related_targets": []
+    }
+  ]
+}

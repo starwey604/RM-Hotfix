@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801859841",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801859841",
+    "number": 347,
+    "created_at": "2026-11-05T18:21:44",
+    "question": "根据今年的制作规范手册，“S60 所有机器人上搭载的运算平台如使用操作系统则需使用开源的操作系统。例如：Linux 及其衍生操作系统、RTOS等。不得使用Windows、macOS等闭源操作系统。 ”，但是往年的制作规范手册中提到“S60 所有机器人上搭载的运算平台如使用操作系统则需使用开源的操作系统。例如：Linux 及其衍生操作系统、RTOS等。不得使用Windows、macOS等闭源操作系统。 ”。请问今年是否会对自定义终端使用的操作系统加以限制？自定义终端能否跑在windows系统上？",
+    "answer": "机器人涵盖自定义终端，自定义终端所使用的操作系统需满足S60"
+  },
+  "qa_sha256": "ba3d371eb2a1a96a9fe12ef655a6b7b3c4cf08de20139be61c4be3aefe71ff39",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "自定义终端是否属于机器人并需满足S60的操作系统限制，能否使用Windows？",
+      "start": 0,
+      "answer": "机器人涵盖自定义终端，自定义终端所使用的操作系统需满足S60",
+      "kind": "clarification",
+      "evidence": "机器人涵盖自定义终端，自定义终端所使用的操作系统需满足S60",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S60",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "34e37b2f3a647fe38a3f921d66a963118d2c3f68bd1ebd322573a8b75e7a5271"
+      },
+      "related_targets": []
+    }
+  ]
+}

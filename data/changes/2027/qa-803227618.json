@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-803227618",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803227618",
+    "number": 534,
+    "created_at": "2026-11-16T18:30:35",
+    "question": "2.1.6 发射机构 \n发射机构：能够让弹丸以固定路径和一定初速度离开机器人的机构。\nS69 模块化 42mm 发射机构需要具备发射 42mm 弹丸的功能。\n以下情况哪些可行，哪些不可行\n1.发射机构只含有42mm测速模块和对接机构的一部分，重装本身可加速弹丸，但具备某种阻挡机构让大弹丸射不出去，只有配合上枪管才可打出\n2.发射机构包含测速模块和将大弹丸加速的机构，重装本身储存并运送大弹丸进入发射机构，没有装配时大弹丸只能以较低速度滚出（如拨盘拨弹或预加速机构）\n3.发射机构包含测速模块，大弹丸加速机构以及弹仓弹链，重装本身只负责扣扳机",
+    "answer": "1.不可以\n2.可以\n3.可以"
+  },
+  "qa_sha256": "7ac37664d898e63e218a8681a1a08bb4333fc1156286b845e6cb08f721e28839",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "方案1中发射机构仅含测速模块和对接机构、由重装加速并阻挡弹丸，是否可行？",
+      "start": 0,
+      "answer": "1.不可以",
+      "kind": "clarification",
+      "evidence": "1.不可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S69",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8e0d539e8a2d73429bc91288dbe7cd43cc536977b2ace5acdb92f1ca79976820"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "方案2中发射机构含测速与加速机构、重装仅储存运送弹丸，是否可行？",
+      "start": 6,
+      "answer": "2.可以",
+      "kind": "clarification",
+      "evidence": "2.可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S69",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8e0d539e8a2d73429bc91288dbe7cd43cc536977b2ace5acdb92f1ca79976820"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "方案3中发射机构含测速、加速机构及弹仓弹链、重装仅扣扳机，是否可行？",
+      "start": 11,
+      "answer": "3.可以",
+      "kind": "clarification",
+      "evidence": "3.可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S69",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8e0d539e8a2d73429bc91288dbe7cd43cc536977b2ace5acdb92f1ca79976820"
+      },
+      "related_targets": []
+    }
+  ]
+}

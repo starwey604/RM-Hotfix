@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803219836",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803219836",
+    "number": 491,
+    "created_at": "2026-11-16T16:33:20",
+    "question": "1.定位模块周边100mm范围是否可以理解为图一圆圈内无会产生强烈磁场的磁体、导磁体、易被磁化的物体或部件即可\n2.如图二，6020下半部分为pcb，驱动板 ，铝壳，是否不算为会产生强烈磁场的磁体、导磁体、易被磁化的物体或部件？",
+    "answer": "1.可以如此理解\n2.会算为"
+  },
+  "qa_sha256": "e4956ba80fcc661b11957110c4e005654b63407bea5e50f88f3c83b9250761af",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "定位模块周边 100 mm 按图一理解吗，图二中 6020 下半部分是否计入？",
+      "start": 0,
+      "answer": "1.可以如此理解\n2.会算为",
+      "kind": "clarification",
+      "evidence": "1.可以如此理解\n2.会算为",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S153",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3b5fce302ec834f1c25f90c89c27b074ade32842d206461c97fb3b43f2f25394"
+      },
+      "related_targets": []
+    }
+  ]
+}

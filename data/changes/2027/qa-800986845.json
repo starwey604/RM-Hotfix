@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986845",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "800986845",
+    "number": 126,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "制作手册v1.0.0在74-75页提到，测速模块在安装时需要能保证看到侧面灯条80%的面积。考虑过洞的体积压缩，如果把图传和工业相机安装在枪管两侧，势必会完全遮挡侧面灯条，这是否符合制作规范？",
+    "answer": "该条例为建议规范。"
+  },
+  "qa_sha256": "588d30e9e81d614f7a704a8b1670a2200baa73b4a6d26ed033698f899a5c2d55",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "可见测速模块灯条面积达到 80% 是强制要求吗？",
+      "start": 0,
+      "answer": "该条例为建议规范。",
+      "kind": "clarification",
+      "evidence": "该条例为建议规范。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p75.b15",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "a56c18ae4196c9ca88e3e84947cd0aec70011fb7923ad8b22aed40a82f4d9ea8"
+      },
+      "related_targets": []
+    }
+  ]
+}

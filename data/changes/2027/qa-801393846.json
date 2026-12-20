@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-801393846",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801393846",
+    "number": 294,
+    "created_at": "2026-11-02T18:27:59",
+    "question": "根据比赛规则，空中机器人仅允许通过机库间接进行多机通信，已有答疑明确空中机器人在机库内可采用有线或近场通信。\n\n想确认：\n\n1. “近场通信”是否有明确的通信距离、技术类型或功率限制？是否仅指 NFC 等感应式通信？\n2. 空中机器人离开机库并进入飞行状态后，是否禁止与机库进行任何数据通信？还是只要满足规定的通信距离和方式，就仍可通信？\n3. 是否允许雷达系统通过裁判系统多机通信将地图、目标坐标等信息发送给机库，再由机库转发给正在飞行的空中机器人，用于自主导航？",
+    "answer": "1、仅指 NFC 等短距离近场通信\n2、空中机器人离开机库后，禁止使用近场通信，可通过可见光通信的方式与机库通信\n3、允许"
+  },
+  "qa_sha256": "df97684ebff434bc432f807cb254bb485f9244ab875b73e7ef24ed2737805449",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "近场通信是否仅指 NFC 等短距离通信？",
+      "start": 0,
+      "answer": "1、仅指 NFC 等短距离近场通信",
+      "kind": "clarification",
+      "evidence": "1、仅指 NFC 等短距离近场通信",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p33.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8a885348935ceb0ca1d71fdae817f021851e8c3a0a27231ef97df81539cd5b63"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "离开机库后能否继续与机库通信？",
+      "start": 18,
+      "answer": "2、空中机器人离开机库后，禁止使用近场通信，可通过可见光通信的方式与机库通信",
+      "kind": "clarification",
+      "evidence": "2、空中机器人离开机库后，禁止使用近场通信，可通过可见光通信的方式与机库通信",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S22",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "雷达能否经机库向飞行中的空中机器人转发信息？",
+      "start": 57,
+      "answer": "3、允许",
+      "kind": "clarification",
+      "evidence": "3、允许",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p28.b5",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "345729c2ff4d3d35ad19a4ff5e3373abab38d68d33cf36ff8e43ed3bc266cacc"
+      },
+      "related_targets": []
+    }
+  ]
+}

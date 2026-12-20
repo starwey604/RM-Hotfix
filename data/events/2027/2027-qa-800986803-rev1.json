@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986803",
+  "revision": 1,
+  "id": "2027-qa-800986803-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 84,
+    "created_on": "2026-10-30",
+    "qa_sha256": "18d2603c9ddfe1da18f0e0003b9ceaadc7b8a65c33191a58f4198c12fe51cc1c",
+    "answer_sha256": "525e1d8938b149c9ada83a9a9923df3f431a7b3c4f8d8448b6b8fbe438e42b91",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "组合系统中的哪些机器人可以进入基地禁区？",
+        "answer": "组合系统中的飞镖、空中机器人可以进入",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "R56"
+          }
+        ]
+      }
+    ]
+  }
+}

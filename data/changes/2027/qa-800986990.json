@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986990",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "800986990",
+    "number": 271,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "如果一台机器人上使用了两台运算平台（例如一台 Mini PC 用于自瞄，另一台用于导航），上述价格条件和峰值算力条件是按“单台设备”分别判定，还是按“整台机器人上所有运算平台之和”合并判定？",
+    "answer": "按“单台设备”分别判定"
+  },
+  "qa_sha256": "f60b135d5ed0be59f023afdf0b8221331bcde393fb82a3ac77b1250fcbf99d52",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "多台运算平台的价格与峰值算力条件按单台分别判定还是整机合并判定？",
+      "start": 0,
+      "answer": "按“单台设备”分别判定",
+      "kind": "clarification",
+      "evidence": "按“单台设备”分别判定",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p25.b19",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "59261d090ba51de8ab68f8a5fbf021883bfdcef0b96bd2b6c6043b86e023a586"
+      },
+      "related_targets": []
+    }
+  ]
+}

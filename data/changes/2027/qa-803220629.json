@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-803220629",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803220629",
+    "number": 497,
+    "created_at": "2026-11-16T16:35:58",
+    "question": "1.在完成 RMUC 完整形态考核 空中系统展示细则的要求并且正常通过完整形态考核后，在正式比赛时是否可以使用与完整形态考核时完全不同，但是完全符合《2027机甲大师高校系列赛机器人制作规范手册V1.0.0（20261015）》中 2.4.4 空中系统 对于空中机器人的参数要求且可以正常通过检录的机型进行比赛\n2.是否允许4架功能定位外形完全不同，但是都符合第1条所述的空中机器人进行比赛",
+    "answer": "1、可以；\n2、允许；"
+  },
+  "qa_sha256": "960b704f69c64ffb2c9c33b72f7476194024da92ffeb69050770b3a0e94452ca",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "通过完整形态考核后，正式比赛能否改用符合制作规范且能通过检录的不同空中机器人？",
+      "start": 0,
+      "answer": "1、可以；",
+      "kind": "clarification",
+      "evidence": "1、可以；",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R34",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "7aa0d1251b1f7114ffe74c882010f6fc84c6092e712f1003d6223dbcdc20e63b"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "是否允许同时使用4架外形和功能定位不同但均符合规范的空中机器人参赛？",
+      "start": 6,
+      "answer": "2、允许；",
+      "kind": "clarification",
+      "evidence": "2、允许；",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p21.b5",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "9b33a142564797fb20512868566f89088da413137762a5c6af2e3f53cd21c98f"
+      },
+      "related_targets": []
+    }
+  ]
+}

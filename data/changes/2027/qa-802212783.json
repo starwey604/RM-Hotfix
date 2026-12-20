@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802212783",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802212783",
+    "number": 388,
+    "created_at": "2026-11-08T13:41:06",
+    "question": "关于重装机器人尺寸2的制作参数，以图为例，\n1.图1中红色立方体为600X600×600的模型车，透明立方体为900×1800×1250的尺寸二，选中的蓝色面为限位面，在检录时，是否要像图1所示这样将车始终贴住限位面\n2.还是如图二所示，检录时只要在900×1800×1250的尺寸内均可",
+    "answer": "需要像图1将机器人与限位面贴合"
+  },
+  "qa_sha256": "25194b0a5b392bfae8e7e371ba1238c9c3161d9b7811f3164a833c5005e652e5",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "按伸展尺寸要求 2 测量时需要贴合限位面吗？",
+      "start": 0,
+      "answer": "需要像图1将机器人与限位面贴合",
+      "kind": "clarification",
+      "evidence": "需要像图1将机器人与限位面贴合",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S68",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e04586f46461ce5095cb827a263d876d422a9de03cd165b48683fdb42d25e75d"
+      },
+      "related_targets": []
+    }
+  ]
+}

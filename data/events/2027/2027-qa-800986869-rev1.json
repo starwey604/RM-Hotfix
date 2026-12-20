@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986869",
+  "revision": 1,
+  "id": "2027-qa-800986869-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 150,
+    "created_on": "2026-10-30",
+    "qa_sha256": "7c406bf8c577c704028863ce52852461146776a411d9c8e1c205d74d5cc2619c",
+    "answer_sha256": "ed21b73accebcc2d322cd7fa0a5cace21e75684b468cdc4ed08a90290b58fedc",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "表 5-16 重装机器人的底盘功率上限 50 W 是设计值吗？",
+        "answer": "该处设计如此。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p92.b7"
+          }
+        ]
+      }
+    ]
+  }
+}

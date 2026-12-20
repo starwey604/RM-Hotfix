@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-802770224",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "802770224",
+    "number": 462,
+    "created_at": "2026-11-12T19:14:06",
+    "question": "1、在S66中，有对连接结构的限制，想请问重装装配模块化42mm模块的连接固定机构在需要电机参与的情况下，是否需要保证在全车断电的情况下，模块化42mm模块仍然能在装配状态下保持固连\n2、根据答疑366的回复，在自行摆放模块化42mm模块在工作台上时，和之后的装配过程中都需要保证其不进入装甲板遮挡范围内吗",
+    "answer": "1.不需要\n2.模块化42mm发射机构在工作台上时，不需要考虑装甲模块遮挡，如在装配过程中装甲模块已被工作台或战场结构遮挡，也无需考虑该块装甲模块的遮挡。"
+  },
+  "qa_sha256": "7b8b9d5ee5d5489dd518c32cec8062e4d79768abcf6b1f5360e472a5a31710fe",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "模块化42mm发射机构连接固定机构需电机参与时，全车断电后是否仍需保持固连？",
+      "start": 0,
+      "answer": "1.不需要",
+      "kind": "clarification",
+      "evidence": "1.不需要",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S66",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "65572ac75ac4d2ac6615db1f69aec8507211419e8e7b5938ecf5d358da98e9e5"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "模块化42mm发射机构在工作台摆放及装配过程中，是否需避免进入装甲模块遮挡范围？",
+      "start": 6,
+      "answer": "2.模块化42mm发射机构在工作台上时，不需要考虑装甲模块遮挡，如在装配过程中装甲模块已被工作台或战场结构遮挡，也无需考虑该块装甲模块的遮挡。",
+      "kind": "clarification",
+      "evidence": "2.模块化42mm发射机构在工作台上时，不需要考虑装甲模块遮挡，如在装配过程中装甲模块已被工作台或战场结构遮挡，也无需考虑该块装甲模块的遮挡。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S130",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "b4ce2956dce2eb3eaf289033f95f6183ed0746a2bb6bf63931e86f1c53b45091"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802771295",
+  "revision": 1,
+  "id": "2027-qa-802771295-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 477,
+    "created_on": "2026-11-12",
+    "qa_sha256": "61a5666138ed492aa10e488a46b1b8682da2efd2f52bc2310ce148dadc1a98bf",
+    "answer_sha256": "0c94ef03c6348c19141ca23135847cca0d597a50eee0d2e10e151325241104de",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "重装机器人移动中模块化42mm发射机构是否可遮挡装甲，木质结构遮挡豁免如何判定？",
+        "answer": "原则上不允许机器人主观通过模块化42mm发射机构对装甲模块进行遮挡，考虑到重装机器人在装配过程中已经被木质结构遮挡的部分可以不用考虑该遮挡情况，如木质结构已无遮挡，机器人需及时调整发射机构，避免遮挡装甲模块。后续同步会进行手册的更新，具体以最新的规则手册为准。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "R45"
+          }
+        ]
+      }
+    ]
+  }
+}

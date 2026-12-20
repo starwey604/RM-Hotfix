@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802369092",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802369092",
+    "number": 414,
+    "created_at": "2026-11-09T18:41:36",
+    "question": "无人机需在顶部安装航行外观灯,若航行外观灯在比赛中途因外部冲击熄灭,但飞行仍正常,无人机需要强制停桨或回到机库吗?",
+    "answer": "不需要"
+  },
+  "qa_sha256": "c56d0fd9d9562980bcab054fa7c85772307d7043e15dfc4a8e93e9d19d47ef6f",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "航行外观灯比赛中意外熄灭但飞行正常，是否必须紧急停桨或返航机库？",
+      "start": 0,
+      "answer": "不需要",
+      "kind": "clarification",
+      "evidence": "不需要",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S80",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "f50422cadbf113f2fe79a733a3f14cf02850b627940ca35f65576ce5a6c6e3ca"
+      },
+      "related_targets": []
+    }
+  ]
+}

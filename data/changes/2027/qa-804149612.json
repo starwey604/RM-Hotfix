@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-804149612",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "804149612",
+    "number": 593,
+    "created_at": "2026-11-23T18:08:20",
+    "question": "在S25中，机器人不得安装明显可见光设备，但是在清流提问中机库顶部可以安装灯条用于光通信，这里的灯条是属于可见光通信的范围，还是可见光发射设备范围，还是说灯条不属于明显的可见光设备？\n所以机库可以在机库外部安装不明显灯条用于可见光通信吗？（地面机器人会收到少量散射光，但不会对赛场造成明显干扰）",
+    "answer": "可以安装，但注意照度不得大于300lux"
+  },
+  "qa_sha256": "48e4c6a158f400e741e49aedacbbaf04261d491444da4cbd89c90b7c1274001f",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机库外部能否安装可见光通信灯条，照度上限是多少？",
+      "start": 0,
+      "answer": "可以安装，但注意照度不得大于300lux",
+      "kind": "clarification",
+      "evidence": "可以安装，但注意照度不得大于300lux",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S25",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e2d1e3f17e14c3c4d0a1c1187bf233c8be36ef879283b87105d621eb95fe9b96"
+      },
+      "related_targets": []
+    }
+  ]
+}

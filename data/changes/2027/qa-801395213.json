@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801395213",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801395213",
+    "number": 315,
+    "created_at": "2026-11-02T19:07:10",
+    "question": "空中机器人与机库之间在飞行中进行有线通信吗，比如某地区的光纤无人机",
+    "answer": "不允许。\n与空中机器人/机库相连的物理结构会视为其伸展尺寸的一部分，该操作会导致超出最大伸展尺寸。"
+  },
+  "qa_sha256": "25e4e28702080f29541a3671cf6f7eca756b71a6a64d7d7947ab0012f9f30f51",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人与机库在飞行中能否通过有线连接进行通信？",
+      "start": 0,
+      "answer": "不允许。\n与空中机器人/机库相连的物理结构会视为其伸展尺寸的一部分，该操作会导致超出最大伸展尺寸。",
+      "kind": "clarification",
+      "evidence": "不允许。\n与空中机器人/机库相连的物理结构会视为其伸展尺寸的一部分，该操作会导致超出最大伸展尺寸。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p27.b3",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "491515486f9b4fe549ccc0c20bcbc230c55d7ccc6c7ebd24dfa3f76a24d88cd4"
+      },
+      "related_targets": []
+    }
+  ]
+}

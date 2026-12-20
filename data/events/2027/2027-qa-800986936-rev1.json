@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986936",
+  "revision": 1,
+  "id": "2027-qa-800986936-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 217,
+    "created_on": "2026-10-30",
+    "qa_sha256": "8671296d2ba179c157a96791a02fc415d7d24a6c55250f7ed848ca4c4e402575",
+    "answer_sha256": "8768c959a3de28d9f271b06a220ed5b9086d6dc60beac99ec0692d4242e3e082",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "under_review",
+        "focus": "近场无线技术规范是否会补充更新",
+        "answer": "1、后续会进行更新",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S22"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "限制WiFi覆盖范围是否属于近场无线",
+        "answer": "2、不属于",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S22"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "近场无线是否专指NFC等感应式通信",
+        "answer": "3、是的",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S22"
+          }
+        ]
+      },
+      {
+        "id": "u4",
+        "kind": "clarification",
+        "focus": "无人机能否通过有线方式与机库通信",
+        "answer": "4、在机库内允许",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p33.b2"
+          }
+        ]
+      }
+    ]
+  }
+}

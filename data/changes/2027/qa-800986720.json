@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986720",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986720",
+    "number": 1,
+    "created_at": "2026-10-30T18:45:01",
+    "question": "是否允许把四个空中机器人在机库中经过全自动的过程拼接为一个整体？\n若如此做，是否允许只在拼接完成后整体满足“空中机器人需具备持续悬停至少10秒的功能”，而部分或全部单体的空中机器人不满足该要求？",
+    "answer": "无限制，单台机器人需满足制作规范要求（如尺寸、持续悬停等要求）。"
+  },
+  "qa_sha256": "71ba2ab75ea3871ed7c469adeb8087d0b48b4ace9323f6b28b17359c2e0307cb",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "四个空中机器人能否自动拼接为整体，且仅整体满足悬停等要求？",
+      "start": 0,
+      "answer": "无限制，单台机器人需满足制作规范要求（如尺寸、持续悬停等要求）。",
+      "kind": "clarification",
+      "evidence": "无限制，单台机器人需满足制作规范要求（如尺寸、持续悬停等要求）。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S75",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "49d6fa69a0ac3d06523f08b197c83079055a0950b7f01a3794cf083bceb52c93"
+      },
+      "related_targets": []
+    }
+  ]
+}

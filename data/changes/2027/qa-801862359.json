@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801862359",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801862359",
+    "number": 380,
+    "created_at": "2026-11-05T19:50:20",
+    "question": "地面兵种小电脑是否可以不走电管的MiniPC口，而是采用另一个电池单独供电，就是一个车上俩电池，但是总容量不超过300Wh",
+    "answer": "不可以"
+  },
+  "qa_sha256": "17a0ce256a0528746c2c9984b040b66d1bb8883d1ae349b70d1d26c9dfea47ec",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "地面兵种小电脑能否不经电源管理模块 Mini PC 口而由另一块电池单独供电（总容量不超过300Wh）？",
+      "start": 0,
+      "answer": "不可以",
+      "kind": "clarification",
+      "evidence": "不可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p58.b5",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "690dd7453fa29d48b31e992e1706625bc524559ac38e0fd4a4118ae928b3e55e"
+      },
+      "related_targets": []
+    }
+  ]
+}

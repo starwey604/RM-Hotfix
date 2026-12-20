@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986794",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986794",
+    "number": 75,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "通过起伏路段的履带电机是否计入底盘功率限制",
+    "answer": "如果“通过起伏路段”也包括在常规战场地面通行，则计入。\n如果为“仅通过起伏路段但不涉及战场地面”，请详细描述构型如何实现这一功能，以辅助判断。"
+  },
+  "qa_sha256": "9ba4940ff7ea4948ef41bece1ce78d347c8675438d8611379a52d6fc1e543028",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "通过起伏路段的履带电机是否计入底盘功率限制？",
+      "start": 0,
+      "answer": "如果“通过起伏路段”也包括在常规战场地面通行，则计入。\n如果为“仅通过起伏路段但不涉及战场地面”，请详细描述构型如何实现这一功能，以辅助判断。",
+      "kind": "clarification",
+      "evidence": "如果“通过起伏路段”也包括在常规战场地面通行，则计入。\n如果为“仅通过起伏路段但不涉及战场地面”，请详细描述构型如何实现这一功能，以辅助判断。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p46.b6",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "604051b98c0de6dcc74600f9249cf4ec3cb7ec80e084b9e931e90aab3e9fafd1"
+      },
+      "related_targets": []
+    }
+  ]
+}

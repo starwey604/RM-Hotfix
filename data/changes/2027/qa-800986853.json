@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986853",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986853",
+    "number": 134,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "请问组委会，在满足制作规范的情况下，能否自制电池架来替换robomaster电池架2",
+    "answer": "无限制，符合制作规范即可。"
+  },
+  "qa_sha256": "67f228d3e80908c9a4a510774b90849381585df821a2a8141aaf97b03d812ba1",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "能否在满足制作规范的情况下自制电池架替换 RoboMaster 电池架 2？",
+      "start": 0,
+      "answer": "无限制，符合制作规范即可。",
+      "kind": "clarification",
+      "evidence": "无限制，符合制作规范即可。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S3",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "d7b3e5c957052c03266b648f8c10b5cb92394e7925199d1139bc0c73c382ba92"
+      },
+      "related_targets": []
+    }
+  ]
+}

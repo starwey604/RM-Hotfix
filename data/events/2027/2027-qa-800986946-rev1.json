@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986946",
+  "revision": 1,
+  "id": "2027-qa-800986946-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 227,
+    "created_on": "2026-10-30",
+    "qa_sha256": "bee2ac8e559e0d20e9e51bfb82ae29d4c3badfbc10589d466595e526dff854c7",
+    "answer_sha256": "24adccd635bab1fdcb7a36b8777608f724b2d8430af0246f102eb830653da367",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "无人机的Z轴是否可以不沿其悬停方向，且能否按两种方式放置？",
+        "answer": "是的，z轴可以不是其悬停的方向。\n描述的两种情况均可。",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p27.b4"
+          }
+        ]
+      }
+    ]
+  }
+}

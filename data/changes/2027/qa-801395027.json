@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801395027",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801395027",
+    "number": 313,
+    "created_at": "2026-11-02T19:00:39",
+    "question": "规则手册中提到每发弹丸的击中位置（x，y，命中的区域类别）信息会通过裁判系统常规链路发送给受击方，同时在雷达无线链路中发送给攻击方。但在通信协议 雷达无线链路数据说明中未找到弹丸的击中位置（x，y，命中的区域类别）的相关信息，是否会在信息波中包含相关信息？",
+    "answer": "0x0A05中已给出对方加固的具体情报，不需通过击中位置推导。\n如有额外需求可提出。"
+  },
+  "qa_sha256": "d78165b97bcace6af2ebdfa4126ffe1fce689adcd0ab342f887778f66fbc1e9c",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "如何通过雷达无线链路获取加固情报？",
+      "start": 0,
+      "answer": "0x0A05中已给出对方加固的具体情报，不需通过击中位置推导。\n如有额外需求可提出。",
+      "kind": "clarification",
+      "evidence": "0x0A05中已给出对方加固的具体情报，不需通过击中位置推导。\n如有额外需求可提出。",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p45.b1",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "60c600a44afbc34d7296c5583a22ac5913a03c992a6366c71e55f8db1f3f5c1c"
+      },
+      "related_targets": []
+    }
+  ]
+}

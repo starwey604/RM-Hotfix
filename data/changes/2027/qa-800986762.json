@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986762",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986762",
+    "number": 43,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "自定义终端是否能够与雷达，哨兵通信\n例如：雷达给自定义终端发送信息",
+    "answer": "雷达可以向自定义终端单向发送信息，但除指挥手花费金币干预外，自定义终端不能自主向雷达，哨兵发送信息"
+  },
+  "qa_sha256": "ec98b1cbddb206b2e352403fb7dff02d13f013489b8a0d4ce2be48404fce63b4",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "自定义终端能否接收雷达发送的信息？",
+      "start": 0,
+      "answer": "雷达可以向自定义终端单向发送信息，",
+      "kind": "clarification",
+      "evidence": "雷达可以向自定义终端单向发送信息，",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p50.b1",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "ec86da006a92593b789a1e616ebca653006324da9ef19383af32b28167c6083c"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "自定义终端能否自主向雷达或哨兵发送信息？",
+      "start": 17,
+      "answer": "但除指挥手花费金币干预外，自定义终端不能自主向雷达，哨兵发送信息",
+      "kind": "clarification",
+      "evidence": "但除指挥手花费金币干预外，自定义终端不能自主向雷达，哨兵发送信息",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p29.b12",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "fbc74059afff54c7a5a3b7c9fdc53246eafd1acdc3cb68bfaa081f00dcd42088"
+      },
+      "related_targets": []
+    }
+  ]
+}

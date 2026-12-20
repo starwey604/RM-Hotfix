@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-807572647",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "807572647",
+    "number": 728,
+    "created_at": "2026-12-14T16:51:41",
+    "question": "您好，想咨询激光雷达在规则中应判定为成品系统还是成品模块？例如领沃HAP激光雷达，它售价7999元，请问该产品属于哪一类？",
+    "answer": "属于成品系统。"
+  },
+  "qa_sha256": "47880be24a19e235cec4a6c42e3606fb114cc5719b68dbbc8d6af9404c604874",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "题述激光雷达是否属于成品系统？",
+      "start": 0,
+      "answer": "属于成品系统。",
+      "kind": "clarification",
+      "evidence": "属于成品系统。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p25.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "65b55f5ab815a06d921c3805a30e6474f675e050c1d313db25a399608be9122e"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986947",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986947",
+    "number": 228,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "无人机顶部需要安装航行灯安装规范\n1. 需要安装在无人机顶部中间，规则提到了系 Z 轴正方向的夹角不得超过 10°，在规则答疑10中提到航行灯需要安装在悬停方向的顶面，请问具体是和哪个方向的夹角不得超过10度\n2. 对于安装位置允许的误差有无具体要求，如距离无人机质心/形心不得超过多少距离。\n2. 在灯板周围加高进行保护，防止跌落时候灯板直接接触地面。这么做是否会违反安装面须位于机体最高面的要求。",
+    "answer": "1、灯组安装面法向与无人机悬停方向的夹角不得超过 10°，后续更新手册\n2、暂无，需在顶面中心位置\n3、需保证遮挡符合满足灯珠的可视角度"
+  },
+  "qa_sha256": "e2878b5cf504b72574afae9df50077a350efacfcfc809a7686ef1beb7b72ca73",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "航行灯安装面法向与哪个方向的夹角不得超过10°？",
+      "start": 0,
+      "answer": "1、灯组安装面法向与无人机悬停方向的夹角不得超过 10°，后续更新手册",
+      "kind": "under_review",
+      "evidence": "1、灯组安装面法向与无人机悬停方向的夹角不得超过 10°，后续更新手册",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S80",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "f50422cadbf113f2fe79a733a3f14cf02850b627940ca35f65576ce5a6c6e3ca"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "航行灯安装位置有无允许误差或距质心距离要求？",
+      "start": 36,
+      "answer": "2、暂无，需在顶面中心位置",
+      "kind": "clarification",
+      "evidence": "2、暂无，需在顶面中心位置",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S80",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "f50422cadbf113f2fe79a733a3f14cf02850b627940ca35f65576ce5a6c6e3ca"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "加高保护结构遮挡航行外观灯时，需满足什么可视角度要求？",
+      "start": 50,
+      "answer": "3、需保证遮挡符合满足灯珠的可视角度",
+      "kind": "clarification",
+      "evidence": "3、需保证遮挡符合满足灯珠的可视角度",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S80",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "f50422cadbf113f2fe79a733a3f14cf02850b627940ca35f65576ce5a6c6e3ca"
+      },
+      "related_targets": []
+    }
+  ]
+}

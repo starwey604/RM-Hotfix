@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-803649101",
+  "revision": 1,
+  "id": "2027-qa-803649101-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 546,
+    "created_on": "2026-11-19",
+    "qa_sha256": "60e1f8da3e2ae8ffae81b07e8d2e99369209dd74b9e0fb5429d743c7832df705",
+    "answer_sha256": "d8bb6e957b12d99c1cc45e2befbcd51fdde68f72ec5fcbe65de0360725397611",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "是否允许自定义终端使用自备USB网卡和网络交换机进行有线数据传输？",
+        "answer": "可以，需注意目前操作间暂未提供电源。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p29.b10"
+          }
+        ]
+      }
+    ]
+  }
+}

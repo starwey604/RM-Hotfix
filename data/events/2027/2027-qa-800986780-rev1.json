@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986780",
+  "revision": 1,
+  "id": "2027-qa-800986780-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 61,
+    "created_on": "2026-10-30",
+    "qa_sha256": "44bad45357ae9fdb40a56aee232c97e5ab17a7dc76922ca18602b380117b21a7",
+    "answer_sha256": "88fc0ea42ac448bf6de2b14610220de463d3cedd4d5b3db93c02906ea005c2d1",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "自行设计制作的视觉运算板卡是否会被认定为成品系统？",
+        "answer": "1、不会认定为成品系统",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p25.b2"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "采购拆机CPU、内存颗粒、GPU及显存颗粒是否属于成品模组，能否自行判断市售通用产品豁免？",
+        "answer": "2、属于成品模组，可以自行判断是否属于市售通用产品豁免",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p24.b24"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "题述自制运算板卡应适用算力还是成品系统价格条件？",
+        "answer": "3、属于运算平台，需满足峰值算力要求，不适用成品系统价格条件",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p25.b19"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "schema_version": 3,
+  "id": "qa-801399429",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "801399429",
+    "number": 319,
+    "created_at": "2026-11-02T21:24:25",
+    "question": "组委会老师好，我方为重装机器人 + 模块化 42mm 发射机构的参赛队伍，就 S145 的执行口径有以下几点需要确认：\n\n1. 外部电源电压是否须取至 30V 上限？若由队伍自选电压，仅以 12V 完成测试是否满足该条要求？\n\n2. 测试电源是否限流？限流值为多少？若不限流，电源的短路电流大致在什么量级？\n\n3. 每次注入持续多长时间？是否需要重复多次？\n\n4. 测试时模块化 42mm 发射机构是否已从机器人上拆下、本体侧四芯线断开？\n\n5. “不能损坏”如何判定？是否以测试后重新上电、自检通过、测速功能正常为准？\n   测试过程中离线、测试后重新上电恢复正常，是否算通过？\n\n\n6. “电气隔离”是否要求本体与模块之间不存在任何直流导通（含电源负极、GND、CAN_GND）？\n   还是允许共地，仅要求模块侧故障不扩散至本体、本体侧短路不影响裁判系统？\n\n\n\n感谢！",
+    "answer": "1、外部电源电压以机器人发射机构供电的最高电压为准\n2、不限流\n3、需要多次重复测试，具体以实际检录为准\n4、参考规则答疑编号102、157、285\n5、移除测试工具后，测速模块可以正常工作\n6、符合测试要求即可"
+  },
+  "qa_sha256": "22fe6b93a7fddd551552b5309e7704ba1fb1ea2364ec503c654d2458b0030512",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "原检录流程的外部电源是否必须取 30 V 上限（另见 #567）？",
+      "start": 0,
+      "answer": "1、外部电源电压以机器人发射机构供电的最高电压为准",
+      "kind": "clarification",
+      "evidence": "1、外部电源电压以机器人发射机构供电的最高电压为准",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "原检录流程的外部电源是否限流（另见 #567）？",
+      "start": 26,
+      "answer": "2、不限流",
+      "kind": "clarification",
+      "evidence": "2、不限流",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "S145 测试每次注入持续时间及是否多次重复",
+      "start": 32,
+      "answer": "3、需要多次重复测试，具体以实际检录为准",
+      "kind": "clarification",
+      "evidence": "3、需要多次重复测试，具体以实际检录为准",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u5",
+      "status": "published",
+      "focus": "“不能损坏”是否以测试后测速模块正常工作时为准",
+      "start": 75,
+      "answer": "5、移除测试工具后，测速模块可以正常工作",
+      "kind": "clarification",
+      "evidence": "5、移除测试工具后，测速模块可以正常工作",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u6",
+      "status": "published",
+      "focus": "电气隔离是否要求本体与模块之间无任何直流导通",
+      "start": 96,
+      "answer": "6、符合测试要求即可",
+      "kind": "clarification",
+      "evidence": "6、符合测试要求即可",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

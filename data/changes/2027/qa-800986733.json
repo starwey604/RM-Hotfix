@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986733",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986733",
+    "number": 14,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "“重装机器人能进行以下操作，但仅能在工作台进行：\n分解为子机器人或多个用柔性电缆连接的子系统，或从以上状态合并。”\n请问这里的分解是状态还是动作\n也就是说重装机器人将子机器人分解并留在工作台上之后，重装机器人本体能否单独离开",
+    "answer": "可以。"
+  },
+  "qa_sha256": "0392563b832a1a42e826e98c1b9487479b9b2abdb532f026cb0fb1087e44ba43",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人将子机器人留在工作台后，本体能否单独离开？",
+      "start": 0,
+      "answer": "可以。",
+      "kind": "clarification",
+      "evidence": "可以。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R46",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "28385e6a319acd53667a44e1c5a3b1bdb00cea49cb20b4e4902cc51487f3dd25"
+      },
+      "related_targets": []
+    }
+  ]
+}

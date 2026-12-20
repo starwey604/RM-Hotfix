@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803226488",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803226488",
+    "number": 501,
+    "created_at": "2026-11-16T18:07:37",
+    "question": "是否允许指挥手通过自定义终端，和其他机器人的自定义终端有线连接后，直接控制该自定义终端对应的机器人",
+    "answer": "只要操作手操作的自定义终端为对应机器人客户端配置的即可，不限制经过通信后的结果。"
+  },
+  "qa_sha256": "869b7c9ec379f924f071f22d0973ae2a5b4920d4e55fc0d36c0c2342cf248aaf",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "指挥手是否可将自定义终端与其他机器人的自定义终端有线连接并直接控制对应机器人？",
+      "start": 0,
+      "answer": "只要操作手操作的自定义终端为对应机器人客户端配置的即可，不限制经过通信后的结果。",
+      "kind": "clarification",
+      "evidence": "只要操作手操作的自定义终端为对应机器人客户端配置的即可，不限制经过通信后的结果。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p29.b10",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "2be8a9adc42ca012dad1d413702114198b34baf342fa27baefbd8e47f93bae88"
+      },
+      "related_targets": []
+    }
+  ]
+}

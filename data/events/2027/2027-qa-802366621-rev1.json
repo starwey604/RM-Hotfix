@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802366621",
+  "revision": 1,
+  "id": "2027-qa-802366621-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 394,
+    "created_on": "2026-11-09",
+    "qa_sha256": "9fcb9fe95cd70e59c22d0eaad1f1e6be04fb9eb6672cc2f338137ec5bb9f43bf",
+    "answer_sha256": "9c8f3532385d281f7c4806ce83c8398b6d5d9ce27b827e9663f043ad9914cc48",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "操作间内分隔地面机器人操作手与指挥手的物理隔离是否类似挡板隔离？",
+        "answer": "非挡板隔离。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p62.b8"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "存在物理隔离时，指挥手与地面机器人操作手的自定义终端还能否通过网线正常互联？",
+        "answer": "自定义终端间有线连接不受影响。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p29.b10"
+          }
+        ]
+      }
+    ]
+  }
+}

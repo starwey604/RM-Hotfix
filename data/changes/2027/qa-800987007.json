@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-800987007",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800987007",
+    "number": 288,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "规则答疑中提到机库可以和无人机进行可见光通信，是否限制了产生可见光的设备形式？关于机库的制作上，是否对机库上安装的用于可见光通信的设备的亮度有限制？若使用屏幕，是否同样受限于地面机器人的屏幕限制？是否对用于通信的数据形式有限制？如直接使用特殊图案或数字来供无人机识别？",
+    "answer": "1、对于空中机器人有颜色要求\n2、300Lux以内\n3、是的\n4、无限制\n5、无限制需注意不能模拟视觉特征"
+  },
+  "qa_sha256": "45f5ea3969052e1e3652fcb3dc6021d0075e58e6ba059d8ce2a2a7ff7629e2e8",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机库与无人机可见光通信对产生可见光的设备形式有何限制？",
+      "start": 0,
+      "answer": "1、对于空中机器人有颜色要求",
+      "kind": "clarification",
+      "evidence": "1、对于空中机器人有颜色要求",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S81",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "06f9284b6e1db54d4efe11ae841a6ab48c389f6f8bc59bfc67999d5da2e28185"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "机库可见光通信设备亮度及使用屏幕是否受地面机器人屏幕限制？",
+      "start": 15,
+      "answer": "2、300Lux以内\n3、是的",
+      "kind": "clarification",
+      "evidence": "2、300Lux以内\n3、是的",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S24",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "a31113bf23cfa638a6f72a3176f041fff7ad0fd2aea16a777a15793cedb50cf1"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "可见光通信的数据形式是否有限制，特殊图案或数字是否可用？",
+      "start": 31,
+      "answer": "4、无限制\n5、无限制需注意不能模拟视觉特征",
+      "kind": "clarification",
+      "evidence": "4、无限制\n5、无限制需注意不能模拟视觉特征",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S29",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "4f41f537da6680a210234f807b069b14335daa9cd34ac8ea5ce24da1105932e1"
+      },
+      "related_targets": []
+    }
+  ]
+}

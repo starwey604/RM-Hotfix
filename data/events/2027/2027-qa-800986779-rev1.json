@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986779",
+  "revision": 1,
+  "id": "2027-qa-800986779-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 60,
+    "created_on": "2026-10-30",
+    "qa_sha256": "5ffbdfc5a31dc18112846eebc0f55995477b02ed3a5f9d4ff04db17947296f52",
+    "answer_sha256": "1ff97ba37c26788cfdef91cf7c2116318b3826259bf0de9e33e1820d80985460",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "空中机器人之间的通信是否属于多机通信？仅允许通过机库间接通信指向哪类通信？",
+        "answer": "空中机器人之间通信不属于描述中的“多机通信”的范畴。空中机器人之间通信行为本身是允许的。\n仅允许通过机库间接通信指的是空中系统和其他机器人通信。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p28.b5"
+          }
+        ]
+      }
+    ]
+  }
+}

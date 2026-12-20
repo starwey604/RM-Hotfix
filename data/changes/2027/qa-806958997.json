@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-806958997",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "806958997",
+    "number": 702,
+    "created_at": "2026-12-10T17:38:12",
+    "question": "规则手册中有提到操作手的自定义终端是可以互联的，那么是否可以让4名操作手共用一台或者两台运算端，然后各自一套显示设备和输入设备？",
+    "answer": "可以。但需注意该“共用”的运算端会被视为其中某一台自定义终端的一部分，故仍需满足尺寸等限制。"
+  },
+  "qa_sha256": "b3b00925ddf3c25f008ce4f4f2da00c3f1fb6b11df01f2e6602cb787de7ff11b",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "是否可以让多名操作手共用一台或两台运算端，并各自配置显示设备和输入设备？",
+      "start": 0,
+      "answer": "可以。但需注意该“共用”的运算端会被视为其中某一台自定义终端的一部分，故仍需满足尺寸等限制。",
+      "kind": "clarification",
+      "evidence": "可以。但需注意该“共用”的运算端会被视为其中某一台自定义终端的一部分，故仍需满足尺寸等限制。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p29.b8",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "8f7aec883493d30e988c2668833a43b4b435c2fdc3a103800b021c3a6cc3edad"
+      },
+      "related_targets": []
+    }
+  ]
+}

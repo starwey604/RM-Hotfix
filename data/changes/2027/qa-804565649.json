@@ -1,0 +1,80 @@
+{
+  "schema_version": 3,
+  "id": "qa-804565649",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "804565649",
+    "number": 614,
+    "created_at": "2026-11-26T20:39:19",
+    "question": "规则第二十页显示哨兵没有自定义终端，机库和飞镖共用一套自定义终端。1）但是26页机库和飞镖的运行方式均没有提及自定义终端，这是否是漏写？2）是否说明哨兵无法直接通过CustomByteBlock与指挥手的自定义终端通信。3）是否说明指挥手的自定义终端通信收到的CustomByteBlock来自机库？4)如果是也就是说明指挥手的自定义终端接收哨兵的自定义信息需要通过间接转发？",
+    "answer": "1.机库和飞镖的自定义终端位于指挥手处\n2.3.哨兵无自定义终端链路，指挥手的自定义终端通信收到的CustomByteBlock来自机库。\n4.是的"
+  },
+  "qa_sha256": "1ee9349da566873f2dd8985bbeee8e54fa0e1fa4a80b0307a2741dcef9a1d23c",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机库和飞镖的自定义终端由谁配置、位于何处？",
+      "start": 0,
+      "answer": "1.机库和飞镖的自定义终端位于指挥手处",
+      "kind": "clarification",
+      "evidence": "1.机库和飞镖的自定义终端位于指挥手处",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R29",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "1b5ca533fd60cefd73473ffff63752aa8cfac1cdb3003cad82b2ccc8959e4454"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "哨兵能否通过CustomByteBlock与指挥手的自定义终端直接通信？",
+      "start": 20,
+      "answer": "2.3.哨兵无自定义终端链路，",
+      "kind": "clarification",
+      "evidence": "2.3.哨兵无自定义终端链路，",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p21.b5",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "9b33a142564797fb20512868566f89088da413137762a5c6af2e3f53cd21c98f"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "指挥手的自定义终端收到的CustomByteBlock是否来自机库？",
+      "start": 35,
+      "answer": "指挥手的自定义终端通信收到的CustomByteBlock来自机库。",
+      "kind": "clarification",
+      "evidence": "指挥手的自定义终端通信收到的CustomByteBlock来自机库。",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p50.b1",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "ec86da006a92593b789a1e616ebca653006324da9ef19383af32b28167c6083c"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "指挥手的自定义终端获取哨兵自定义信息是否需要间接转发？",
+      "start": 70,
+      "answer": "4.是的",
+      "kind": "clarification",
+      "evidence": "4.是的",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p21.b5",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "9b33a142564797fb20512868566f89088da413137762a5c6af2e3f53cd21c98f"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": 3,
+  "id": "qa-801393970",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801393970",
+    "number": 299,
+    "created_at": "2026-11-02T18:31:24",
+    "question": "规则中提到“重装机器人在抓取或携带可移动道具时，允许被携带的可移动道具和相关自身结构遮挡其中 1 块自身装甲模块，且允许每次遮挡的装甲模块为不同的装甲模块，但不允许同时遮挡多块装甲模块。 ”\n如果有一个机构初始时不会遮挡装甲板，经过伸展变形后遮挡装甲板并可携带能量单元，会出现如下4种情况：\n1.携带能量单元并遮挡装甲板，前往科技核心\n2.未携带能量单元并遮挡装甲板，但即将携带能量单元\n3.未携带能量单元长时间遮挡装甲板\n4.携带能量单元长时间遮挡装甲板，不在前往科技核心\n请问这4种情况分别是否允许",
+    "answer": "1、不违规\n2、违规\n3、违规\n4、不违规"
+  },
+  "qa_sha256": "29617dd899c5de8b35359816f5d779c65ce16dd8349eeabfcafe447517c43b8e",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "携带能量单元并遮挡装甲前往科技核心是否允许？",
+      "start": 0,
+      "answer": "1、不违规",
+      "kind": "clarification",
+      "evidence": "1、不违规",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R45",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "593eedff94b375616234eb74badadc85522adcc0cf8cbb3f336a81361f768572"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "未携带能量单元但即将携带时遮挡装甲是否允许？",
+      "start": 6,
+      "answer": "2、违规",
+      "kind": "clarification",
+      "evidence": "2、违规",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R45",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "593eedff94b375616234eb74badadc85522adcc0cf8cbb3f336a81361f768572"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "未携带能量单元长时间遮挡装甲是否允许？",
+      "start": 11,
+      "answer": "3、违规",
+      "kind": "clarification",
+      "evidence": "3、违规",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R45",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "593eedff94b375616234eb74badadc85522adcc0cf8cbb3f336a81361f768572"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "携带能量单元长时间遮挡且不前往科技核心是否允许？",
+      "start": 16,
+      "answer": "4、不违规",
+      "kind": "clarification",
+      "evidence": "4、不违规",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R45",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "593eedff94b375616234eb74badadc85522adcc0cf8cbb3f336a81361f768572"
+      },
+      "related_targets": []
+    }
+  ]
+}

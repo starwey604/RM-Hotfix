@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-802366621",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802366621",
+    "number": 394,
+    "created_at": "2026-11-09T18:00:44",
+    "question": "对抗赛规则手册61页4.5.3提到“操作间中将存在物理隔离，分隔地面机器人操作手与指挥手”。请问这种物理隔离是否类似挡板隔离？如果存在隔离，指挥手的自定义终端与机器人操作手的自定义终端还能否正常通过网线互联？",
+    "answer": "非挡板隔离。\n自定义终端间有线连接不受影响。"
+  },
+  "qa_sha256": "9fcb9fe95cd70e59c22d0eaad1f1e6be04fb9eb6672cc2f338137ec5bb9f43bf",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "操作间内分隔地面机器人操作手与指挥手的物理隔离是否类似挡板隔离？",
+      "start": 0,
+      "answer": "非挡板隔离。",
+      "kind": "clarification",
+      "evidence": "非挡板隔离。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p62.b8",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "ed583b2a10ee29ca53dcd619e496effba732f40680fabc604837121b7b40137a"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "存在物理隔离时，指挥手与地面机器人操作手的自定义终端还能否通过网线正常互联？",
+      "start": 7,
+      "answer": "自定义终端间有线连接不受影响。",
+      "kind": "clarification",
+      "evidence": "自定义终端间有线连接不受影响。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p29.b10",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "2be8a9adc42ca012dad1d413702114198b34baf342fa27baefbd8e47f93bae88"
+      },
+      "related_targets": []
+    }
+  ]
+}

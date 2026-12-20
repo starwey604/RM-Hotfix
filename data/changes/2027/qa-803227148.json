@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-803227148",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "803227148",
+    "number": 528,
+    "created_at": "2026-11-16T18:29:40",
+    "question": "下面有以下场景：自定义终端使用自己笔记本电脑接场地提供RJ45接口作为自定义客户端，同时自制自定义控制器和笔记本电脑通讯，通过笔记本电脑向RJ45发送自定义控制器控制指令\n请问\n1.上述场景是否符合制作规范\n2.完整形态考核时需展示电池安装位置，是否只需要展示给自定义控制器供电的电池即可",
+    "answer": "1、符合\n2、均属于自定义终端"
+  },
+  "qa_sha256": "7b350c4d9f6c74d3759d9707848e927e7ab0d737d31b1a2be94a5d8a3c349fc3",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "笔记本电脑经操作间RJ45连接并与自制控制器通信、发送控制指令是否符合制作规范？",
+      "start": 0,
+      "answer": "1、符合",
+      "kind": "clarification",
+      "evidence": "1、符合",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p22.b6",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "2be8a9adc42ca012dad1d413702114198b34baf342fa27baefbd8e47f93bae88"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "自制控制器和笔记本电脑是否均属于自定义终端？",
+      "start": 5,
+      "answer": "2、均属于自定义终端",
+      "kind": "clarification",
+      "evidence": "2、均属于自定义终端",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p22.b3",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "b2fa9d768709eefe51286bfe779d0f137de94887edbe8539b1861f713c9a309f"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986758",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986758",
+    "number": 39,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "机库在检录收纳尺寸的时候，需不需要将最多四架无人机也放进去。（即300*300*200包含了无人机占用的空间）",
+    "answer": "检录收纳尺寸时不需全部放入，但检录伸展尺寸时需要。"
+  },
+  "qa_sha256": "5f30e4749aac051f5d77653e59c2619513563002a29e934c617a074acd562043",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机库检录收纳尺寸时是否需放入全部无人机，伸展尺寸时是否需放入？",
+      "start": 0,
+      "answer": "检录收纳尺寸时不需全部放入，但检录伸展尺寸时需要。",
+      "kind": "clarification",
+      "evidence": "检录收纳尺寸时不需全部放入，但检录伸展尺寸时需要。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p36.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "74e53010fb2a548cce8f3b8a870b697ae1f5a0c07f82a52b1fe1126dc41236e2"
+      },
+      "related_targets": []
+    }
+  ]
+}

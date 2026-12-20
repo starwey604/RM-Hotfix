@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802369082",
+  "revision": 1,
+  "id": "2027-qa-802369082-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 412,
+    "created_on": "2026-11-09",
+    "qa_sha256": "241bf2977ce627c7684ab89f1fb50e0292fa631652f8f335c1e0717b2a017233",
+    "answer_sha256": "f1b078ee9b23f9337a7b78ec60e6def2dfa9250de605c91d4150f367ed6d7bb5",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "步兵使用自定义终端时是否需要自备屏幕？",
+        "answer": "1.需要",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p62.b7"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "自定义终端屏幕可以购买成品而非自制吗？",
+        "answer": "2.可以购买成品",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p29.b8"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "步兵操作间原配屏幕能否直接改接自定义终端？",
+        "answer": "3.不可以",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p62.b6"
+          }
+        ]
+      },
+      {
+        "id": "u4",
+        "kind": "clarification",
+        "focus": "可以自带笔记本进入操作间作为自定义终端吗？",
+        "answer": "4.可以",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "R31"
+          }
+        ]
+      },
+      {
+        "id": "u5",
+        "kind": "clarification",
+        "focus": "步兵原配屏幕能否改接作为自定义终端的笔记本？",
+        "answer": "5.不可以",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p62.b6"
+          }
+        ]
+      }
+    ]
+  }
+}

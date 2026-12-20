@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986973",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986973",
+    "number": 254,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "超级对抗赛或者高校联盟赛中，重装机器人执行机构动作过程中，零件会短暂进入某一个（有且仅有一个）装甲板的干涉范围，但零件不会遮挡装甲板受攻击面，机构归位后零件完全退出干涉区域，是否符合机器人制作规范？是否会在检录/比赛判罚时认定违规？\n \n补充备注：该设计仅为机构运动路径必经，不存在刻意遮挡装甲、规避受击的设计意图。",
+    "answer": "不符合制作规范，会认定违规"
+  },
+  "qa_sha256": "f656794aaf11dbb93ed1a41f8d270914b8a02a214f5ba0e8735095a0fc432f19",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机构零件短暂进入单个装甲板干涉范围但未遮挡受击面，是否合规及是否判违规？",
+      "start": 0,
+      "answer": "不符合制作规范，会认定违规",
+      "kind": "clarification",
+      "evidence": "不符合制作规范，会认定违规",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S130",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "b4ce2956dce2eb3eaf289033f95f6183ed0746a2bb6bf63931e86f1c53b45091"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "p68.b1",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "c92d9cb1350278abd93a7c536e320bc0cb8f73497c006d2c467e35e4fb8436bd"
+        }
+      ]
+    }
+  ]
+}

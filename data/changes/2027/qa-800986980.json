@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986980",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986980",
+    "number": 261,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "装甲板低低低高这种连接方式，有一个装甲板相对其他三个装甲板在z轴偏移量是20mm但是对交几何中心连线异面垂直受否可行?",
+    "answer": "可行，详情可参考S124条例"
+  },
+  "qa_sha256": "1f289047b43edee7ccb52326bd1bae43daa63429ece39ab31664a77c73ed298d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "四块装甲板三低一高、单块偏移 20 mm 是否可行？",
+      "start": 0,
+      "answer": "可行，详情可参考S124条例",
+      "kind": "clarification",
+      "evidence": "可行，详情可参考S124条例",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S124",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "dbe5ed926d73b3af8d89e9c94dac67593c0b752305d97f958aa3ef1c2ae0ab3b"
+      },
+      "related_targets": []
+    }
+  ]
+}

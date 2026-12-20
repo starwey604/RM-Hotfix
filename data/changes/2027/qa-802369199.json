@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802369199",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "802369199",
+    "number": 418,
+    "created_at": "2026-11-09T18:45:21",
+    "question": "\"是否允许赛前建图（例如提前获取场地的 PCD 点云地图）？另外，适应性训练期间是否允许用手推或任意手动移动机器人来采集数据、建立赛前 PCD 地图？能否也说明一下适应性训练具体是怎么安排的？\"",
+    "answer": "联盟赛没有专设的建图环节。\n适应性训练期间可根据队伍需要自行调试。\n具体安排以规则手册描述为准。"
+  },
+  "qa_sha256": "169bc3fa80a4ec3272e924a399e0a4828522c752d142051cfc32a67440fe849a",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "联盟赛是否专设赛前建图环节，适应性训练期间能否自行调试？",
+      "start": 0,
+      "answer": "联盟赛没有专设的建图环节。\n适应性训练期间可根据队伍需要自行调试。\n具体安排以规则手册描述为准。",
+      "kind": "clarification",
+      "evidence": "联盟赛没有专设的建图环节。\n适应性训练期间可根据队伍需要自行调试。\n具体安排以规则手册描述为准。",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p66.b8",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "2d1b2ca7b0b476c542406924f4899c05b635cc8b96473d080103e25aacc0490b"
+      },
+      "related_targets": []
+    }
+  ]
+}

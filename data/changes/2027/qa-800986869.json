@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986869",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986869",
+    "number": 150,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "在表 5-16 重装机器人整机属性中，重装机器人的底盘功率上限被限制在50W，如图1，但在26赛季中，工程机器人的底盘功率上限为120W，如图2，重装机器人的最大允许重量为41kg，高于原工程机器人的35kg，但底盘功率上限却远低于原工程机器人，请问此处是否为笔误？",
+    "answer": "该处设计如此。"
+  },
+  "qa_sha256": "7c406bf8c577c704028863ce52852461146776a411d9c8e1c205d74d5cc2619c",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "表 5-16 重装机器人的底盘功率上限 50 W 是设计值吗？",
+      "start": 0,
+      "answer": "该处设计如此。",
+      "kind": "clarification",
+      "evidence": "该处设计如此。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p92.b7",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "8ff1665b431f9bf1c6658e5f80a53852b879d4d3c22bed0f4eb14ed4dd3c75c6"
+      },
+      "related_targets": []
+    }
+  ]
+}

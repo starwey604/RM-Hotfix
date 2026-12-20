@@ -1,0 +1,135 @@
+{
+  "schema_version": 3,
+  "id": "qa-801860902",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801860902",
+    "number": 366,
+    "created_at": "2026-11-05T18:53:40",
+    "question": "重装机器人在抓取或携带可移动道具时，允许被携带的可移动道具和相关自身结构遮挡其中 1 块自身装甲模块，但主观故意遮挡会被判定违规\n\n1.请问此处“遮挡”是指制作规范手册中S130的有条件遮挡，还是与S130规范相互独立的机制，可以完全遮挡？如果是后者，发生有条件遮挡的装甲板和此条描述的装甲板是否必须为同一块？\n\n2.请问重装机器人安装了42mm发射机构，并与对方机器人发生对抗时，将被所持有能量单元遮档的装甲板朝向对方，是否会被判罚？\n\n3.请问重装机器人安装了42mm发射机构，并与对方机器人发生对抗时，动态根据对手位置，调整装甲板上方的能量单元，使得对手射击的1块装甲板前刚好有能量单元，而其他装甲板前没有，是否会被判罚？\n\n4.请问42mm发射机构是否属于可移动道具，并允许42mm发射机构遮挡装甲板，还是仅可按S130有条件遮挡\n\n5.请问42mm发射机构在工作台上时，是否能够进入重装机器人的装甲板不可遮挡区域？如果4不允许，5允许，请问如何分界两种状态？\n\n6.请问重装机器人在获取42mm发射机构时，42mm发射机构本体、遗留在工作台上的42mm发射机构支架、重装机器人获取42mm发射机构的机械臂或特殊机构，哪些能够进入装甲板不可遮挡区域？",
+    "answer": "1、此处遮挡与S130的遮挡无关\n2、没有判罚\n3、没有判罚\n4、模块化42mm发射机构不属于可移动道具，适用于S130\n5、不允许\n6、均不允许"
+  },
+  "qa_sha256": "953fe2e491155fb4111dac4e1d90a4fb985fdb09ee95d5710aef17afb96d4460",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "携带可移动道具时的遮挡与 S130 的有条件遮挡如何分别判断？",
+      "start": 0,
+      "answer": "1、此处遮挡与S130的遮挡无关",
+      "kind": "clarification",
+      "evidence": "1、此处遮挡与S130的遮挡无关",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R45",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "593eedff94b375616234eb74badadc85522adcc0cf8cbb3f336a81361f768572"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S130",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "b4ce2956dce2eb3eaf289033f95f6183ed0746a2bb6bf63931e86f1c53b45091"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "携带能量单元使被遮挡的1块装甲朝向对手是否判罚",
+      "start": 17,
+      "answer": "2、没有判罚",
+      "kind": "clarification",
+      "evidence": "2、没有判罚",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R45",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "593eedff94b375616234eb74badadc85522adcc0cf8cbb3f336a81361f768572"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "根据对手位置动态调整能量单元遮挡不同装甲是否判罚",
+      "start": 24,
+      "answer": "3、没有判罚",
+      "kind": "clarification",
+      "evidence": "3、没有判罚",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R45",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "593eedff94b375616234eb74badadc85522adcc0cf8cbb3f336a81361f768572"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "模块化42mm发射机构是否属于可移动道具",
+      "start": 31,
+      "answer": "4、模块化42mm发射机构不属于可移动道具，",
+      "kind": "clarification",
+      "evidence": "4、模块化42mm发射机构不属于可移动道具，",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R45",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "593eedff94b375616234eb74badadc85522adcc0cf8cbb3f336a81361f768572"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u5",
+      "status": "published",
+      "focus": "模块化42mm发射机构遮挡装甲是否适用S130",
+      "start": 53,
+      "answer": "适用于S130",
+      "kind": "clarification",
+      "evidence": "适用于S130",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S130",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "b4ce2956dce2eb3eaf289033f95f6183ed0746a2bb6bf63931e86f1c53b45091"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u6",
+      "status": "published",
+      "focus": "42mm发射机构在工作台上能否进入重装机器人装甲板不可遮挡区域",
+      "start": 61,
+      "answer": "5、不允许",
+      "kind": "clarification",
+      "evidence": "5、不允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S130",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "b4ce2956dce2eb3eaf289033f95f6183ed0746a2bb6bf63931e86f1c53b45091"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u7",
+      "status": "published",
+      "focus": "获取42mm发射机构时本体、支架、机械臂或特殊机构能否进入装甲板不可遮挡区域",
+      "start": 67,
+      "answer": "6、均不允许",
+      "kind": "clarification",
+      "evidence": "6、均不允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S130",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "b4ce2956dce2eb3eaf289033f95f6183ed0746a2bb6bf63931e86f1c53b45091"
+      },
+      "related_targets": []
+    }
+  ]
+}

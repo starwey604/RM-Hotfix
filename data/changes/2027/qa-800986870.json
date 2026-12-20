@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986870",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "800986870",
+    "number": 151,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "重装发射机构离线会扣血吗",
+    "answer": "不会。"
+  },
+  "qa_sha256": "48a5e91fc4cb205b4d7ce6c2bbf6273cd712abbf0d1fb427eebaba4358759ffd",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人发射机构离线会扣血吗？",
+      "start": 0,
+      "answer": "不会。",
+      "kind": "clarification",
+      "evidence": "不会。",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p35.b2",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "88389e800516409769f90a4b25e9c81e2a86a8859fafec62c629d26a3b303b27"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986884",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986884",
+    "number": 165,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "针对4.1中描述”战场结构的角度误差在±3°以内，场地道具的角度误差在±1°以内“的描述，想知道镖仓底部roll旋转轴在面朝发射方向的左手侧还是右手侧，镖仓底部的绝对高度会因为倾角变化导致升高，还是导致降低。",
+    "answer": "实际战场误差与手册中描述一致，误差内部分需自行适应"
+  },
+  "qa_sha256": "ea55097754a2335230985579492f13e680ea7e29ae36fb7e38fa439713731127",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "镖仓底部roll旋转轴朝向及倾角导致其绝对高度升高还是降低如何确定？",
+      "start": 0,
+      "answer": "实际战场误差与手册中描述一致，误差内部分需自行适应",
+      "kind": "clarification",
+      "evidence": "实际战场误差与手册中描述一致，误差内部分需自行适应",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p30.b3",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "00995c2a180242b0e925d47297cd9687826abb8a894774d4a93ca3b3d9cb319e"
+      },
+      "related_targets": []
+    }
+  ]
+}

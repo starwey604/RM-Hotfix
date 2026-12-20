@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-803649445",
+  "revision": 1,
+  "id": "2027-qa-803649445-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 553,
+    "created_on": "2026-11-19",
+    "qa_sha256": "9865246cd14f95a8fa29369b6ed39084b4f861b31f827492bab3dde5da04693c",
+    "answer_sha256": "0ef5c86fab94f13a7b7d54aa531ceb5d586cd9ebee98198ad975df3852da824a",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "仅辅助上下台阶且在 23° 坡不剐蹭的履带能否按跨障用途处理？",
+        "answer": "可以",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p46.b6"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": 3,
+  "id": "qa-806948290",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "806948290",
+    "number": 695,
+    "created_at": "2026-12-10T17:28:41",
+    "question": "根据机器人制作规范手册S113条，电源管理模块的Mini PC接口应连接Mini PC电源，但是没有具体规定是否只能连接Mini PC\n并考虑到以前的答疑（规则答疑100）中提到重装的MiniPC、发射机构、云台均可以通过其他供电接口进行供电，只需满足S114，即代表着没有规定这些模块必须连接对应的电源管理模块接口。于是有以下问题：\n1.电源管理模块的Mini PC接口是否允许连接除传统意义上Mini PC（NUC、Orin NX等高算力计算单元）以外的其他器件（如MCU、舵机）？\n2.如果问题1的答案为是，那么允许连接的器件是否有限制？\n3.如果问题1的答案为否，那么如何定义Mini PC及其电源？\n4.为了使供电稳定，是否允许Mini PC间接连接器件，即Mini PC接口通过继电器、MOS管等方法对器件所在的电路进行控制关断，而器件实际上从电池取电？",
+    "answer": "答疑 编号100，只说明重装机器人模块化 42 mm 发射机构上的俯仰轴电机和 Mini PC 在满足 S114 的前提下，可从 Ammo-Booster 或 Gimbal 接口取电\n1、可以接以外的其他器件\n2、需注意执行机构不能直接接入，因为机器人在战亡后MiniPC接口不会进行断电\n4、可以"
+  },
+  "qa_sha256": "33612f2bfb4d1c4b9553faa0853ab3d176dd54dee02f6c1712a0d30efbbf3e6d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "#100 对重装模块化 42 mm 发射机构的俯仰轴电机和 Mini PC 取电有何说明？",
+      "start": 0,
+      "answer": "答疑 编号100，只说明重装机器人模块化 42 mm 发射机构上的俯仰轴电机和 Mini PC 在满足 S114 的前提下，可从 Ammo-Booster 或 Gimbal 接口取电",
+      "kind": "clarification",
+      "evidence": "答疑 编号100，只说明重装机器人模块化 42 mm 发射机构上的俯仰轴电机和 Mini PC 在满足 S114 的前提下，可从 Ammo-Booster 或 Gimbal 接口取电",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S114",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "bdb3304c8a0dd2f2f3b4517651557344d6cc8289c65f7bf74111f9fd4378516e"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "Mini PC接口能否连接非Mini PC的其他器件？",
+      "start": 92,
+      "answer": "1、可以接以外的其他器件",
+      "kind": "clarification",
+      "evidence": "1、可以接以外的其他器件",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S113",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "c8c188c3206e0e7cd0c8972bc8cf0f6c1921d6b36e82d671baf3e1562c241c97"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "Mini PC接口连接其他器件有何限制？",
+      "start": 105,
+      "answer": "2、需注意执行机构不能直接接入，因为机器人在战亡后MiniPC接口不会进行断电",
+      "kind": "clarification",
+      "evidence": "2、需注意执行机构不能直接接入，因为机器人在战亡后MiniPC接口不会进行断电",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S113",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "c8c188c3206e0e7cd0c8972bc8cf0f6c1921d6b36e82d671baf3e1562c241c97"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "是否允许通过继电器等间接控制电池供电器件？",
+      "start": 145,
+      "answer": "4、可以",
+      "kind": "clarification",
+      "evidence": "4、可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S113",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "c8c188c3206e0e7cd0c8972bc8cf0f6c1921d6b36e82d671baf3e1562c241c97"
+      },
+      "related_targets": []
+    }
+  ]
+}

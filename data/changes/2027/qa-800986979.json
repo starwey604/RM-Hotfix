@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986979",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986979",
+    "number": 260,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "前哨站装甲模块、基地装甲模块、飞镖装甲模块是否会换成点阵屏幕",
+    "answer": "前哨站基地装甲模块会更新。\n飞镖装甲模块不会更新。"
+  },
+  "qa_sha256": "758ccc82d16fed65eecbc10852a80e303493313edd091b8438b0db398093453e",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "前哨站和基地装甲模块是否会更换为点阵屏幕？",
+      "start": 0,
+      "answer": "前哨站基地装甲模块会更新。",
+      "kind": "under_review",
+      "evidence": "前哨站基地装甲模块会更新。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p65.b9",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "6cd0463d273abf852b6987dd12a49d64689a044a8eab00ec7c6db2c5db59bb61"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "飞镖装甲模块是否会更换为点阵屏幕？",
+      "start": 14,
+      "answer": "飞镖装甲模块不会更新。",
+      "kind": "clarification",
+      "evidence": "飞镖装甲模块不会更新。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p39.b3",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "cfe99df31b88dfdb1f08f3ea2e998673565ebd68afe61fe239d6faf541b8cb55"
+      },
+      "related_targets": []
+    }
+  ]
+}

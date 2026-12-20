@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986948",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "800986948",
+    "number": 229,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "在准备阶段，与底盘固定的主体夹取装置是否可以放置在工作台上，仅进行对齐，而不与发射机构连接？如果不允许放置在工作台上，是否可以允许该装置位于工作台所在投影面内，但不与工作台面接触？",
+    "answer": "请描述“夹取装置”具体是什么机构的一部分。\n如跟随重装机器人本体，则不可以放置在工作台上。\n如属于模块化42mm发射机构的一部分，则必须放置在工作台上。"
+  },
+  "qa_sha256": "51103fa6a632c0ece04ae6fa6499bd53c859fdd5865a2f59bb36fd0e69a96a37",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "跟随重装机器人本体的夹取装置能否放置在工作台上？",
+      "start": 0,
+      "answer": "请描述“夹取装置”具体是什么机构的一部分。\n如跟随重装机器人本体，则不可以放置在工作台上。",
+      "kind": "clarification",
+      "evidence": "请描述“夹取装置”具体是什么机构的一部分。\n如跟随重装机器人本体，则不可以放置在工作台上。",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p25.b4",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "4e53433324c420a3fcddc336ef852546d7fb6e596592ec5f430a24b5c8717de3"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "属于模块化42mm发射机构的夹取装置是否必须放在工作台上？",
+      "start": 46,
+      "answer": "如属于模块化42mm发射机构的一部分，则必须放置在工作台上。",
+      "kind": "clarification",
+      "evidence": "如属于模块化42mm发射机构的一部分，则必须放置在工作台上。",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p19.b2",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "838cc8546fe1a12b08bd7de1c4fbed5b0301840ede9b1ac4b515fab55c3c5c2c"
+      },
+      "related_targets": []
+    }
+  ]
+}

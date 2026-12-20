@@ -1,0 +1,55 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986788",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986788",
+    "number": 69,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "在制作规范手册28页S68里重装机器人部分裁判系统的描述缺失了超电管理模块，而在47页表格里描述重装机器人具有超电管理模块，所以重装机器人是否具有超电管理模块，即重装机器人是否可以装载超级电容",
+    "answer": "重装机器人须安装超级电容管理模块，可以装载超级电容"
+  },
+  "qa_sha256": "e00d130250a26a9ed318c23e9b0988e8410aabf93ce524e8e2695168fb288c78",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人是否必须安装超级电容管理模块？",
+      "start": 0,
+      "answer": "重装机器人须安装超级电容管理模块",
+      "kind": "clarification",
+      "evidence": "重装机器人须安装超级电容管理模块",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S158",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "4d139aa45b251fecefee6b4fa6d38613e4893403bfb367f7a222ca405f6ffb48"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "重装机器人可以装载超级电容吗？",
+      "start": 17,
+      "answer": "可以装载超级电容",
+      "kind": "clarification",
+      "evidence": "可以装载超级电容",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S5",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "f52ee78ea645d353ea4eb1048bdb37504b441573f9f3ec7f5dd3be3198a46641"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S158",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "4d139aa45b251fecefee6b4fa6d38613e4893403bfb367f7a222ca405f6ffb48"
+        }
+      ]
+    }
+  ]
+}

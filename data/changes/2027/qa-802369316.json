@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-802369316",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802369316",
+    "number": 425,
+    "created_at": "2026-11-09T18:49:10",
+    "question": "制作规范仅要求地面机器人所有外露机构可能与其他机器人装甲模块检测面发生直接接触的结构边缘，均应进行圆角处理。空中机器人外框是否无需处理？若局内因空中机器人有尖锐结构，无论空中机器人和地面机器人相撞时哪方为主动方，造成装甲板战损时如何判罚？",
+    "answer": "1.空中机器人外框无需处理\n2.参照S37条例，不得设计或使用尖锐结构"
+  },
+  "qa_sha256": "dac196a17a772815eda2df8efcac21921bf6fcfe21270800c75432d560926fee",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人外框是否无需进行圆角处理？",
+      "start": 0,
+      "answer": "1.空中机器人外框无需处理",
+      "kind": "clarification",
+      "evidence": "1.空中机器人外框无需处理",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S35",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3466002e38a7550ba764452f40c2c616b9d6cf29071e207c468a039c48d0060f"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "空中机器人能否设计尖锐结构（原答引 S37，尖锐结构实际见 S34）？",
+      "start": 14,
+      "answer": "2.参照S37条例，不得设计或使用尖锐结构",
+      "kind": "clarification",
+      "evidence": "2.参照S37条例，不得设计或使用尖锐结构",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S34",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "84857b7330cf98e9559040759006828af691880a729c3daebfd6e16c4b32d164"
+      },
+      "related_targets": []
+    }
+  ]
+}

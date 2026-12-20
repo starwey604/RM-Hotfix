@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986819",
+  "revision": 1,
+  "id": "2027-qa-800986819-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 100,
+    "created_on": "2026-10-30",
+    "qa_sha256": "d86e86b56f646d050024107f3b3264ac4562eb474717093590226ffd48114124",
+    "answer_sha256": "09d5775b4f973d4ddab4ff1e3fed25e159fa0122a00219cace886b75c00e6e53",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "重装机器人发射模块的Pitch轴电机和MiniPC应接电源管理模块哪个接口，以及是否存在供电限制",
+        "answer": "PItch轴电机可以从Ammo-Booster或Gimbal接口供电，MiniPC同理，需满足S114条例即可。",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S114"
+          }
+        ]
+      }
+    ]
+  }
+}

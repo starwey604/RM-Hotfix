@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986856",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986856",
+    "number": 137,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "对于制作规范手册里提到的成品系统，产品单价不得高于8000人民币，如果我们小电脑里的内存条是在很久之前涨价前买的，但是现在内存条遇到涨价潮，该如何计算内存条的价格？",
+    "answer": "以购买时为准，可以提供购买依据。"
+  },
+  "qa_sha256": "7010c6d31710c39d557c15bc9619d19c494cca9158988f826f29ef5e2f305559",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "成品系统内的内存条遇涨价，应按何时价格计算？",
+      "start": 0,
+      "answer": "以购买时为准，可以提供购买依据。",
+      "kind": "clarification",
+      "evidence": "以购买时为准，可以提供购买依据。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p25.b17",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "87ae0be59df1ed7bda6b95fd18cb716f142342c36d76ba05e8a07ae2190a46a5"
+      },
+      "related_targets": []
+    }
+  ]
+}

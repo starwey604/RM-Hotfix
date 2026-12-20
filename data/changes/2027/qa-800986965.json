@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986965",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986965",
+    "number": 246,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "131页~134页 7.2.3交互部分\n规则内只提及一方机器人不得使用自身任意结构冲撞对方机器人 与 机器人本身不能进入禁区\n1.请问未装配的模块化42mm发射机构是否属于重装机器人？\n2.若对方发射的弹丸/飞镖/无人机等 故意或无意地击中/落入工作台上放置的模块化42mm发射机构 弹丸/飞镖/无人机卡入某些关键结构 或 致使模块化42mm发射机构与原放置位置产生位移等 导致我方无法正常装配模块化42mm发射机构的情况 应如何解决或是否有相应判罚\n3.还是说第二点问题为队伍自身需要考虑并解决的事情？",
+    "answer": "1、属于\n2、弹丸、飞镖、空中机器人暂时不会有相关判罚\n3、需要考虑相关场景"
+  },
+  "qa_sha256": "5dca1850f4c8fc248fc16b76ba1b4211193d42662e58ed1f6284ec3e2346fbe9",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "未装配的模块化42mm发射机构是否属于重装机器人？",
+      "start": 0,
+      "answer": "1、属于",
+      "kind": "clarification",
+      "evidence": "1、属于",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p23.b5",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "8d8b3c92ddb5a35853cf82637c11cd0d23356e0d1191343982fd2a68aa6fafc4"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "工作台上的模块化42mm发射机构被弹丸、飞镖或空中机器人击中导致无法装配，是否判罚及由谁负责？",
+      "start": 5,
+      "answer": "2、弹丸、飞镖、空中机器人暂时不会有相关判罚\n3、需要考虑相关场景",
+      "kind": "clarification",
+      "evidence": "2、弹丸、飞镖、空中机器人暂时不会有相关判罚\n3、需要考虑相关场景",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R51",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "7ca070731a6ca40481c96e98654f99c895900abd4eedeecac4b30aa624e63dfb"
+      },
+      "related_targets": []
+    }
+  ]
+}

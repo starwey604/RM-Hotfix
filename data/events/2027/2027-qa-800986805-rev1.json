@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986805",
+  "revision": 1,
+  "id": "2027-qa-800986805-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 86,
+    "created_on": "2026-10-30",
+    "qa_sha256": "0d8c35ab9bebd14ac46cda4bc434b9b84cdb73e4a7affad67fbae37a830605dc",
+    "answer_sha256": "2fb7ff4c38d0d7d844aab9ab37d4439205587640722a81b486890adb0fc0267d",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "under_review",
+        "focus": "新装甲模块的视觉特征何时明确？",
+        "answer": "装甲模块视觉特征以后续发布为准",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p16.b11"
+          }
+        ]
+      }
+    ]
+  }
+}

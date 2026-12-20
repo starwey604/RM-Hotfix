@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-808087769",
+  "revision": 1,
+  "id": "2027-qa-808087769-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 750,
+    "created_on": "2026-12-17",
+    "qa_sha256": "abbb1a33749a294665d471b6b1ee4e5d4d717e14c58b4276910a2456109d5b9e",
+    "answer_sha256": "15be743f68278b54b4fd0ca4e793a71513d2d5e57ccaeca97d1614519180765e",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "仅用于测距且不通讯的毫米波模块是否属于 S22 无线通讯设备？",
+        "answer": "1.需证明该模块仅用于测距，不进行通讯功能",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S22"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "该测距雷达模块是否属于 S25 发射设备限制范围？",
+        "answer": "2.不属于",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S25"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "24/77 GHz 测距雷达成品模组满足哪些条件可适用市售通用产品豁免？",
+        "answer": "3.若该产品符合相关的“公开销售要求”和“用途途径要求”，且满足“价格限制”，则适用于““市售通用产品豁免””",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p25.b6"
+          }
+        ]
+      },
+      {
+        "id": "u4",
+        "kind": "clarification",
+        "focus": "赛前报备和测试有何建议，干扰赛场设备时还能否使用？",
+        "answer": "如实际比赛过程中需使用，建议提前报备并进行测试，若对赛场设备产生干扰，将不允许使用，建议参赛队准备备用方案",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "R2"
+          }
+        ]
+      }
+    ]
+  }
+}

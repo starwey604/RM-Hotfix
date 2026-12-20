@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802366631",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802366631",
+    "number": 395,
+    "created_at": "2026-11-09T18:00:58",
+    "question": "72页提到装甲板受击信息可以通过雷达无线链路，同时通信协议CustomByteBlock可以传自定义数据流，是不是可以理解为受击信息可以从雷达传到自定义终端显示",
+    "answer": "可以。"
+  },
+  "qa_sha256": "f298ad442e6d5b0fae751d9e02092571705ed390812675ff851d9d45760311a5",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "受击信息能否经雷达无线链路通过自定义数据流在自定义终端显示？",
+      "start": 0,
+      "answer": "可以。",
+      "kind": "clarification",
+      "evidence": "可以。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p73.b8",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "56328d92716d01616da04a91366975cbe7bac44d81da62c49410690618817abb"
+      },
+      "related_targets": []
+    }
+  ]
+}

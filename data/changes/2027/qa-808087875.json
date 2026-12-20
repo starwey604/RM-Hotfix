@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-808087875",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "808087875",
+    "number": 755,
+    "created_at": "2026-12-17T17:28:37",
+    "question": "重装机器人是否可以装两个图传",
+    "answer": "否"
+  },
+  "qa_sha256": "7a4669190e9b308da0f22e58f7796febf922f5c4af4e34bad03a5aba0415914c",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人是否可以安装两个图传模块？",
+      "start": 0,
+      "answer": "否",
+      "kind": "clarification",
+      "evidence": "否",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p47.b5",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "195821d3c742749cba984dc93f3e84a4b2f63de7b3fba486ae77227e51b14808"
+      },
+      "related_targets": []
+    }
+  ]
+}

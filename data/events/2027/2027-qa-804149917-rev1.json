@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-804149917",
+  "revision": 1,
+  "id": "2027-qa-804149917-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 597,
+    "created_on": "2026-11-23",
+    "qa_sha256": "860615c545a37f1d2dfb2296b8c795e6db5df581f7b3dca772807fd1cf19a62b",
+    "answer_sha256": "93f1d55d8584a858c181a8de2a67bac2bc1bd824cd685fe3bfcef895d2091743",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "变形过程中的中间姿态是否也要满足伸展尺寸限制？",
+        "answer": "将机器人置于水平地面，在变形前、中、后机器人任意形态均不得超过最大伸展尺寸要求",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S68"
+          }
+        ]
+      }
+    ]
+  }
+}

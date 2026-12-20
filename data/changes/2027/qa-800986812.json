@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986812",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986812",
+    "number": 93,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "在机场外立面或者机场的停机坪上张贴如Apriltag等标签或者是不同颜色色块并没有改变装甲板显示内容与外观，是否不受管控而可以张贴？",
+    "answer": "能在机库上张贴，不能在机库平台上张贴。标签须符合通用技术规范要求"
+  },
+  "qa_sha256": "5161432b2e450e4b97d9f8fde0bec653b237bc8f052ff5a46a9cd5c356055276",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "在机库外立面张贴标签、色块有哪些限制？",
+      "start": 0,
+      "answer": "能在机库上张贴，",
+      "kind": "clarification",
+      "evidence": "能在机库上张贴，",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S29",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "4f41f537da6680a210234f807b069b14335daa9cd34ac8ea5ce24da1105932e1"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "机库平台能否张贴标签或色块，标签须满足什么要求？",
+      "start": 8,
+      "answer": "不能在机库平台上张贴。标签须符合通用技术规范要求",
+      "kind": "clarification",
+      "evidence": "不能在机库平台上张贴。标签须符合通用技术规范要求",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p54.b2",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "b7ccce8a4d9225bcd5623d4149d7297ecf98587797f6590cdd936d22a700a84a"
+      },
+      "related_targets": []
+    }
+  ]
+}

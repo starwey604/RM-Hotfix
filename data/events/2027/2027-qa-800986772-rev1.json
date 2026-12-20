@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986772",
+  "revision": 1,
+  "id": "2027-qa-800986772-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 53,
+    "created_on": "2026-10-30",
+    "qa_sha256": "be64a4ce03cd4e90601dbbbe60d0148bfa5385d29bf12b16a99c6b155cd2fb7f",
+    "answer_sha256": "ff2d4714d9fd47cbf0f45255de17675087d9078cfce2d3750b789680765a1a6f",
+    "units": [
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "空中机器人与己方机库是否允许使用近场无线通信？",
+        "answer": "2.\n1）允许，但仅允许近场无线通信，仍不允许架设大范围的无线通信设备（规范条例S22）",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S22"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "Wi-Fi、蓝牙、UWB等可传出机库范围的通信方式是否允许？",
+        "answer": "2）3）4）5）6）WIFI，蓝牙，UWB等信号可以传出机库范围的方式均不允许，参考1）回复",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S22"
+          }
+        ]
+      },
+      {
+        "id": "u5",
+        "kind": "clarification",
+        "focus": "所提方案中自建无线物理链路或机库作为AP是否不允许？",
+        "answer": "不允许的是无线物理链路本身，机库作为 AP 的方式。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "R3"
+          }
+        ]
+      },
+      {
+        "id": "u6",
+        "kind": "clarification",
+        "focus": "由机库转发无人机数据的行为是否允许？",
+        "answer": "允许机库转发无人机数据的行为。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p28.b5"
+          }
+        ]
+      }
+    ]
+  }
+}

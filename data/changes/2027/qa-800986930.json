@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986930",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986930",
+    "number": 211,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "空中机器人配备的遥控器需为指定遥控器吗，还是可以自制",
+    "answer": "需使用S19条例中指定的遥控器，不可以自制"
+  },
+  "qa_sha256": "a40eab17bb1b540976615574ebb9a478838fb8bf335ddafdc051b08dfc86083a",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人配备的遥控器必须为指定遥控器还是可以自制？",
+      "start": 0,
+      "answer": "需使用S19条例中指定的遥控器，不可以自制",
+      "kind": "clarification",
+      "evidence": "需使用S19条例中指定的遥控器，不可以自制",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S19",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "bb3d36bc52d5a6f48d05cb56b8bc1e6ac56f3527172b32003a1e094adb41eb03"
+      },
+      "related_targets": []
+    }
+  ]
+}

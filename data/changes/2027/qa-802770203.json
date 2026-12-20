@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-802770203",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802770203",
+    "number": 457,
+    "created_at": "2026-11-12T19:12:28",
+    "question": "1.检录时，机库的最大伸展尺寸是否要包含无人机？\n2.在三分钟准备阶段和七分钟比赛时，无人机在机库上停靠时可否超出机库的最大伸展尺寸？\n3.机库自身在移动无人机时，无人机是否可以超出机库的最大伸展尺寸？\n4.在检录和准备阶段，可不可以通过 插入定位销和铝柱等零件、 完全的取出螺丝、塞入新的螺丝 等方式来维持机库的收纳状态和伸展状态？（机库不会出现新的个体，需要移动的个体会通过导轨，合叶，凹槽等方式与本体连接），可以具体说明一下允许或不允许的方式吗，谢谢\n\n注：对于问题2和问题3的情景，无人机可能需要和机库通过卡槽等方式产生固连，此时这两个问题的情景是否允许？如果不产生固连，仅仅是普通的接触停靠，这两个问题的情景是否允许？",
+    "answer": "1.不需要\n2.若机库与空中机器人存在结构连接，则不可以，若不存在结构连接，则可以\n3.同2\n4.不允许，可参考S66条例进行设计"
+  },
+  "qa_sha256": "c584d1f874f1df0e47ea14014b9bebcd6da9752813663336b4dd66ed9a1c970d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "检录时，机库的最大伸展尺寸是否包含无人机？",
+      "start": 0,
+      "answer": "1.不需要",
+      "kind": "clarification",
+      "evidence": "1.不需要",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p36.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "74e53010fb2a548cce8f3b8a870b697ae1f5a0c07f82a52b1fe1126dc41236e2"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "准备和比赛阶段，停靠或被机库移动的无人机能否超出机库伸展尺寸，是否取决于结构连接？",
+      "start": 6,
+      "answer": "2.若机库与空中机器人存在结构连接，则不可以，若不存在结构连接，则可以\n3.同2",
+      "kind": "clarification",
+      "evidence": "2.若机库与空中机器人存在结构连接，则不可以，若不存在结构连接，则可以\n3.同2",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p27.b3",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "491515486f9b4fe549ccc0c20bcbc230c55d7ccc6c7ebd24dfa3f76a24d88cd4"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "能否通过插拔定位销、铝柱或拆装螺丝等方式维持机库收纳和伸展状态？",
+      "start": 47,
+      "answer": "4.不允许，可参考S66条例进行设计",
+      "kind": "clarification",
+      "evidence": "4.不允许，可参考S66条例进行设计",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S66",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "65572ac75ac4d2ac6615db1f69aec8507211419e8e7b5938ecf5d358da98e9e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

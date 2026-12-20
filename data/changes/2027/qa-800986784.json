@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986784",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986784",
+    "number": 65,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "重装机器人x轴方向尺寸900mm，这个x方向是自己规定吗？如果是舵轮全向轮xy是否可以互换，",
+    "answer": "机器人X轴为所使用的底盘构型理论上最大效率方向，不能自己规定x轴方向，如果是存在多个最大效率方向（如舵轮），可以自行选一个方向为X轴"
+  },
+  "qa_sha256": "74b9451c46fe9a30c95a60e026cfeee9b66d3651d855feb0ea16c60ca074ea7e",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "一般机体坐标系如何选 X 轴（伸展尺寸要求 2 的测量另见 #318、#554）？",
+      "start": 0,
+      "answer": "机器人X轴为所使用的底盘构型理论上最大效率方向，不能自己规定x轴方向，如果是存在多个最大效率方向（如舵轮），可以自行选一个方向为X轴",
+      "kind": "clarification",
+      "evidence": "机器人X轴为所使用的底盘构型理论上最大效率方向，不能自己规定x轴方向，如果是存在多个最大效率方向（如舵轮），可以自行选一个方向为X轴",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p62.b4",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "4954e5cbae586ca0217bee8d031bf6ae2bb476d9ea1044ffcf0cc3d9b6f4fa88"
+      },
+      "related_targets": []
+    }
+  ]
+}

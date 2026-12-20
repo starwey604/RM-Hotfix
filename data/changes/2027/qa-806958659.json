@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-806958659",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "806958659",
+    "number": 701,
+    "created_at": "2026-12-10T17:36:40",
+    "question": "我是自定义客户端的，关于通信协议，UC和UL的控制度机制不同，但是是同一份通信协议，UC是增加，UL是扣除，那控制度数据是不是通过同一个topic的同一字段下发？如果不是那是怎样？如果是，那就是计算逻辑不同是吗？",
+    "answer": "发送的字段相同。\n计算逻辑以规则为准，协议只发送值本身。"
+  },
+  "qa_sha256": "3ce9a41b7a7f064c8e3ff60daf88697ec52934ac5444b12f8681eb78f4473a74",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "控制度数据是否通过同一 topic 的同一字段下发，计算逻辑是否不同？",
+      "start": 0,
+      "answer": "发送的字段相同。\n计算逻辑以规则为准，协议只发送值本身。",
+      "kind": "clarification",
+      "evidence": "发送的字段相同。\n计算逻辑以规则为准，协议只发送值本身。",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p56.b1",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "21638de9a66c32d8e8543446a225a2daa0f9a2701cfde315e9276fa9eeb5470f"
+      },
+      "related_targets": []
+    }
+  ]
+}

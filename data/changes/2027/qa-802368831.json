@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802368831",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "802368831",
+    "number": 404,
+    "created_at": "2026-11-09T18:33:55",
+    "question": "如果重装机器人的发射机构使用完全独立的类似一个弹夹供弹，有没有限制最小的弹丸数量？比如1发或者5发",
+    "answer": "没有限制"
+  },
+  "qa_sha256": "fcbef9b70178103942d529542378effd414c353d4ae53c37d8173218957d8232",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人独立弹夹供弹时是否限制最少装弹数量？",
+      "start": 0,
+      "answer": "没有限制",
+      "kind": "clarification",
+      "evidence": "没有限制",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S44",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "b8209c5b5e78b9671b8d31d81e7b98f09dcf6e0c98e50e984cdb388471f59784"
+      },
+      "related_targets": []
+    }
+  ]
+}

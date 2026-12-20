@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-804149460",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "804149460",
+    "number": 588,
+    "created_at": "2026-11-23T18:06:19",
+    "question": "S28中描述“机库需具有储存空中机器人的功能”那么:\n1.储存空中机器人时，空中机器人是否必须完全在机库的最大伸展尺寸内?\n2.机库处于最小收纳状态时，空中机器人也必须要收纳于机场内并且空中机器人完全处于机库的收纳尺寸内吗？\n3.如何定义“储存”?空中机器人必须在机场中被完全包覆，不能外露吗？",
+    "answer": "1.不必须\n2.不必须\n3.机库需要能承载空中机器人"
+  },
+  "qa_sha256": "703397dae5deccd013425045678e324052c785779f083d1db783d53f6111a333",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "储存空中机器人时，是否必须完全位于机库最大伸展尺寸内？",
+      "start": 0,
+      "answer": "1.不必须",
+      "kind": "clarification",
+      "evidence": "1.不必须",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S82",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e9bdf8879b7f9967cfdc5b2304053eafc5f2c8c33451df40c4fa3555b650375c"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "机库处于最小收纳状态时，空中机器人是否也必须收入机库并完全处于收纳尺寸内？",
+      "start": 6,
+      "answer": "2.不必须",
+      "kind": "clarification",
+      "evidence": "2.不必须",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S82",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e9bdf8879b7f9967cfdc5b2304053eafc5f2c8c33451df40c4fa3555b650375c"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "如何定义机库“储存”空中机器人，是否必须完全包覆且不能外露？",
+      "start": 12,
+      "answer": "3.机库需要能承载空中机器人",
+      "kind": "clarification",
+      "evidence": "3.机库需要能承载空中机器人",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S82",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e9bdf8879b7f9967cfdc5b2304053eafc5f2c8c33451df40c4fa3555b650375c"
+      },
+      "related_targets": []
+    }
+  ]
+}

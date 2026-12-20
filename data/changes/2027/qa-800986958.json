@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986958",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986958",
+    "number": 239,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "制作规范手册中对灯条的安装要求仅有左右辅助灯条的连线需与地面平行，是否意味着可以根据机器人制作需要自制灯条安装支架。",
+    "answer": "可以自制灯条支架，不得拆卸原有支架"
+  },
+  "qa_sha256": "8d980b1caf8cacb0e1af35a52689c8e15b7155128986ec7dd840709389c478d7",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "灯条模块是否可以自制安装支架，原有支架能否拆卸",
+      "start": 0,
+      "answer": "可以自制灯条支架，不得拆卸原有支架",
+      "kind": "clarification",
+      "evidence": "可以自制灯条支架，不得拆卸原有支架",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S105",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "cb7352b27f3ad1829402cd07b1cea7b9c8a1ef7e60f9c58a58878b489aa64032"
+      },
+      "related_targets": []
+    }
+  ]
+}

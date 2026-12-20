@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986825",
+  "revision": 1,
+  "id": "2027-qa-800986825-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 106,
+    "created_on": "2026-10-30",
+    "qa_sha256": "823d62b7f0084ff87d2b9d30896a21cd0b818922430cc07902edbc489b532687",
+    "answer_sha256": "d95fd53d11dc7ed0ac5418c08b17e3b1dcf67c527bf2f75611aa758af34c2d70",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "空中机器人在飞行期间能否与机库通信，以及可采用什么通信方式、有哪些限制？",
+        "answer": "飞行期间可以使用可见光通信的方式与机库或与其他空中机器人间通信。可参考制作规范中条例S22",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S22"
+          }
+        ]
+      }
+    ]
+  }
+}

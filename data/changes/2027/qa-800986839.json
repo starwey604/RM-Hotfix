@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986839",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986839",
+    "number": 120,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "目前制作规范手册上的装甲模块相关安装尺寸是否为最终版本，后续会不会有变动",
+    "answer": "装甲模块相关内容后续更新，以手册以最新版本为准"
+  },
+  "qa_sha256": "aaae3be03c3f274da99fa8be7375751d2617bbdbdc4d2e044e5052f789d7a91a",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "目前制作规范手册中的装甲模块安装尺寸是否为最终版本，后续是否会变动？",
+      "start": 0,
+      "answer": "装甲模块相关内容后续更新，以手册以最新版本为准",
+      "kind": "under_review",
+      "evidence": "装甲模块相关内容后续更新，以手册以最新版本为准",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p66.b7",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "6bc4ba28f4404e6fc586801071e3723155f0ecefd657cad14a1c5063ab879f06"
+      },
+      "related_targets": []
+    }
+  ]
+}

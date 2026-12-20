@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-806948311",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "806948311",
+    "number": 696,
+    "created_at": "2026-12-10T17:28:53",
+    "question": "申诉提交时，需要使用自定义客户端日志作为申诉文件，还是直接调取赛事引擎的官方日志？",
+    "answer": "需要自行准备申诉材料。"
+  },
+  "qa_sha256": "61a6c4c04c72292923e56a7bf2bb0aab01c979c2778cab9a623b922e46d9f082",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "申诉提交时使用的申诉材料应由队伍自行准备，还是直接调取赛事引擎官方日志？",
+      "start": 0,
+      "answer": "需要自行准备申诉材料。",
+      "kind": "clarification",
+      "evidence": "需要自行准备申诉材料。",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "R17",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "3851e8a8f872bd6ef3f48ff7b2dcf66808f618b7b07d6ffa21979fefb0ccafe5"
+      },
+      "related_targets": []
+    }
+  ]
+}

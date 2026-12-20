@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-802770178",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802770178",
+    "number": 455,
+    "created_at": "2026-11-12T19:10:31",
+    "question": "在关于第一伸展尺寸的要求中\n1，其关于长宽高的定义是什么，在底盘为舵轮的前提下，是否要求装甲模块的方向分量平行以及垂直于其长方形的长宽。\n2，简单来讲，舵轮底盘的重装机器人在底盘着地以及地形跨越姿态下其可以实现的任何姿态只要可以放进此长宽依托于地面的长方体里即可视为符合制作规范。",
+    "answer": "1.长宽高的定义有给出，请自行查阅手册；后续问题未理解，可附示意图补充说明\n2.在底盘着地的任何姿态下，不超出对应尺寸限制，即符合制作规范"
+  },
+  "qa_sha256": "c58c1b7688c492fab14451a5be3ba352fea66e79f5947ce4cabe8ea91a5c1a20",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "最大伸展尺寸中的长、宽、高如何定义？",
+      "start": 0,
+      "answer": "1.长宽高的定义有给出，请自行查阅手册；",
+      "kind": "clarification",
+      "evidence": "1.长宽高的定义有给出，请自行查阅手册；",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p27.b4",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "2960af5c357c05e555ce8044418061f6603ab1e55f768948fd1a3d4b142e6c3b"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "对伸展尺寸要求 1，在底盘着地的前提下，任意姿态都不超限是否符合要求？",
+      "start": 38,
+      "answer": "2.在底盘着地的任何姿态下，不超出对应尺寸限制，即符合制作规范",
+      "kind": "clarification",
+      "evidence": "2.在底盘着地的任何姿态下，不超出对应尺寸限制，即符合制作规范",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p28.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "40e98a542e599672100fb9028991414cfac757781208e961f879f956db5aec63"
+      },
+      "related_targets": []
+    }
+  ]
+}

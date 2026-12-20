@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-804553458",
+  "revision": 1,
+  "id": "2027-qa-804553458-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 598,
+    "created_on": "2026-11-26",
+    "qa_sha256": "a526a7dc9d4926de6d47a3a646543a553df40c4935a0b3b5c2cbd6520f3abb8f",
+    "answer_sha256": "67e32984a2a9270212ff5b180635e444054140e73d59c28850bfc6f4c81beeb3",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "是否允许给指定遥控器烧录开源固件或二次开发以支持“一控多”？",
+        "answer": "不允许修改原厂固件。",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S21"
+          }
+        ]
+      }
+    ]
+  }
+}

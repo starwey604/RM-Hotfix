@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803227169",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "803227169",
+    "number": 530,
+    "created_at": "2026-11-16T18:29:50",
+    "question": "重装机器人的发射机构在制作规范中只要求有裁判系统的测速模块，就没有别的要求了。这是不是也可以说把测速模块做个可拆卸的，也可以当这个发射机构？不需要摩擦轮电机等其他设备",
+    "answer": "不可以，模块化42mm发射机构需具备发射42mm弹丸的能力"
+  },
+  "qa_sha256": "9b287256d3592c12dbf79691179178d10aa1cd82ffff605d8967af5567586501",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "仅将可拆卸的42mm测速模块作为模块化42mm发射机构是否可行？",
+      "start": 0,
+      "answer": "不可以，模块化42mm发射机构需具备发射42mm弹丸的能力",
+      "kind": "clarification",
+      "evidence": "不可以，模块化42mm发射机构需具备发射42mm弹丸的能力",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S69",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8e0d539e8a2d73429bc91288dbe7cd43cc536977b2ace5acdb92f1ca79976820"
+      },
+      "related_targets": []
+    }
+  ]
+}

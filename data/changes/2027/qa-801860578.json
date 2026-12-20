@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "id": "qa-801860578",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "801860578",
+    "number": 354,
+    "created_at": "2026-11-05T18:42:36",
+    "question": "42mm发射模块的裁判系统12V电压是否可以通过其他方式提供，而不通过裁判系统提供，例如：在发射模块上安装24V降12V降压，给42mm测速模块供电",
+    "answer": "可以"
+  },
+  "qa_sha256": "ffee8ad6c875ca8a440696478178131de7cc169a16064367a1f4c7cdfcaef9d6",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "42mm发射模块能否通过外加24V降12V降压等方式，为42mm测速模块提供裁判系统12V供电？",
+      "start": 0,
+      "answer": "可以",
+      "kind": "clarification",
+      "evidence": "可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p77.b9",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "445419ceb12572ef77e800a1ed4fc6d4dca8f6a183842dec9f5f1ec97d4d431e"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S145",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-803649097",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "803649097",
+    "number": 545,
+    "created_at": "2026-11-19T17:20:34",
+    "question": "重装机器人42mm发射机构存在一种状态长宽高尺寸小于400mm，其可变形，其变形尺寸超出400mm，且超出工作台边沿，请问：\n1. 在比赛开始之前在工作台上手动完成变形，既在比赛过程中全程处于变形后状态（尺寸超出400mm，投影超出工作台边沿）；\n2.或者在比赛之前其处于未变形状态，在比赛过程中完成变形；\n请问上述两种变形方案是否都可以？",
+    "answer": "1、比赛开始前需在初始区域内，可以提前变形超出尺寸，不得超出放置区域\n2、可以"
+  },
+  "qa_sha256": "2fea3bb56d701ee02adea8949b7bab39f8f37b0216256d3abb494d4f14839642",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "赛前能否在工作台提前将42mm发射机构变形至超出400mm？",
+      "start": 0,
+      "answer": "1、比赛开始前需在初始区域内，可以提前变形超出尺寸，不得超出放置区域",
+      "kind": "clarification",
+      "evidence": "1、比赛开始前需在初始区域内，可以提前变形超出尺寸，不得超出放置区域",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p19.b2",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "838cc8546fe1a12b08bd7de1c4fbed5b0301840ede9b1ac4b515fab55c3c5c2c"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "模块化发射机构能否在比赛过程中变形至超过收纳尺寸？",
+      "start": 35,
+      "answer": "2、可以",
+      "kind": "clarification",
+      "evidence": "2、可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p30.b3",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "5b799e58422223f9bacdc0830789b9efa923a073871caf9d48e1f1a56e87634d"
+      },
+      "related_targets": []
+    }
+  ]
+}

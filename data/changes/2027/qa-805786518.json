@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-805786518",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "805786518",
+    "number": 645,
+    "created_at": "2026-12-03T16:52:45",
+    "question": "RMU2026机器人制作规范手册中 S16 表2-2 控制方式汇总 中单独说明了 DT7遥控器 可以传输 键鼠指令，而2027年版 S17 表2-2 中没有明确说明，并且将原先 DT7遥控器 和 其他遥控器 合并为 遥控器 类别，是指今年只有 相机图传模块（接收端） 具备传输 键鼠指令 的能力吗?",
+    "answer": "是的，在2027赛季中只有相机图传模块（接收端）具备传输键鼠指令的功能。"
+  },
+  "qa_sha256": "a65c9ad00e5189fbe43b17c2dcc9d9a8aa41eb27c167be362a7a228853804386",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "2027 赛季是否只有相机图传模块接收端可以传输键鼠指令？",
+      "start": 0,
+      "answer": "是的，在2027赛季中只有相机图传模块（接收端）具备传输键鼠指令的功能。",
+      "kind": "clarification",
+      "evidence": "是的，在2027赛季中只有相机图传模块（接收端）具备传输键鼠指令的功能。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p13.b10",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "4abba6c7ab1aa26d3221f430055fef0cc9ff151078a606b9689d7168035b80f9"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986962",
+  "revision": 1,
+  "id": "2027-qa-800986962-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 243,
+    "created_on": "2026-10-30",
+    "qa_sha256": "175f652a8f76acd21a979d92b663290a5a21341b041112f9240c86700ac52278",
+    "answer_sha256": "05388a8147530029a8bcd34f045a65d2556605385ac86bb0da9d2d967b61e237",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "重装机器人与模块化42mm发射机构的电气隔离能否用继电器或MOS管实现，检录时如何展示？",
+        "answer": "不限制其实现方案，详细的检录步骤可参考规则答疑编号102、157。",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      }
+    ]
+  }
+}

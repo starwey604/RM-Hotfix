@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802368913",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802368913",
+    "number": 407,
+    "created_at": "2026-11-09T18:36:26",
+    "question": "定位模块周边 100mm 范围内不得存在会产生强烈磁场的磁体、导磁体、易被磁化的物体或部件，以避免对定位模块产生干扰。\n请问在过隧道折叠时能否短暂违反此规则，即仅在折叠时干涉范围会与电机重合",
+    "answer": "不能"
+  },
+  "qa_sha256": "bfb796efe3b0e6b0933bc2159939b1066654c0d14b30d58f90e67e8ab6c35b14",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "过隧道折叠时能否短暂违反定位模块周边100mm内不得存在磁场干扰物的规定？",
+      "start": 0,
+      "answer": "不能",
+      "kind": "clarification",
+      "evidence": "不能",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S153",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3b5fce302ec834f1c25f90c89c27b074ade32842d206461c97fb3b43f2f25394"
+      },
+      "related_targets": []
+    }
+  ]
+}

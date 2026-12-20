@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986829",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986829",
+    "number": 110,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "关于模块化42mm发射机构在工作台上的位置摆放有无具体要求？以下几种情况是否允许：\n1. 42mm发射机构垂直投影区域超过工作台范围\n2. 在1.的情况下同时满足：42mm发射机构最低位置低于400mm（工作台上表面）\n3. 42mm发射机构通过吸盘等方式和工作台固连",
+    "answer": "1.不允许。\n2.不允许。\n3.允许。"
+  },
+  "qa_sha256": "d5672aaada53a078e059371af8d9b51079a4ecb7fe4362c7b5654ec42e05df1f",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "初始摆放能否①投影越界、②越界且最低处低于 400 mm、③用吸盘固定在工作台？",
+      "start": 0,
+      "answer": "1.不允许。\n2.不允许。\n3.允许。",
+      "kind": "clarification",
+      "evidence": "1.不允许。\n2.不允许。\n3.允许。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p24.b3",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "f238427b0a442847968b4b51f68f2007c5479bb359bffe62e806587404b61ff4"
+      },
+      "related_targets": []
+    }
+  ]
+}

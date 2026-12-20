@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801862362",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801862362",
+    "number": 381,
+    "created_at": "2026-11-05T19:50:25",
+    "question": "机器人的四块装甲板是否允许高度各不相同，如以最低装甲板高度为0，四块装甲板的高度分别为0, 2cm, 4cm, 6cm。",
+    "answer": "允许"
+  },
+  "qa_sha256": "5fb50e50cd86e5958ac765291a3ded2f0456ce1920165e776a3c48e9279b62bc",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "在满足高度差限制的前提下，四块装甲板能否高度不同？",
+      "start": 0,
+      "answer": "允许",
+      "kind": "clarification",
+      "evidence": "允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S124",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "dbe5ed926d73b3af8d89e9c94dac67593c0b752305d97f958aa3ef1c2ae0ab3b"
+      },
+      "related_targets": []
+    }
+  ]
+}

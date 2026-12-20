@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986967",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986967",
+    "number": 248,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "空中机器人是否可以搭载用于储能的电容",
+    "answer": "允许"
+  },
+  "qa_sha256": "37e1786685f557d5a6570d8556a6f2b00ddc1e741fd7fc75ddbc5c6dd45e57ff",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人是否可以搭载用于储能的电容？",
+      "start": 0,
+      "answer": "允许",
+      "kind": "clarification",
+      "evidence": "允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p12.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "d1e76f44c8aeccf069038e2fafe0b8f937a1638c9f2bdf054e5133a213b7e5f9"
+      },
+      "related_targets": []
+    }
+  ]
+}

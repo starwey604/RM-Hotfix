@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986946",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986946",
+    "number": 227,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "10号规则答疑中提到对无人机放置方式无要求，是否可以认为无人机z轴可以不是其悬停的方向\n其中放置指\n1. 需要在无外部辅助下稳定立住，如：直接把无人机以45度角度立在桌面上\n2. 可以在外部辅助下完成，如：把无人机能够以45度角放到符合规定的刚性敞口容器中",
+    "answer": "是的，z轴可以不是其悬停的方向。\n描述的两种情况均可。"
+  },
+  "qa_sha256": "bee2ac8e559e0d20e9e51bfb82ae29d4c3badfbc10589d466595e526dff854c7",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "无人机的Z轴是否可以不沿其悬停方向，且能否按两种方式放置？",
+      "start": 0,
+      "answer": "是的，z轴可以不是其悬停的方向。\n描述的两种情况均可。",
+      "kind": "clarification",
+      "evidence": "是的，z轴可以不是其悬停的方向。\n描述的两种情况均可。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p27.b4",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "2960af5c357c05e555ce8044418061f6603ab1e55f768948fd1a3d4b142e6c3b"
+      },
+      "related_targets": []
+    }
+  ]
+}

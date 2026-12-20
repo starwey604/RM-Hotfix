@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986727",
+  "revision": 1,
+  "id": "2027-qa-800986727-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 8,
+    "created_on": "2026-10-30",
+    "qa_sha256": "c380267ff28a477050578faeb85a540dc7e08a7744dcecfc10431d6286300bbe",
+    "answer_sha256": "c6d1c0f922de5b5ed132cba21f7248f4b6fd0c13c8ab5f05e5d4ce8c863f212e",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "重装机器人不装超级电容时是否仍须安装管理模块？",
+        "answer": "重装机器人需要安装超级电容管理模块",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S158"
+          }
+        ]
+      }
+    ]
+  }
+}

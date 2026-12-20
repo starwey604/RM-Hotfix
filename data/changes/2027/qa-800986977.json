@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986977",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986977",
+    "number": 258,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "控制对方基地是否需要前哨站已被己方控制，还是说可以不管前哨站直接去占领基地。",
+    "answer": "无需前置控制前哨阵地。"
+  },
+  "qa_sha256": "027e507bda560a503f0338e158700d03b0b910925a1740b9aff3f554709d88fa",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "控制对方基地是否以前哨阵地已被己方控制为前置？",
+      "start": 0,
+      "answer": "无需前置控制前哨阵地。",
+      "kind": "clarification",
+      "evidence": "无需前置控制前哨阵地。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p97.b9",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "812dd796d3fff1f6ead37fee62e5291ad96f15c5a7f20b99f9f227ee8341ba3b"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986982",
+  "revision": 1,
+  "id": "2027-qa-800986982-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 263,
+    "created_on": "2026-10-30",
+    "qa_sha256": "b5eda5faab7b00b2e0b8aab6226c7765f5310c0f1308b332a1f18f08d775c1b5",
+    "answer_sha256": "38b3eff27046f43b9d299bcab5892455c5abd62762a5ac804b73d126b6314ebf",
+    "units": [
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "原检录流程的 30 V 电源由谁准备，裁判系统损坏如何更换（另见 #567）？",
+        "answer": "2、需要自己携带、建议做好测试，如照成损坏现场可至仓库进行更换。",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      }
+    ]
+  }
+}

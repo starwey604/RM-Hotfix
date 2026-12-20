@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801394168",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801394168",
+    "number": 306,
+    "created_at": "2026-11-02T18:34:50",
+    "question": "对于本页工作台的描述，并没有提及其表面材质，希望组委会明确这一点",
+    "answer": "无提供计划，亦不建议设计强依赖于表面材质的机构（如吸附类）。\n如有特殊需求可明确提出。"
+  },
+  "qa_sha256": "b82581f1a20aa82d7fdc3e8fe55706512c611db70ce42dbc9a05958c83f376b2",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "是否会提供工作台表面材质信息，是否建议设计吸附机构？",
+      "start": 0,
+      "answer": "无提供计划，亦不建议设计强依赖于表面材质的机构（如吸附类）。\n如有特殊需求可明确提出。",
+      "kind": "clarification",
+      "evidence": "无提供计划，亦不建议设计强依赖于表面材质的机构（如吸附类）。\n如有特殊需求可明确提出。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p47.b3",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "54b9bd9969e64a05e57a6da0e92e9c088608c8b2ee66776be83872d36ed280fb"
+      },
+      "related_targets": []
+    }
+  ]
+}

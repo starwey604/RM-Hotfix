@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986863",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986863",
+    "number": 144,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "无人机的图传模块的作用在规则中没有提及",
+    "answer": "用于图传链路。"
+  },
+  "qa_sha256": "1eb65591839b4720eb5a7dfa7ae77dd38695dfb172d4e2b9d63715b622e96d74",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机库配置的相机图传模块发送端有什么作用？",
+      "start": 0,
+      "answer": "用于图传链路。",
+      "kind": "clarification",
+      "evidence": "用于图传链路。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p36.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "74e53010fb2a548cce8f3b8a870b697ae1f5a0c07f82a52b1fe1126dc41236e2"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986896",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986896",
+    "number": 177,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "关于无人机机库的描述中仅提及最大供电总容量为300Wh，是否允许队伍在机库中携带多颗小于4Wh的无人机本体电池实现机库换电的操作",
+    "answer": "允许，总容量需在300Wh以内"
+  },
+  "qa_sha256": "003f5377b7e0d519b1b65ca15d64a1505c5db261874f8bd3b62ae71112c1fa87",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机库是否可携带多颗小于4Wh的无人机电池用于换电",
+      "start": 0,
+      "answer": "允许，总容量需在300Wh以内",
+      "kind": "clarification",
+      "evidence": "允许，总容量需在300Wh以内",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p35.b12",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "277743ef28430bbba0f05e83c55c8bda600d54b8424a785d4c05ae062d75ab49"
+      },
+      "related_targets": []
+    }
+  ]
+}

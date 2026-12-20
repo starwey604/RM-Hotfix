@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-803220613",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803220613",
+    "number": 496,
+    "created_at": "2026-11-16T16:35:50",
+    "question": "未上传到完整形态中的机器人能否上场比赛。例如在完整形态时只上传了一台重装机器人，后期又研制了一台新的重装机器人，新研制的机器人能否正常上场？同时老重装机器人能否作为备车进入候场？",
+    "answer": "1、可以上场，但需满足制作规范相关要求\n2、可以"
+  },
+  "qa_sha256": "f5d680ca44395d2fd9bfd9c00c570df3f70aec759ca367d36bacde68c3a770be",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "未在完整形态上传的新研制重装机器人能否上场？",
+      "start": 0,
+      "answer": "1、可以上场，但需满足制作规范相关要求",
+      "kind": "clarification",
+      "evidence": "1、可以上场，但需满足制作规范相关要求",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R34",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "7aa0d1251b1f7114ffe74c882010f6fc84c6092e712f1003d6223dbcdc20e63b"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "原重装机器人能否作为备车进入候场？",
+      "start": 20,
+      "answer": "2、可以",
+      "kind": "clarification",
+      "evidence": "2、可以",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p119.b1",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "b6272d0ad2accbd64846f1b053448faafa7678ff95281f98db007e23d08ea020"
+      },
+      "related_targets": []
+    }
+  ]
+}

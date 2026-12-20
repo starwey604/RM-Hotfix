@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986819",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986819",
+    "number": 100,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "重装机器人的发射模块和重装机器人自身的电源管理模块连接是否有需求。例如发射模块如果设计了pitch轴，那么是否需要从电管gimbal接口供电，还是说可以用shoot接口供给整个发射模块电源（包括发射模块主控板、摩擦轮等等）。\n同理，如果该发射模块设计了minipc，那么是否需要从电源管理模块minipc接口进行供电。",
+    "answer": "PItch轴电机可以从Ammo-Booster或Gimbal接口供电，MiniPC同理，需满足S114条例即可。"
+  },
+  "qa_sha256": "d86e86b56f646d050024107f3b3264ac4562eb474717093590226ffd48114124",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人发射模块的Pitch轴电机和MiniPC应接电源管理模块哪个接口，以及是否存在供电限制",
+      "start": 0,
+      "answer": "PItch轴电机可以从Ammo-Booster或Gimbal接口供电，MiniPC同理，需满足S114条例即可。",
+      "kind": "clarification",
+      "evidence": "PItch轴电机可以从Ammo-Booster或Gimbal接口供电，MiniPC同理，需满足S114条例即可。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S114",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "bdb3304c8a0dd2f2f3b4517651557344d6cc8289c65f7bf74111f9fd4378516e"
+      },
+      "related_targets": []
+    }
+  ]
+}

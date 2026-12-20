@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-801862325",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801862325",
+    "number": 374,
+    "created_at": "2026-11-05T19:49:22",
+    "question": "问答里有提到，机库可以在准备的三分钟内手动展开。请问这个手动展开允许的限度在哪里？是否允许在手动展开后，需要销或者螺丝固定在展开状态。在手动展开的时候，是否允许有独立的个体出现（比赛中不会变为独立的个体），例如视觉码的板子在收纳状态可以在规定的收纳状态下存放，但是展开的时候，需要拿出来再手动插到机库侧壁上（在插入之前一直为独立的个体）",
+    "answer": "1、手动展开不得超出最大伸展尺寸，伸展方向需注意能量机关立柱的影响\n2、不允许有单个个体，如临时使用的标定板可以准备阶段使用后带离战场"
+  },
+  "qa_sha256": "33d3d170d31e7ece4a5787cf1b4a25ab8ad4efda17773d37429301e55b057b3f",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "三分钟准备阶段手动展开机库时，尺寸和伸展方向有哪些限制？",
+      "start": 0,
+      "answer": "1、手动展开不得超出最大伸展尺寸，伸展方向需注意能量机关立柱的影响",
+      "kind": "clarification",
+      "evidence": "1、手动展开不得超出最大伸展尺寸，伸展方向需注意能量机关立柱的影响",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p36.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "74e53010fb2a548cce8f3b8a870b697ae1f5a0c07f82a52b1fe1126dc41236e2"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "手动展开机库时是否允许出现未连接的独立个体？",
+      "start": 34,
+      "answer": "2、不允许有单个个体，如临时使用的标定板可以准备阶段使用后带离战场",
+      "kind": "clarification",
+      "evidence": "2、不允许有单个个体，如临时使用的标定板可以准备阶段使用后带离战场",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S66",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "65572ac75ac4d2ac6615db1f69aec8507211419e8e7b5938ecf5d358da98e9e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

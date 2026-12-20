@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986889",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986889",
+    "number": 170,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "规则中以相机图传模块（发送端）底面中心为顶点，应存在一个母线与相机图传模块（发送端）底面平行且位于相机正前方，锥角为 60°（立体角为 π(2-√3) sr）且无限延伸范围内无导电材料遮挡的锥体，这个锥体可以在过洞时被短暂遮挡吗，哨兵机器人的图传模块是否需要满足此安装规范？",
+    "answer": "1.允许短暂遮挡，但由此可能产生的功能异常或干扰由参赛队伍自行承担\n2.哨兵机器人的相机图传模块需要满足此安装规范"
+  },
+  "qa_sha256": "b83ba5dc5d89ca4749ab1921738610a415d07a3b984b5e5fd9469595411ddadf",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "过洞时该锥体可否被短暂遮挡，后果如何？",
+      "start": 0,
+      "answer": "1.允许短暂遮挡，但由此可能产生的功能异常或干扰由参赛队伍自行承担",
+      "kind": "clarification",
+      "evidence": "1.允许短暂遮挡，但由此可能产生的功能异常或干扰由参赛队伍自行承担",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p46.b8",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "465c178a9c51a7b2987c154ef24b4be459775625621be346ceaf0c33154e084f"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "哨兵的图传发送端是否也须满足 60° 锥体要求？",
+      "start": 34,
+      "answer": "2.哨兵机器人的相机图传模块需要满足此安装规范",
+      "kind": "clarification",
+      "evidence": "2.哨兵机器人的相机图传模块需要满足此安装规范",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p81.b9",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "d2c210ce980317912e1af413b7305bbb5639d5c4533f4d2493d654856f273000"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986918",
+  "revision": 1,
+  "id": "2027-qa-800986918-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 199,
+    "created_on": "2026-10-30",
+    "qa_sha256": "7f9e971601babc9e97b3d4596d8111b415f3abfa6e3efca2d30156171ff04f87",
+    "answer_sha256": "f3ed17deb8478c5d9403cadf474e910e05208118e57f62469face92ffdd8177e",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "舵向电机电源应接入哪个电源输出端并如何控制",
+        "answer": "使用继电器通过Chassis接口进行控制",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S113"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986925",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986925",
+    "number": 206,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "前哨站装甲板通过3种途径停转时，各装甲板是停在随机位置上还是会转回初始位置再停，如果是转回初始位置，初始位置是官方发布的场地图里前哨装甲板的位置吗？",
+    "answer": "1.会回到初始位置。\n2.不完全一致。后续版本会更新该处示意图使其更易读。"
+  },
+  "qa_sha256": "58e75c109d1609da5961b3ca0cdafaec97c293847df771e9b227f86a603036b6",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "前哨站装甲停转后是否会回到初始位置？",
+      "start": 0,
+      "answer": "1.会回到初始位置。",
+      "kind": "clarification",
+      "evidence": "1.会回到初始位置。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p97.b3",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "b40655eb7b3839469b13a1b5037e94042baeb9ec5b3ce61922a90abd9e7d05ff"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "停转后的初始位置是否与官方场地图一致？",
+      "start": 11,
+      "answer": "2.不完全一致。后续版本会更新该处示意图使其更易读。",
+      "kind": "under_review",
+      "evidence": "2.不完全一致。后续版本会更新该处示意图使其更易读。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p96.b7",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "8668627eabfd93b020fd6af4e266946683f0fce37abd28535a9606b85831c25a"
+      },
+      "related_targets": []
+    }
+  ]
+}

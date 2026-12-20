@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986783",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986783",
+    "number": 64,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "机场不允许使用其他正规厂家生产的锂电池，那不用来给机场供电，会允许其在机场内存放吗？",
+    "answer": "允许存放"
+  },
+  "qa_sha256": "f827ddec0f2e10aba747568dc45c5024c8cf1fdf29b4ae76807656360610c84d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "不用于给机库供电的其他正规厂家锂电池是否允许在机库内存放？",
+      "start": 0,
+      "answer": "允许存放",
+      "kind": "clarification",
+      "evidence": "允许存放",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p11.b15",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "28dd1f3b0cf48c508eb6365e8af8868d989ecb7fa0eaed512e88b77ef55dbe0d"
+      },
+      "related_targets": []
+    }
+  ]
+}

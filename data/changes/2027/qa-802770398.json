@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-802770398",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802770398",
+    "number": 474,
+    "created_at": "2026-11-12T19:23:07",
+    "question": "1.请问规则答疑391的答复是否可以理解为禁止飞机遮挡飞镖靶的红外检测装置\n2.如是，那请问是否可以在不遮挡飞镖靶的红外检测装置，并且不损坏场地道具的前提下，使飞机与飞镖靶装甲板固连，通过遮挡飞镖靶装甲板来阻止对方飞镖命中\n3.假设我飞机保持悬停，距离飞镖靶极近，并且成功拦截了对方飞镖，请问官方如何判断本次飞机的拦截是否符合规定，是只有飞镖靶红外检测装置未触发，但装甲板力检测触发算不合规吗，还是两种检测方式均未检测到也会被认定为不合规\n4.假设我飞机悬停拦截对方飞镖，但对方飞镖撞击与我方飞机固连，共同装到装甲板上，导致红外检测未触发，但力检测触发，请问这种情况是否合规",
+    "answer": "1、包括\n2、不建议，如固连飞镖检测模块照成道具异常，按照规则进行判罚\n3、已赛后判定为准\n4、合规"
+  },
+  "qa_sha256": "f9c4ea7911044956f5e1f22cc3eb7701b5cb0f0d53c4fc4cda552d0bc6f00245",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人遮挡飞镖靶红外检测装置是否属于影响场地道具正常检测",
+      "start": 0,
+      "answer": "1、包括",
+      "kind": "clarification",
+      "evidence": "1、包括",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R61",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "cdf0b91d9f0e3f417695e4c4016dead2ae58957c99a1b1d2b5e610e025c21224"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "空中机器人与飞镖靶装甲板固连并遮挡装甲板阻止飞镖命中是否可行",
+      "start": 5,
+      "answer": "2、不建议，如固连飞镖检测模块照成道具异常，按照规则进行判罚",
+      "kind": "clarification",
+      "evidence": "2、不建议，如固连飞镖检测模块照成道具异常，按照规则进行判罚",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R61",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "cdf0b91d9f0e3f417695e4c4016dead2ae58957c99a1b1d2b5e610e025c21224"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "拦截飞镖与飞机固连后撞击装甲板，仅力检测触发是否合规",
+      "start": 46,
+      "answer": "4、合规",
+      "kind": "clarification",
+      "evidence": "4、合规",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p39.b4",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "30ec9bacb998a9ef40e5e9e413790edfd233a87c51b19b1af72e82bc2d671ae9"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-807574128",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "807574128",
+    "number": 733,
+    "created_at": "2026-12-14T17:02:40",
+    "question": "以答疑285的简图为例（发射机构电压为30v以内）：\n1.检录过程中是否要求使用电压表检测到机器人本体外露触点（触点1和2、3和6）上存在实际工作电压（如12、24V）？\n2.如果要求实现1，如果采用了某些硬件电路手段，实现检测到触点连接之后机器人本体才会开启对发射机构的供电，即在对接之前无法在本体的外露触点上检测到24V电压与12V电压，是否需要通过某些手段（如安装自制诱骗器）强制开启电压输出后再进行短接？\n3.如果不需要检测到外露电压，检录方式是否为先拆下发射机构，两两短接3456后，再安装发射机构，两两短接3456，再将3456分别与1和2短接？\n4.在检录全过程中，无论采用何种硬件隔离方式或有无发射机构的情况下，是否都不会直接短接用于为发射提供动力的1、2主供电？",
+    "answer": "1、不需要\n2、可以具体说明，实现方案\n3、理解正确\n4、是的，但建议参赛队伍自行做好保护措施。"
+  },
+  "qa_sha256": "7506349ac31d1ee97e5a14ac5f49c06fb18d39b0278d5a35bfb250c265d3fae8",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "检录是否要求用电压表检测外露触点存在实际工作电压？",
+      "start": 0,
+      "answer": "1、不需要",
+      "kind": "clarification",
+      "evidence": "1、不需要",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "检录全过程是否不会直接短接1、2主供电？",
+      "start": 27,
+      "answer": "4、是的，但建议参赛队伍自行做好保护措施。",
+      "kind": "clarification",
+      "evidence": "4、是的，但建议参赛队伍自行做好保护措施。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

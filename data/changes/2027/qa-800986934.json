@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986934",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986934",
+    "number": 215,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "规则中说明指挥手可操控空中系统，是否是指空中系统和飞镖系统一样需要由指挥手控制是否允许起飞？是否和飞镖一样有起飞次数限制或者其他限制？",
+    "answer": "无特殊机制或限制。以规则手册描述为准即可。"
+  },
+  "qa_sha256": "66f5c990f8c6e28ba29abe38900d1c5218f19804e50e4fadf532c4fc110a3164",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中系统是否需要像飞镖系统一样由指挥手控制起飞，是否有次数或其他限制？",
+      "start": 0,
+      "answer": "无特殊机制或限制。以规则手册描述为准即可。",
+      "kind": "clarification",
+      "evidence": "无特殊机制或限制。以规则手册描述为准即可。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p22.b8",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "ae4b9e7170c741c57c6c00025bf1ccf8e8f5133e3ce3a15667b6a6ee12cfb001"
+      },
+      "related_targets": []
+    }
+  ]
+}

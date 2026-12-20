@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-801860663",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "801860663",
+    "number": 362,
+    "created_at": "2026-11-05T18:45:30",
+    "question": "1.重装42mm发射机构装配完成后，是否允许有部分剩余机构留在工作台\n2.发射机构主体在工作台上，其留在工作台剩余部分变形机构能否超过工作台边沿",
+    "answer": "1.允许\n2.允许"
+  },
+  "qa_sha256": "8e508dbc5e180ddb76fd2c43132a67c82fa2557c9742515edd11fcdf1515a58a",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装42mm发射机构装配完成后，能否将部分剩余机构留在工作台？",
+      "start": 0,
+      "answer": "1.允许",
+      "kind": "clarification",
+      "evidence": "1.允许",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "R39",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "28385e6a319acd53667a44e1c5a3b1bdb00cea49cb20b4e4902cc51487f3dd25"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "发射机构主体在工作台上时，留在工作台的剩余变形机构能否超出工作台边沿？",
+      "start": 5,
+      "answer": "2.允许",
+      "kind": "clarification",
+      "evidence": "2.允许",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "R39",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "28385e6a319acd53667a44e1c5a3b1bdb00cea49cb20b4e4902cc51487f3dd25"
+      },
+      "related_targets": []
+    }
+  ]
+}

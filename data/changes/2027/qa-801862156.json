@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801862156",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801862156",
+    "number": 372,
+    "created_at": "2026-11-05T19:48:57",
+    "question": "机库能装激光雷达吗，如mid-360",
+    "answer": "允许"
+  },
+  "qa_sha256": "9c7f115d0595826f6d024faf85f5a650aa20b8595919f3dd751d91aeaec2bf6b",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机库能否安装激光雷达（如 Mid-360）",
+      "start": 0,
+      "answer": "允许",
+      "kind": "clarification",
+      "evidence": "允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S28",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "46601d40cfb9af6a872fa195ebf5d13b954be16b30838147df48b2adeaed7344"
+      },
+      "related_targets": []
+    }
+  ]
+}

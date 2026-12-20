@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986802",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986802",
+    "number": 83,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "无人机在撞击敌方基地的时候算不进入禁区",
+    "answer": "不属于。"
+  },
+  "qa_sha256": "e578b5e2af6d3fd8e890802f3b54ca8bad6b8dbbbdc495d8908fc345390f0b8e",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "无人机撞击敌方基地时是否属于进入禁区",
+      "start": 0,
+      "answer": "不属于。",
+      "kind": "clarification",
+      "evidence": "不属于。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R56",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "7c26a153721e2db1140680f7ad1caf5710bdefbbee205d17b530196a74b86af9"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802369185",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "802369185",
+    "number": 417,
+    "created_at": "2026-11-09T18:45:01",
+    "question": "请问可以在步兵对抗赛时将我们的哨兵改为步兵上场，然后在高校联盟赛时再让他是一个正常哨兵上场吗，或者是步兵改为哨兵上场",
+    "answer": "检录时符合制作规范均可。"
+  },
+  "qa_sha256": "60cb586218ade3037301c6623763559525d1fe0b072cc8c3e5182566008da9b6",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "能否在步兵对抗赛和高校联盟赛之间将哨兵与步兵角色互换上场",
+      "start": 0,
+      "answer": "检录时符合制作规范均可。",
+      "kind": "clarification",
+      "evidence": "检录时符合制作规范均可。",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p47.b4",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "aa42e9450d55a39f00ad4457bcbdf5822d52ce258e5d621a906d9ec9cab09d99"
+      },
+      "related_targets": []
+    }
+  ]
+}

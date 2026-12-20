@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986859",
+  "revision": 1,
+  "id": "2027-qa-800986859-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 140,
+    "created_on": "2026-10-30",
+    "qa_sha256": "a593f7539de28608efba9c23b9ca7a1563536c79396e91e3f43a77e25276e262",
+    "answer_sha256": "f6b1bba2ada9bd0ea185348a6164e72a2d5ed0a3a8a0e79574dfbefc8905aa69",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "S22 中限制机器人是否包括空中系统中的空中机器人？",
+        "answer": "1、包括",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S22"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "空中机器人在机库内外可使用哪些通信方式？",
+        "answer": "2、空中机器人在机库内可以使用有线通信、近场通信、可见光通信，在机库外可以使用可见光通信",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S22"
+          }
+        ]
+      }
+    ]
+  }
+}

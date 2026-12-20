@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802771320",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802771320",
+    "number": 480,
+    "created_at": "2026-11-12T19:50:53",
+    "question": "延续第435号问题，对最大伸展尺寸提出疑问：最大伸展尺的机器人长宽高是否遵循机体坐标系？若不遵循，制作规范描述是否应该改为直径800mm高800mm的圆柱体？",
+    "answer": "最大伸展尺寸遵循机体坐标系"
+  },
+  "qa_sha256": "031fd3751f2552ef46981a32fb247957cc5e2d94f562c3c1f33dcae6ac4deb18",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "最大伸展尺寸是否按机体坐标系的长宽高方向计算？",
+      "start": 0,
+      "answer": "最大伸展尺寸遵循机体坐标系",
+      "kind": "clarification",
+      "evidence": "最大伸展尺寸遵循机体坐标系",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p27.b4",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "2960af5c357c05e555ce8044418061f6603ab1e55f768948fd1a3d4b142e6c3b"
+      },
+      "related_targets": []
+    }
+  ]
+}

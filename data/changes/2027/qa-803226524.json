@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803226524",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803226524",
+    "number": 505,
+    "created_at": "2026-11-16T18:09:18",
+    "question": "关于规则第 4.5.3 节“操作间中将存在物理隔离，分隔地面机器人操作手与指挥手”，请问此处的“物理隔离”是否也包括语音通信隔离？比赛期间，指挥手与己方地面机器人操作手能否通过官方提供的耳机进行双向语音交流？",
+    "answer": "不含。可以正常语音交流。\n“物理隔离”仅指指挥手不能直接观看地面机器人操作手的屏幕。"
+  },
+  "qa_sha256": "a8f5c98297af9bc9e7b9d1494519539dfd8e9a9fac830e2cf7cd974da8e51370",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "操作间的“物理隔离”是否包括语音通信隔离，指挥手与地面机器人操作手能否用官方耳机双向语音交流？",
+      "start": 0,
+      "answer": "不含。可以正常语音交流。\n“物理隔离”仅指指挥手不能直接观看地面机器人操作手的屏幕。",
+      "kind": "clarification",
+      "evidence": "不含。可以正常语音交流。\n“物理隔离”仅指指挥手不能直接观看地面机器人操作手的屏幕。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p62.b8",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "ed583b2a10ee29ca53dcd619e496effba732f40680fabc604837121b7b40137a"
+      },
+      "related_targets": []
+    }
+  ]
+}

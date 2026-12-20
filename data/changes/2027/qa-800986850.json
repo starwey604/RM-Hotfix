@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986850",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986850",
+    "number": 131,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "散步圆的定义中取的是所有命中弹丸横纵坐标各自中位数，那么对方装甲板某个区域被加固之后，我需要更改我的预想命中区域，那么散步根据这个散步圆半径的定义，我的散步变大了，那么这个散步圆半径并不能体现真正的机械散步的大小，这样的定义是否不太合适?",
+    "answer": "反馈已收到，后续迭代时将综合考虑。"
+  },
+  "qa_sha256": "2e359b3b3640052bb00822583ae280988338d74413e7d357c60f0c0f0b332f9d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "加固区域变化导致散布圆半径不能体现真实机械散布，相关定义是否需调整？",
+      "start": 0,
+      "answer": "反馈已收到，后续迭代时将综合考虑。",
+      "kind": "under_review",
+      "evidence": "反馈已收到，后续迭代时将综合考虑。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p73.b11",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "8c5a0e3628850c6a4daae1011f3b2324faf18945f000dcbd35c244d2c8d5d4f3"
+      },
+      "related_targets": []
+    }
+  ]
+}

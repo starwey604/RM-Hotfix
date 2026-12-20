@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986813",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986813",
+    "number": 94,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "1. 规则预告中提到了会通过一些方式限制无人机飞行时间，但是目前规则手册和制作规范手册没有相关内容，可以认为无人机是可以使用4Wh的电池飞任意时间吗\n2. 是否允许机库通过有线/无线的方式给无人机充电\n3. 是否允许机库给无人机更换电池",
+    "answer": "问题1：可以认为\n问题2：允许\n问题3：允许"
+  },
+  "qa_sha256": "c05f675c0cff7c2e06fb6a3db1918a1417406243cee8040a5e03640b88d2f295",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "在未规定飞行时间限制的情况下，空中机器人能否使用4Wh电池飞任意时间？",
+      "start": 0,
+      "answer": "问题1：可以认为",
+      "kind": "clarification",
+      "evidence": "问题1：可以认为",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p33.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8a885348935ceb0ca1d71fdae817f021851e8c3a0a27231ef97df81539cd5b63"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "是否允许机库通过有线或无线方式给空中机器人充电？",
+      "start": 9,
+      "answer": "问题2：允许",
+      "kind": "clarification",
+      "evidence": "问题2：允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p33.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8a885348935ceb0ca1d71fdae817f021851e8c3a0a27231ef97df81539cd5b63"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "是否允许机库给空中机器人更换电池？",
+      "start": 16,
+      "answer": "问题3：允许",
+      "kind": "clarification",
+      "evidence": "问题3：允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p33.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8a885348935ceb0ca1d71fdae817f021851e8c3a0a27231ef97df81539cd5b63"
+      },
+      "related_targets": []
+    }
+  ]
+}

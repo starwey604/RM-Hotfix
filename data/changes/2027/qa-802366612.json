@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802366612",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "802366612",
+    "number": 393,
+    "created_at": "2026-11-09T18:00:24",
+    "question": "针对规则答疑56，为了处理42mm测速模块的信息，需要针对CAN波特率进行器件选型，选取最高波特率2M器件是否足够，如不够请问选取支持多少波特率器件合适",
+    "answer": "如需通过该信息选型，建议选用支持＞1Mbps的模块"
+  },
+  "qa_sha256": "fa41af10af4d71c025d26a6bbdeff0fd3a8314198ec6e3a0b4287cfa7779f461",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "42 mm 测速模块的 CAN 通信模块建议支持多高的波特率？",
+      "start": 0,
+      "answer": "如需通过该信息选型，建议选用支持＞1Mbps的模块",
+      "kind": "clarification",
+      "evidence": "如需通过该信息选型，建议选用支持＞1Mbps的模块",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p77.b9",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "445419ceb12572ef77e800a1ed4fc6d4dca8f6a183842dec9f5f1ec97d4d431e"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986815",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986815",
+    "number": 96,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "26赛季与27赛季的堡垒上六边形、高度、坡度都相同，但下六边形不同？27赛季堡垒如果按照上下六边形的长度尺寸来做，高度150，坡度并不是20度。",
+    "answer": "堡垒的实际坡度为20度。由于战场地面倾斜，水平单边投影长度488所对应需要计算的高度不能使用150进行计算。"
+  },
+  "qa_sha256": "e5f35c8d80bfa311bcdfdc96721f8bc0173cc1356a6b3b3f56d177f0687fef0a",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "27赛季堡垒实际坡度如何确定，为何不能用高度150与水平投影488直接计算坡度？",
+      "start": 0,
+      "answer": "堡垒的实际坡度为20度。由于战场地面倾斜，水平单边投影长度488所对应需要计算的高度不能使用150进行计算。",
+      "kind": "clarification",
+      "evidence": "堡垒的实际坡度为20度。由于战场地面倾斜，水平单边投影长度488所对应需要计算的高度不能使用150进行计算。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p49.b3",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "97d35b489a32196392f4234ad67862f2cfff69870cccf3fea267c58b7a83d54b"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986864",
+  "revision": 1,
+  "id": "2027-qa-800986864-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 145,
+    "created_on": "2026-10-30",
+    "qa_sha256": "d74d24ede3693b40d9245563a49ffc06d728dd439ca57977a30833f69d1a2c9c",
+    "answer_sha256": "73b9477b6139f612292cd7cffa002b5cb05c96ec233a358b293cc635452b8416",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "无人机的圆形航行外观灯中，灯珠“均匀分布”具体指什么，是否要求中心对称或十字轴对称？",
+        "answer": "航行外观灯须采用圆形灯组，灯珠需在圆形区域内均匀布设，避免局部聚集或出现较大空缺",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p35.b2"
+          }
+        ]
+      }
+    ]
+  }
+}

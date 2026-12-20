@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986832",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986832",
+    "number": 113,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "重装机器人在工作台上安装发射机构后，能否在工作台上遗留子模块",
+    "answer": "可以。"
+  },
+  "qa_sha256": "6a0461a08bea93c9e3c1e9117851639e31f27034a46ea3aa12aa185c05b9bf1d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人在工作台安装发射机构后能否将子模块遗留工作台",
+      "start": 0,
+      "answer": "可以。",
+      "kind": "clarification",
+      "evidence": "可以。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R46",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "28385e6a319acd53667a44e1c5a3b1bdb00cea49cb20b4e4902cc51487f3dd25"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803649762",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "803649762",
+    "number": 557,
+    "created_at": "2026-11-19T17:30:57",
+    "question": "若最大伸展尺寸要求二的检录初始位置按序号388答疑来进行，而且我方车辆存在序号379的活动装甲板，那么根据机器人制作规范手册27页备注中实际检录方式中说明的“初始位置确定后，底盘不得发生平移或旋转“，若此时在限位面一侧打开活动装甲板会存在“穿模”的情况，根据序号428答疑，检录时是不是不用打开限位面一侧的装甲板",
+    "answer": "需展示所有的机械结构变形情况，需要展开上述装甲模块"
+  },
+  "qa_sha256": "7a27b9b2fd008b4341e381c2e8fc05174eb15675c88f9ed1d07f600bb6fb304e",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "检录时是否需展开限位面一侧的活动装甲板",
+      "start": 0,
+      "answer": "需展示所有的机械结构变形情况，需要展开上述装甲模块",
+      "kind": "clarification",
+      "evidence": "需展示所有的机械结构变形情况，需要展开上述装甲模块",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p27.b3",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "491515486f9b4fe549ccc0c20bcbc230c55d7ccc6c7ebd24dfa3f76a24d88cd4"
+      },
+      "related_targets": []
+    }
+  ]
+}

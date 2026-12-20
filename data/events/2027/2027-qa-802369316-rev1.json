@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802369316",
+  "revision": 1,
+  "id": "2027-qa-802369316-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 425,
+    "created_on": "2026-11-09",
+    "qa_sha256": "dac196a17a772815eda2df8efcac21921bf6fcfe21270800c75432d560926fee",
+    "answer_sha256": "bc6b4c49a093e2a39f3fa2bc4dc72dd127ec2c0208b971a7b6d072379ac7099a",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "空中机器人外框是否无需进行圆角处理？",
+        "answer": "1.空中机器人外框无需处理",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S35"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "空中机器人能否设计尖锐结构（原答引 S37，尖锐结构实际见 S34）？",
+        "answer": "2.参照S37条例，不得设计或使用尖锐结构",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S34"
+          }
+        ]
+      }
+    ]
+  }
+}

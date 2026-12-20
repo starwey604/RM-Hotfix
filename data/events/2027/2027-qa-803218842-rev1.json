@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-803218842",
+  "revision": 1,
+  "id": "2027-qa-803218842-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 487,
+    "created_on": "2026-11-16",
+    "qa_sha256": "f97a2a0f3bb1322830842de161c34ede1835b5c64cdc10b88a0c7b572d37a61b",
+    "answer_sha256": "d32c975e9343dd5572ce7635f41c804208a1ff1ef407a165c1ebb77895fa22fc",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "机库顶部能否安装两条用于光通信的可控灯带？",
+        "answer": "允许，需注意照度要小于300lux",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S25"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986796",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986796",
+    "number": 77,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "是否禁止空中机器人进入己方基地禁区？是否允许空中机器人遮挡己方基地的装甲板或引导灯？",
+    "answer": "仅地面机器人不能进入基地禁区，空中机器人不受影响。\n允许。"
+  },
+  "qa_sha256": "cceca154c83ce86625c16136f5254b8ef6d9d4de58ddb7aa0626aae8cec20c4a",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人能否进入己方基地禁区？",
+      "start": 0,
+      "answer": "仅地面机器人不能进入基地禁区，空中机器人不受影响。",
+      "kind": "clarification",
+      "evidence": "仅地面机器人不能进入基地禁区，空中机器人不受影响。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R56",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "7c26a153721e2db1140680f7ad1caf5710bdefbbee205d17b530196a74b86af9"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "空中机器人能否遮挡己方基地装甲板或引导灯？",
+      "start": 26,
+      "answer": "允许。",
+      "kind": "clarification",
+      "evidence": "允许。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R45",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "593eedff94b375616234eb74badadc85522adcc0cf8cbb3f336a81361f768572"
+      },
+      "related_targets": []
+    }
+  ]
+}

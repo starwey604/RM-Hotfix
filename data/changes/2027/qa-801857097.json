@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801857097",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801857097",
+    "number": 339,
+    "created_at": "2026-11-05T17:37:02",
+    "question": "根据规则和之前的规则答疑问题，重装机器人无论是否已成功安装42mm发射机构，均可在携带能量单元时能量单元和相关自身结构遮挡自身一块装甲板。\n携带能量单元并遮挡自身一块装甲板时，是否允许模块化42mm发射机构进入该装甲板的禁区？",
+    "answer": "不允许"
+  },
+  "qa_sha256": "ceeb4ebdb43fa78caac887de321bc9d24f76f73451950a249297e1307ad27cbf",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "携带能量单元遮挡一块自身装甲板时，模块化42mm发射机构能否进入该装甲板禁区？",
+      "start": 0,
+      "answer": "不允许",
+      "kind": "clarification",
+      "evidence": "不允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S130",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "b4ce2956dce2eb3eaf289033f95f6183ed0746a2bb6bf63931e86f1c53b45091"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-803227282",
+  "revision": 1,
+  "id": "2027-qa-803227282-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 532,
+    "created_on": "2026-11-16",
+    "qa_sha256": "d004eb54c707e529422c2eb2b25cbfe1e3df5f49105993324c2630823cfa6d28",
+    "answer_sha256": "9b6586466b0cf429dd68f1b19793255365909d92461f8d02f1b530e7ff71f7cf",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "机库图传模块60°锥角视场遮挡以收纳状态还是比赛运行的伸展状态判定？",
+        "answer": "以比赛实际运行的伸展状态为准",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p81.b9"
+          }
+        ]
+      }
+    ]
+  }
+}

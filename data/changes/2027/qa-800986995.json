@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986995",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986995",
+    "number": 276,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "此规则中定位模块已满足刚性链接后，因为变形前后需要满足制作规范，定位模块是否能够发生移动",
+    "answer": "可以移动"
+  },
+  "qa_sha256": "bdf5981ea3907be8b137ea61a1a543d00c55de6c23f7852ee4d04b9254b7ef14",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "定位模块满足刚性连接后，在机器人变形时是否允许发生移动？",
+      "start": 0,
+      "answer": "可以移动",
+      "kind": "clarification",
+      "evidence": "可以移动",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S151",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "797541518ad9ee4940ed173ed94a56eb025580ea7afbbd909f006a3a0e0e3077"
+      },
+      "related_targets": []
+    }
+  ]
+}

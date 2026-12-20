@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-807574574",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "807574574",
+    "number": 736,
+    "created_at": "2026-12-14T17:10:17",
+    "question": "据了解今年赛事规则允许用无人机遮挡飞镖靶引导灯来使镖架制导失效，若对方无人机遮挡住飞镖引导灯，是否能引导友方无人机对敌方无人机发起自杀式攻击，或控制友方地面单位对敌方无人机发起攻击？",
+    "answer": "空中机器人发起直接撞击和地面机器人弹丸打击均是允许的。"
+  },
+  "qa_sha256": "fcc6f44d53b2c673887c4bd7fb22aaf29ccd3651a97df8861e7a25769f739dc2",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "仅在对方无人机遮挡飞镖引导灯的场景下，能否由空中机器人直接撞击或地面机器人用弹丸攻击？",
+      "start": 0,
+      "answer": "空中机器人发起直接撞击和地面机器人弹丸打击均是允许的。",
+      "kind": "clarification",
+      "evidence": "空中机器人发起直接撞击和地面机器人弹丸打击均是允许的。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R51",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "7ca070731a6ca40481c96e98654f99c895900abd4eedeecac4b30aa624e63dfb"
+      },
+      "related_targets": []
+    }
+  ]
+}

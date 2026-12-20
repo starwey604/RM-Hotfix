@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-805804803",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "805804803",
+    "number": 654,
+    "created_at": "2026-12-03T17:48:22",
+    "question": "收纳和伸展的长宽高方向是否要一致，即收纳时最大高200，展开时最大宽400",
+    "answer": "可以"
+  },
+  "qa_sha256": "9bb449517baa7684fa3d64c57deb3374c4ba02ccbb89e8b2235154430d60f109",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "检录时收纳和伸展的长宽高方向可以不一致吗（参见 #705）？",
+      "start": 0,
+      "answer": "可以",
+      "kind": "clarification",
+      "evidence": "可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p27.b4",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "2960af5c357c05e555ce8044418061f6603ab1e55f768948fd1a3d4b142e6c3b"
+      },
+      "related_targets": []
+    }
+  ]
+}

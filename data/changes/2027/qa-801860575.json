@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801860575",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801860575",
+    "number": 353,
+    "created_at": "2026-11-05T18:42:25",
+    "question": "规则手册第114页提到信息波能获得对方的“装甲受击信息”，但通讯协议V1.0.0第40页的雷达无线链路没有相关内容，只包含对方装甲板加固信息，请问敌方装甲板受击信息是后续补充吗",
+    "answer": "若用于决策，加固信息已包含聚合后的受击信息，无需二次计算。\n如有特殊需求可额外提出。"
+  },
+  "qa_sha256": "5d2343d046aff0329659faab34bc996387732f94bd74de590463625df2f0ab69",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "敌方装甲受击信息是否后续补充？",
+      "start": 0,
+      "answer": "若用于决策，加固信息已包含聚合后的受击信息，无需二次计算。\n如有特殊需求可额外提出。",
+      "kind": "clarification",
+      "evidence": "若用于决策，加固信息已包含聚合后的受击信息，无需二次计算。\n如有特殊需求可额外提出。",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p45.b1",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "60c600a44afbc34d7296c5583a22ac5913a03c992a6366c71e55f8db1f3f5c1c"
+      },
+      "related_targets": []
+    }
+  ]
+}

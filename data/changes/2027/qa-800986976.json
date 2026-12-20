@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986976",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986976",
+    "number": 257,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "要求2中选取的X 轴方向机体外边缘是否一定是底盘，还是伸展出底盘的臂也算机体可作为选择",
+    "answer": "一定是底盘"
+  },
+  "qa_sha256": "607610001f7ff7cdd12609ce5c049fd02fb554de6a2f4ba49bbcf4f801d25714",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "要求2中选取的X轴方向机体外边缘是否必须是底盘，而非伸展出底盘的臂",
+      "start": 0,
+      "answer": "一定是底盘",
+      "kind": "clarification",
+      "evidence": "一定是底盘",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p28.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "40e98a542e599672100fb9028991414cfac757781208e961f879f956db5aec63"
+      },
+      "related_targets": []
+    }
+  ]
+}

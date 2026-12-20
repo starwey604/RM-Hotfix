@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-804555273",
+  "revision": 1,
+  "id": "2027-qa-804555273-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 602,
+    "created_on": "2026-11-26",
+    "qa_sha256": "87dfddb80bcb81d14acc7172107c24531e68ccfaab8456caefa5edc3d974e14d",
+    "answer_sha256": "b48030e1c6b1faae98bdb5fa03034abaa01c6a0a5fe4ad52b88bc686a9ae6bfd",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "发射机构锁定与断电是什么关系，解锁时如何上电？",
+        "answer": "锁定会导致断电，但断电不会导致持续的锁定。\n例：如当前发射机构没有触发任何导致其锁定的机制，处于解锁状态且由允许发弹量，则发射机构为上电状态。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p18.b1"
+          }
+        ]
+      }
+    ]
+  }
+}

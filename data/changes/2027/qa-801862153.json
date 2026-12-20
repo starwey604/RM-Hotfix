@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-801862153",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801862153",
+    "number": 371,
+    "created_at": "2026-11-05T19:48:50",
+    "question": "根据最大伸展尺寸要求2的检录规则，以底盘效率最大方向为x轴然后可以在y轴上任选一点作为原点测量伸展尺寸。草图选用麦轮底盘，那么如草图所示的重装机器人伸展尺寸是否满足要求？",
+    "answer": "测量时机器人X轴可以不以最大效率方向为X轴，任选机器人在水平地面移动时的水平方向为X轴即可，后续将修改制作规范手册中相关表述。\n如还有疑问请规范图中坐标系，补充机械臂自由度等相关信息"
+  },
+  "qa_sha256": "86222aef8fa6e994e66e622b3d365462bc5127c7850d243029dd9684a44eb4bb",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "测量伸展尺寸时，X 轴必须沿移动效率最高的方向吗？",
+      "start": 0,
+      "answer": "测量时机器人X轴可以不以最大效率方向为X轴，任选机器人在水平地面移动时的水平方向为X轴即可",
+      "kind": "clarification",
+      "evidence": "测量时机器人X轴可以不以最大效率方向为X轴，任选机器人在水平地面移动时的水平方向为X轴即可",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S68",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e04586f46461ce5095cb827a263d876d422a9de03cd165b48683fdb42d25e75d"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "测量 X 轴方向的手册表述是否会调整？",
+      "start": 46,
+      "answer": "后续将修改制作规范手册中相关表述。",
+      "kind": "under_review",
+      "evidence": "后续将修改制作规范手册中相关表述。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S68",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e04586f46461ce5095cb827a263d876d422a9de03cd165b48683fdb42d25e75d"
+      },
+      "related_targets": []
+    }
+  ]
+}

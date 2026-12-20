@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-805992199",
+  "revision": 1,
+  "id": "2027-qa-805992199-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 664,
+    "created_on": "2026-12-04",
+    "qa_sha256": "54d403f557cdac3a2c1942a22d6668c5f7c8a910a0db76423c203cc06306ba85",
+    "answer_sha256": "fc5909452072911024660d154ae868ee994ad4636b37ee21c2334f3c208d7635",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "under_review",
+        "focus": "联盟赛表 3-1 的哨兵自定义终端配置是否待修正（与 #668 有出入）？",
+        "answer": "此处问题将在后续版本修复。",
+        "targets": [
+          {
+            "book": "RMUL",
+            "md5": "d75e932a7d69dd2fa53906dfc67512be",
+            "block": "p17.b7"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "一台自定义终端能否使用多个MQTT clientID订阅？",
+        "answer": "4.不允许。每个自定义终端仅允许使用1个ID订阅",
+        "targets": [
+          {
+            "book": "RMUP",
+            "md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+            "block": "p47.b8"
+          }
+        ]
+      }
+    ]
+  }
+}

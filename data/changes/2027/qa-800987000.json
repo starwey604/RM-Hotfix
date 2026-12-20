@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800987000",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800987000",
+    "number": 281,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "请问“不具备原装甲板的侧边灯条特征”具体是指以下哪种解释：\n1.直接去除灯条特征，以其他形式的视觉特征代替\n2.只是去除原装甲的灯条模块，但以其他形式呈现“灯条特征”\n3.其他解释\n（如果是第三点希望也能具体解释一下）",
+    "answer": "为情况1."
+  },
+  "qa_sha256": "846c1bd4498d1cf5e27235adad7351e94668c7e7e9f3813a3aeaa9278784fffa",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "“不具备原装甲板的侧边灯条特征”是否指直接去除灯条特征，并以其他形式的视觉特征代替？",
+      "start": 0,
+      "answer": "为情况1.",
+      "kind": "clarification",
+      "evidence": "为情况1.",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p16.b11",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "6315b530252c636a445344da24cbaf5603a69adfe28f180ec1fe1d3e8c61abd3"
+      },
+      "related_targets": []
+    }
+  ]
+}

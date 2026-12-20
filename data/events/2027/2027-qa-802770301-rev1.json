@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802770301",
+  "revision": 1,
+  "id": "2027-qa-802770301-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 466,
+    "created_on": "2026-11-12",
+    "qa_sha256": "b044b502b07abc8a5517286766194d69eb18ac8a0b53937d6478d46cc2ee129a",
+    "answer_sha256": "44662c8f58309c70e87afced534050c3556d36a712f350c00c083f5fdecff262",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "最大收纳尺寸下能否用机械固定收拢外伸部分，并在检录后伸展",
+        "answer": "无最小收纳尺寸定义。\n若描述为最大收纳尺寸\n1.可以",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p27.b2"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "最大收纳尺寸检录是否通过放入对应尺寸箱子判断",
+        "answer": "2.可以理解为机器人需放置进对应尺寸的“箱子”中，具体检录形式以实际为准",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p27.b2"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986808",
+  "revision": 1,
+  "id": "2027-qa-800986808-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 89,
+    "created_on": "2026-10-30",
+    "qa_sha256": "cef5f87a1b0284798cd90b352dca1987db0888a294758020a11a73333b13e222",
+    "answer_sha256": "66e3772323a8ee8d49a94286f7d81dc05ded77f512f5b6ab1595fd6f1b3ff445",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "空中机器人最大伸展尺寸是否意味着可折叠或可伸展",
+        "answer": "问题1：空中机器人在最大伸展尺寸范围内可任意伸展",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p33.b2"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "空中机器人以任意方式放入检录箱体的含义",
+        "answer": "问题2：空中机器人任意伸展后均能放置到检录使用的容器中",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S77"
+          }
+        ]
+      }
+    ]
+  }
+}

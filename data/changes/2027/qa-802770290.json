@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802770290",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802770290",
+    "number": 465,
+    "created_at": "2026-11-12T19:15:52",
+    "question": "飞镖系统底部框架最外沿与地面接触的部分需为封闭矩形，这里的底部框架的最外沿和地面接触结构是否必须是刚性的，例如用塑料条带或者布袋在接触面围出一个矩形，其与地面接触但没有力的作用是否允许。",
+    "answer": "需为刚性，示例情况不允许"
+  },
+  "qa_sha256": "077bc2676484441696f9d7524def55af77a6f0fab2e3a041ebd9f68aef5f99c9",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "飞镖系统底部框架与地面接触的封闭矩形部分是否必须刚性，仅用塑料条带或布袋贴地围出矩形是否允许？",
+      "start": 0,
+      "answer": "需为刚性，示例情况不允许",
+      "kind": "clarification",
+      "evidence": "需为刚性，示例情况不允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p38.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "a76cf92df09c13eabb16461d2416b19a6bc2377c76af94adae18ea8655b995db"
+      },
+      "related_targets": []
+    }
+  ]
+}

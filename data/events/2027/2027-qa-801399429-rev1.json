@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-801399429",
+  "revision": 1,
+  "id": "2027-qa-801399429-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 319,
+    "created_on": "2026-11-02",
+    "qa_sha256": "22fe6b93a7fddd551552b5309e7704ba1fb1ea2364ec503c654d2458b0030512",
+    "answer_sha256": "120a769b8e2b87c719678ff213b80db7b2a969c8f10bc9837d43a13eb04f40ed",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "原检录流程的外部电源是否必须取 30 V 上限（另见 #567）？",
+        "answer": "1、外部电源电压以机器人发射机构供电的最高电压为准",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "原检录流程的外部电源是否限流（另见 #567）？",
+        "answer": "2、不限流",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "S145 测试每次注入持续时间及是否多次重复",
+        "answer": "3、需要多次重复测试，具体以实际检录为准",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      },
+      {
+        "id": "u5",
+        "kind": "clarification",
+        "focus": "“不能损坏”是否以测试后测速模块正常工作时为准",
+        "answer": "5、移除测试工具后，测速模块可以正常工作",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      },
+      {
+        "id": "u6",
+        "kind": "clarification",
+        "focus": "电气隔离是否要求本体与模块之间无任何直流导通",
+        "answer": "6、符合测试要求即可",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      }
+    ]
+  }
+}

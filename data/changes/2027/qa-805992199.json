@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-805992199",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "805992199",
+    "number": 664,
+    "created_at": "2026-12-04T20:41:35",
+    "question": "本页的表3-1中 哨兵的“最多可配备的自定义终端数量/最多可后备的自定义终端数量”是“1/1”，请问：\n1.此处是否为笔误？正确数值应为0/0还是1/1？\n2.如果不是笔误，那么该终端是否为无人操控，可以以哨兵的编号（7/107）作为MQTT的clientID接入赛事引擎，接收哨兵本机的RobotStaticStatus、RobotDynamicStatus、RobotPosition等消息？\n3.如果前面两条成立，那么是否允许该终端把自己接收到的数据转发给己方其他自定义终端？是否违反对哨兵不允许多机通讯的规定？\n4.另外，表3-1限制的是“终端数量”，那么一台设备订阅两个clientID是否违规（例如步兵的自定义终端同时以步兵和哨兵的MQTT clientID接入）？",
+    "answer": "1.是的，实际意图为“指挥手可以配置一台自定义终端”，而非哨兵。指挥手配置的自定义终端订阅ID为6号机器人（空中系统）。此处问题将在后续版本修复。\n4.不允许。每个自定义终端仅允许使用1个ID订阅"
+  },
+  "qa_sha256": "54d403f557cdac3a2c1942a22d6668c5f7c8a910a0db76423c203cc06306ba85",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "联盟赛表 3-1 的哨兵自定义终端配置是否待修正（与 #668 有出入）？",
+      "start": 60,
+      "answer": "此处问题将在后续版本修复。",
+      "kind": "under_review",
+      "evidence": "此处问题将在后续版本修复。",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p17.b7",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "5ef72be0c89228f9ce115165f8548e87e3eee1342061f0f6cacd36e706904022"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "一台自定义终端能否使用多个MQTT clientID订阅？",
+      "start": 74,
+      "answer": "4.不允许。每个自定义终端仅允许使用1个ID订阅",
+      "kind": "clarification",
+      "evidence": "4.不允许。每个自定义终端仅允许使用1个ID订阅",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p47.b8",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "61cfa73129fe8f26f03e01c703f1b921e26a5b4d1af64fee0f80fc3fabc31d12"
+      },
+      "related_targets": []
+    }
+  ]
+}

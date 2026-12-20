@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986865",
+  "revision": 1,
+  "id": "2027-qa-800986865-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 146,
+    "created_on": "2026-10-30",
+    "qa_sha256": "d6fafca3ce16b8ad2bedf03961ecba5bc18fb9b284f821d618b5ba6449bc3a1b",
+    "answer_sha256": "a18937a8df1fbfd26bb8daa26ea09bb1f6610fb38819922e0f973027bc2fb617",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "无人机灯组灯珠最外缘的包络圆直径是否有最小值限制？",
+        "answer": "包络圆直径没有最小值限制",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p35.b2"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986746",
+  "revision": 1,
+  "id": "2027-qa-800986746-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 27,
+    "created_on": "2026-10-30",
+    "qa_sha256": "18573dcfb34ccdaa11799a77994c2f124a5ac1ee8e481e466eafd25a4333b518",
+    "answer_sha256": "ccc40dd9bc707f13334055410952c6f834d700081896743bf57726c34c8db14d",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "能否用纯机械架子辅助对接发射机构，并在对接后把架子留在工作台上？",
+        "answer": "可以。但注意此时“架子”的尺寸重量也会视为模块化42mm发射机构的一部分。",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p30.b3"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-802369373",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802369373",
+    "number": 429,
+    "created_at": "2026-11-09T18:51:36",
+    "question": "1、机库设计后续是否会补充以下两种或其他规则（机库与其他机器人之间交互有关的特殊规则限制）：\na、在机库附近设置对方无人机禁飞区（设计时是否需要考虑对方无人机 飞入/靠近 我方机库干扰我方无人机起降）\nb、限制地面机器人使用17mm弹丸有意直接打击机库（规则仅提到42mm弹丸，而设计时是否需考虑大量17mm弹丸 击打机库/进入库内 的情况）\n\n2、关于双方无人机之间的行为规则：\na、无人机是否允许做出空中相互撞击行为。若禁止，判罚逻辑是否与地面兵种冲撞违规判罚一致。（R51）\nb、若在冲撞之后无人机之间固连，是否会判罚。（R52）\n\n3、无人机是否会在本赛季内被禁止 干扰对方/辅助我方 “重装机器人”进行 兑矿/机构对接 操作。（如对于干扰对方42mm发射机构规则：按P133中描述，对接处应属于单方禁区，禁止对方所有机器人进入；而在246号规则答疑中，不会对无人机故意影响42mm发射机构做出判罚。反馈中的“暂时”是否指在本赛季内不会明确判罚。）",
+    "answer": "1a、暂无计划\n1b、暂无计划\n2a、暂无限制\n2a、暂无判罚\n3、暂无判罚"
+  },
+  "qa_sha256": "c58e081f7515b3ca899d0950ae50ce554bfd5dcf88a512622dfb75321852a65e",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "是否计划在机库附近增设对方无人机禁飞区或限制其飞入/靠近干扰起降？",
+      "start": 0,
+      "answer": "1a、暂无计划",
+      "kind": "clarification",
+      "evidence": "1a、暂无计划",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p54.b2",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "b7ccce8a4d9225bcd5623d4149d7297ecf98587797f6590cdd936d22a700a84a"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "是否计划限制地面机器人使用17mm弹丸有意直接打击机库？",
+      "start": 8,
+      "answer": "1b、暂无计划",
+      "kind": "clarification",
+      "evidence": "1b、暂无计划",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R62",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "ab09edb367436ebd9c3c4367399144e48b49df3404b02c96ecdc504a5a7da45d"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "空中机器人干扰对方或辅助己方重装机器人装配时，目前是否有判罚？",
+      "start": 32,
+      "answer": "3、暂无判罚",
+      "kind": "clarification",
+      "evidence": "3、暂无判罚",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p134.b6",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "fbbaed9b551072580d9f54904d9b35b838cd772ab1df39eb106a1ae120e569b7"
+      },
+      "related_targets": []
+    }
+  ]
+}

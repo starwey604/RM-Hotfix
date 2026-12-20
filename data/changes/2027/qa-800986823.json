@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986823",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "800986823",
+    "number": 104,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "针对重装机器人的检录要求2，是否要求机体上的所有机构全部完全展开，哪怕这些机构不会在比赛时同时达到最大行程/同时伸展",
+    "answer": "需要完全展开，以机器人机械结构可能展开到极限姿态为准。"
+  },
+  "qa_sha256": "5a98f3f20fcb27e1c05a972159438af41eb809b45de59e2433f7bd9eeb08d3fc",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人检录是否要求所有机构完全展开，即使比赛时不同时达到最大行程",
+      "start": 0,
+      "answer": "需要完全展开，以机器人机械结构可能展开到极限姿态为准。",
+      "kind": "clarification",
+      "evidence": "需要完全展开，以机器人机械结构可能展开到极限姿态为准。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p27.b3",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "491515486f9b4fe549ccc0c20bcbc230c55d7ccc6c7ebd24dfa3f76a24d88cd4"
+      },
+      "related_targets": []
+    }
+  ]
+}

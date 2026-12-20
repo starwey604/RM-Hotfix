@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802769935",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802769935",
+    "number": 450,
+    "created_at": "2026-11-12T19:06:37",
+    "question": "是否允许机器人从工作台的侧面(如图)安装发射机构？",
+    "answer": "不限制。"
+  },
+  "qa_sha256": "1efe551d97c73aee46ec16476e66bfb8e3d746bac9cd077342bad8dda8afb46f",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "能否从工作台侧面安装模块？",
+      "start": 0,
+      "answer": "不限制。",
+      "kind": "clarification",
+      "evidence": "不限制。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p109.b6",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "003dc919e03533b51796dc2947cedbe9b06f4a7a6ecfaf289663a559f7fe2a0d"
+      },
+      "related_targets": []
+    }
+  ]
+}

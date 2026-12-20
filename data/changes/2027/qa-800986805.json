@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986805",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986805",
+    "number": 86,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "机器人的裁判系统装甲模块受击面更改为点阵屏幕后具体是什么样的，与原先装甲板的特征有什么样的改变，会不会在某种程度上导致先前模型的识别基本无法使用",
+    "answer": "装甲模块视觉特征以后续发布为准"
+  },
+  "qa_sha256": "0d8c35ab9bebd14ac46cda4bc434b9b84cdb73e4a7affad67fbae37a830605dc",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "新装甲模块的视觉特征何时明确？",
+      "start": 0,
+      "answer": "装甲模块视觉特征以后续发布为准",
+      "kind": "under_review",
+      "evidence": "装甲模块视觉特征以后续发布为准",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p16.b11",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "6315b530252c636a445344da24cbaf5603a69adfe28f180ec1fe1d3e8c61abd3"
+      },
+      "related_targets": []
+    }
+  ]
+}

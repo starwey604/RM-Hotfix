@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802770280",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802770280",
+    "number": 464,
+    "created_at": "2026-11-12T19:15:38",
+    "question": "“机器人允许安装不大于7寸的显示屏”，此7寸指的是否是对角线、英寸\n下图屏幕尺寸是否符合需求（可发光部分对角线为177mm）",
+    "answer": "是\n符合要求"
+  },
+  "qa_sha256": "b8c2a1addf90e9ffbd2899eeed84301c53afae4618675b29cd698677402031af",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "题图可发光部分对角线为 177 mm 的屏幕是否符合尺寸要求？",
+      "start": 0,
+      "answer": "是\n符合要求",
+      "kind": "clarification",
+      "evidence": "是\n符合要求",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S24",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "a31113bf23cfa638a6f72a3176f041fff7ad0fd2aea16a777a15793cedb50cf1"
+      },
+      "related_targets": []
+    }
+  ]
+}

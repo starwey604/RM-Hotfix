@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986804",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986804",
+    "number": 85,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "增加控制度的控制全部两个阵地是否包括临时控制",
+    "answer": "包括。"
+  },
+  "qa_sha256": "ce0be436e281c5b342eb1cc848fa68fea1213a8b8844cd6145e49bada9ddd0d9",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "控制度增加条件中的控制是否包含临时控制？",
+      "start": 0,
+      "answer": "包括。",
+      "kind": "clarification",
+      "evidence": "包括。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p98.b1",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "b8d2ff46d86f577f7b4c75fc035b8b26fbb10f76b03ee5face603660edfc1909"
+      },
+      "related_targets": []
+    }
+  ]
+}

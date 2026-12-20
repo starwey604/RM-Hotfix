@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986901",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986901",
+    "number": 182,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "在比赛前三分钟，当我方临时控制对方前哨阵地时， 此时基地失去100%防御，这时能否通过发射飞镖命中随机移动或者末端移动后，展开对方基地装甲并使前哨停转？",
+    "answer": "可以。"
+  },
+  "qa_sha256": "65caa6612719fe47f5b45120e8e85c5244e900997257c8f7d97565411b1947dd",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "临时控制对方前哨阵地致其基地失去防御时，飞镖命中随机移动或末端移动目标能否展开基地装甲并使前哨停转？",
+      "start": 0,
+      "answer": "可以。",
+      "kind": "clarification",
+      "evidence": "可以。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p112.b10",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "a8c2acee4ad70217d5ed77ab9c2358baa81a452d0bb50aaa6e134f3b9fa2fb30"
+      },
+      "related_targets": []
+    }
+  ]
+}

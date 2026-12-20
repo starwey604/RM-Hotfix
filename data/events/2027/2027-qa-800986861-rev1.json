@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986861",
+  "revision": 1,
+  "id": "2027-qa-800986861-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 142,
+    "created_on": "2026-10-30",
+    "qa_sha256": "d19810baa25f4cdbd794ed581ae940a11e3bcc01c642121bbeeaa334b3436365",
+    "answer_sha256": "0f9e072fadbcd4fec6d55e838bd6d584ba6a462e2472e28caa2a5d7668b39eac",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "空中机器人在赛场上何时可以起飞？",
+        "answer": "1.开始比赛后即可起飞",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p28.b5"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "空中机器人的起飞时长是否有限制？",
+        "answer": "2.暂无时长限制",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p28.b5"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "空中机器人是否具有机器人特殊机制？",
+        "answer": "3.如指“机器人特殊机制”，空中机器人暂无特殊机制",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p14.b21"
+          }
+        ]
+      },
+      {
+        "id": "u4",
+        "kind": "clarification",
+        "focus": "空中机器人与机库通信是否需经过裁判系统，需满足什么规范？",
+        "answer": "4.空中机器人与机库通信不需经过裁判系统，但需满足制作规范S22的要求",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S22"
+          }
+        ]
+      }
+    ]
+  }
+}

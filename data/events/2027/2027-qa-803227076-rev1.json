@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-803227076",
+  "revision": 1,
+  "id": "2027-qa-803227076-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 521,
+    "created_on": "2026-11-16",
+    "qa_sha256": "373ec05f6063fc14037455f1b205bb7fe0231db6b67da3d1987f72ce1694c934",
+    "answer_sha256": "5b65aba83c073c37da301ec22ed9c4609826fbe340e4bcc1fb4d167046807924",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "检录后能否调节螺丝、扎带等零件的松紧？",
+        "answer": "允许，但注意螺丝、扎带等零件的松紧调节需保证调节前后都要满足制作规范要求",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S68"
+          }
+        ]
+      }
+    ]
+  }
+}

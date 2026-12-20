@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986825",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986825",
+    "number": 106,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "飞机和机库之间的通信方式？即飞机飞行的任意时刻能否与机库通信，有没有什么限制？请给出详细规则",
+    "answer": "飞行期间可以使用可见光通信的方式与机库或与其他空中机器人间通信。可参考制作规范中条例S22"
+  },
+  "qa_sha256": "823d62b7f0084ff87d2b9d30896a21cd0b818922430cc07902edbc489b532687",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人在飞行期间能否与机库通信，以及可采用什么通信方式、有哪些限制？",
+      "start": 0,
+      "answer": "飞行期间可以使用可见光通信的方式与机库或与其他空中机器人间通信。可参考制作规范中条例S22",
+      "kind": "clarification",
+      "evidence": "飞行期间可以使用可见光通信的方式与机库或与其他空中机器人间通信。可参考制作规范中条例S22",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S22",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-804149412",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "804149412",
+    "number": 587,
+    "created_at": "2026-11-23T18:05:05",
+    "question": "1机库是否可以安装工业相机，\n2指挥手是否可以通过自定义终端获取工业相机画面",
+    "answer": "1.可以\n2.可以"
+  },
+  "qa_sha256": "22a16baaa2eb32259c7250bece6bb76b3aec163e92117784c4e4709cbdffc86c",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机库是否可以安装工业相机？",
+      "start": 0,
+      "answer": "1.可以",
+      "kind": "clarification",
+      "evidence": "1.可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p36.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "74e53010fb2a548cce8f3b8a870b697ae1f5a0c07f82a52b1fe1126dc41236e2"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "指挥手能否通过自定义终端获取工业相机画面？",
+      "start": 5,
+      "answer": "2.可以",
+      "kind": "clarification",
+      "evidence": "2.可以",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p39.b5",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "3e19522f4db5947be13ed8575b39d39c29bf788c50433a11058f1bf6b56309f9"
+      },
+      "related_targets": []
+    }
+  ]
+}

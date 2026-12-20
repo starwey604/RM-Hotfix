@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986852",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986852",
+    "number": 133,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "关于备注\"在机库内可以与机库通信\"，无人机在机库外能否与机库通信?",
+    "answer": "空中机器人在飞行期间可以通过可见光通信的方式与机库或与其他空中机器人间通信。可参考制作规范中条例S22"
+  },
+  "qa_sha256": "7e2252db42265602f55bcac4a85c96366bdb0f677ea10880205e90c0286ceaa0",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人在机库外飞行期间能否与机库通信？",
+      "start": 0,
+      "answer": "空中机器人在飞行期间可以通过可见光通信的方式与机库或与其他空中机器人间通信。可参考制作规范中条例S22",
+      "kind": "clarification",
+      "evidence": "空中机器人在飞行期间可以通过可见光通信的方式与机库或与其他空中机器人间通信。可参考制作规范中条例S22",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S22",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+      },
+      "related_targets": []
+    }
+  ]
+}

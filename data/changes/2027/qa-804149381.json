@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-804149381",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "804149381",
+    "number": 584,
+    "created_at": "2026-11-23T18:03:58",
+    "question": "开源操作系统是否包括安卓Android系统？\n如果可以，是只允许原生安卓系统，还是各大厂商的改版也可以？如MIUI？",
+    "answer": "包括，只允许原生安卓系统"
+  },
+  "qa_sha256": "c93d9c886c3c386f443d5cb1354f2a7cf716f0888f8c77fbd0b5e084cb855c50",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "开源操作系统是否包括安卓系统？是否只允许原生安卓？",
+      "start": 0,
+      "answer": "包括，只允许原生安卓系统",
+      "kind": "clarification",
+      "evidence": "包括，只允许原生安卓系统",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S60",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "34e37b2f3a647fe38a3f921d66a963118d2c3f68bd1ebd322573a8b75e7a5271"
+      },
+      "related_targets": []
+    }
+  ]
+}

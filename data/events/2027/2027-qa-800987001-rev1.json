@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800987001",
+  "revision": 1,
+  "id": "2027-qa-800987001-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 282,
+    "created_on": "2026-10-30",
+    "qa_sha256": "4143c6f877d2abb14ecc73c15424658292ab4effec2144965c7fdd8188bb68d8",
+    "answer_sha256": "a182c8aba1ac273c8ae2282964e14e4bca6b34c515676d8ec1faa0689ecef84a",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "新装甲板是否具有数字和明显颜色区分，详细视觉特征是否后续更新？",
+        "answer": "具有数字和颜色区分。\n详细视觉特征以后续更新为准。",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p16.b11"
+          }
+        ]
+      }
+    ]
+  }
+}

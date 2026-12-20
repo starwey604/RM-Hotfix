@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801857105",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801857105",
+    "number": 341,
+    "created_at": "2026-11-05T17:37:24",
+    "question": "新的装甲模块能否像26赛季的装甲模块一样以类似的方式从装甲板支撑架上拆除",
+    "answer": "可以"
+  },
+  "qa_sha256": "7834d1bea2fd39fea0e9887ad95220e53e36ed98efe286d727261951c74343f2",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "新装甲模块能否像26赛季一样从装甲支撑架上拆除？",
+      "start": 0,
+      "answer": "可以",
+      "kind": "clarification",
+      "evidence": "可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p65.b6",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "4c556f5b7ecbeffaa120a8dc16a55646dc8069951244e75c8fa0fc4fd7774d0f"
+      },
+      "related_targets": []
+    }
+  ]
+}

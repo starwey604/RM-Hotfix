@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986744",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "800986744",
+    "number": 25,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "空中机器人与机库之间的通信方式是否有限制？尤其是离库起飞后",
+    "answer": "有一定限制。可参考制作规范中S22的要求。"
+  },
+  "qa_sha256": "e4917c38c41e72e967ea56c69a04296a2e755105392b6dd54a5cf2c8cb1fb6f7",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人与机库的通信方式是否受限，离库起飞后有何限制？",
+      "start": 0,
+      "answer": "有一定限制。可参考制作规范中S22的要求。",
+      "kind": "clarification",
+      "evidence": "有一定限制。可参考制作规范中S22的要求。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S22",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+      },
+      "related_targets": []
+    }
+  ]
+}

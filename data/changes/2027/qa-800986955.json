@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986955",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986955",
+    "number": 236,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "机库是否完整适用 S25、S29/S30、S36、S37？\n\n我方计划：\n1. 机库内部停机位贴 AprilTag ，黑白哑光、不发光，或者类似三点发光定位，收纳后外部不可见，不遮挡 S109 红外窗，用于起降对接定位；\n2. 机库外部装低亮度状态指示灯，常亮不闪，颜色随队伍；\n以上是否允许？若允许，请明确尺寸、数量、亮度、安装位置的限制；若不允许，请说明依据条款。",
+    "answer": "问题1：适用\n问题2：允许，尺寸、数量、安装位置无要求，距离指示灯 40mm 内测得的照度不得大于300Lux"
+  },
+  "qa_sha256": "1597168f7c3f9703bff3d0b7e1d4a0886569d6e085d93fa0ba7ecc434e2092c5",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机库是否完整适用 S25、S29/S30、S36、S37 等通用规范？",
+      "start": 0,
+      "answer": "问题1：适用",
+      "kind": "clarification",
+      "evidence": "问题1：适用",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S25",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e2d1e3f17e14c3c4d0a1c1187bf233c8be36ef879283b87105d621eb95fe9b96"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "机库的状态指示灯要满足什么照度要求？",
+      "start": 7,
+      "answer": "问题2：允许，尺寸、数量、安装位置无要求，距离指示灯 40mm 内测得的照度不得大于300Lux",
+      "kind": "clarification",
+      "evidence": "问题2：允许，尺寸、数量、安装位置无要求，距离指示灯 40mm 内测得的照度不得大于300Lux",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p15.b12",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "f0c8772ef7cc0c8f13b73843e33b46c9423e1ac77da44336b4117bd4eafe4017"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-801862158",
+  "revision": 1,
+  "id": "2027-qa-801862158-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 373,
+    "created_on": "2026-11-05",
+    "qa_sha256": "d93d9573f4d1365b51d8dada7b0ecbcebd824010ba278f3443824d3adb45932d",
+    "answer_sha256": "fd185efbedab85752b00708e471e6cd938001906d276de29f69d5568645d5819",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "是否允许 X 轴装甲组与 Y 轴装甲组同时偏置？",
+        "answer": "1.允许",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S121"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "50mm 限制是指单轴偏移分量、分量之和还是直线距离？",
+        "answer": "2.对应坐标轴上的单轴偏移分量",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S121"
+          }
+        ]
+      }
+    ]
+  }
+}

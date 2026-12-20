@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-801857844",
+  "revision": 1,
+  "id": "2027-qa-801857844-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 345,
+    "created_on": "2026-11-05",
+    "qa_sha256": "da1c4d649f4acf2a6225b1ef783c734d72f98e17e97e233cf91e614f9d9ae597",
+    "answer_sha256": "41d06e2a4dd7b03d06e32845823c5606d491b79a82464d534e1f592c9dd4c0d0",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "三分钟准备阶段，场地人员能否用电话或微信电话联系操作间内的操作手？",
+        "answer": "1.允许",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "R33"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "三分钟准备阶段还剩 1 分 30 秒、操作手已入操作间调试时，场地人员可否电话联系？",
+        "answer": "2.允许",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "R33"
+          }
+        ]
+      }
+    ]
+  }
+}

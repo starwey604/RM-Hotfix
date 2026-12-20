@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986867",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986867",
+    "number": 148,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "1飞机在机库内可以和机库通信，指的是有线通信，近场无线通信（如nfc）还是任意无线通信。有没有具体通信规范\n2 机库是否可以拥有视觉特征来辅助飞机降落。能否拥有不发光视觉特征（如Apriltag）或拥有发光视觉特征（如指示灯）",
+    "answer": "1、有线或近场通讯均可\n2、可以，视觉特征需满足制作规范要求"
+  },
+  "qa_sha256": "f8423b797803a9837e5f22a88d9718203e7dbdad87a2c62bf23905b36d4eaf48",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人在机库内与机库通信可采用有线或近场无线通信",
+      "start": 0,
+      "answer": "1、有线或近场通讯均可",
+      "kind": "clarification",
+      "evidence": "1、有线或近场通讯均可",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p33.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8a885348935ceb0ca1d71fdae817f021851e8c3a0a27231ef97df81539cd5b63"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "机库能否设置辅助降落的视觉特征？",
+      "start": 12,
+      "answer": "2、可以，视觉特征需满足制作规范要求",
+      "kind": "clarification",
+      "evidence": "2、可以，视觉特征需满足制作规范要求",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S29",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "4f41f537da6680a210234f807b069b14335daa9cd34ac8ea5ce24da1105932e1"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-805992212",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "805992212",
+    "number": 669,
+    "created_at": "2026-12-04T20:43:01",
+    "question": "问题文本位置：2027通信协议V1.0.0 的 1.3.1选手端下发数据\n问题描述：依据规则手册本赛季已取消云台手，而1.3.1仍使用云台手文本，是否为新赛季通信协议修改疏漏，以及此处是否应为指挥手",
+    "answer": "是的，该处描述问题后续版本将更新。感谢反馈。"
+  },
+  "qa_sha256": "502f0d0ba4a1f5fb9ff668093f359054c426f4a420015a26ec5381de3d4b3fc5",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "协议 1.3.1 中的“云台手”是否应为“指挥手”，何时更新？",
+      "start": 0,
+      "answer": "是的，该处描述问题后续版本将更新。感谢反馈。",
+      "kind": "under_review",
+      "evidence": "是的，该处描述问题后续版本将更新。感谢反馈。",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p34.b4",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "79a7862de9df612ee7b3bc1efa0ad057153c31c8cbcc6704bd7e96702ff90bc8"
+      },
+      "related_targets": []
+    }
+  ]
+}

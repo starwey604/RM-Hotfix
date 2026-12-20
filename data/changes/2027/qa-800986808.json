@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986808",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986808",
+    "number": 89,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "小飞机提到伸展尺寸，请问这个伸展尺寸是否意味着无人机有折叠的可能？\n提到以任意方式放入箱体，这个任意方式是什么意思？",
+    "answer": "问题1：空中机器人在最大伸展尺寸范围内可任意伸展\n问题2：空中机器人任意伸展后均能放置到检录使用的容器中"
+  },
+  "qa_sha256": "cef5f87a1b0284798cd90b352dca1987db0888a294758020a11a73333b13e222",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人最大伸展尺寸是否意味着可折叠或可伸展",
+      "start": 0,
+      "answer": "问题1：空中机器人在最大伸展尺寸范围内可任意伸展",
+      "kind": "clarification",
+      "evidence": "问题1：空中机器人在最大伸展尺寸范围内可任意伸展",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p33.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8a885348935ceb0ca1d71fdae817f021851e8c3a0a27231ef97df81539cd5b63"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "空中机器人以任意方式放入检录箱体的含义",
+      "start": 25,
+      "answer": "问题2：空中机器人任意伸展后均能放置到检录使用的容器中",
+      "kind": "clarification",
+      "evidence": "问题2：空中机器人任意伸展后均能放置到检录使用的容器中",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S77",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "b86b666b5dcfa40b86a5f96f77e397ff7bca006c92f65c75497749ef502ecacb"
+      },
+      "related_targets": []
+    }
+  ]
+}

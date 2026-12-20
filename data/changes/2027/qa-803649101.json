@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803649101",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803649101",
+    "number": 546,
+    "created_at": "2026-11-19T17:20:48",
+    "question": "操作间中每台电脑都会有配一条官方给的RJ45的网口，是否允许自定义终端使用自备的usb网卡和网络交换机，用于自定义终端间的数据传输。",
+    "answer": "可以，需注意目前操作间暂未提供电源。"
+  },
+  "qa_sha256": "60e1f8da3e2ae8ffae81b07e8d2e99369209dd74b9e0fb5429d743c7832df705",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "是否允许自定义终端使用自备USB网卡和网络交换机进行有线数据传输？",
+      "start": 0,
+      "answer": "可以，需注意目前操作间暂未提供电源。",
+      "kind": "clarification",
+      "evidence": "可以，需注意目前操作间暂未提供电源。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p29.b10",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "2be8a9adc42ca012dad1d413702114198b34baf342fa27baefbd8e47f93bae88"
+      },
+      "related_targets": []
+    }
+  ]
+}

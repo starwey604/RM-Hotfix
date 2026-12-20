@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986985",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986985",
+    "number": 266,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "机场的展开是否要求自动展开？在准备期间可以手动展开机场吗？",
+    "answer": "不强制要求自动展开，3分钟准备阶段期间可以手动展开机库"
+  },
+  "qa_sha256": "a6b21992c7d34ffd1c47d516ddbcdb3ce5f1e2f1f308ce5fc2affc8c3a000177",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "三分钟准备阶段调试空中系统时能否手动展开机库？",
+      "start": 0,
+      "answer": "不强制要求自动展开，3分钟准备阶段期间可以手动展开机库",
+      "kind": "clarification",
+      "evidence": "不强制要求自动展开，3分钟准备阶段期间可以手动展开机库",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R47",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "5ba46097fa1c4fc3a68e1dc59a28c6955652a230df844c265a029099d3bc7e34"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803227076",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803227076",
+    "number": 521,
+    "created_at": "2026-11-16T18:26:04",
+    "question": "在重装机器人通过最大伸展尺寸检录之后，是否允许拧松螺丝或者弹簧销之类的部件，不会拆装任何零件，调整机器人变形上场完成正常的功能？还是说只能在最大收纳尺寸到最大伸展尺寸的阶段调整机器人变形状态。",
+    "answer": "允许，但注意螺丝、扎带等零件的松紧调节需保证调节前后都要满足制作规范要求"
+  },
+  "qa_sha256": "373ec05f6063fc14037455f1b205bb7fe0231db6b67da3d1987f72ce1694c934",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "检录后能否调节螺丝、扎带等零件的松紧？",
+      "start": 0,
+      "answer": "允许，但注意螺丝、扎带等零件的松紧调节需保证调节前后都要满足制作规范要求",
+      "kind": "clarification",
+      "evidence": "允许，但注意螺丝、扎带等零件的松紧调节需保证调节前后都要满足制作规范要求",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S68",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e04586f46461ce5095cb827a263d876d422a9de03cd165b48683fdb42d25e75d"
+      },
+      "related_targets": []
+    }
+  ]
+}

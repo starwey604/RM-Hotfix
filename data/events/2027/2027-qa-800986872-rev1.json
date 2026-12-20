@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986872",
+  "revision": 1,
+  "id": "2027-qa-800986872-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 153,
+    "created_on": "2026-10-30",
+    "qa_sha256": "18432b1d1d87f40739ffe083f233f51c2c3d3b0ff830f936839c541f2c2f7623",
+    "answer_sha256": "da90d15398646512f901a73b525c34d9e1c8a404f6e5c9ed8ab84faae0251580",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "机库能否主动或被动离开机库平台并释放无人机？",
+        "answer": "不允许",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p54.b2"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "under_review",
+        "focus": "机库离开平台的判罚尺度是否已公布？",
+        "answer": "判罚后续更新。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p54.b2"
+          }
+        ]
+      }
+    ]
+  }
+}

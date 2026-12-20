@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803226706",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803226706",
+    "number": 510,
+    "created_at": "2026-11-16T18:13:18",
+    "question": "飞镖在开启一次闸门后，是否允许在目标选择基地目标命中后更改为前哨站",
+    "answer": "不允许。初始目标为基地时，闸门开启后不能再更换目标。"
+  },
+  "qa_sha256": "cfedbf0b5c8234c50d26dc735018ae9928d5944a6575a3ea57944fe161148001",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "飞镖闸门开启后，若初始目标为基地且已命中，能否改为前哨站？",
+      "start": 0,
+      "answer": "不允许。初始目标为基地时，闸门开启后不能再更换目标。",
+      "kind": "clarification",
+      "evidence": "不允许。初始目标为基地时，闸门开启后不能再更换目标。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p111.b11",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "f6303b010562e3495404fbfd72822e01312c2fca15ea35f3b68b474ddd446495"
+      },
+      "related_targets": []
+    }
+  ]
+}

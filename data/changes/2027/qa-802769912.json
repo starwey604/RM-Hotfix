@@ -1,0 +1,80 @@
+{
+  "schema_version": 3,
+  "id": "qa-802769912",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "802769912",
+    "number": 449,
+    "created_at": "2026-11-12T19:06:26",
+    "question": "366追问：1.s130规则声明不允许遮挡装甲板，R45声明不允许机器人自身结构遮挡装甲板，那么是否允许在装配42mm发射机构的时候，放置42mm发射的工作台本身进入装甲板干涉范围。\n 2.装配42mm发射时，如果将一块装甲板贴在工作台的某一立面，此时如何检测到42发射和机器人其他结构进入到这个块装甲板的干涉范围。\n343追问：3.由于摇臂本身不具有抬升车体前半身的能力，那么检录的时候是自主将车的前半身抬升至200mm高度吗\n4.如果车yaw轴平台上存有一个能量单元，且这个能量单元和yaw平台整体已经遮挡了一块装甲板，此时是否允许42mm发射进入该装甲板的干涉范围，且之后也只遮挡这块装甲板。",
+    "answer": "1、战场木质结构不会计入装甲遮挡\n2、装配过程中，由于工作台照成的遮挡，模块化42mm发射机构不会计入遮挡\n3、可以不用\n4、仅允许能量单元及其相关机构。"
+  },
+  "qa_sha256": "649f65f1eb06acf5ffb736420e4994a2239d2135de2a4a1e95059e24486981c7",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "装配42mm发射机构时，工作台木质结构是否计入装甲遮挡？",
+      "start": 0,
+      "answer": "1、战场木质结构不会计入装甲遮挡",
+      "kind": "clarification",
+      "evidence": "1、战场木质结构不会计入装甲遮挡",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S130",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "b4ce2956dce2eb3eaf289033f95f6183ed0746a2bb6bf63931e86f1c53b45091"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "装配时因工作台造成的遮挡，模块化42mm发射机构是否计入遮挡？",
+      "start": 17,
+      "answer": "2、装配过程中，由于工作台照成的遮挡，模块化42mm发射机构不会计入遮挡",
+      "kind": "clarification",
+      "evidence": "2、装配过程中，由于工作台照成的遮挡，模块化42mm发射机构不会计入遮挡",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S130",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "b4ce2956dce2eb3eaf289033f95f6183ed0746a2bb6bf63931e86f1c53b45091"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "摇臂无抬升能力时，检录是否需自主将车体前半身抬至200mm？",
+      "start": 54,
+      "answer": "3、可以不用",
+      "kind": "clarification",
+      "evidence": "3、可以不用",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p28.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "40e98a542e599672100fb9028991414cfac757781208e961f879f956db5aec63"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "能量单元及yaw平台已遮挡一块装甲板时，42mm发射能否进入该遮挡范围？",
+      "start": 61,
+      "answer": "4、仅允许能量单元及其相关机构。",
+      "kind": "clarification",
+      "evidence": "4、仅允许能量单元及其相关机构。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S130",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "b4ce2956dce2eb3eaf289033f95f6183ed0746a2bb6bf63931e86f1c53b45091"
+      },
+      "related_targets": []
+    }
+  ]
+}

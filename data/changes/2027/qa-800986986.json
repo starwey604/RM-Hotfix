@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986986",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986986",
+    "number": 267,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "无人机要求4wh电池，是否可以在4wh动力电池之外，布置一个0.2wh以内的超小电池，在无人机降落换电时维持电脑和飞控，在装上新电池后立即禁用？该电池不同时与4wh动力电池参与供电。",
+    "answer": "不可以"
+  },
+  "qa_sha256": "e4e8723927b5b4abb26911ab18eb2bddf5b0d1210a21b687b522fec253d3a4ea",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人能否在4Wh动力电池外增加0.2Wh小电池用于换电时维持电脑和飞控？",
+      "start": 0,
+      "answer": "不可以",
+      "kind": "clarification",
+      "evidence": "不可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p33.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8a885348935ceb0ca1d71fdae817f021851e8c3a0a27231ef97df81539cd5b63"
+      },
+      "related_targets": []
+    }
+  ]
+}

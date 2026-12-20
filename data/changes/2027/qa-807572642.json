@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-807572642",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "807572642",
+    "number": 727,
+    "created_at": "2026-12-14T16:51:35",
+    "question": "问题一：在制作规范中有提及第三方成品， 留形科技所售卖的雷达Odin1 是否属于成品模组或成品系统？\n问题二： 留形科技所售卖的雷达Odin1是否属于市售通用产品？\n问题三：其淘宝价格为6199元 通过教育优惠下可以达到规则所要求的不超过5000元。 如果满足不属于成品模块且购买价格满足要求，那是否允许在赛场上进行使用？",
+    "answer": "属于成品系统"
+  },
+  "qa_sha256": "4e695e6e249094ae81cc11ed608dc0c03190c57383a3abaeb9507e058de3ca98",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "题述 Odin1 是否属于成品系统？",
+      "start": 0,
+      "answer": "属于成品系统",
+      "kind": "clarification",
+      "evidence": "属于成品系统",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p25.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "65b55f5ab815a06d921c3805a30e6474f675e050c1d313db25a399608be9122e"
+      },
+      "related_targets": []
+    }
+  ]
+}

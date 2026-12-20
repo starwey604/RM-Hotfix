@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986841",
+  "revision": 1,
+  "id": "2027-qa-800986841-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 122,
+    "created_on": "2026-10-30",
+    "qa_sha256": "5a877eda6334f866036ec0a6559d7ff6c77c485d90f4c37ba630e535ab88d6f8",
+    "answer_sha256": "7d53eac4723ce9cf4b3a2092073f82683ef5b244da4575c477a7fa0d8d459e2b",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "航行外观灯组的包络圆直径除最大不超过24mm外，是否还有最小值限制？",
+        "answer": "没有最小值限制",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p35.b2"
+          }
+        ]
+      }
+    ]
+  }
+}

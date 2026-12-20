@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "id": "qa-807579291",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "807579291",
+    "number": 740,
+    "created_at": "2026-12-14T18:02:31",
+    "question": "通过隧道的步兵/哨兵机器人设计有折叠云台，在各轴自由转动时存在有云台部件进入装甲板干涉范围的姿态，但是通过电控手段限制机器人在场上不会出现这样的姿态，并且同意在场上出现这种情况时按规则判罚，能否通过检录？如果可以，在检录时要如何说明场上不会出现这种情况？能否在检录区上电演示相关动作？",
+    "answer": "可以通过检录，在检录过程中需向工作人员说明并演示，比赛期间如果出现该姿态会按照规则手册进行判罚。"
+  },
+  "qa_sha256": "402cc7eeb18abfe10da52ec772fd73907bca965e51ddcc59fe31edf2775ccda4",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "场上通过电控避免云台干涉装甲，检录时要如何说明、演示，场上实际干涉如何判罚？",
+      "start": 0,
+      "answer": "可以通过检录，在检录过程中需向工作人员说明并演示，比赛期间如果出现该姿态会按照规则手册进行判罚。",
+      "kind": "clarification",
+      "evidence": "可以通过检录，在检录过程中需向工作人员说明并演示，比赛期间如果出现该姿态会按照规则手册进行判罚。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S129",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "205a4336dee28aa32e0b58a2d215e08cde6a1bcd1d7cdf490c73efa7358c84a1"
+      },
+      "related_targets": [
+        {
+          "book": "RMUC",
+          "block": "R45",
+          "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+          "target_sha256": "593eedff94b375616234eb74badadc85522adcc0cf8cbb3f336a81361f768572"
+        }
+      ]
+    }
+  ]
+}

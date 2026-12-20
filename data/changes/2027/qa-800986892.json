@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986892",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986892",
+    "number": 173,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "在重装机器人特殊机制中提到：重装机器人仅能在工作台进行“分解为子机器人或多个用柔性电缆连接的子系统，或从以上状态合并”。\n并未说明分解为子机器人后，是否可以在非工作台区域维持这个状态，例如将机械臂的一部分暂放于工作台上，完全脱离主结构，换装发射机构后，机器人核心主体离开工作台。",
+    "answer": "可以如此操作。"
+  },
+  "qa_sha256": "fcb59a68465bbd7a40299c2f3be8cd501e0f394299131c41a81cbec9ec32a2ec",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人分解后能否将部分机构留在工作台、核心主体离开工作台？",
+      "start": 0,
+      "answer": "可以如此操作。",
+      "kind": "clarification",
+      "evidence": "可以如此操作。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R46",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "28385e6a319acd53667a44e1c5a3b1bdb00cea49cb20b4e4902cc51487f3dd25"
+      },
+      "related_targets": []
+    }
+  ]
+}

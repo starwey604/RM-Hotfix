@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802770177",
+  "revision": 1,
+  "id": "2027-qa-802770177-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 454,
+    "created_on": "2026-11-12",
+    "qa_sha256": "f733a0c5cc7fd2900c40d1246b38b761accf1b3e30bf482c13ed16effdb1e4d5",
+    "answer_sha256": "a4db66234c138887ab02ee80c7db4b9610c7f18fa67f0b8170e394cfda5acfc7",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "前哨站被摧毁后，是否需待对方重建，再先占领后摧毁或先摧毁再阻止占领以恢复完全控制？",
+        "answer": "1.是的",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p97.b12"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "上述情形下不能将己方临时控制直接转回己方完全控制，是否为官方有意设计？",
+        "answer": "2.设计如此",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p97.b12"
+          }
+        ]
+      }
+    ]
+  }
+}

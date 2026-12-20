@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803227130",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803227130",
+    "number": 527,
+    "created_at": "2026-11-16T18:29:25",
+    "question": "无人机是否可以主动红外照明以使用红外视觉？",
+    "answer": "不可以"
+  },
+  "qa_sha256": "89eab90d2c84f6a2c1c8461c241de36b7e6f34c48fdc682c1e6882fccf7e42ab",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人能否主动发射红外光照明？",
+      "start": 0,
+      "answer": "不可以",
+      "kind": "clarification",
+      "evidence": "不可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S25",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e2d1e3f17e14c3c4d0a1c1187bf233c8be36ef879283b87105d621eb95fe9b96"
+      },
+      "related_targets": []
+    }
+  ]
+}

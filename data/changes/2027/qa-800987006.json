@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800987006",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800987006",
+    "number": 287,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "规则答疑中提到允许无人机直接趴在飞镖引导灯上干扰飞镖识别，是否限制趴在引导灯上的方式，是否允许我使用吸盘，3m胶或者磁铁等方式直接和引导灯固连？或者是否允许无人机携带一个遮挡引导灯的结构，并使其脱离无人机并和引导灯固连？",
+    "answer": "不能分离为子系统。\n若损坏场地道具，将适用相应判罚。"
+  },
+  "qa_sha256": "039b3d00ccbdea42368e6970051f4b00ebfc9398c606674d567e3deb08685a61",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人能否固定于飞镖引导灯，或投放遮挡结构与其固连？",
+      "start": 0,
+      "answer": "不能分离为子系统。\n若损坏场地道具，将适用相应判罚。",
+      "kind": "clarification",
+      "evidence": "不能分离为子系统。\n若损坏场地道具，将适用相应判罚。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S59",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "7a207742c2f84874935756c0e365425db1860334d03d3af897eacf6e05ff69ca"
+      },
+      "related_targets": []
+    }
+  ]
+}

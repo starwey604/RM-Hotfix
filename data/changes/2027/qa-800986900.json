@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986900",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986900",
+    "number": 181,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "规则手册中72页提到“该方所有的机器人、前哨站、基地装甲模块上，以已选择的中心点为圆心，面积为 A 的圆形区域均视为“已加固”，其余区域视为“未加固”。”那么，前哨站和基地的装甲板是否也是和机器人一样改成了点阵屏幕的装甲板？",
+    "answer": "前哨站，基地装甲与机器人使用的装甲模块一致。"
+  },
+  "qa_sha256": "07cacac914147254dbf344066d9612bc36b1196b609b07880ef31e59fb2d1654",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "前哨站和基地的装甲板是否也与机器人一样采用点阵屏幕装甲模块？",
+      "start": 0,
+      "answer": "前哨站，基地装甲与机器人使用的装甲模块一致。",
+      "kind": "clarification",
+      "evidence": "前哨站，基地装甲与机器人使用的装甲模块一致。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p73.b3",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "ffae5e599338d5180473eb6fc12cc943edeb161c769734a93fd458fdeff69287"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "p16.b11",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "6315b530252c636a445344da24cbaf5603a69adfe28f180ec1fe1d3e8c61abd3"
+        }
+      ]
+    }
+  ]
+}

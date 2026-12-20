@@ -1,0 +1,55 @@
+{
+  "schema_version": 3,
+  "id": "qa-805992209",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "805992209",
+    "number": 668,
+    "created_at": "2026-12-04T20:42:34",
+    "question": "关于本赛季通信协议（V1.0.0）第6页的命令码0x0307（选手端小地图接收路径数据，哨兵/半自动控制机器人→对应操作手选手端）以及第48页的指令RobotPathPlanInfo（哨兵轨迹规划信息，服务器→自定义终端），请问：\n1.哨兵无操作手，那么这里的“对应操作手选手端”是指谁？\n2.如果是指RMUC中的指挥手选手端，由于RMUL中无指挥手，那么这两个命令码和指令在RMUL中是否是无效的？",
+    "answer": "1.指挥手\n2.是的，在RMUL中无对应概念的协议在RMUL中是无效或发送的数据无意义的。"
+  },
+  "qa_sha256": "3deab365d96dbdabda7a4af3effae5260de81452fd3448bbf16473507b787a1b",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "0x0307 哨兵路径中的“对应操作手选手端”指谁？",
+      "start": 0,
+      "answer": "1.指挥手",
+      "kind": "clarification",
+      "evidence": "1.指挥手",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p7.b1",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "2172d78d608a322b76c7813aadfe66842f3ac8d3498198912d7681a8e92baaf6"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "在联盟赛无对应概念时，0x0307 和 RobotPathPlanInfo 是否仍有效？",
+      "start": 6,
+      "answer": "2.是的，在RMUL中无对应概念的协议在RMUL中是无效或发送的数据无意义的。",
+      "kind": "clarification",
+      "evidence": "2.是的，在RMUL中无对应概念的协议在RMUL中是无效或发送的数据无意义的。",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p7.b1",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "2172d78d608a322b76c7813aadfe66842f3ac8d3498198912d7681a8e92baaf6"
+      },
+      "related_targets": [
+        {
+          "book": "RMUP",
+          "block": "p49.b1",
+          "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+          "target_sha256": "92db9731af4926da5ad0586af43ab0f47605ae184e054de85b66dc050cbba7b8"
+        }
+      ]
+    }
+  ]
+}

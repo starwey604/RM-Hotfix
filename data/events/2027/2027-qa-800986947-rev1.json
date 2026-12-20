@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986947",
+  "revision": 1,
+  "id": "2027-qa-800986947-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 228,
+    "created_on": "2026-10-30",
+    "qa_sha256": "e2878b5cf504b72574afae9df50077a350efacfcfc809a7686ef1beb7b72ca73",
+    "answer_sha256": "78e048234d13101183a0129340a51146853a7f5d0252a43e7353693f4ec8ad13",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "under_review",
+        "focus": "航行灯安装面法向与哪个方向的夹角不得超过10°？",
+        "answer": "1、灯组安装面法向与无人机悬停方向的夹角不得超过 10°，后续更新手册",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S80"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "航行灯安装位置有无允许误差或距质心距离要求？",
+        "answer": "2、暂无，需在顶面中心位置",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S80"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "加高保护结构遮挡航行外观灯时，需满足什么可视角度要求？",
+        "answer": "3、需保证遮挡符合满足灯珠的可视角度",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S80"
+          }
+        ]
+      }
+    ]
+  }
+}

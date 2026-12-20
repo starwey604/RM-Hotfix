@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986837",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986837",
+    "number": 118,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "本赛季官方装甲模块受击面更新为点阵屏幕，是否会出现显示画面频闪的情况。如会，在相机多高的帧率下会明显观察到频闪",
+    "answer": "装甲模块相关内容以后续版本为准"
+  },
+  "qa_sha256": "0b73abccd09ceca98d0c77605a4021158f5cf3542b2ef5669eb28a6fa41b18e9",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "点阵屏装甲模块显示是否频闪及相机多高帧率下可见？",
+      "start": 0,
+      "answer": "装甲模块相关内容以后续版本为准",
+      "kind": "under_review",
+      "evidence": "装甲模块相关内容以后续版本为准",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p16.b11",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "6315b530252c636a445344da24cbaf5603a69adfe28f180ec1fe1d3e8c61abd3"
+      },
+      "related_targets": []
+    }
+  ]
+}

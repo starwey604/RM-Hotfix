@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801862696",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801862696",
+    "number": 386,
+    "created_at": "2026-11-05T20:03:32",
+    "question": "空中机器人使用第三方正规厂家生产的电池，是否允许对其结构和接口进行修改？是否会影响其对于安全的认证？",
+    "answer": "第三方正规厂家生产的电池不允许修改其结构，允许修改接口。安全认证与电池无关"
+  },
+  "qa_sha256": "e575bf44826f95051cc0b7c6ccbd2d676655a2a059e4e0e635c4444fa437e252",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "第三方正规厂家电池能否改装结构或接口？",
+      "start": 0,
+      "answer": "第三方正规厂家生产的电池不允许修改其结构，允许修改接口。安全认证与电池无关",
+      "kind": "clarification",
+      "evidence": "第三方正规厂家生产的电池不允许修改其结构，允许修改接口。安全认证与电池无关",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S4",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "13581492be027add071db7cb615658b41f14a045bfeeca70a4140abca873a21f"
+      },
+      "related_targets": []
+    }
+  ]
+}

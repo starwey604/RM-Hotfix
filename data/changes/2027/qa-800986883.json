@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986883",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986883",
+    "number": 164,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "新装甲板是否拥有原装甲板的侧边灯条视觉特征，联盟赛完整形态考核和超级对抗赛完整形态考核是否能够使用AM02装甲板",
+    "answer": "不具备原装甲板的侧边灯条特征。\n完整形态考核须使用与正式比赛视觉特征相近的装甲板或等价指示物。"
+  },
+  "qa_sha256": "391180ef633d82873514837e28925d5dd38024d9bfc95c9f5ae037169da32cf3",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "新装甲板是否保留原侧边灯条的视觉特征？",
+      "start": 0,
+      "answer": "不具备原装甲板的侧边灯条特征。",
+      "kind": "clarification",
+      "evidence": "不具备原装甲板的侧边灯条特征。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p16.b11",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "6315b530252c636a445344da24cbaf5603a69adfe28f180ec1fe1d3e8c61abd3"
+      },
+      "related_targets": []
+    }
+  ]
+}

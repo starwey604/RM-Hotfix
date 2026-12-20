@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802771320",
+  "revision": 1,
+  "id": "2027-qa-802771320-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 480,
+    "created_on": "2026-11-12",
+    "qa_sha256": "031fd3751f2552ef46981a32fb247957cc5e2d94f562c3c1f33dcae6ac4deb18",
+    "answer_sha256": "6bb20584f2111b4c5fd94262cb1ac21d96ed5f6727f1c3b946f958a797930e57",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "最大伸展尺寸是否按机体坐标系的长宽高方向计算？",
+        "answer": "最大伸展尺寸遵循机体坐标系",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p27.b4"
+          }
+        ]
+      }
+    ]
+  }
+}

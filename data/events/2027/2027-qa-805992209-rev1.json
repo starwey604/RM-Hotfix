@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-805992209",
+  "revision": 1,
+  "id": "2027-qa-805992209-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 668,
+    "created_on": "2026-12-04",
+    "qa_sha256": "3deab365d96dbdabda7a4af3effae5260de81452fd3448bbf16473507b787a1b",
+    "answer_sha256": "9ca3e75473543557867e66650e4cc685bee7c9f2f5727d325c0053deeda647e0",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "0x0307 哨兵路径中的“对应操作手选手端”指谁？",
+        "answer": "1.指挥手",
+        "targets": [
+          {
+            "book": "RMUP",
+            "md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+            "block": "p7.b1"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "在联盟赛无对应概念时，0x0307 和 RobotPathPlanInfo 是否仍有效？",
+        "answer": "2.是的，在RMUL中无对应概念的协议在RMUL中是无效或发送的数据无意义的。",
+        "targets": [
+          {
+            "book": "RMUP",
+            "md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+            "block": "p7.b1"
+          }
+        ]
+      }
+    ]
+  }
+}

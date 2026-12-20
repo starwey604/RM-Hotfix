@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802770335",
+  "revision": 1,
+  "id": "2027-qa-802770335-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 467,
+    "created_on": "2026-11-12",
+    "qa_sha256": "271d3aee6f8311a42fc22641da6d7d856034c3adec80fbe24f7ab13110baed50",
+    "answer_sha256": "5254ebc8b4b458676041e12152e2f85a11cd632c73951e49d16a82f0ef7d5692",
+    "units": [
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "底盘结构如何判定，是否包含装甲模块及保险杠？",
+        "answer": "2、底盘结构如定义描述，包含装甲模块及保险杠",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p62.b3"
+          }
+        ]
+      }
+    ]
+  }
+}

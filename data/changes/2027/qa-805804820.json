@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-805804820",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "805804820",
+    "number": 657,
+    "created_at": "2026-12-03T17:48:50",
+    "question": "组委会您好，制作规范手册中仅规范了荧光充能装置的安装位置要求，并未规范其具体长、宽、高、厚度等尺寸要求。是否可以理解为，灯板只需满足安装规范，灯板具体尺寸形状可以根据参赛队的机器人自行设计。",
+    "answer": "是的，亮度需满足自测要求。"
+  },
+  "qa_sha256": "86c5889ea9c93ae09bf50247d98637771998fcc0becab3618a7c06e4859bf952",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "题述灯板的尺寸形状能否自行设计，亮度如何验证？",
+      "start": 0,
+      "answer": "是的，亮度需满足自测要求。",
+      "kind": "clarification",
+      "evidence": "是的，亮度需满足自测要求。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S53",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "aaaca30453fc248851872e91a589a987935704383ef0305399ed9b2f7ca4474e"
+      },
+      "related_targets": []
+    }
+  ]
+}

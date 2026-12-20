@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986785",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986785",
+    "number": 66,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "1.空中机器人之间是否允许通讯2.前瞻中提到的“机库可以给空中机器人提供初始动力”是否仍在允许范围",
+    "answer": "1.可以。参考制作规范S22\n2.允许。要求（方向限于机库竖直法线 15°张角以内）与前瞻中相同，正式版手册后续版本会补充该部分描述。"
+  },
+  "qa_sha256": "f9db0aca58ba5e48a2520dd3e2f907b378d76ddf5230328eb02df8236b4bb0ef",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人之间是否允许通讯？",
+      "start": 0,
+      "answer": "1.可以。参考制作规范S22",
+      "kind": "clarification",
+      "evidence": "1.可以。参考制作规范S22",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S22",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "机库给空中机器人提供初始动力是否仍在允许范围？",
+      "start": 15,
+      "answer": "2.允许。要求（方向限于机库竖直法线 15°张角以内）与前瞻中相同，正式版手册后续版本会补充该部分描述。",
+      "kind": "clarification",
+      "evidence": "2.允许。要求（方向限于机库竖直法线 15°张角以内）与前瞻中相同，正式版手册后续版本会补充该部分描述。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S82",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e9bdf8879b7f9967cfdc5b2304053eafc5f2c8c33451df40c4fa3555b650375c"
+      },
+      "related_targets": []
+    }
+  ]
+}

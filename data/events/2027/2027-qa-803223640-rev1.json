@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-803223640",
+  "revision": 1,
+  "id": "2027-qa-803223640-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 498,
+    "created_on": "2026-11-16",
+    "qa_sha256": "11630f59528033f8f449f6ef86c1fba64d4265becd75aae678e86af704ecc3d2",
+    "answer_sha256": "bb811bebc671498af6c5c6306419c64e01a5da728365011d111abf79f16ba8f3",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "0x0301 接收限额适用哪些子内容 ID，超限如何处理？",
+        "answer": "1.仅0x0301中“多机通信”的部分，即0x0301中子内容ID0x0200~0x02FF的部分\n2.以手册描述为准即可\n3.\na整包丢弃\nb是1000ms\nc队列形式",
+        "targets": [
+          {
+            "book": "RMUP",
+            "md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+            "block": "p25.b1"
+          }
+        ]
+      }
+    ]
+  }
+}

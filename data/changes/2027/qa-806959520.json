@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-806959520",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "806959520",
+    "number": 717,
+    "created_at": "2026-12-10T17:49:14",
+    "question": "固定发射机构的支架是否可以通过胶类或者粘性类物质固定在工作台上，但取下后不会留有痕迹",
+    "answer": "参考S57 禁止使用任何胶类、黏性材料连接机器人与场地或场地道具"
+  },
+  "qa_sha256": "750bc053ea5a72d26fed6729013487685beb295895484d4335aa2ea3d0314057",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "固定发射机构的支架能否用胶类或粘性物质固定在工作台上且取下无痕？",
+      "start": 0,
+      "answer": "参考S57 禁止使用任何胶类、黏性材料连接机器人与场地或场地道具",
+      "kind": "clarification",
+      "evidence": "参考S57 禁止使用任何胶类、黏性材料连接机器人与场地或场地道具",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S57",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "9507547aa61d25112ec558006323bcfc352824d12922c70c821a20325e40fa09"
+      },
+      "related_targets": []
+    }
+  ]
+}

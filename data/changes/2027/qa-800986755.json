@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986755",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "800986755",
+    "number": 36,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "s66提到除雷达系统、自定义终端、模块化42mm发射机构外，机器人在尺寸发生变化时不得被拆分为独立单体；同时连接结构需满足下列要求： 禁止使用柔性牵引连接（例如：线缆、绳索、链条、皮带）、依赖吸附/摩擦维持的连接（例如：吸盘、磁吸、仅靠摩擦力的连接）。 是否代表可以用磁吸对模块化42mm发射器机构进行辅助定位",
+    "answer": "模块化42mm发射机构可以使用磁吸进行连接"
+  },
+  "qa_sha256": "578cf38728b26d552f27251237002f02a06ea971deef1b9771270087ba87a9d9",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "模块化42mm发射机构是否可以使用磁吸进行辅助定位连接？",
+      "start": 0,
+      "answer": "模块化42mm发射机构可以使用磁吸进行连接",
+      "kind": "clarification",
+      "evidence": "模块化42mm发射机构可以使用磁吸进行连接",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S66",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "65572ac75ac4d2ac6615db1f69aec8507211419e8e7b5938ecf5d358da98e9e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

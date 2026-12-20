@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986741",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986741",
+    "number": 22,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "飞机需要通过运算平台来让指挥手发布指令，如果这个运算平台并不承担多机通信的能力，这个运算平台是可以像雷达一样放置于安全员的场外区域还是需要放置于机库",
+    "answer": "需要放置于机库"
+  },
+  "qa_sha256": "c50390bc09f7fe65ec2bc637a40f0c4740a09c6c690b99e0bbaf8a15886c0694",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中系统的运算平台不承担多机通信时，应放在机库还是场外区域？",
+      "start": 0,
+      "answer": "需要放置于机库",
+      "kind": "clarification",
+      "evidence": "需要放置于机库",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p36.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "74e53010fb2a548cce8f3b8a870b697ae1f5a0c07f82a52b1fe1126dc41236e2"
+      },
+      "related_targets": []
+    }
+  ]
+}

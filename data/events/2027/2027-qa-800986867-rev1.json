@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986867",
+  "revision": 1,
+  "id": "2027-qa-800986867-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 148,
+    "created_on": "2026-10-30",
+    "qa_sha256": "f8423b797803a9837e5f22a88d9718203e7dbdad87a2c62bf23905b36d4eaf48",
+    "answer_sha256": "d1482e09901f89e33c278f6b8782a66f0e61b1879790070453fa949763bc33cf",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "空中机器人在机库内与机库通信可采用有线或近场无线通信",
+        "answer": "1、有线或近场通讯均可",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p33.b2"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "机库能否设置辅助降落的视觉特征？",
+        "answer": "2、可以，视觉特征需满足制作规范要求",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S29"
+          }
+        ]
+      }
+    ]
+  }
+}

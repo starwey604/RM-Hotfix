@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802770211",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802770211",
+    "number": 461,
+    "created_at": "2026-11-12T19:13:14",
+    "question": "关于“成品系统：产品单价不得高于8000 元人民币；若在先前购买，价格符合要求，但因市场价格波动，价格上涨，在近期价格不符合要求，应该以什么价格为准",
+    "answer": "若为先前购买的产品，可提供购买记录"
+  },
+  "qa_sha256": "dc381ec6a551fafc0d6e78b6e42251e46459db8ca22fa68bccae62e7a413da7e",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "先前购买但现价超过8000元的成品系统以什么价格为准？",
+      "start": 0,
+      "answer": "若为先前购买的产品，可提供购买记录",
+      "kind": "clarification",
+      "evidence": "若为先前购买的产品，可提供购买记录",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p25.b17",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "87ae0be59df1ed7bda6b95fd18cb716f142342c36d76ba05e8a07ae2190a46a5"
+      },
+      "related_targets": []
+    }
+  ]
+}

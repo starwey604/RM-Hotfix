@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801862333",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801862333",
+    "number": 376,
+    "created_at": "2026-11-05T19:49:40",
+    "question": "手册里面写检录的时候重装要多次拆装发射模块，那么拆卸是机器人自己拆，还是可以人工辅助拆",
+    "answer": "可以人工辅助"
+  },
+  "qa_sha256": "7c82ad6bb3832f2ffd88d5d60649364125b44854ff76e3be340a5dec4da6cbb3",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "检录时多次拆装模块化42mm发射机构是否允许人工辅助？",
+      "start": 0,
+      "answer": "可以人工辅助",
+      "kind": "clarification",
+      "evidence": "可以人工辅助",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p30.b4",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "1a6b3f3a06442010b2cabb77cdd488a1030d9e40938e7907303c7b9cf2887f54"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802770227",
+  "revision": 1,
+  "id": "2027-qa-802770227-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 463,
+    "created_on": "2026-11-12",
+    "qa_sha256": "507b496dab83779ef2d928fd8abe2f3b53944cb058908e2bbdbc8ab7363ba2c0",
+    "answer_sha256": "a0fbd351afeeafbf6886ef2b2d0c0b0d145034e618e3bea5d1dc9ffd48a6f3b9",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "联盟赛准备阶段及比赛开始后，场地人员能否与操作间操作手电话联系？",
+        "answer": "在准备阶段的过程中，允许场地人员与操作间中的操作手进行通讯，在三分钟准备阶段结束后则不允许。",
+        "targets": [
+          {
+            "book": "RMUL",
+            "md5": "d75e932a7d69dd2fa53906dfc67512be",
+            "block": "R14"
+          }
+        ]
+      }
+    ]
+  }
+}

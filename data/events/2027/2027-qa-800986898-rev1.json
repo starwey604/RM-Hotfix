@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986898",
+  "revision": 1,
+  "id": "2027-qa-800986898-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 179,
+    "created_on": "2026-10-30",
+    "qa_sha256": "737896853bbfcd4a6da369c3cd7c50146688544e5d3e7202a37154c857ff64c7",
+    "answer_sha256": "7fc16017907d056231f47f24cb991f6e0e082f8fff5fa0a992da72ac85beccac",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "空中机器人能否用吸盘无损吸附在己方基地或前哨站的飞镖引导灯上并维持到局末？",
+        "answer": "暂无限制，如对场地道具造成影响，将按照规则进行判罚。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "R61"
+          }
+        ]
+      }
+    ]
+  }
+}

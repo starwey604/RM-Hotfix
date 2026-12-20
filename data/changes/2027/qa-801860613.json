@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-801860613",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801860613",
+    "number": 356,
+    "created_at": "2026-11-05T18:43:33",
+    "question": "问题一：操作间内自定义终端有线连接通讯是否不限制线材、通讯带宽和速度，即USB-A、USB-C、HDMI、DP线等；\n问题二：规则手册61页中提到，指挥手与其他三个操作手间有物理隔离，是否会有指定区域连接指挥手的自定义终端与其他机器人的自定义终端；\n问题三：请问指挥手的官方客户端内容显示内容是什么\n问题四：规则手册74、95页中提到，当基地血量为4000时，此时复活读条为λ/0.4，此时每秒复活读条增加4，是否意味着可以将基地血量卡在4000以上且很接近从而使得对面复活时间被拉长接近四倍，且此时是否允许己方机器人击打己方基地从而实现更快速的复活",
+    "answer": "1.不限。\n2.隔离不会影响自定义终端间的连接。\n3.以后续客户端说明更新为准。\n4.未理解问题，请检查计算是否正确。"
+  },
+  "qa_sha256": "c32ff191b8d2107578b357db92a0ccfd1f32c6532b391d37624434ae179c3d6e",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "操作间自定义终端有线互连是否不限线材、带宽和速度？",
+      "start": 0,
+      "answer": "1.不限。",
+      "kind": "clarification",
+      "evidence": "1.不限。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p29.b10",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "2be8a9adc42ca012dad1d413702114198b34baf342fa27baefbd8e47f93bae88"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "物理隔离是否影响指挥手与其他操作手自定义终端的连接？",
+      "start": 6,
+      "answer": "2.隔离不会影响自定义终端间的连接。",
+      "kind": "clarification",
+      "evidence": "2.隔离不会影响自定义终端间的连接。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p29.b10",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "2be8a9adc42ca012dad1d413702114198b34baf342fa27baefbd8e47f93bae88"
+      },
+      "related_targets": []
+    }
+  ]
+}

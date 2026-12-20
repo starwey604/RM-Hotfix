@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-802369166",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802369166",
+    "number": 416,
+    "created_at": "2026-11-09T18:44:05",
+    "question": "1，当蓝方击毁红方前哨站，但红方并未撤出前哨站控制点即处于红方临时控制的状态，此时基地是否已经丧失100%防御增益\n2，红方为获得基地100%防御增益选择主动撤出控制点，待重建为蓝方前哨站后选择击毁重新重建己方前哨站，将其重新转化为己方完全控制，此时基地是否会恢复100%防御增益\n3，除二所述外，是否还有其余方法重建己方前哨站，从而恢复基地100%防御状态。",
+    "answer": "1.是的\n2.是的\n3.也可以先转化为己方临时控制再击毁前哨站。各路径均需经历击毁重建的过程。"
+  },
+  "qa_sha256": "0264130f09923e177cc2fd6a0abed4d6075a1cd52b0d5c4b1618599c8c3af597",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "击毁红方前哨站后红方仍为临时控制，基地是否已失去100%防御增益？",
+      "start": 0,
+      "answer": "1.是的",
+      "kind": "clarification",
+      "evidence": "1.是的",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p95.b5",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "3481b1e9691ceff745ffb0df993f2e25cb8e1cf9e8846dc0925e81207a6d79ec"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "前哨站重建为蓝方后再击毁重建为己方完全控制，基地是否恢复100%防御增益？",
+      "start": 5,
+      "answer": "2.是的",
+      "kind": "clarification",
+      "evidence": "2.是的",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p95.b5",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "3481b1e9691ceff745ffb0df993f2e25cb8e1cf9e8846dc0925e81207a6d79ec"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "除题述路径外，先转己方临时控制再击毁前哨站能否重建并恢复基地100%防御？",
+      "start": 10,
+      "answer": "3.也可以先转化为己方临时控制再击毁前哨站。各路径均需经历击毁重建的过程。",
+      "kind": "clarification",
+      "evidence": "3.也可以先转化为己方临时控制再击毁前哨站。各路径均需经历击毁重建的过程。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p97.b12",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "66ac8f978a7bdf32efdf3cb859cbb175ee5009d2c0c9ca15366c8f03b5bf1cbc"
+      },
+      "related_targets": []
+    }
+  ]
+}

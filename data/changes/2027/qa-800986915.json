@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986915",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986915",
+    "number": 196,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "留在工作台上的子机器人尺寸重量是否有限制，如果有，是按照模块化发射机构的要求（如投影不能超出工作台/重量尺寸等），还是另外的限制条件",
+    "answer": "留存部分仍需在工作台上，此外重量、尺寸、投影无限制。"
+  },
+  "qa_sha256": "cdca271a784630a1a18117893c44be69aff174ebd07d5df4e9cf54c6012d5c6d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人分解后留在工作台的子机器人是否有尺寸、重量或投影限制",
+      "start": 0,
+      "answer": "留存部分仍需在工作台上，此外重量、尺寸、投影无限制。",
+      "kind": "clarification",
+      "evidence": "留存部分仍需在工作台上，此外重量、尺寸、投影无限制。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R46",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "28385e6a319acd53667a44e1c5a3b1bdb00cea49cb20b4e4902cc51487f3dd25"
+      },
+      "related_targets": []
+    }
+  ]
+}

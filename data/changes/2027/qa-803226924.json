@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803226924",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803226924",
+    "number": 514,
+    "created_at": "2026-11-16T18:18:08",
+    "question": "重装机器人往往具有机械臂结构，在检录重装机器人伸展尺寸时，检录人员会用手拿着我的机械臂使它伸展到最大距离观察是否超过伸展尺寸，那么拿机械臂的力大概是多大呢。如果要求是以一个多少N左右的力去拉机械臂，请说明具体多少N",
+    "answer": "无法告知具体为多少N，以实际检录为准"
+  },
+  "qa_sha256": "41af2a77eca56d37408863a941ab7b1ca91a52d74b39f94da470a84d62fd4566",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人检录伸展尺寸时用手拉伸机械臂的力是否有具体N值？",
+      "start": 0,
+      "answer": "无法告知具体为多少N，以实际检录为准",
+      "kind": "clarification",
+      "evidence": "无法告知具体为多少N，以实际检录为准",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p27.b3",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "491515486f9b4fe549ccc0c20bcbc230c55d7ccc6c7ebd24dfa3f76a24d88cd4"
+      },
+      "related_targets": []
+    }
+  ]
+}

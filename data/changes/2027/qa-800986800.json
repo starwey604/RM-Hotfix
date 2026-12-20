@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986800",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986800",
+    "number": 81,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "正常自主降落至比赛场地中，系统正常、未被罚下能否二次起飞",
+    "answer": "可以"
+  },
+  "qa_sha256": "a21c2d424c319f551bf187e0937c47c58e2580e920939150edfff3aa69295125",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "正常自主降落且系统正常、未被罚下的空中系统能否再次起飞？",
+      "start": 0,
+      "answer": "可以",
+      "kind": "clarification",
+      "evidence": "可以",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p132.b11",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "09419d988742dc3803ecccc00a05360afd5b8e1895b097c3cda276403aed6aad"
+      },
+      "related_targets": []
+    }
+  ]
+}

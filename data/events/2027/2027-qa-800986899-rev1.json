@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986899",
+  "revision": 1,
+  "id": "2027-qa-800986899-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 180,
+    "created_on": "2026-10-30",
+    "qa_sha256": "9d357c08d15c5a9a9f2d8617ea6ca4b1a057477d0335ee6cea7aeba968b460b2",
+    "answer_sha256": "e0dc99b00d658e7713911e4cbdfaa42b61f69c06474d91bd8aaa4527848f67d5",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "完成发射机构装配后，遗留的辅助安装机构或拆下的子模块是否必须始终不超出工作台俯视投影范围？",
+        "answer": "仍需在工作台上，但此时可以超出俯视投影范围。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "R46"
+          }
+        ]
+      }
+    ]
+  }
+}

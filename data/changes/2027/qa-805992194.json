@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-805992194",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "805992194",
+    "number": 662,
+    "created_at": "2026-12-04T20:41:03",
+    "question": "请问能否提供基地护甲展开后，外部灯条的位置信息",
+    "answer": "装甲模块灯条位置可以根据已有标注信息进行计算得出。"
+  },
+  "qa_sha256": "04fcc5d350630648d7bd7c2a50de69c0a9852a596becd273b762b2a5a560abf8",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "基地护甲展开后外部灯条位置能否根据已有标注信息计算？",
+      "start": 0,
+      "answer": "装甲模块灯条位置可以根据已有标注信息进行计算得出。",
+      "kind": "clarification",
+      "evidence": "装甲模块灯条位置可以根据已有标注信息进行计算得出。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p39.b2",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "c6a6fc8d5c3a0de2a41133341d29781a0de01756413983dbb74016028b4fd572"
+      },
+      "related_targets": []
+    }
+  ]
+}

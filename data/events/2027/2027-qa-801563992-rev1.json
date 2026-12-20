@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-801563992",
+  "revision": 1,
+  "id": "2027-qa-801563992-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 323,
+    "created_on": "2026-11-03",
+    "qa_sha256": "0e5ae3667622a0022738790c454ee83f448d9b5c0af3bb8a06121948b061311d",
+    "answer_sha256": "f6acaf34b1f6b0bb58a13a3b25f5e4161f032d5adc0c962d632f270206816884",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "禁用机载 Wi-Fi/蓝牙是否满足 S22？",
+        "answer": "一、系统禁用满足S22要求",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S22"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "装甲接触事件如何计数、判定及最小检测间隔？",
+        "answer": "二、均以装甲模块判定为准，多架同时接触等价于更大接触面积，最小检测间隔不低于200ms",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p65.b9"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "空中机器人冲击伤害是否受自适应装甲加固区影响？",
+        "answer": "三、空中机器人冲击伤害不受自适应装甲机制影响",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p73.b2"
+          }
+        ]
+      },
+      {
+        "id": "u4",
+        "kind": "clarification",
+        "focus": "红蓝方通信光源的波长或色度有无规定？",
+        "answer": "四：\n1.无规定",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S81"
+          }
+        ]
+      },
+      {
+        "id": "u5",
+        "kind": "under_review",
+        "focus": "通信灯颜色检录采用目视、色度还是光谱测量？",
+        "answer": "2.参照后续更新的自测要求",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S81"
+          }
+        ]
+      },
+      {
+        "id": "u6",
+        "kind": "clarification",
+        "focus": "机库端通信光源是否必须采用队伍红/蓝色？",
+        "answer": "3.允许使用其他颜色",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S81"
+          }
+        ]
+      },
+      {
+        "id": "u7",
+        "kind": "clarification",
+        "focus": "S80 航行外观灯目标 RGB 是否适用于 S81 通信灯？",
+        "answer": "4.适用",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S81"
+          }
+        ]
+      }
+    ]
+  }
+}

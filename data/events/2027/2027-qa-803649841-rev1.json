@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-803649841",
+  "revision": 1,
+  "id": "2027-qa-803649841-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 561,
+    "created_on": "2026-11-19",
+    "qa_sha256": "af2695795648e2f6fdb2d728a25726c0fb2bedb734b08d6f061edddb552625a4",
+    "answer_sha256": "61ce941b2a8af9c575136d86d9d23938decdbd406e9f13934889f6e6ea3ebc0e",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "测速模块灯条一侧完全遮挡、另一侧遮挡50%以上能否通过检录？",
+        "answer": "可以，但不建议",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p75.b15"
+          }
+        ]
+      }
+    ]
+  }
+}

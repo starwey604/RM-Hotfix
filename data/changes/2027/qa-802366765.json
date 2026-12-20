@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-802366765",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802366765",
+    "number": 397,
+    "created_at": "2026-11-09T18:04:34",
+    "question": "按照规则，重装机器人在补给区处于无敌状态，在装配区每个装配等级会获得45秒无敌时间\n问题一：该无敌状态是否持续整个比赛，即七分钟内只要重装机器人在补给区就处于无敌状态；\n问题二：处于补给区和装配区的无敌状态时，红方对蓝方重装机器人进行击打，此时红方是否会累积命中率和散布圆半径，是否可以通过这种方法刷命中率和散布圆半径；\n问题三：接问题二，由于此时未造成血量变化，此时是否会正常给蓝方重装机器人上报装甲板被击打位置（通讯协议0x0206）；",
+    "answer": "1.当前如此，后续以最新版本手册为准即可。\n2.会累积。\n3.命中判定与实际机制上是否造成伤害无关。"
+  },
+  "qa_sha256": "89aba89aeadb85844dc377b2ffcb9aa0f07c903310159d35cf0f6e19fefe6a74",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人激活补给区增益点时，无敌状态能否持续生效？",
+      "start": 0,
+      "answer": "1.当前如此，后续以最新版本手册为准即可。",
+      "kind": "clarification",
+      "evidence": "1.当前如此，后续以最新版本手册为准即可。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p108.b4",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "adf5eeff221a091855049bf5432aaf3a2a44ed2e3abdcb336ff048d5d2a20855"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "重装机器人处于无敌状态时，攻击它是否仍会累积命中率和散布圆半径？",
+      "start": 22,
+      "answer": "2.会累积。",
+      "kind": "clarification",
+      "evidence": "2.会累积。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p73.b11",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "8c5a0e3628850c6a4daae1011f3b2324faf18945f000dcbd35c244d2c8d5d4f3"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "未造成血量变化时，装甲板被击打位置是否仍会通过0x0206正常上报？",
+      "start": 29,
+      "answer": "3.命中判定与实际机制上是否造成伤害无关。",
+      "kind": "clarification",
+      "evidence": "3.命中判定与实际机制上是否造成伤害无关。",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p17.b3",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "dea1f4414b87aad37ca9d6209726ceff3aad980d019f7eab30b8ce9fc06b02cf"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-807572642",
+  "revision": 1,
+  "id": "2027-qa-807572642-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 727,
+    "created_on": "2026-12-14",
+    "qa_sha256": "4e695e6e249094ae81cc11ed608dc0c03190c57383a3abaeb9507e058de3ca98",
+    "answer_sha256": "fa271bf4e5c5fe71a6ed81a5608e8174941de27f5321660bb9219f0199b95da6",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "题述 Odin1 是否属于成品系统？",
+        "answer": "属于成品系统",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p25.b2"
+          }
+        ]
+      }
+    ]
+  }
+}

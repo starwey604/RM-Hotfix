@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986951",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986951",
+    "number": 232,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "关于模块化 42mm 发射机构的数量与登记注册：\n1.每支参赛队伍在同一赛事阶段可登记注册的模块化 42mm 发射机构数量是否有限制？\n2.备用模块化 42mm 发射机构是否计入\"每队机器人总数 9 台\"的额度？（规则中备用飞镖镖体、备用空中机器人明确不占名额，发射机构是否参照执行？）\n3.每个发射机构的裁判系统机载端模块（42mm 测速模块等）如何计算借用额度，是否占用\"每队至多借用 2 台备用机器人裁判系统\"的名额？",
+    "answer": "1、允许制作备用模块化42mm发射机构，数量要求后续参考规则手册要求\n2、裁判系统不会发放备用测速模块。"
+  },
+  "qa_sha256": "3adb0d2e01276478fb05384118b8a95746ca88a473bfa250b5e96e310c6addca",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "能否制作备用模块化 42 mm 发射机构？",
+      "start": 0,
+      "answer": "1、允许制作备用模块化42mm发射机构",
+      "kind": "clarification",
+      "evidence": "1、允许制作备用模块化42mm发射机构",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p22.b1",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "ce2a9816e6435d174c2c3ec77365778d88faafa22718202d7b9bbb3e890dc266"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "备用模块化发射机构的数量限制何时明确？",
+      "start": 20,
+      "answer": "数量要求后续参考规则手册要求",
+      "kind": "under_review",
+      "evidence": "数量要求后续参考规则手册要求",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p22.b1",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "ce2a9816e6435d174c2c3ec77365778d88faafa22718202d7b9bbb3e890dc266"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "是否会发放备用测速模块，是否占用备用机器人裁判系统借用额度？",
+      "start": 35,
+      "answer": "2、裁判系统不会发放备用测速模块。",
+      "kind": "clarification",
+      "evidence": "2、裁判系统不会发放备用测速模块。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p119.b2",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "855bb394769b79f7ecaf4b64333da6d39d97e167eeee73ccd8fdcbdf39d79ad4"
+      },
+      "related_targets": []
+    }
+  ]
+}

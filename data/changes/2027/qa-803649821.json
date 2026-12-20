@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "id": "qa-803649821",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803649821",
+    "number": 558,
+    "created_at": "2026-11-19T17:31:40",
+    "question": "裁判系统的供电是否可以自己提供12V电源，仅保留航空线中CAN线的部分",
+    "answer": "仅模块化42mm发射机构的裁判系统可自行供电，但也需要做电气隔离。\n需注意，模块化42mm发射机构不允许安装电池"
+  },
+  "qa_sha256": "7de46bf39c67a181d999e3444b40062e039c556e57d3f816028a8fbe9fcba1e6",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "模块化 42 mm 发射机构哪些部分能自行供电，能否安装电池？",
+      "start": 0,
+      "answer": "仅模块化42mm发射机构的裁判系统可自行供电，但也需要做电气隔离。\n需注意，模块化42mm发射机构不允许安装电池",
+      "kind": "clarification",
+      "evidence": "仅模块化42mm发射机构的裁判系统可自行供电，但也需要做电气隔离。\n需注意，模块化42mm发射机构不允许安装电池",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "p30.b3",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "5b799e58422223f9bacdc0830789b9efa923a073871caf9d48e1f1a56e87634d"
+        }
+      ]
+    }
+  ]
+}

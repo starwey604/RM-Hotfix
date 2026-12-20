@@ -1,0 +1,103 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986789",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "800986789",
+    "number": 70,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "对于重装机器人，是否允许制作辅助装配模块，在准备阶段与42mm发射模块一同放置在工作台上，在比赛中起辅助装配42mm发射模块，并在安装结束后留在工作台上？如果允许，重量和尺寸是与42mm发射机构一同测量还是独立测量？是否允许独立供电和与重装机器人的通信功能？该机构工作时机构的投影能否伸出工作台的边界？",
+    "answer": "问题1：允许\n问题2：重量和尺寸计入模块化42mm发射机构\n问题3：不允许独立供电，允许有线通信\n问题4：工作时可以"
+  },
+  "qa_sha256": "b6554c5756edb1c18dc722739c5ced229cae6f1a7849a3bcdc3fac67c5e982da",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人是否允许设置辅助装配模块，并在安装后留在工作台上？",
+      "start": 0,
+      "answer": "问题1：允许",
+      "kind": "clarification",
+      "evidence": "问题1：允许",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p39.b2",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "369e078628ce9775d1dcebe1f243b5268de73c29e14086ec32669307cb7d5fc6"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "辅助装配模块的重量和尺寸是否计入模块化42mm发射机构？",
+      "start": 7,
+      "answer": "问题2：重量和尺寸计入模块化42mm发射机构",
+      "kind": "clarification",
+      "evidence": "问题2：重量和尺寸计入模块化42mm发射机构",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p30.b3",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "5b799e58422223f9bacdc0830789b9efa923a073871caf9d48e1f1a56e87634d"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "辅助装配模块是否允许独立供电？",
+      "start": 30,
+      "answer": "问题3：不允许独立供电，",
+      "kind": "clarification",
+      "evidence": "问题3：不允许独立供电，",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p30.b3",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "5b799e58422223f9bacdc0830789b9efa923a073871caf9d48e1f1a56e87634d"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "辅助装配模块是否允许与重装机器人有线通信？",
+      "start": 42,
+      "answer": "允许有线通信",
+      "kind": "clarification",
+      "evidence": "允许有线通信",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p39.b2",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "369e078628ce9775d1dcebe1f243b5268de73c29e14086ec32669307cb7d5fc6"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S145",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "status": "published",
+      "focus": "工作时辅助装配模块的投影能否临时伸出工作台边界？",
+      "start": 49,
+      "answer": "问题4：工作时可以",
+      "kind": "clarification",
+      "evidence": "问题4：工作时可以",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "R39",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "28385e6a319acd53667a44e1c5a3b1bdb00cea49cb20b4e4902cc51487f3dd25"
+      },
+      "related_targets": []
+    }
+  ]
+}

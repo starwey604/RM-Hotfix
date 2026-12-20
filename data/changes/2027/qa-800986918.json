@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986918",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "800986918",
+    "number": 199,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "关于舵向功率不计入底盘功率，那么舵向电机电源应该接入裁判电源管理模块哪个电源输出端",
+    "answer": "使用继电器通过Chassis接口进行控制"
+  },
+  "qa_sha256": "7f9e971601babc9e97b3d4596d8111b415f3abfa6e3efca2d30156171ff04f87",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "舵向电机电源应接入哪个电源输出端并如何控制",
+      "start": 0,
+      "answer": "使用继电器通过Chassis接口进行控制",
+      "kind": "clarification",
+      "evidence": "使用继电器通过Chassis接口进行控制",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S113",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "c8c188c3206e0e7cd0c8972bc8cf0f6c1921d6b36e82d671baf3e1562c241c97"
+      },
+      "related_targets": []
+    }
+  ]
+}

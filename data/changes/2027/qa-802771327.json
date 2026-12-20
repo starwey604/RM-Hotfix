@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802771327",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802771327",
+    "number": 481,
+    "created_at": "2026-11-12T19:51:05",
+    "question": "根据答疑编号185，若机器人底盘为舵轮底盘，已知大YAW在伸展尺寸要求2时作为底盘锁定部分，那么在实际检录时是可以如图所示选择大YAW在一个可以满足伸展尺寸的位置进行锁定吗，若不可以是否能告知有大YAW结构的重装机器人该如何满足伸展尺寸要求2",
+    "answer": "仅底盘锁定，如机械臂有云台结构需做好限位保障不超出最大伸展尺寸。"
+  },
+  "qa_sha256": "f6811e4250edaf2c1fc039af0acbeab01afc7df48ac3280c18746c2d480222eb",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "锁定底盘后，机械臂上的云台是否需要限位？",
+      "start": 0,
+      "answer": "仅底盘锁定，如机械臂有云台结构需做好限位保障不超出最大伸展尺寸。",
+      "kind": "clarification",
+      "evidence": "仅底盘锁定，如机械臂有云台结构需做好限位保障不超出最大伸展尺寸。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S68",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e04586f46461ce5095cb827a263d876d422a9de03cd165b48683fdb42d25e75d"
+      },
+      "related_targets": []
+    }
+  ]
+}

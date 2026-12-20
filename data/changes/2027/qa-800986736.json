@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986736",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "800986736",
+    "number": 17,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "可以在官方图传的基础上加装一个自制图传吗，使用WiFi通讯",
+    "answer": "不满足制作规范中S22的要求"
+  },
+  "qa_sha256": "bace2a6b80bbb707cff815936e1a7f6e6296b667d647d821ae23e50fc5788a8d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "能否在官方图传基础上加装使用WiFi通讯的自制图传？",
+      "start": 0,
+      "answer": "不满足制作规范中S22的要求",
+      "kind": "clarification",
+      "evidence": "不满足制作规范中S22的要求",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S22",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+      },
+      "related_targets": []
+    }
+  ]
+}

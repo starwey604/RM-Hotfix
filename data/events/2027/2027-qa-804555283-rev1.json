@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-804555283",
+  "revision": 1,
+  "id": "2027-qa-804555283-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 603,
+    "created_on": "2026-11-26",
+    "qa_sha256": "b572194812fb57febe2247e6098510623bd47ba05534c37eb3b457efc2827d6a",
+    "answer_sha256": "70f5df6bfed21bbd84bafd65317b2584a996e660b8c0f996942ce54f91c7f194",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "42mm模块辅助安装机构能否超出工作台投影且低于台面；有无下探/外伸/离地/持续时间限制及安装后要求",
+        "answer": "1.允许。\n2.无此类定义，请勿引入规则中未描述的概念。\n3.安装完成后剩余的子部件需仍在工作台上。即：可以超出平面，但不能落至地面",
+        "targets": [
+          {
+            "book": "RMUL",
+            "md5": "d75e932a7d69dd2fa53906dfc67512be",
+            "block": "R39"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986952",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "800986952",
+    "number": 233,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "请问新装甲板上的支撑架上面还留有给灯条安装的孔距吗",
+    "answer": "未留有"
+  },
+  "qa_sha256": "36f21667cc0c4813ffef48ffe5b8582ae0e984c3904629f7f82b26d20e698012",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "新装甲板支撑架是否留有安装灯条的孔距",
+      "start": 0,
+      "answer": "未留有",
+      "kind": "clarification",
+      "evidence": "未留有",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S118",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "5ccab884303ffdd8e8e1e92ed46aaf01c472c97a94393e721e08a4f11a81f4f1"
+      },
+      "related_targets": []
+    }
+  ]
+}

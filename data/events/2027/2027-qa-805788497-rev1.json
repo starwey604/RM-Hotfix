@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-805788497",
+  "revision": 1,
+  "id": "2027-qa-805788497-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 649,
+    "created_on": "2026-12-03",
+    "qa_sha256": "a1710d089d47bce496f8d6e7d48186e3b6305a8e2173e0c963d4cef9ff841b85",
+    "answer_sha256": "5122309c1aa82f95c299425c3e368865b25bb4a64919c2dc47f51e5dea387abd",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "原创机器人由本队首次上场后，下一赛季可否继续使用？",
+        "answer": "机器人的知识产权归属为首次上场的队伍，如26赛季完全原创并首次上场，27赛季该队伍可以正常使用并上场。",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S63"
+          }
+        ]
+      }
+    ]
+  }
+}

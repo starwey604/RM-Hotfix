@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-805992190",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "805992190",
+    "number": 660,
+    "created_at": "2026-12-04T20:40:32",
+    "question": "根据规则中云台充分再设计判定条款，其中云台电机传动方式变化一条：区分直驱、带轮、连杆、齿轮等传动方式（不含带轮、齿轮、链轮之间互换）。现咨询判定标准：\n1. 带有集成减速箱的电机，电机输出端直接连接 Pitch 轴传动轴，该形式判定为直连（直驱）还是齿轮传动？\n2. 若上述结构判定为直连，是否所有带集成减速箱的步进电机直接连接驱动轴的方案，都属于条款定义的直连？\n3. 是否只有无减速箱的电机直接连接驱动轴，才属于本条规则定义的直驱？",
+    "answer": "1.直驱\n2.是\n2.不是"
+  },
+  "qa_sha256": "c073b9863e4638387221a1206eaafc98c70b17c646614a14d9db140aaa1b1020",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "带集成减速箱的电机直接连接 Pitch 轴是否属于直驱传动方式",
+      "start": 0,
+      "answer": "1.直驱\n2.是\n2.不是",
+      "kind": "clarification",
+      "evidence": "1.直驱\n2.是\n2.不是",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p22.b19",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "be6ac2fb3067324633a1e4cf56da361453c93d6c9e4c658ada6a870a09507d71"
+      },
+      "related_targets": []
+    }
+  ]
+}

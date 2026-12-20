@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986904",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986904",
+    "number": 185,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "根据重装伸展尺寸的要求2，请问重装如果有大yaw的结构能实现小陀螺，大yaw 算是底盘结构锁定还是算是活动结构需要给限位来满足伸展尺寸",
+    "answer": "底盘结构锁定"
+  },
+  "qa_sha256": "3f0b24a4be39575149fd309de0d73c4e0d5962c3b0acf232ead26b610fe23960",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人可小陀螺的大Yaw结构，在最大伸展尺寸要求2下算底盘结构锁定还是需限位的活动结构？",
+      "start": 0,
+      "answer": "底盘结构锁定",
+      "kind": "clarification",
+      "evidence": "底盘结构锁定",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p28.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "40e98a542e599672100fb9028991414cfac757781208e961f879f956db5aec63"
+      },
+      "related_targets": []
+    }
+  ]
+}

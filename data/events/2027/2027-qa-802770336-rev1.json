@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802770336",
+  "revision": 1,
+  "id": "2027-qa-802770336-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 468,
+    "created_on": "2026-11-12",
+    "qa_sha256": "f9abd3ac45ae84b868716f8788535537d06f8a8c0695cdc44e4d8d2f2b8cbde2",
+    "answer_sha256": "f84e86e268767d0c0824e58a4fdf934f1641cbaa0689adf0263fb65a8eadd545",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "Lighthouse 基站红外激光发射与手柄光学接收是否属于 S50 禁止的无线发射/接收方式？",
+        "answer": "1.不属于，但需注意此基站所发射的红外激光需满足S28条例",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S50"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "基站内置蓝牙模块但不主动使用蓝牙通信，是否仍认定为违规？",
+        "answer": "2.不会认定违规",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S50"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "手柄采用 USB 有线通信时，是否允许将 Lighthouse 基站及手柄作为自定义终端的一部分带入操作间使用？",
+        "answer": "3.允许",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S50"
+          }
+        ]
+      }
+    ]
+  }
+}

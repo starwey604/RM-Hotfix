@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802770178",
+  "revision": 1,
+  "id": "2027-qa-802770178-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 455,
+    "created_on": "2026-11-12",
+    "qa_sha256": "c58c1b7688c492fab14451a5be3ba352fea66e79f5947ce4cabe8ea91a5c1a20",
+    "answer_sha256": "31245bd1af2cb74a50de8e5503ee13d35c214c1683a9faa017680e7425b7b452",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "最大伸展尺寸中的长、宽、高如何定义？",
+        "answer": "1.长宽高的定义有给出，请自行查阅手册；",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p27.b4"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "对伸展尺寸要求 1，在底盘着地的前提下，任意姿态都不超限是否符合要求？",
+        "answer": "2.在底盘着地的任何姿态下，不超出对应尺寸限制，即符合制作规范",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p28.b1"
+          }
+        ]
+      }
+    ]
+  }
+}

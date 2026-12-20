@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986851",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986851",
+    "number": 132,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "1.s153中描述 定位模块周边 100mm 范围内不得存在会产生强烈磁场的磁体、导磁体、易被磁化的物体或部件，如电机。机器人过洞时电机能否短暂进入100mm的范围内  \n2.能否在制作规范手册中加入机器人过洞时各裁判系统可短暂违反的安装规范",
+    "answer": "1、在机器人通过隧道时，定位模块允许被短暂遮挡，但需注意在非通过隧道时满足规范要求，否则将受到判罚\n2、需求已收到后续将评估进行"
+  },
+  "qa_sha256": "63443319b84a67ca96e7b671a1965cf54a97f401bd7de44b68f0d30ddec1ece2",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机器人通过隧道时是否允许短暂遮挡定位模块？",
+      "start": 0,
+      "answer": "1、在机器人通过隧道时，定位模块允许被短暂遮挡，但需注意在非通过隧道时满足规范要求，否则将受到判罚",
+      "kind": "clarification",
+      "evidence": "1、在机器人通过隧道时，定位模块允许被短暂遮挡，但需注意在非通过隧道时满足规范要求，否则将受到判罚",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p46.b8",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "465c178a9c51a7b2987c154ef24b4be459775625621be346ceaf0c33154e084f"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "能否在制作规范手册中加入机器人过洞时各裁判系统可短暂违反的安装规范？",
+      "start": 50,
+      "answer": "2、需求已收到后续将评估进行",
+      "kind": "under_review",
+      "evidence": "2、需求已收到后续将评估进行",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p46.b8",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "465c178a9c51a7b2987c154ef24b4be459775625621be346ceaf0c33154e084f"
+      },
+      "related_targets": []
+    }
+  ]
+}

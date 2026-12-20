@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803219825",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803219825",
+    "number": 490,
+    "created_at": "2026-11-16T16:32:57",
+    "question": "以相机图传模块（发送端）底面中心为顶点，应存在一个母线与相机图传模块（发送端）底面平行且位于相机正前方，锥角为 60°（立体角为 π(2-√3) sr）且无限延伸范围内无导电材料遮挡的锥体。\n若在折叠时锥体干涉到装甲板是否为违规，或者说装甲板是否视为导电材料",
+    "answer": "此情况属于违规"
+  },
+  "qa_sha256": "7f87424d334dc1ace1d2f870d545fac2b702a82d48bf472ca5234870e31c994d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "折叠时相机图传模块（发送端）前方锥体与装甲板干涉是否违规",
+      "start": 0,
+      "answer": "此情况属于违规",
+      "kind": "clarification",
+      "evidence": "此情况属于违规",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p81.b9",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "d2c210ce980317912e1af413b7305bbb5639d5c4533f4d2493d654856f273000"
+      },
+      "related_targets": []
+    }
+  ]
+}

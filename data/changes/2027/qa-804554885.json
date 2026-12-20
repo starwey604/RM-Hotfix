@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-804554885",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "804554885",
+    "number": 601,
+    "created_at": "2026-11-26T17:26:23",
+    "question": "在机器人阵亡时候能否给底盘的舵向电机或足式机器人的关节电机发送失能，而不是断电处理",
+    "answer": "需断电"
+  },
+  "qa_sha256": "5666623216a1bdde23f8c3189595ffce930aeff5a0fd8880d81a6671ac01fcbb",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机器人阵亡时，能否仅向底盘的舵向电机或足式关节电机发送失能而非断电？",
+      "start": 0,
+      "answer": "需断电",
+      "kind": "clarification",
+      "evidence": "需断电",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p18.b1",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "87e1be787342d62c5e02cc86cecf671198dc548872fc639143cc8972b3c575a2"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802769773",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802769773",
+    "number": 442,
+    "created_at": "2026-11-12T19:00:35",
+    "question": "基地增益点能否在对方前哨站没有被击毁时占领",
+    "answer": "可以。"
+  },
+  "qa_sha256": "3889c11b6cae0aa24baf638d04e422584d06619de0fa7ee7a96344979f2cad20",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "对方前哨站未被击毁时，能否占领/激活基地增益点？",
+      "start": 0,
+      "answer": "可以。",
+      "kind": "clarification",
+      "evidence": "可以。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p106.b8",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "a317f30df4e392ab17af91482bfdb2267c7f1c276c99c7c651e7b4468fb36f21"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986793",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "800986793",
+    "number": 74,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "模块化42mm发射机构设计要求是否可以理解为仅测速模块及摩擦轮部分即可",
+    "answer": "可以"
+  },
+  "qa_sha256": "658652bf5b9e7ccc57f9e25136e32d4ec6a28fa60648bacfa5ea9a721771b383",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "模块化42mm发射机构的设计要求是否可理解为仅测速模块及摩擦轮部分即可？",
+      "start": 0,
+      "answer": "可以",
+      "kind": "clarification",
+      "evidence": "可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S69",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8e0d539e8a2d73429bc91288dbe7cd43cc536977b2ace5acdb92f1ca79976820"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986878",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986878",
+    "number": 159,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "在七分钟比赛阶段，无人机是否被允许物理遮挡飞镖靶/基地和前哨装甲板/机器人装甲板。如不允许，如何判定。如允许，正常击打装甲板造成空中机器人故障，或空中机器人与前述各类装甲板发生固连/卡住或挂在装甲板上等状态是否会被判罚。",
+    "answer": "允许遮挡，如照成场地道具损坏会按照规则进行判罚；正常击打空中机器人照成故障无判罚。"
+  },
+  "qa_sha256": "1a933c391ebf9686f2fb2baafd8319e8bc608154fc2d7d6ebc6389179118d4f2",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人遮挡飞镖靶、装甲板等造成场地道具损坏如何判罚？",
+      "start": 0,
+      "answer": "允许遮挡，如照成场地道具损坏会按照规则进行判罚",
+      "kind": "clarification",
+      "evidence": "允许遮挡，如照成场地道具损坏会按照规则进行判罚",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R61",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "cdf0b91d9f0e3f417695e4c4016dead2ae58957c99a1b1d2b5e610e025c21224"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "正常击打空中机器人造成故障是否判罚？",
+      "start": 24,
+      "answer": "正常击打空中机器人照成故障无判罚。",
+      "kind": "clarification",
+      "evidence": "正常击打空中机器人照成故障无判罚。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R61",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "cdf0b91d9f0e3f417695e4c4016dead2ae58957c99a1b1d2b5e610e025c21224"
+      },
+      "related_targets": []
+    }
+  ]
+}

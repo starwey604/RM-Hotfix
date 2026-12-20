@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986917",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986917",
+    "number": 198,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "关于无人机遮挡飞镖引导灯的情况：\n是否允许飞机悬停在绿灯上空完全遮挡，对于使用镖架制导及击打固定靶和随机固定靶的队伍来说，飞镖完全依赖绿灯作为判定标准来发射；完全遮挡后，飞镖完全失去作用，新队伍制作飞镖的意义将不复存在",
+    "answer": "允许。"
+  },
+  "qa_sha256": "56bb856ff926cae09db3b3e627d12224b2cfb77491b69d015a155f18fa9d3e23",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人能否悬停在飞镖引导灯上方将其完全遮挡？",
+      "start": 0,
+      "answer": "允许。",
+      "kind": "clarification",
+      "evidence": "允许。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p97.b4",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "349d46455b44da21d68855307a155c690c20203083a1d7f12af45ce8021196e0"
+      },
+      "related_targets": [
+        {
+          "book": "RMUC",
+          "block": "R61",
+          "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+          "target_sha256": "cdf0b91d9f0e3f417695e4c4016dead2ae58957c99a1b1d2b5e610e025c21224"
+        }
+      ]
+    }
+  ]
+}

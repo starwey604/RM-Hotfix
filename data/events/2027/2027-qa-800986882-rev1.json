@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986882",
+  "revision": 1,
+  "id": "2027-qa-800986882-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 163,
+    "created_on": "2026-10-30",
+    "qa_sha256": "1b3be8d2d587c30876d79afe1a10abe887b61fd0e8c3b7cb2505b637dee126fa",
+    "answer_sha256": "a12b472bf13c99610791392eeaae90ae80a4a6e59316d5b53777f576827355f3",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "可以使用蓝色的天地飞 ET08A 遥控器吗？",
+        "answer": "允许使用",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p14.b4"
+          }
+        ]
+      }
+    ]
+  }
+}

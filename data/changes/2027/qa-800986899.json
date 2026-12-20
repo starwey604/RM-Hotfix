@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986899",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986899",
+    "number": 180,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "重装机器人在工作台上完成发射机构装配后，遗留的辅助安装机构或者本体上拆解下来的子模块，是否要时刻满足不超出工作台俯视投影范围？",
+    "answer": "仍需在工作台上，但此时可以超出俯视投影范围。"
+  },
+  "qa_sha256": "9d357c08d15c5a9a9f2d8617ea6ca4b1a057477d0335ee6cea7aeba968b460b2",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "完成发射机构装配后，遗留的辅助安装机构或拆下的子模块是否必须始终不超出工作台俯视投影范围？",
+      "start": 0,
+      "answer": "仍需在工作台上，但此时可以超出俯视投影范围。",
+      "kind": "clarification",
+      "evidence": "仍需在工作台上，但此时可以超出俯视投影范围。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R46",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "28385e6a319acd53667a44e1c5a3b1bdb00cea49cb20b4e4902cc51487f3dd25"
+      },
+      "related_targets": []
+    }
+  ]
+}

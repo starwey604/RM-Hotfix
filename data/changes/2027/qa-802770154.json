@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802770154",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802770154",
+    "number": 452,
+    "created_at": "2026-11-12T19:09:53",
+    "question": "1.  354答疑提到裁判系统12V电压可以通过其他方式提供，例如:在发射模块上安装24V降12V降压，给42mm测速模块供电，则检录时是否还需要满足“四根线”的数量要求？\n2.  若1需要，如何判定四根线的具体功能？",
+    "answer": "1、不需要，不一定要满足四根线的要求"
+  },
+  "qa_sha256": "469ac4c0b259124221edbe7785df0390660395f253d9c1965924600b3c8cfee5",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "测速模块改用 24 V 降至 12 V 供电，连接线数量是否必须为四？",
+      "start": 0,
+      "answer": "1、不需要，不一定要满足四根线的要求",
+      "kind": "clarification",
+      "evidence": "1、不需要，不一定要满足四根线的要求",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

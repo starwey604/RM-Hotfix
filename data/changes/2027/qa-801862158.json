@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-801862158",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801862158",
+    "number": 373,
+    "created_at": "2026-11-05T19:49:04",
+    "question": "您好，想向组委会咨询 S121 条款的相关疑问：\n根据规则 S121：X 轴上装甲模块几何中心点连线与 Y 轴上装甲模块几何中心点连线需互相垂直；Y 轴装甲单块装甲几何中心相对机体中心，偏移量在 X 轴上的分量不超过 50mm，X 轴装甲同理。\n请问：\n1.是否允许 X 轴装甲组、Y 轴装甲组同时进行偏置？\n2.规则里的 50mm 限制，是指对应坐标轴上的单轴偏移分量，还是 X、Y 偏移分量之和，或是中心点到机体中心的直线距离？\n辛苦解答，谢谢！",
+    "answer": "1.允许\n2.对应坐标轴上的单轴偏移分量"
+  },
+  "qa_sha256": "d93d9573f4d1365b51d8dada7b0ecbcebd824010ba278f3443824d3adb45932d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "是否允许 X 轴装甲组与 Y 轴装甲组同时偏置？",
+      "start": 0,
+      "answer": "1.允许",
+      "kind": "clarification",
+      "evidence": "1.允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S121",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "752b3b8d956eb6f639f53806ce27e8721d93bc7d129681bea6f54080fd8b37fb"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "50mm 限制是指单轴偏移分量、分量之和还是直线距离？",
+      "start": 5,
+      "answer": "2.对应坐标轴上的单轴偏移分量",
+      "kind": "clarification",
+      "evidence": "2.对应坐标轴上的单轴偏移分量",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S121",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "752b3b8d956eb6f639f53806ce27e8721d93bc7d129681bea6f54080fd8b37fb"
+      },
+      "related_targets": []
+    }
+  ]
+}

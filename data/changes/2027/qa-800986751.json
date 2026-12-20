@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986751",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986751",
+    "number": 32,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "表格最大伸展尺寸的备注中，关于跨越地形时尺寸的示例是适用于要求2的，还是适用于要求1和要求2的",
+    "answer": "要求1和要求2都适用"
+  },
+  "qa_sha256": "ab36198d26ab36fc85b713ff61f0aeb1b17f6e72acc2c3ad09d3d238159b00cb",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "跨越地形时尺寸示例适用于要求1还是要求2？",
+      "start": 0,
+      "answer": "要求1和要求2都适用",
+      "kind": "clarification",
+      "evidence": "要求1和要求2都适用",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p29.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "fea793615c33c8be04eccf2634b7d4d132515e43a152511f49ce80c3aaaa3a91"
+      },
+      "related_targets": []
+    }
+  ]
+}

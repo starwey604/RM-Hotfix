@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801690504",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801690504",
+    "number": 330,
+    "created_at": "2026-11-04T21:11:34",
+    "question": "灯条模块能否不通过灯条支架固定，而选择取下灯条支架用安装支架的螺纹孔固定",
+    "answer": "不得拆卸原有支架"
+  },
+  "qa_sha256": "c948141ede431760a62bedc8b67cf9d8bad0098cb099d2049df0247ecc72c23d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "能否拆除灯条模块原有支架？",
+      "start": 0,
+      "answer": "不得拆卸原有支架",
+      "kind": "clarification",
+      "evidence": "不得拆卸原有支架",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S105",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "cb7352b27f3ad1829402cd07b1cea7b9c8a1ef7e60f9c58a58878b489aa64032"
+      },
+      "related_targets": []
+    }
+  ]
+}

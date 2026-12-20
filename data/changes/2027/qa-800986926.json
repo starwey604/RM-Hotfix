@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986926",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986926",
+    "number": 207,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "①可以用操作间内有线连接的带宽传递画面么，例如把步兵机器人的图传通过此处传给指挥手；\n②今天规则解读时提到，重装机器人可以借助自定义终端实现第二个图传，是否可以理解规则会对此部分带宽进行放开（去年通讯协议中0x0310部分只有2.4kbytes的数据）",
+    "answer": "1.自定义终端之间可以有线传输信息\n2.以通信协议中描述为准"
+  },
+  "qa_sha256": "25584ce86975c891ff950cbb02302f9c2b022b8094880e8ffe645800053282ec",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "自定义终端之间能否通过操作间有线连接传递画面等信息？",
+      "start": 0,
+      "answer": "1.自定义终端之间可以有线传输信息",
+      "kind": "clarification",
+      "evidence": "1.自定义终端之间可以有线传输信息",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p29.b10",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "2be8a9adc42ca012dad1d413702114198b34baf342fa27baefbd8e47f93bae88"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "重装机器人借助自定义终端实现第二图传时，0x0310相关带宽是否会放开？",
+      "start": 18,
+      "answer": "2.以通信协议中描述为准",
+      "kind": "clarification",
+      "evidence": "2.以通信协议中描述为准",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p8.b1",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "3f924352608974ea7d62d2730d652a0df243307e5a644defe316ecd959b54115"
+      },
+      "related_targets": []
+    }
+  ]
+}

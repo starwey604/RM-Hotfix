@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986745",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986745",
+    "number": 26,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "空中无人机是否可以在起飞后与机库通信（规则里面是说在机库内可以和机库通信，但是并没有说仅限于这一种情况，所以我有一些疑惑，望解答！",
+    "answer": "空中机器人起飞后，与机库之间仅允许采用可见光通信，不能用有线或其他方式通信"
+  },
+  "qa_sha256": "4cbf0cba0412a735f72927d30bdc1cb3bae4c0c5db5f6f35782cb5c7d98f1bbc",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人起飞后能否与机库通信，采用何种方式？",
+      "start": 0,
+      "answer": "空中机器人起飞后，与机库之间仅允许采用可见光通信，不能用有线或其他方式通信",
+      "kind": "clarification",
+      "evidence": "空中机器人起飞后，与机库之间仅允许采用可见光通信，不能用有线或其他方式通信",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p33.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8a885348935ceb0ca1d71fdae817f021851e8c3a0a27231ef97df81539cd5b63"
+      },
+      "related_targets": []
+    }
+  ]
+}

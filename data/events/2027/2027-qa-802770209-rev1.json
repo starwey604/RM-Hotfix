@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802770209",
+  "revision": 1,
+  "id": "2027-qa-802770209-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 459,
+    "created_on": "2026-11-12",
+    "qa_sha256": "d6698bc76220d6606c0b6948c814e8e28976df87cd5a6a60086db121e10c3adf",
+    "answer_sha256": "cdadc49adb3c6ce337a5390f5cd499d2caefad7d831c8670a65cb3604c3d4af8",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "空中机器人部分柔性结构在容器外略微鼓出，检录时塞入刚性容器是否符合制作规范？",
+        "answer": "不符合",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S77"
+          }
+        ]
+      }
+    ]
+  }
+}

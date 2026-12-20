@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986850",
+  "revision": 1,
+  "id": "2027-qa-800986850-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 131,
+    "created_on": "2026-10-30",
+    "qa_sha256": "2e359b3b3640052bb00822583ae280988338d74413e7d357c60f0c0f0b332f9d",
+    "answer_sha256": "40ae9ad5f8a1ead2e591a62c805a7949a5e0387e9d7da0434a1a54d63ab307f1",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "under_review",
+        "focus": "加固区域变化导致散布圆半径不能体现真实机械散布，相关定义是否需调整？",
+        "answer": "反馈已收到，后续迭代时将综合考虑。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p73.b11"
+          }
+        ]
+      }
+    ]
+  }
+}

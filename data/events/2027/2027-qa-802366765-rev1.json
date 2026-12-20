@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802366765",
+  "revision": 1,
+  "id": "2027-qa-802366765-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 397,
+    "created_on": "2026-11-09",
+    "qa_sha256": "89aba89aeadb85844dc377b2ffcb9aa0f07c903310159d35cf0f6e19fefe6a74",
+    "answer_sha256": "be860e437f5983e9396ebe863ffdc760d7da063c19a0c63b74d1f2f97d6507b1",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "重装机器人激活补给区增益点时，无敌状态能否持续生效？",
+        "answer": "1.当前如此，后续以最新版本手册为准即可。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p108.b4"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "重装机器人处于无敌状态时，攻击它是否仍会累积命中率和散布圆半径？",
+        "answer": "2.会累积。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p73.b11"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "未造成血量变化时，装甲板被击打位置是否仍会通过0x0206正常上报？",
+        "answer": "3.命中判定与实际机制上是否造成伤害无关。",
+        "targets": [
+          {
+            "book": "RMUP",
+            "md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+            "block": "p17.b3"
+          }
+        ]
+      }
+    ]
+  }
+}

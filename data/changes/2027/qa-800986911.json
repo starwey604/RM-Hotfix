@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986911",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986911",
+    "number": 192,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "1.规则P96页中通过 “击毁阵地上的前哨站 ” 将 “对方完全控制的前哨阵地转化为对方临时控制的前哨阵地 ”后的5s内，该前哨站是否拥有血量。\n2.规则P94页中 “当前哨阵地通过前哨站被击毁的方式由一方完全控制转化为另一方完全控制时，前哨站将被“重建”为另一方拥有的前哨站，恢复存活状态并具有500点血量”，此时有两种情况：\n   ①在前哨站处于己方临时控制时（连续激活对方前哨站增益点5s），击毁此前哨站\n   ②直接击毁此前哨站后（对方临时控制时），5s内，对方没有连续激活此前哨站增益点\n是否都能是上述重建前哨站的这一条生效",
+    "answer": "1.单独击毁不重建，前哨站不具有血量\n2.①②情况均能重建前哨站"
+  },
+  "qa_sha256": "413742234bbd11a9a8f331158389acb041ee3e2183b610192652219bd06783b9",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "击毁前哨站转化为临时控制后5秒内是否有血量？",
+      "start": 0,
+      "answer": "1.单独击毁不重建，前哨站不具有血量",
+      "kind": "clarification",
+      "evidence": "1.单独击毁不重建，前哨站不具有血量",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p97.b12",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "66ac8f978a7bdf32efdf3cb859cbb175ee5009d2c0c9ca15366c8f03b5bf1cbc"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "两种击毁前哨站的情形是否均能重建前哨站？",
+      "start": 19,
+      "answer": "2.①②情况均能重建前哨站",
+      "kind": "clarification",
+      "evidence": "2.①②情况均能重建前哨站",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p95.b6",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "4d5c56fabc0e3298ad90d10d1270ff297e38998069a637e6d273acb3c36a3383"
+      },
+      "related_targets": []
+    }
+  ]
+}

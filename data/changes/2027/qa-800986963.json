@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986963",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986963",
+    "number": 244,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "前哨站被另一方重建后，装甲板视觉特征是否会发生颜色变化",
+    "answer": "以后续手册更新为准。"
+  },
+  "qa_sha256": "f4f983f779ac394e3a8b94c121f86194ccb43cc60f43a074f625cbceb3a4bdc3",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "前哨站被另一方重建后，装甲板视觉特征是否会发生颜色变化",
+      "start": 0,
+      "answer": "以后续手册更新为准。",
+      "kind": "under_review",
+      "evidence": "以后续手册更新为准。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p95.b6",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "4d5c56fabc0e3298ad90d10d1270ff297e38998069a637e6d273acb3c36a3383"
+      },
+      "related_targets": []
+    }
+  ]
+}

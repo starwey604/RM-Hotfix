@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801394160",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801394160",
+    "number": 305,
+    "created_at": "2026-11-02T18:34:39",
+    "question": "重装机器人在抓取或携带可移动道具，例如能量单元时，允许被携带的道具和相关自身结构遮挡自己 1 块装甲模块，那这个相关自身结构能是一个可以翻折到装甲板前面挡住装甲板的同时存放能量单元的机构吗？在安装完42mm发射机构后是否也可以通过这种方式来挡住装甲板？",
+    "answer": "均允许。"
+  },
+  "qa_sha256": "28e0ea89e75014793a73ac7a7d7648fb03270902ffc9f0a367b3e9742e9bcebe",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人携带能量单元时，翻折存放机构能否遮挡1块装甲模块；安装42mm发射机构后是否同样允许？",
+      "start": 0,
+      "answer": "均允许。",
+      "kind": "clarification",
+      "evidence": "均允许。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R45",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "593eedff94b375616234eb74badadc85522adcc0cf8cbb3f336a81361f768572"
+      },
+      "related_targets": []
+    }
+  ]
+}

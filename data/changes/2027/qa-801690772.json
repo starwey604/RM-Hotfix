@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801690772",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801690772",
+    "number": 331,
+    "created_at": "2026-11-04T21:25:01",
+    "question": "针对无人机遥控器是否可以使用除手册指定外的航模遥控器品牌？比如HelloRadio V16系列，使用ELRS通信协议，频段满足2.4GHz",
+    "answer": "不可以"
+  },
+  "qa_sha256": "3c23aee6e13dbbcd9564de5d1cf8a8e29576aeb7b6d23ab4fca070bf285ce5cb",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "无人机遥控器能否使用手册指定品牌之外的航模遥控器（如HelloRadio V16、ELRS、2.4GHz）？",
+      "start": 0,
+      "answer": "不可以",
+      "kind": "clarification",
+      "evidence": "不可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S19",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "bb3d36bc52d5a6f48d05cb56b8bc1e6ac56f3527172b32003a1e094adb41eb03"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986739",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986739",
+    "number": 20,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "1.机库由收纳状态变为伸展状态是否需要在比赛7分钟进行\n2.在收纳状态下是否需要容纳四架飞机",
+    "answer": "问题1：收纳状态变为伸展状态可不在7分钟比赛阶段进行\n问题2：收纳状态下不需要容纳四架空中机器人"
+  },
+  "qa_sha256": "9bc1510785b2848b667e052ff00873f2eb7639a181a0ce69781ba0b4c68f8a09",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机库由收纳状态变为伸展状态是否必须在七分钟比赛阶段进行？",
+      "start": 0,
+      "answer": "问题1：收纳状态变为伸展状态可不在7分钟比赛阶段进行",
+      "kind": "clarification",
+      "evidence": "问题1：收纳状态变为伸展状态可不在7分钟比赛阶段进行",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p36.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "74e53010fb2a548cce8f3b8a870b697ae1f5a0c07f82a52b1fe1126dc41236e2"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "机库在收纳状态下是否须容纳四架空中机器人？",
+      "start": 27,
+      "answer": "问题2：收纳状态下不需要容纳四架空中机器人",
+      "kind": "clarification",
+      "evidence": "问题2：收纳状态下不需要容纳四架空中机器人",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p36.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "74e53010fb2a548cce8f3b8a870b697ae1f5a0c07f82a52b1fe1126dc41236e2"
+      },
+      "related_targets": []
+    }
+  ]
+}

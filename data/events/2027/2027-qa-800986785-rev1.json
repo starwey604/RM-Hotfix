@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986785",
+  "revision": 1,
+  "id": "2027-qa-800986785-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 66,
+    "created_on": "2026-10-30",
+    "qa_sha256": "f9db0aca58ba5e48a2520dd3e2f907b378d76ddf5230328eb02df8236b4bb0ef",
+    "answer_sha256": "3299cea563b13fe0d46b5ee14543aa4f99d17d52f16e477658d302c82f15b6b4",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "空中机器人之间是否允许通讯？",
+        "answer": "1.可以。参考制作规范S22",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S22"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "机库给空中机器人提供初始动力是否仍在允许范围？",
+        "answer": "2.允许。要求（方向限于机库竖直法线 15°张角以内）与前瞻中相同，正式版手册后续版本会补充该部分描述。",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S82"
+          }
+        ]
+      }
+    ]
+  }
+}

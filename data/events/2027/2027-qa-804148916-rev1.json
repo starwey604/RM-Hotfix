@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-804148916",
+  "revision": 1,
+  "id": "2027-qa-804148916-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 570,
+    "created_on": "2026-11-23",
+    "qa_sha256": "65017385db1e1d5b5f0da8f27dbc074baa82efd85595ddfb9b98b8acba746b0e",
+    "answer_sha256": "1549fc1da2ab4e7a183edd8884d0d225d845070c776445e8d2a080c505c9799e",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "检录时能否手动抬高重装机器人车体，如何区分平面上的手动伸展？",
+        "answer": "不可以手动将机器人抬高车体，可以理解为机器人放置在平面上机器人任意伸展（手动、自动）均不得超出尺寸最大伸展尺寸",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p28.b1"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986857",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986857",
+    "number": 138,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "我对et16s遥控器加装elrs高频头实现一控多无人机，请问加装高频头符合规则吗",
+    "answer": "不允许，参照S21条例"
+  },
+  "qa_sha256": "643b4030c7ddf7e349e90159fef623ec083c821208729ddb5667371f678d7608",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "为 ET16S 遥控器加装 ELRS 高频头以实现一控多无人机是否符合规则？",
+      "start": 0,
+      "answer": "不允许，参照S21条例",
+      "kind": "clarification",
+      "evidence": "不允许，参照S21条例",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S21",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "57ab9b2f42cfdfb7f202273eee1547d7389ef992af4fa213c2a8ce7ba4a6080a"
+      },
+      "related_targets": []
+    }
+  ]
+}

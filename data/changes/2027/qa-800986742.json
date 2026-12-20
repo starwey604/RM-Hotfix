@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986742",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986742",
+    "number": 23,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "雷达云算平台和自定义终端所使用的运算平台可以使用成品模组个成品系统，不受此条例限制，这个条例指的是S65下的所有内容吗？还是说也受后文运算平台豁免条件（价格条件与峰值算力二选一）的限制",
+    "answer": "是指S65的所有内容，即雷达运算平台端和自定义终端的运算平台不受S65条例限制。"
+  },
+  "qa_sha256": "bd105ad5338839024c4d62ebd9de4da336cae60ed2005171f16b9a5758a67656",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "雷达运算平台端和自定义终端运算平台使用成品模组或成品系统时，是否完全不受S65限制，还是仍须满足运算平台价格或峰值算力的豁免条件？",
+      "start": 0,
+      "answer": "是指S65的所有内容，即雷达运算平台端和自定义终端的运算平台不受S65条例限制。",
+      "kind": "clarification",
+      "evidence": "是指S65的所有内容，即雷达运算平台端和自定义终端的运算平台不受S65条例限制。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S65",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8fc53cb6b9a692442a6fc7e32ce2f82de20e4b9f0ce44ae4c2c16ff126aea504"
+      },
+      "related_targets": []
+    }
+  ]
+}

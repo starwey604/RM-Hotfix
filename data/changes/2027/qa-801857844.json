@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-801857844",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801857844",
+    "number": 345,
+    "created_at": "2026-11-05T17:50:42",
+    "question": "1.三分钟准备阶段，是否允许场地人员通过手机电话、微信电话等方式，与操作间内的操作手进行通讯\n2.三分钟准备阶段还剩 1 分 30 秒时，操作手进入操作间进行键盘和鼠标的调试，不再返回场内，此时是否允许场地人员通过手机电话、微信电话等方式，与操作间内的操作手进行通讯",
+    "answer": "1.允许\n2.允许"
+  },
+  "qa_sha256": "da1c4d649f4acf2a6225b1ef783c734d72f98e17e97e233cf91e614f9d9ae597",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "三分钟准备阶段，场地人员能否用电话或微信电话联系操作间内的操作手？",
+      "start": 0,
+      "answer": "1.允许",
+      "kind": "clarification",
+      "evidence": "1.允许",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R33",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "32f139017b1f0bb1fbd84fe931291be034c0d45b2224d99d768323746deac357"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "三分钟准备阶段还剩 1 分 30 秒、操作手已入操作间调试时，场地人员可否电话联系？",
+      "start": 5,
+      "answer": "2.允许",
+      "kind": "clarification",
+      "evidence": "2.允许",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R33",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "32f139017b1f0bb1fbd84fe931291be034c0d45b2224d99d768323746deac357"
+      },
+      "related_targets": []
+    }
+  ]
+}

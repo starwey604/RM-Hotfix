@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801862367",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "801862367",
+    "number": 384,
+    "created_at": "2026-11-05T19:50:50",
+    "question": "您好，官方，请问重装机器人在检录收纳尺寸时是否可以用工具来拧螺丝（螺丝不会掉）调节机构位置（不会拆装零件，只是拧松螺丝后利用类似合页的功能来调节机构实现收纳，最后再重复步骤来调节机构解除收纳尺寸）。",
+    "answer": "可以"
+  },
+  "qa_sha256": "d6896e64fdcbee8eb42fae130689245c9cf35762010197a159d8cc0f27e0f1eb",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人检录收纳尺寸时能否仅拧松螺丝、不拆零件来调节机构位置？",
+      "start": 0,
+      "answer": "可以",
+      "kind": "clarification",
+      "evidence": "可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S66",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "65572ac75ac4d2ac6615db1f69aec8507211419e8e7b5938ecf5d358da98e9e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

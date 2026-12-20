@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-806959148",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "806959148",
+    "number": 707,
+    "created_at": "2026-12-10T17:41:14",
+    "question": "主控模块的安装规范要求其上表面朝上，但是在3-5 机库主控模块安装示意图中，主控模块是竖直安装，红外接收器朝向外部，是否两者描述存在矛盾，还是说对机库来说，不存在前者要求？",
+    "answer": "机库的主控模块参考示意图，竖直安装即可。"
+  },
+  "qa_sha256": "c6236eb3156a978da102d1d4adea1c19f19384b2c69bfd4fff000a3a768719dc",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机库主控模块如何按图 3-5 安装？",
+      "start": 0,
+      "answer": "机库的主控模块参考示意图，竖直安装即可。",
+      "kind": "clarification",
+      "evidence": "机库的主控模块参考示意图，竖直安装即可。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p52.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "9275ab50bc64afd21f70ec6482cf5ba9753e7fc63dfa8bdf953c231e5a15dcd7"
+      },
+      "related_targets": []
+    }
+  ]
+}

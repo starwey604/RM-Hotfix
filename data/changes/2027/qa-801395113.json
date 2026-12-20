@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801395113",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801395113",
+    "number": 314,
+    "created_at": "2026-11-02T19:04:37",
+    "question": "“履带只在起伏路段起到越障作用”，如何判定，是机器人在地面投影的一部分进入起伏路段，还是需要整车投影均进入起伏路段",
+    "answer": "以实际产生物理效用的结构为准。"
+  },
+  "qa_sha256": "496ae1ccd2a01161ebe2940808004c345d6bfb202ebc4ec288ff20c8fce90daa",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "如何判定履带只在起伏路段起到越障作用，是按部分投影还是整车投影进入？",
+      "start": 0,
+      "answer": "以实际产生物理效用的结构为准。",
+      "kind": "clarification",
+      "evidence": "以实际产生物理效用的结构为准。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p46.b6",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "604051b98c0de6dcc74600f9249cf4ec3cb7ec80e084b9e931e90aab3e9fafd1"
+      },
+      "related_targets": []
+    }
+  ]
+}

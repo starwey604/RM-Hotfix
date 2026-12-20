@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-807574244",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "807574244",
+    "number": 734,
+    "created_at": "2026-12-14T17:05:24",
+    "question": "对于重装隔离连接器，是否允许在硬件电气隔离的基础上，额外增加物理断开措施？还是要求必须采用某种特定的隔离方式？",
+    "answer": "满足规则要求的前提下，允许额外加装保护措施。"
+  },
+  "qa_sha256": "441ff1453659fc15b1fdb990720b68ba5b9944c88162fac308bf4f905f120055",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装隔离连接器能否在电气隔离基础上额外增加物理断开措施？",
+      "start": 0,
+      "answer": "满足规则要求的前提下，允许额外加装保护措施。",
+      "kind": "clarification",
+      "evidence": "满足规则要求的前提下，允许额外加装保护措施。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

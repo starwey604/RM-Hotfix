@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-804149614",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "804149614",
+    "number": 594,
+    "created_at": "2026-11-23T18:08:25",
+    "question": "机库伸展尺寸和收纳尺寸在测量的时候主控模块方向是否要求一样，即L，W，H是否始终对应机库的x,y,z轴方向",
+    "answer": "前文未理解，可补充示意图。机库x轴、y轴、z轴的方向可以任选"
+  },
+  "qa_sha256": "ecff317949ee1b026410adf1c31bcf2d21051c1282becff7fe5965314804f1d7",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机库的三个坐标轴方向能否任选？",
+      "start": 0,
+      "answer": "前文未理解，可补充示意图。机库x轴、y轴、z轴的方向可以任选",
+      "kind": "clarification",
+      "evidence": "前文未理解，可补充示意图。机库x轴、y轴、z轴的方向可以任选",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S83",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "bf593ba31b1203c9e2283e6de455037b0ba39ba7a6a6c85c5b009c8eedbc8269"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986874",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986874",
+    "number": 155,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "北京市在11月15日以后禁止存放无人机，同时禁止无人机核心部件运输进北京，在这样的背景下，北京高校该如何制作无人机和运输进无人机核心部件进入北京？",
+    "answer": "队伍需在遵守国家法律法规和地方性法规的前提下开展备赛工作。"
+  },
+  "qa_sha256": "e827716d786018c04dc486f38948c35a9aedc97ddf1767f1971222e5633687a6",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "地方禁止存放或运输无人机核心部件时，北京高校应如何备赛？",
+      "start": 0,
+      "answer": "队伍需在遵守国家法律法规和地方性法规的前提下开展备赛工作。",
+      "kind": "clarification",
+      "evidence": "队伍需在遵守国家法律法规和地方性法规的前提下开展备赛工作。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p10.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "51359c2fdc935c0e52c4a64a52e929facebeaaae1e04f3d7b53669a46dca96ba"
+      },
+      "related_targets": []
+    }
+  ]
+}

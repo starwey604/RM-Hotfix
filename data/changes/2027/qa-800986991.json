@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986991",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986991",
+    "number": 272,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "无人机电池限制为4WH，大概对应2s 540mah和3s 350mah，存在2个问题\n1. 虽然不限制电压，但是市面上几乎没有4s及以上且容量小到符合规则的电池\n2. 电池容量较小，但是无人机悬停需要100W以上的功率，小容量的电池很难支持这种大功率放电，压降和发热严重。\n后续是否会对无人机的电池容量限制作调整",
+    "answer": "暂时无调整计划，后续如有参数更新可以参考最新规则手册。"
+  },
+  "qa_sha256": "f4801a2e6d0cfc9bec01d6350eaf71d38a8c5c967583aec0f2ad1099b590b936",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "后续是否会调整空中机器人的4Wh电池容量限制？",
+      "start": 0,
+      "answer": "暂时无调整计划，后续如有参数更新可以参考最新规则手册。",
+      "kind": "clarification",
+      "evidence": "暂时无调整计划，后续如有参数更新可以参考最新规则手册。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p33.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8a885348935ceb0ca1d71fdae817f021851e8c3a0a27231ef97df81539cd5b63"
+      },
+      "related_targets": []
+    }
+  ]
+}

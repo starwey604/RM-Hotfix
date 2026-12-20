@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-806947699",
+  "revision": 1,
+  "id": "2027-qa-806947699-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 683,
+    "created_on": "2026-12-10",
+    "qa_sha256": "defda25ce2ada04fae40247a884e51a5e0cb3d7dfe99f4a43a826f2a41f83354",
+    "answer_sha256": "6a1d625eae56ae1671db6710b542eb2d8e40ff2afdf14395c73c806cae1e5dd0",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "何时允许进入已被工作台木质结构遮挡的装甲模块的遮挡范围？",
+        "answer": "1、仅允许在工作台装配模块化42mm发射机构时进入被木质结构遮挡的装甲模块的遮挡范围",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "R45"
+          }
+        ]
+      }
+    ]
+  }
+}

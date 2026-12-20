@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986858",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986858",
+    "number": 139,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "关于重装机器人的最大伸展尺寸的要求2，描述中使用了“机器人机体坐标系X轴”的概念，请问这个机体坐标系X轴是如何定义的？考虑到基于规则描述，沿Y轴方向的尺寸空间会比沿X轴方向更加富余，这会影响到机械臂的设计思路。因此在检录时是沿前后左右任选一个方向作为X正方向摆放即可，还是四个方向均要满足作为X轴正方向的要求？",
+    "answer": "机体坐标系相关定义参考“3.6.1通用规范”"
+  },
+  "qa_sha256": "bfabcb7af1c42b7ca1bd84a8cf095685122f62ee6f586a68dd570b7af5568ec1",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人最大伸展尺寸中的机体坐标系X轴如何定义？",
+      "start": 0,
+      "answer": "机体坐标系相关定义参考“3.6.1通用规范”",
+      "kind": "clarification",
+      "evidence": "机体坐标系相关定义参考“3.6.1通用规范”",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p62.b4",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "4954e5cbae586ca0217bee8d031bf6ae2bb476d9ea1044ffcf0cc3d9b6f4fa88"
+      },
+      "related_targets": []
+    }
+  ]
+}

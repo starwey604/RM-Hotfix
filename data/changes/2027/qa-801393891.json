@@ -1,0 +1,62 @@
+{
+  "schema_version": 3,
+  "id": "qa-801393891",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801393891",
+    "number": 297,
+    "created_at": "2026-11-02T18:29:13",
+    "question": "关于空中机器人与机库之间允许的近场通信，请问是否存在明确的最大通信距离、指定通信协议或发射功率限制？空中机器人离开机库并起飞后，只要仍处于该通信距离内，是否允许继续与机库交换数据？",
+    "answer": "仅在机库内允许近场通信，具体要求后续将更新制作规范手册。"
+  },
+  "qa_sha256": "3a2c631345ff1634cb01ee6f4ccd3bde8096d4bca49465a4dd44b7e09c4e3657",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人与机库的近场通信是否限于机库内？",
+      "start": 0,
+      "answer": "仅在机库内允许近场通信",
+      "kind": "clarification",
+      "evidence": "仅在机库内允许近场通信",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p33.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8a885348935ceb0ca1d71fdae817f021851e8c3a0a27231ef97df81539cd5b63"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S22",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "机库内近场通信的具体要求何时明确？",
+      "start": 12,
+      "answer": "具体要求后续将更新制作规范手册。",
+      "kind": "under_review",
+      "evidence": "具体要求后续将更新制作规范手册。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p33.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8a885348935ceb0ca1d71fdae817f021851e8c3a0a27231ef97df81539cd5b63"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S22",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+        }
+      ]
+    }
+  ]
+}

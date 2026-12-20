@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801862340",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "801862340",
+    "number": 377,
+    "created_at": "2026-11-05T19:49:46",
+    "question": "比赛过程中，重装的云台安装过程中，可以接线吗",
+    "answer": "可以"
+  },
+  "qa_sha256": "33dd9fe617a060ce3c541d98167ba1bab5cbb2a85658595de0dccfadad804b04",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "比赛中在工作台安装云台时能否接线？",
+      "start": 0,
+      "answer": "可以",
+      "kind": "clarification",
+      "evidence": "可以",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p39.b2",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "369e078628ce9775d1dcebe1f243b5268de73c29e14086ec32669307cb7d5fc6"
+      },
+      "related_targets": []
+    }
+  ]
+}

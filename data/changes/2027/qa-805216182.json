@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-805216182",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "805216182",
+    "number": 616,
+    "created_at": "2026-11-30T16:45:11",
+    "question": "根据《2027 机器人制作规范手册》§2.2.1、§2.2.2，请问云台传动分类中的“直驱”，是否包含带自带减速箱的电机输出轴直连？还是只包含无减速箱的电机输出轴直连。如果属于后者，带自带减速箱的电机输出轴直连是否属于“齿轮”传动方式。",
+    "answer": "包含\"自带减速箱的电机输出轴直连\""
+  },
+  "qa_sha256": "07d65ee3a6768fcb54d9ec9e84489c737eddfcdfe61068690040e1037220fbb1",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "云台传动分类中的“直驱”是否包含带自带减速箱的电机输出轴直连？",
+      "start": 0,
+      "answer": "包含\"自带减速箱的电机输出轴直连\"",
+      "kind": "clarification",
+      "evidence": "包含\"自带减速箱的电机输出轴直连\"",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p22.b19",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "be6ac2fb3067324633a1e4cf56da361453c93d6c9e4c658ada6a870a09507d71"
+      },
+      "related_targets": []
+    }
+  ]
+}

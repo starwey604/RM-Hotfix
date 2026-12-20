@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800987001",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "800987001",
+    "number": 282,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "新装甲板是否具有类似AM02装甲板的特征，是否只有中心数字，是否具有明显的颜色区分",
+    "answer": "具有数字和颜色区分。\n详细视觉特征以后续更新为准。"
+  },
+  "qa_sha256": "4143c6f877d2abb14ecc73c15424658292ab4effec2144965c7fdd8188bb68d8",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "新装甲板是否具有数字和明显颜色区分，详细视觉特征是否后续更新？",
+      "start": 0,
+      "answer": "具有数字和颜色区分。\n详细视觉特征以后续更新为准。",
+      "kind": "clarification",
+      "evidence": "具有数字和颜色区分。\n详细视觉特征以后续更新为准。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p16.b11",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "6315b530252c636a445344da24cbaf5603a69adfe28f180ec1fe1d3e8c61abd3"
+      },
+      "related_targets": []
+    }
+  ]
+}

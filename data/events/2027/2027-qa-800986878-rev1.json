@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986878",
+  "revision": 1,
+  "id": "2027-qa-800986878-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 159,
+    "created_on": "2026-10-30",
+    "qa_sha256": "1a933c391ebf9686f2fb2baafd8319e8bc608154fc2d7d6ebc6389179118d4f2",
+    "answer_sha256": "bac85f138eb6cd4441b3f760f28482446e3cadb25f6aa13c759459cd1ff635f9",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "空中机器人遮挡飞镖靶、装甲板等造成场地道具损坏如何判罚？",
+        "answer": "允许遮挡，如照成场地道具损坏会按照规则进行判罚",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "R61"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "正常击打空中机器人造成故障是否判罚？",
+        "answer": "正常击打空中机器人照成故障无判罚。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "R61"
+          }
+        ]
+      }
+    ]
+  }
+}

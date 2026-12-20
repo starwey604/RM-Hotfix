@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986792",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986792",
+    "number": 73,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "“容器内径的长、宽、高不得超出该重量对应的允许尺寸限值，且机器人在任意伸展状态下均不得超出容器内部空间”岂不是意味着我可以在重量对应的那个尺寸刚性容器内，只要无人机完全伸展能塞到里面然后不超出容器空间范围就可以算作尺寸合规",
+    "answer": "空中机器人任意伸展状态下不超出容器范围即视为合规"
+  },
+  "qa_sha256": "1310e2a2cbcf27ccb212746e66c6c5989a490933c8a92babeb147620958302f3",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人是否在任意伸展状态下都要满足容器限制？",
+      "start": 0,
+      "answer": "空中机器人任意伸展状态下不超出容器范围即视为合规",
+      "kind": "clarification",
+      "evidence": "空中机器人任意伸展状态下不超出容器范围即视为合规",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S77",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "b86b666b5dcfa40b86a5f96f77e397ff7bca006c92f65c75497749ef502ecacb"
+      },
+      "related_targets": []
+    }
+  ]
+}

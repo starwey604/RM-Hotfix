@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986838",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986838",
+    "number": 119,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "是否可以通过某种形式获取对方装甲板加固区域的信息（如通过雷达信息波解析或直接在装甲板点阵屏上以某种方式显示）",
+    "answer": "通过雷达信息波解析可以得知。"
+  },
+  "qa_sha256": "b199d7b5ba4b33c762a7b2de5c6ffcdf7cca128317b52211b3494037e035cf4d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "能否通过雷达信息波解析获取对方装甲加固区域信息？",
+      "start": 0,
+      "answer": "通过雷达信息波解析可以得知。",
+      "kind": "clarification",
+      "evidence": "通过雷达信息波解析可以得知。",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p45.b1",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "60c600a44afbc34d7296c5583a22ac5913a03c992a6366c71e55f8db1f3f5c1c"
+      },
+      "related_targets": []
+    }
+  ]
+}

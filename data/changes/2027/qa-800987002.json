@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800987002",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800987002",
+    "number": 283,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "请问2027赛季的前哨站与基地的飞镖装甲模块是否采用与车体装甲板一致的新装甲板？如果是新装甲板，请问装甲板点阵屏本身是否有表示前哨站或基地的视觉特征？或是沿用上赛季的装甲模块贴纸？",
+    "answer": "飞镖装甲模块不会更新。"
+  },
+  "qa_sha256": "a39f5ddc31f63291db7bcc9fb58053a178fd947e460958c08af9e8de9a6553c1",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "2027赛季前哨站与基地的飞镖装甲模块是否更新为新装甲板？",
+      "start": 0,
+      "answer": "飞镖装甲模块不会更新。",
+      "kind": "clarification",
+      "evidence": "飞镖装甲模块不会更新。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p39.b3",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "cfe99df31b88dfdb1f08f3ea2e998673565ebd68afe61fe239d6faf541b8cb55"
+      },
+      "related_targets": []
+    }
+  ]
+}

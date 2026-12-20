@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-803219855",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803219855",
+    "number": 492,
+    "created_at": "2026-11-16T16:33:39",
+    "question": "关于自定义终端的几个问题:\n\n> 手册中提到自定义终端无最大伸展尺寸限制, 且允许有线连接其他自定义终端, 且每台机器人只能配备以太自定义终端.\n\n1. 是否允许单台自定义终端的一部分部署在其他操作手位置上? 比如重装的自定义终端一部分部署在指挥手, 并通过有线连接?\n2. 是否允许单台机器运行多个自定义终端软件, 让4个操作手共用同一台设备, 以节约成本和提升通信效率?\n3. 印象中自定义终端会允许串流连接操作间大屏幕并直播显示, 该消息是否属实?",
+    "answer": "1.不允许\n2.允许单个自定义终端运行多个软件\n3.该问题不属于规则答疑范畴"
+  },
+  "qa_sha256": "bfb9dbc66affec91378599e492184cf90acaabd129150dd43f204168be059154",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "单台自定义终端能否拆分部署到不同操作手位置并通过有线连接？",
+      "start": 0,
+      "answer": "1.不允许",
+      "kind": "clarification",
+      "evidence": "1.不允许",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p29.b10",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "2be8a9adc42ca012dad1d413702114198b34baf342fa27baefbd8e47f93bae88"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "同一台自定义终端能否运行多个终端软件？",
+      "start": 6,
+      "answer": "2.允许单个自定义终端运行多个软件",
+      "kind": "clarification",
+      "evidence": "2.允许单个自定义终端运行多个软件",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p29.b8",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "8f7aec883493d30e988c2668833a43b4b435c2fdc3a103800b021c3a6cc3edad"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986749",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986749",
+    "number": 30,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "若重装机器人在工作台将自身分解为子机器人，如何计算分解后的伸展尺寸？\n若重装机器人在工作台将自身分解为多个用柔性电缆连接的子系统，如何计算分解后的伸展尺寸？",
+    "answer": "重装机器人与分解的子机器人或子系统存在物理连接时，所连接的子机器人或子系统均计入重装机器人的伸展尺寸"
+  },
+  "qa_sha256": "97c935f36035ec5160eef203424d6f32e6ef5e5992aeda0c15266d3b87df6dd9",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人在工作台分解为子机器人或柔性电缆连接的子系统时，分解后的伸展尺寸如何计算？",
+      "start": 0,
+      "answer": "重装机器人与分解的子机器人或子系统存在物理连接时，所连接的子机器人或子系统均计入重装机器人的伸展尺寸",
+      "kind": "clarification",
+      "evidence": "重装机器人与分解的子机器人或子系统存在物理连接时，所连接的子机器人或子系统均计入重装机器人的伸展尺寸",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p27.b3",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "491515486f9b4fe549ccc0c20bcbc230c55d7ccc6c7ebd24dfa3f76a24d88cd4"
+      },
+      "related_targets": []
+    }
+  ]
+}

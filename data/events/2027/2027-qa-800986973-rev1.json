@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986973",
+  "revision": 1,
+  "id": "2027-qa-800986973-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 254,
+    "created_on": "2026-10-30",
+    "qa_sha256": "f656794aaf11dbb93ed1a41f8d270914b8a02a214f5ba0e8735095a0fc432f19",
+    "answer_sha256": "2be9f3db3039e220b109f587d4599cd71dc31165ed1f55a1cc0282beca068f53",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "重装机构零件短暂进入单个装甲板干涉范围但未遮挡受击面，是否合规及是否判违规？",
+        "answer": "不符合制作规范，会认定违规",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S130"
+          }
+        ]
+      }
+    ]
+  }
+}

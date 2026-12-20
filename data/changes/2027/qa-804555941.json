@@ -1,0 +1,62 @@
+{
+  "schema_version": 3,
+  "id": "qa-804555941",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "804555941",
+    "number": 608,
+    "created_at": "2026-11-26T17:45:53",
+    "question": "制作规范P45有写：在机器人通过隧道时，测速模块与定位模块允许被短暂遮挡；主控模块、相机图传模块（发送端）和灯条模块亦允许被短暂遮挡\n我有如下问题：\n对s144测速模块周边 50mm 范围内不允许使用易被磁化的物质，直径100mm内不允许使用除相机图传，工业相机机身以外的含有磁性的物质以避免测速模块内的磁力计被干扰。\n那么是否允许在过隧道时机器人云台变形导致测速模块短暂被电机影响，若允许则允许短暂影响的范围是50mm内还是100mm内",
+    "answer": "该条例可能会在下个版本规则手册进行迭代和更新，具体以最新发布的手册为准。\n如基于《RoboMaster 2027 机甲大师高校系列赛机器人制作规范手册V1.0.0》进行回答，短暂遮挡不包括“磁化的物质”进入相关限制范围。"
+  },
+  "qa_sha256": "e7808261b94285cad782f099060b82d6bdc812ffd66f4a0c3ddc431180fa886e",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "测速模块附近磁性物质的限制是否可能调整？",
+      "start": 0,
+      "answer": "该条例可能会在下个版本规则手册进行迭代和更新，具体以最新发布的手册为准。",
+      "kind": "under_review",
+      "evidence": "该条例可能会在下个版本规则手册进行迭代和更新，具体以最新发布的手册为准。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S144",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "a3cb1ea34771dd5dc79698e1d78e88b10b14dba6f79419c6361595aa13433687"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "p46.b8",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "465c178a9c51a7b2987c154ef24b4be459775625621be346ceaf0c33154e084f"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "V1.0.0 中，短暂遮挡是否包括磁化物质进入测速模块限制范围？",
+      "start": 37,
+      "answer": "如基于《RoboMaster 2027 机甲大师高校系列赛机器人制作规范手册V1.0.0》进行回答，短暂遮挡不包括“磁化的物质”进入相关限制范围。",
+      "kind": "clarification",
+      "evidence": "如基于《RoboMaster 2027 机甲大师高校系列赛机器人制作规范手册V1.0.0》进行回答，短暂遮挡不包括“磁化的物质”进入相关限制范围。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S144",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "a3cb1ea34771dd5dc79698e1d78e88b10b14dba6f79419c6361595aa13433687"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "p46.b8",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "465c178a9c51a7b2987c154ef24b4be459775625621be346ceaf0c33154e084f"
+        }
+      ]
+    }
+  ]
+}

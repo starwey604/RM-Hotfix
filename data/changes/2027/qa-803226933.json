@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-803226933",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803226933",
+    "number": 516,
+    "created_at": "2026-11-16T18:19:18",
+    "question": "组委会你好。\n在RoboMaster 2027 机甲大师高校系列赛机器人制作规范手册V1.0.0第34-35页表2-10中，机库需要安装一个相机图传模块（发送端）。\n但是，规则中没有一个独立的机库操作手，那在7分钟比赛阶段中，操作间内操作手的相机图传模块（接收端）会被允许连接到它吗？\n如果可以连接，请问具体是哪个操作手的客户端连接到机库呢？\n他会收到图传的图像吗？他能够收发通信协议中其他经图传链路传输的信息，例如键鼠操控，自定义信息等等的信息吗？",
+    "answer": "1.允许，指挥手\n2.不会收到图像，能收发图传链路信息"
+  },
+  "qa_sha256": "6cf81e96cb5071203004b1d888c53492ac93a93985e1231ad4ac8aa61d6334ec",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "比赛中机库图传发送端能否连接操作间接收端，对应哪位操作手？",
+      "start": 0,
+      "answer": "1.允许，指挥手",
+      "kind": "clarification",
+      "evidence": "1.允许，指挥手",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p64.b2",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "21dcf050620d6332fd8a3cf00ef820b0621158f93420f8268aa5043085936962"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "指挥手连接机库后是否收到图传图像，能否收发图传链路信息",
+      "start": 9,
+      "answer": "2.不会收到图像，能收发图传链路信息",
+      "kind": "clarification",
+      "evidence": "2.不会收到图像，能收发图传链路信息",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p13.b10",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "4abba6c7ab1aa26d3221f430055fef0cc9ff151078a606b9689d7168035b80f9"
+      },
+      "related_targets": []
+    }
+  ]
+}

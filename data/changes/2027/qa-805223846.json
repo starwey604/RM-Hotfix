@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-805223846",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "805223846",
+    "number": 626,
+    "created_at": "2026-11-30T17:32:21",
+    "question": "1.对方所有操作手界面、小地图中的机器人位置、自定义 UI 分别被遮挡 10 秒（首次）\n所有操作手界面 是否包含自定义终端的得到的UDP图传画面\n2.在比赛操作间内 操作手与指挥手是否有可用电源排查用于笔记本供电",
+    "answer": "1.包含\n2.不提供插排，需自行解决供电"
+  },
+  "qa_sha256": "0445458a44f2cfa684b338d5a75ba6598e4935ac879e3a8628e16f5bdcf04be9",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "飞镖命中固定目标后，“所有操作手界面”的遮挡是否包括自定义终端 UDP 画面？",
+      "start": 0,
+      "answer": "1.包含",
+      "kind": "clarification",
+      "evidence": "1.包含",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p112.b6",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "b197d423ba6d16a09a03b064b039ff6d8e1795544877bd53aa7369d26b05c7ae"
+      },
+      "related_targets": []
+    }
+  ]
+}

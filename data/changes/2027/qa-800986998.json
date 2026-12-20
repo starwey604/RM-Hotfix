@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986998",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986998",
+    "number": 279,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "1.是否同样允许飞镖主动识别对方无人机的航标灯并进行制导和击打？\n2.若击打对方无人机并造成对方无人机的算力平台损坏，造成高额的经济损失，对方是否有权进行追责和起诉？",
+    "answer": "1.允许\n2.组委会仅管理规范文件描述内的内容，建议参赛队伍做好比赛工况内的保护措施。"
+  },
+  "qa_sha256": "4152e4c51c66dcbb937739584f9db02b961f860bb3eb680f2acc48b871bd76d7",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "飞镖能否识别航标灯并制导打击对方空中机器人？",
+      "start": 0,
+      "answer": "1.允许",
+      "kind": "clarification",
+      "evidence": "1.允许",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p28.b9",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "49baf2e3668a0670a146040ec6e1ebf740ed2c3179e5c6f065e96ff9299601d1"
+      },
+      "related_targets": []
+    }
+  ]
+}

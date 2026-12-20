@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801394062",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801394062",
+    "number": 301,
+    "created_at": "2026-11-02T18:33:32",
+    "question": "自定义终端可以接收到有关阵地占领状态的数据吗？比如：前哨的占领状态等，如果成功占领前哨，前哨站归属会在小地图上变换吗？还是会有专门的UI去体现占领后的前哨站归属？",
+    "answer": "会收到数据。\n通信协议V1.0版本已发布，详细协议可以参考通信协议。"
+  },
+  "qa_sha256": "c6996ed5e7d775f3ea67304c1937c3e88162f0797c42f61892deed29a899d001",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "自定义终端能否接收阵地及前哨占领状态数据？",
+      "start": 0,
+      "answer": "会收到数据。\n通信协议V1.0版本已发布，详细协议可以参考通信协议。",
+      "kind": "clarification",
+      "evidence": "会收到数据。\n通信协议V1.0版本已发布，详细协议可以参考通信协议。",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p55.b4",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "4f113970456812b8bc19f4af271f82f59e2e58a2e38bb3efda23a0fa3f1a9cde"
+      },
+      "related_targets": []
+    }
+  ]
+}

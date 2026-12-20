@@ -1,0 +1,55 @@
+{
+  "schema_version": 3,
+  "id": "qa-802368688",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802368688",
+    "number": 401,
+    "created_at": "2026-11-09T18:30:54",
+    "question": "灯条模块是否可以使用自制支架安装\n灯条模块的主灯条若被机器人结构遮挡，不符合3.5.2中的参考建议，是否会对完整形态分数/检录造成影响",
+    "answer": "1.灯条模块原有支架不得拆卸，在不拆卸原有支架的基础上可自行设计安装结构\n2.不会"
+  },
+  "qa_sha256": "b9a732b508b29fb1e63fb983275b5b512a0a87927ea00769d8666eef78230697",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "灯条模块是否可以自行设计支架或安装结构",
+      "start": 0,
+      "answer": "1.灯条模块原有支架不得拆卸，在不拆卸原有支架的基础上可自行设计安装结构",
+      "kind": "clarification",
+      "evidence": "1.灯条模块原有支架不得拆卸，在不拆卸原有支架的基础上可自行设计安装结构",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p60.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "1e22d34a0985ec477619e5623b8e7e6b4761b93b1ed0a4f0538017719b034b90"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "主灯条被机器人结构遮挡，不符合3.5.2参考建议是否影响完整形态分数或检录",
+      "start": 37,
+      "answer": "2.不会",
+      "kind": "clarification",
+      "evidence": "2.不会",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p61.b4",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "6b937fe3f2f44741643aa85c4809402feb94f9fcd93501218e282be225374005"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S116",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "c018e8e2f9e060b9ffc91a1b916c391709718f3b4f5caa8059f48864fb38df75"
+        }
+      ]
+    }
+  ]
+}

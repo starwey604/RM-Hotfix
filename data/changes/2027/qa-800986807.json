@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986807",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986807",
+    "number": 88,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "是否允许反复重建前哨战，是否有次数限制",
+    "answer": "没有次数限制，满足条件的情况下可以多次重建。"
+  },
+  "qa_sha256": "9a0ae01874b137a7519e47632ed8b8c4957b904cd2ce3ca0b9571270127d4c47",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "前哨站满足条件后能否多次重建？",
+      "start": 0,
+      "answer": "没有次数限制，满足条件的情况下可以多次重建。",
+      "kind": "clarification",
+      "evidence": "没有次数限制，满足条件的情况下可以多次重建。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p95.b6",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "4d5c56fabc0e3298ad90d10d1270ff297e38998069a637e6d273acb3c36a3383"
+      },
+      "related_targets": []
+    }
+  ]
+}

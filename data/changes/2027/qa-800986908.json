@@ -1,0 +1,80 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986908",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986908",
+    "number": 189,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "1.空中系统的机库对于无人机回舱能否进行机械辅助扶正或放置,以便无人机对准无线充电位置.\n2.如果[1]允许,那么使用机械臂辅助无人机回舱是否允许?\n3.如果[2]允许,机械臂的伸展方向应定义在机库最大伸展尺寸的哪一个方向并受到最大伸展尺寸的规则限制?\n4.如果[1]允许,那么机库的机械辅助回舱设施在非空中系统出动时间(机库未打开)能否对舱内的无人机进行摆放或者调整位置?",
+    "answer": "1、允许\n2、符合伸展尺寸即可\n3、最大伸展尺寸长宽方向无要求，高需垂直于地面，需自行考虑机库平台与能量机关立柱的影响\n4、允许"
+  },
+  "qa_sha256": "e635f4e4ccb96d87d4732494f1419b98948534d62c669ff193e1b42d316e7d78",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机库能否用机械辅助无人机回舱扶正并对准无线充电位置",
+      "start": 0,
+      "answer": "1、允许",
+      "kind": "clarification",
+      "evidence": "1、允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S82",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e9bdf8879b7f9967cfdc5b2304053eafc5f2c8c33451df40c4fa3555b650375c"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "使用机械臂辅助无人机回舱是否允许",
+      "start": 5,
+      "answer": "2、符合伸展尺寸即可",
+      "kind": "clarification",
+      "evidence": "2、符合伸展尺寸即可",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p36.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "74e53010fb2a548cce8f3b8a870b697ae1f5a0c07f82a52b1fe1126dc41236e2"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "机库机械臂的最大伸展方向及平台、能量机关立柱影响",
+      "start": 16,
+      "answer": "3、最大伸展尺寸长宽方向无要求，高需垂直于地面，需自行考虑机库平台与能量机关立柱的影响",
+      "kind": "clarification",
+      "evidence": "3、最大伸展尺寸长宽方向无要求，高需垂直于地面，需自行考虑机库平台与能量机关立柱的影响",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p36.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "74e53010fb2a548cce8f3b8a870b697ae1f5a0c07f82a52b1fe1126dc41236e2"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "机库未打开时能否机械摆放或调整舱内无人机位置",
+      "start": 60,
+      "answer": "4、允许",
+      "kind": "clarification",
+      "evidence": "4、允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S82",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e9bdf8879b7f9967cfdc5b2304053eafc5f2c8c33451df40c4fa3555b650375c"
+      },
+      "related_targets": []
+    }
+  ]
+}

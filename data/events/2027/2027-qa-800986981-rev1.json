@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986981",
+  "revision": 1,
+  "id": "2027-qa-800986981-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 262,
+    "created_on": "2026-10-30",
+    "qa_sha256": "de357c10429be1d5973141dd33a9865b3e5bcf48811f0c1394fa034e6517d5d5",
+    "answer_sha256": "3ba571310e60dd4505530e2aacbaf3ce2ba839859237a1d08472f742da7788c8",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "通过隧道时可以短暂遮挡定位模块吗？",
+        "answer": "允许，但由此可能产生的功能异常或干扰由参赛队伍自行承担",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p46.b8"
+          }
+        ]
+      }
+    ]
+  }
+}

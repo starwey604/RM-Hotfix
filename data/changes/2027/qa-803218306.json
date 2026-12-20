@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-803218306",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803218306",
+    "number": 482,
+    "created_at": "2026-11-16T16:19:29",
+    "question": "是否允许四台无人机在检录和完整形态考核时单独完成每台无人机的考核要求和检录要求，在实际比赛中允许四台无人机在机库中使用机库的子结构主动或被动的固连成一个整体，并飞行离开机库进行一系列飞行任务，若允许，对该子结构是否有制作规范要求，例如是否允许携带电池电容以及对应的容量要求。以及固连成一个整体后，是视为单个无人机还是四个无人机？",
+    "answer": "1、允许；\n2、不限制是否连成一个整体，单台机器人需满足制作规范要求即可；\n3、视为四个无人机"
+  },
+  "qa_sha256": "f903bf4206ba9f48a1475399a27f284ad036be95a0e3188fa960548c92da3a9d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "四台无人机能否在检录和完整形态考核时逐台单独完成检录与考核要求？",
+      "start": 0,
+      "answer": "1、允许；",
+      "kind": "clarification",
+      "evidence": "1、允许；",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S77",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "b86b666b5dcfa40b86a5f96f77e397ff7bca006c92f65c75497749ef502ecacb"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "四台空中机器人各自合规时，能否通过机库子结构固连？",
+      "start": 6,
+      "answer": "2、不限制是否连成一个整体，单台机器人需满足制作规范要求即可；",
+      "kind": "clarification",
+      "evidence": "2、不限制是否连成一个整体，单台机器人需满足制作规范要求即可；",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p33.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8a885348935ceb0ca1d71fdae817f021851e8c3a0a27231ef97df81539cd5b63"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "四台无人机固连成整体后，按单个还是四个无人机认定？",
+      "start": 38,
+      "answer": "3、视为四个无人机",
+      "kind": "clarification",
+      "evidence": "3、视为四个无人机",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p21.b5",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "9b33a142564797fb20512868566f89088da413137762a5c6af2e3f53cd21c98f"
+      },
+      "related_targets": []
+    }
+  ]
+}

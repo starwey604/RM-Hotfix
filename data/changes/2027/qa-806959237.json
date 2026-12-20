@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-806959237",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "806959237",
+    "number": 710,
+    "created_at": "2026-12-10T17:44:22",
+    "question": "机器人机械臂向任意方向伸出时，底盘同步反向移动贴紧对应测量边框，确保全机轮廓始终不超1200mm，这种动态补偿方式是否符合规则里‘任意情况下’的尺寸要求？符合检录内的要求1：在任意情况下，机器人的\n长、宽、高不得大于\n1200*1200*1100。",
+    "answer": "只改变整机的位置，不会缩短同一姿态下整机的长、宽或高。"
+  },
+  "qa_sha256": "7744c9b6c8031f983f51b653b24afc3440dad4836aaab4196924ed9c02f04faa",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机械臂伸出时通过底盘反向移动贴边，是否满足任意情况下1200mm尺寸要求？",
+      "start": 0,
+      "answer": "只改变整机的位置，不会缩短同一姿态下整机的长、宽或高。",
+      "kind": "clarification",
+      "evidence": "只改变整机的位置，不会缩短同一姿态下整机的长、宽或高。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p28.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "40e98a542e599672100fb9028991414cfac757781208e961f879f956db5aec63"
+      },
+      "related_targets": []
+    }
+  ]
+}

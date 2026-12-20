@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986736",
+  "revision": 1,
+  "id": "2027-qa-800986736-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 17,
+    "created_on": "2026-10-30",
+    "qa_sha256": "bace2a6b80bbb707cff815936e1a7f6e6296b667d647d821ae23e50fc5788a8d",
+    "answer_sha256": "a2dd04f780800a01487d1a8922b58dc0d28e57ade71d26c680d9b8000d3763c8",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "能否在官方图传基础上加装使用WiFi通讯的自制图传？",
+        "answer": "不满足制作规范中S22的要求",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S22"
+          }
+        ]
+      }
+    ]
+  }
+}

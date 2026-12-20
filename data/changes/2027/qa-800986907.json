@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986907",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986907",
+    "number": 188,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "1.P111页5.7.3飞镖系统特殊机制，飞镖命中收益中 “若飞镖命中基地或者前哨站，其对应的增益点暂时失效” ，增益点暂时失效是否意味着P96页中“激活构成该阵地的任一增益点”也失效，即飞镖命中后30s阵地增益点将无法被激活并占领；\n2.“对应的增益点暂时失效” 是否对双方机器人都失效",
+    "answer": "1.提供的增益效果失效，即回血，补弹等效果失效，但仍可以被激活和改变控制权。\n2.对双方均失效。"
+  },
+  "qa_sha256": "5e6e9ee36f009dfccfa970ec44c2f5f16ffb2ecaff3d4248ba22cf4b4353e726",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "飞镖命中后增益点暂时失效是否导致无法激活和占领？",
+      "start": 0,
+      "answer": "1.提供的增益效果失效，即回血，补弹等效果失效，但仍可以被激活和改变控制权。",
+      "kind": "clarification",
+      "evidence": "1.提供的增益效果失效，即回血，补弹等效果失效，但仍可以被激活和改变控制权。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p112.b11",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "3a9b936809d24a4e32cd91780a912fe6d7e80bbff6dd9988a5540c0177e59d66"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "飞镖命中导致的增益点失效是否对双方机器人均生效？",
+      "start": 39,
+      "answer": "2.对双方均失效。",
+      "kind": "clarification",
+      "evidence": "2.对双方均失效。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p112.b11",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "3a9b936809d24a4e32cd91780a912fe6d7e80bbff6dd9988a5540c0177e59d66"
+      },
+      "related_targets": []
+    }
+  ]
+}

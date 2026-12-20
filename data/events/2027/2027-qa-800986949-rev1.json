@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986949",
+  "revision": 1,
+  "id": "2027-qa-800986949-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 230,
+    "created_on": "2026-10-30",
+    "qa_sha256": "c190dfb409e253a69be6ebac6a84e3cfba196bf8aa969d3852e9bc541dbff6f1",
+    "answer_sha256": "aaf6f7c76d350c534ddc2b507b0d7ddd29073ae68503385c373fa32da23ee7a4",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "在机库外能否使用 2.4 GHz 电台向机库小电脑通信？",
+        "answer": "不可以",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S22"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986765",
+  "revision": 1,
+  "id": "2027-qa-800986765-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 46,
+    "created_on": "2026-10-30",
+    "qa_sha256": "73c3611abd9f85a0e23f97564b5238c392f5794b5501ef221375b643a43d85c2",
+    "answer_sha256": "ea637bc907e79e5e1068b988ea276c39f85a0b47827195138f0a4ec68d61c837",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "场地全部6个隧道地形是否均可通过跨越获得地形跨越增益？",
+        "answer": "1.是的。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p107.b9"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "先穿越隧道获得1.5倍热量冷却后，再跨越高地或隧道能否保留冷却并获得50%防御增益，防御时长是否刷新为120秒？",
+        "answer": "2.穿越隧道的热量冷却和跨越隧道的防御增益可以共存。但需注意穿越隧道本身不提供防御增益，故防御增益时长不会刷新为120s。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p107.b10"
+          }
+        ]
+      }
+    ]
+  }
+}

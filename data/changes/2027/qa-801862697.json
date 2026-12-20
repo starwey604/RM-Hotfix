@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801862697",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801862697",
+    "number": 387,
+    "created_at": "2026-11-05T20:03:39",
+    "question": "S22 除可见光通信外，机器人不得搭载除遥控器、裁判系统、雷达信息接收装置以外的无线通讯设备，可见光通信仅限参赛机器人之间。\n\n是否允许机器人比赛中发出声音，是否可以使用声音进行机器人间通信；若可以，是否对声音的频率和音量有要求？",
+    "answer": "允许，但不得影响人身安全及现场转播"
+  },
+  "qa_sha256": "352d9951ead23455609e3abc83e2e44983d9f70c3ed30c18029798c293ee846f",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "比赛中是否允许机器人发出声音或使用声音进行机器人间通信，频率和音量是否受限？",
+      "start": 0,
+      "answer": "允许，但不得影响人身安全及现场转播",
+      "kind": "clarification",
+      "evidence": "允许，但不得影响人身安全及现场转播",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S22",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+      },
+      "related_targets": []
+    }
+  ]
+}

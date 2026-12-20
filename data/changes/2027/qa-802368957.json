@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802368957",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802368957",
+    "number": 408,
+    "created_at": "2026-11-09T18:37:14",
+    "question": "330条规则答疑中提到，“灯条模块能否不通过灯条支架固定，而选择取下灯条支架用安装支架的螺纹孔固定”，官方回答为不能拆卸原有支架；\n请问制作规范中“选装”二字的意思是选装灯条模块还是可以不用支架安装灯条，手册中本条没有S前缀，说明不是强制性条例，而完整形态考核中有灯条模块的必做项",
+    "answer": "选装指的是安装方式。灯条需必装，并在完整形态展示安装方式。"
+  },
+  "qa_sha256": "3454a359f0254693e6d9e17b569864e8b8124fe1061394ef29145eb7ec3d88c6",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "灯条是否必须安装，“选装”指什么？",
+      "start": 0,
+      "answer": "选装指的是安装方式。灯条需必装",
+      "kind": "clarification",
+      "evidence": "选装指的是安装方式。灯条需必装",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p59.b4",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "19bbf7d640226d65e579014cd724396c57875108fb8f0b7fa6dd4f4ea48e1b7c"
+      },
+      "related_targets": []
+    }
+  ]
+}

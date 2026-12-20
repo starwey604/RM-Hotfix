@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986880",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986880",
+    "number": 161,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "截图所示选中蓝色面为履带内圈结构件，机器人在平地移动与上坡过程中履带不与场地接触，履带只在起伏路段起到越障作用，那么驱动此履带的电机是否计入底盘功率限制",
+    "answer": "该机构视为“跨越障碍的履带机构”，不计入底盘功率"
+  },
+  "qa_sha256": "fbf4dd6b1d57dea933e950e93565022e642b945fe7fc54bf58ff3da0ba2b4199",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "平地和上坡均不接触场地、仅用于跨障的履带是否计入底盘功率？",
+      "start": 0,
+      "answer": "该机构视为“跨越障碍的履带机构”，不计入底盘功率",
+      "kind": "clarification",
+      "evidence": "该机构视为“跨越障碍的履带机构”，不计入底盘功率",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p46.b6",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "604051b98c0de6dcc74600f9249cf4ec3cb7ec80e084b9e931e90aab3e9fafd1"
+      },
+      "related_targets": []
+    }
+  ]
+}

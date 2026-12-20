@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986761",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986761",
+    "number": 42,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "机库在检录收纳尺寸的时候，需不需要将最多四架无人机也放进去。（即300*300*200包含了无人机占用的空间）",
+    "answer": "检录最大收纳尺寸时无需装载4台空中机器人"
+  },
+  "qa_sha256": "e1b30ea301b7d188303f2f5907611fa6dbc93cde49616bddbcce1dfac52f324d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机库检录最大收纳尺寸时是否需装入最多四架无人机？",
+      "start": 0,
+      "answer": "检录最大收纳尺寸时无需装载4台空中机器人",
+      "kind": "clarification",
+      "evidence": "检录最大收纳尺寸时无需装载4台空中机器人",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p36.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "74e53010fb2a548cce8f3b8a870b697ae1f5a0c07f82a52b1fe1126dc41236e2"
+      },
+      "related_targets": []
+    }
+  ]
+}

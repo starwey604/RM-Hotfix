@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986879",
+  "revision": 1,
+  "id": "2027-qa-800986879-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 160,
+    "created_on": "2026-10-30",
+    "qa_sha256": "0497d024bbc610a360bb30afbfac5cae7873428cdc1dd84f1d2d8fe4923c6213",
+    "answer_sha256": "787f9ec72f6ba5dd50f731915b2ff4cbca42ce2fd0bd368e111fca3d3d7a947d",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "指定装甲支撑架及装甲板尺寸简图能否按比例给出并直接用于设计？",
+        "answer": "1、暂时无法给出，以最新发布的规则为准",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p61.b11"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "比赛中装甲模块等损坏时如何更换？",
+        "answer": "2、比赛期间如出现损坏需按照裁判系统更换时间要求进行更换",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p45.b11"
+          }
+        ]
+      }
+    ]
+  }
+}

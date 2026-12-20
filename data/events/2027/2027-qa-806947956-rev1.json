@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-806947956",
+  "revision": 1,
+  "id": "2027-qa-806947956-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 689,
+    "created_on": "2026-12-10",
+    "qa_sha256": "ea3034cc743408d2fb24be7c6f595f89dafd87147a03f5d94bf4a8183e0392fe",
+    "answer_sha256": "73a9814da33088723ec6c3fbb71aab56ee3fa0f9fbddd8b46e70c50f5b8d6e7c",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "限位面是否只贴底盘，能否超出 X′ 取值范围？",
+        "answer": "1、以机器人整机在对应方向上的结构最外边缘贴合限位面，不固定以底盘外侧面为准\n2、不符合，规则已明确x'∈[-900,0]",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S68"
+          }
+        ]
+      }
+    ]
+  }
+}

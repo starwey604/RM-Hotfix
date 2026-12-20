@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-803649762",
+  "revision": 1,
+  "id": "2027-qa-803649762-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 557,
+    "created_on": "2026-11-19",
+    "qa_sha256": "7a27b9b2fd008b4341e381c2e8fc05174eb15675c88f9ed1d07f600bb6fb304e",
+    "answer_sha256": "2bf15e5e9a45c53d041d50da176807d2881058cf67cace9824187de195c53dab",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "检录时是否需展开限位面一侧的活动装甲板",
+        "answer": "需展示所有的机械结构变形情况，需要展开上述装甲模块",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p27.b3"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-806959148",
+  "revision": 1,
+  "id": "2027-qa-806959148-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 707,
+    "created_on": "2026-12-10",
+    "qa_sha256": "c6236eb3156a978da102d1d4adea1c19f19384b2c69bfd4fff000a3a768719dc",
+    "answer_sha256": "943e5948c88a6fed405f3cd044f983e0987c3d4ac645b635dbdbd0881e26d1b2",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "机库主控模块如何按图 3-5 安装？",
+        "answer": "机库的主控模块参考示意图，竖直安装即可。",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p52.b2"
+          }
+        ]
+      }
+    ]
+  }
+}

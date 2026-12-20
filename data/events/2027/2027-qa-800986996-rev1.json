@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986996",
+  "revision": 1,
+  "id": "2027-qa-800986996-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 277,
+    "created_on": "2026-10-30",
+    "qa_sha256": "1c8d196b4e9e63f40116305576a2a563be6bcfc53328964a6df81047d348430d",
+    "answer_sha256": "69a8ef41591eef545e51ca163dd61b821bb899795ac38488104c069b35011d72",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "机库端能否安装可见光通信光源（参见 #288、#323）？",
+        "answer": "可以。",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S22"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-808081131",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "808081131",
+    "number": 746,
+    "created_at": "2026-12-17T16:40:36",
+    "question": "1.规则发布会及前瞻提到工程变为重装后，因为26赛季工程平均重量28kg，加上3kg的用于组装模块化发射机构重量按3kg，加起来也才31kg，因此重装的重量限制相较于工程不会改变。但26赛季工程重量限制为38.04kg（包含裁判系统），27赛季重装重量限制则为36kg（包含裁判系统）。\n是否为笔误\n或者是因为新装甲板足够轻，使得重装除去裁判系统重量限制也为35kg左右（与26工程相同）\n\n2.新装甲板重量预计多少",
+    "answer": "1、非笔误\n2、单个装甲模块（含支撑架）约650g，具体重量以实际发布为准"
+  },
+  "qa_sha256": "534151d51b72780f176ddcb19c903c681c18cb137bdedd22af1754b1be654232",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人36kg重量限制是否为笔误？",
+      "start": 0,
+      "answer": "1、非笔误",
+      "kind": "clarification",
+      "evidence": "1、非笔误",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p28.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "40e98a542e599672100fb9028991414cfac757781208e961f879f956db5aec63"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "含支撑架的单块新装甲模块预计重量是多少？",
+      "start": 6,
+      "answer": "2、单个装甲模块（含支撑架）约650g，具体重量以实际发布为准",
+      "kind": "clarification",
+      "evidence": "2、单个装甲模块（含支撑架）约650g，具体重量以实际发布为准",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p61.b6",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "42cae7fee6220cf9fa53d60312dd63189e8d766a7d40609b6566ffdf2310995e"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986723",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986723",
+    "number": 4,
+    "created_at": "2026-10-30T18:45:01",
+    "question": "若在制作飞镖时，将飞镖触发装置竖着装（即绕图2-5中的X轴旋转90°，使Z轴水平），飞镖的尺寸限制中翼展250mm和高150mm是否仍需遵循图2-5中定义，以Y方向为翼展，Z方向为高",
+    "answer": "需遵循。"
+  },
+  "qa_sha256": "36d4319b8bbbd338014221fc3f8c0e3a869e9747a6a7298629c8970625947eb3",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "触发装置竖装时，飞镖翼展和高是否仍按图中Y、Z方向定义？",
+      "start": 0,
+      "answer": "需遵循。",
+      "kind": "clarification",
+      "evidence": "需遵循。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p37.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "b696cb2bfceaae6a16d92c9a4f734794644b76e303a14e9fe5731e64fa579240"
+      },
+      "related_targets": []
+    }
+  ]
+}

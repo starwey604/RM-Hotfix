@@ -1,0 +1,112 @@
+{
+  "schema_version": 3,
+  "id": "qa-801393727",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801393727",
+    "number": 293,
+    "created_at": "2026-11-02T18:26:28",
+    "question": "S35 地面机器人在距地面 0～400mm 高度范围内，所有外露机构可能与其他机器人装甲模块检测面发生\n直接接触的结构边缘，均应进行圆角处理，圆角半径应不小于 10mm。\n1.该要求是否为检录的硬性要求，检录方式是什么\n2.检录时是不允许在400mm高度范围内出现任何半径小于10的尖角，还是说可以有几处的豁免\n3.我们RM的车大多是板材或者CNC组成的，这些材料的加工和设计方式使得他很难达到每一处都是大于10mm的圆角\n4.车上可能会有机械臂，或者底盘抬升结构，这些结构往往比较精密，或者必须外露在底盘外面，对于这些要求圆角是不现实的\n5.如果对方有一辆车的装甲板能够达到我的过洞步兵的云台位置，那是否我的云台也需要倒圆角，那对于无法遮挡必须外露的比如说测速模块和uwb模块等，他本身都达不到圆角大于R10这个要求\n6.对于该圆角材料的硬度有无要求，可否在尖角外面包一层大于R10的泡棉等材料",
+    "answer": "1、是的，检录会根据所有的外露结构使用治具进行检查\n2、能接触到装甲模块的区域需进行处理\n3、如无法处理可以包裹缓冲材料\n4、除了对于装甲模块的要求外，考虑到备赛以及比赛期间的安全考虑建议使用圆角的打印件或者泡棉等材料进行包覆\n5、机载端模块不应处于机器人外沿可能产生碰撞的位置，需自行做好保护设计\n6、硬度无要求，可包覆泡棉等材料"
+  },
+  "qa_sha256": "4f4ef0557a65ac5ae014023caa2c2a73e2c9542920b1731682399d56ba86ca11",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "S35 圆角要求是否为检录硬性要求，检录方式是什么？",
+      "start": 0,
+      "answer": "1、是的，检录会根据所有的外露结构使用治具进行检查",
+      "kind": "clarification",
+      "evidence": "1、是的，检录会根据所有的外露结构使用治具进行检查",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S35",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3466002e38a7550ba764452f40c2c616b9d6cf29071e207c468a039c48d0060f"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "哪些区域需要进行圆角处理？",
+      "start": 26,
+      "answer": "2、能接触到装甲模块的区域需进行处理",
+      "kind": "clarification",
+      "evidence": "2、能接触到装甲模块的区域需进行处理",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S35",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3466002e38a7550ba764452f40c2c616b9d6cf29071e207c468a039c48d0060f"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "无法进行圆角处理时能否包裹缓冲材料？",
+      "start": 45,
+      "answer": "3、如无法处理可以包裹缓冲材料",
+      "kind": "clarification",
+      "evidence": "3、如无法处理可以包裹缓冲材料",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S35",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3466002e38a7550ba764452f40c2c616b9d6cf29071e207c468a039c48d0060f"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "除装甲模块要求外，对机器人的安全圆角处理有何建议？",
+      "start": 61,
+      "answer": "4、除了对于装甲模块的要求外，考虑到备赛以及比赛期间的安全考虑建议使用圆角的打印件或者泡棉等材料进行包覆",
+      "kind": "clarification",
+      "evidence": "4、除了对于装甲模块的要求外，考虑到备赛以及比赛期间的安全考虑建议使用圆角的打印件或者泡棉等材料进行包覆",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S35",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3466002e38a7550ba764452f40c2c616b9d6cf29071e207c468a039c48d0060f"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u5",
+      "status": "published",
+      "focus": "机载端模块能否布置在机器人外沿，应如何保护？",
+      "start": 114,
+      "answer": "5、机载端模块不应处于机器人外沿可能产生碰撞的位置，需自行做好保护设计",
+      "kind": "clarification",
+      "evidence": "5、机载端模块不应处于机器人外沿可能产生碰撞的位置，需自行做好保护设计",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S35",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3466002e38a7550ba764452f40c2c616b9d6cf29071e207c468a039c48d0060f"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u6",
+      "status": "published",
+      "focus": "圆角或缓冲材料的硬度有无要求？",
+      "start": 150,
+      "answer": "6、硬度无要求，可包覆泡棉等材料",
+      "kind": "clarification",
+      "evidence": "6、硬度无要求，可包覆泡棉等材料",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S35",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3466002e38a7550ba764452f40c2c616b9d6cf29071e207c468a039c48d0060f"
+      },
+      "related_targets": []
+    }
+  ]
+}

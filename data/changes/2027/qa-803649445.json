@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803649445",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803649445",
+    "number": 553,
+    "created_at": "2026-11-19T17:26:58",
+    "question": "我们在重装机器人的底盘下方，安装履带机构来辅助上下台阶，此履带在通过23°坡时不会与地面发生剐蹭，此时此履带可以不计入底盘功率吗",
+    "answer": "可以"
+  },
+  "qa_sha256": "9865246cd14f95a8fa29369b6ed39084b4f861b31f827492bab3dde5da04693c",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "仅辅助上下台阶且在 23° 坡不剐蹭的履带能否按跨障用途处理？",
+      "start": 0,
+      "answer": "可以",
+      "kind": "clarification",
+      "evidence": "可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p46.b6",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "604051b98c0de6dcc74600f9249cf4ec3cb7ec80e084b9e931e90aab3e9fafd1"
+      },
+      "related_targets": []
+    }
+  ]
+}

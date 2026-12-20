@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802770209",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802770209",
+    "number": 459,
+    "created_at": "2026-11-12T19:12:54",
+    "question": "小飞机在检录时要放进 自备与单台空中机器人尺寸匹配的刚性敞口容器，那在容器保持刚性的情况下，飞机最外圈有一部分时柔性的，并且在检录时可以塞进容器内，在容器内完全满足制作规范，不过在容器外会略微鼓出一点，请问这样是否符合制作规范？",
+    "answer": "不符合"
+  },
+  "qa_sha256": "d6698bc76220d6606c0b6948c814e8e28976df87cd5a6a60086db121e10c3adf",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人部分柔性结构在容器外略微鼓出，检录时塞入刚性容器是否符合制作规范？",
+      "start": 0,
+      "answer": "不符合",
+      "kind": "clarification",
+      "evidence": "不符合",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S77",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "b86b666b5dcfa40b86a5f96f77e397ff7bca006c92f65c75497749ef502ecacb"
+      },
+      "related_targets": []
+    }
+  ]
+}

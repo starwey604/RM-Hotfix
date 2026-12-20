@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "id": "qa-808088265",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "808088265",
+    "number": 757,
+    "created_at": "2026-12-17T17:29:30",
+    "question": "制作规范提到“安装灯条模块时建议参考以下规范：至少从一个水平方向上下倾斜 45°直视机器人时，可以完整看到主灯条和辅助灯条的状态，否则比赛过程中灯条灯效传递的信息可能会丢失、对异常情况的发现和处理可能会延误。”那么能否给灯条做保护，如用碳板做镂空，但会遮挡部分",
+    "answer": "允许"
+  },
+  "qa_sha256": "c168e4af89f61ff858bc613bda166c2150993056cf1d4e1da1235625e9be366d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "能否用题图中局部遮挡灯条的镂空斜撑保护灯条？",
+      "start": 0,
+      "answer": "允许",
+      "kind": "clarification",
+      "evidence": "允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p61.b4",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "6b937fe3f2f44741643aa85c4809402feb94f9fcd93501218e282be225374005"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S116",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "c018e8e2f9e060b9ffc91a1b916c391709718f3b4f5caa8059f48864fb38df75"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802369166",
+  "revision": 1,
+  "id": "2027-qa-802369166-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 416,
+    "created_on": "2026-11-09",
+    "qa_sha256": "0264130f09923e177cc2fd6a0abed4d6075a1cd52b0d5c4b1618599c8c3af597",
+    "answer_sha256": "8bf1dc570b801f84357475cdef505d8bb1f2a7d85775d6afe21afa6524047f34",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "击毁红方前哨站后红方仍为临时控制，基地是否已失去100%防御增益？",
+        "answer": "1.是的",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p95.b5"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "前哨站重建为蓝方后再击毁重建为己方完全控制，基地是否恢复100%防御增益？",
+        "answer": "2.是的",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p95.b5"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "除题述路径外，先转己方临时控制再击毁前哨站能否重建并恢复基地100%防御？",
+        "answer": "3.也可以先转化为己方临时控制再击毁前哨站。各路径均需经历击毁重建的过程。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p97.b12"
+          }
+        ]
+      }
+    ]
+  }
+}

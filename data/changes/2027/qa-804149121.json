@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-804149121",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "804149121",
+    "number": 576,
+    "created_at": "2026-11-23T18:02:12",
+    "question": "请问单台车是否可以搭载2台运算平台（2个算力平台均满足要求）",
+    "answer": "可以"
+  },
+  "qa_sha256": "846a284b5030c4a766600bc6267c77da77fc64cfe5a03bee6157d2aaf53d7ef3",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "单台车可否搭载2台均满足要求的运算平台？",
+      "start": 0,
+      "answer": "可以",
+      "kind": "clarification",
+      "evidence": "可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p25.b19",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "59261d090ba51de8ab68f8a5fbf021883bfdcef0b96bd2b6c6043b86e023a586"
+      },
+      "related_targets": []
+    }
+  ]
+}

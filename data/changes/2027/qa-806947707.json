@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-806947707",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "806947707",
+    "number": 684,
+    "created_at": "2026-12-10T17:20:16",
+    "question": "如果重装机器人无42mm发射机构，是否允许上场",
+    "answer": "无相关要求，请参考S67条例。"
+  },
+  "qa_sha256": "66d621058d9b4b22d44220a26e51dc40da00e62c17778450e0307d1104f36ca4",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人无42mm发射机构是否允许上场",
+      "start": 0,
+      "answer": "无相关要求，请参考S67条例。",
+      "kind": "clarification",
+      "evidence": "无相关要求，请参考S67条例。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S67",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "21328b0a0c58742cc7db4d6e3122ed02acd44a221892f099abd2980f412e9734"
+      },
+      "related_targets": []
+    }
+  ]
+}

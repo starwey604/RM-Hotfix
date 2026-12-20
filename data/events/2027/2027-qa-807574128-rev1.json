@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-807574128",
+  "revision": 1,
+  "id": "2027-qa-807574128-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 733,
+    "created_on": "2026-12-14",
+    "qa_sha256": "7506349ac31d1ee97e5a14ac5f49c06fb18d39b0278d5a35bfb250c265d3fae8",
+    "answer_sha256": "37bbd9ebf1c21338670c92765e07bab10c4f3f1c7cd8d73279ae55a50e05aa84",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "检录是否要求用电压表检测外露触点存在实际工作电压？",
+        "answer": "1、不需要",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      },
+      {
+        "id": "u4",
+        "kind": "clarification",
+        "focus": "检录全过程是否不会直接短接1、2主供电？",
+        "answer": "4、是的，但建议参赛队伍自行做好保护措施。",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      }
+    ]
+  }
+}

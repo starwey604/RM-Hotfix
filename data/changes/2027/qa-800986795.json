@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986795",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986795",
+    "number": 76,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "是否禁止空中机器人携带己方飞镖？若允许携带，是否允许空中机器人带着飞镖攻击对方前哨站或基地？",
+    "answer": "空中机器人仅能通过空中机器人冲击的方式造成伤害。"
+  },
+  "qa_sha256": "bf2d2c5e5419299222b839185dfe376e66fa0e4b0b926c7f9ec4de192324d42b",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人能否携带己方飞镖并用于攻击前哨站或基地？",
+      "start": 0,
+      "answer": "空中机器人仅能通过空中机器人冲击的方式造成伤害。",
+      "kind": "clarification",
+      "evidence": "空中机器人仅能通过空中机器人冲击的方式造成伤害。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p66.b8",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "06979a77a883e60156b840a1bb092e5487d6c4fdd0198ce63e8ba352037bcc21"
+      },
+      "related_targets": []
+    }
+  ]
+}

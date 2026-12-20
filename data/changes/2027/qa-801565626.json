@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801565626",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801565626",
+    "number": 324,
+    "created_at": "2026-11-03T23:57:01",
+    "question": "关于重装机器人发射机构与机器人本体电气隔离，在制作规范手册中只说明了机器人本体和发射机构引出航空头的情况，这意味着发射机构和机器人本体的裁判系统进行连接时只可以通过引出悬空航空头来进行还是可以通过自制转接模块来进行",
+    "answer": "可参考编号102、157规则答疑"
+  },
+  "qa_sha256": "bf8cbc07d6e5d404e0eeb8170f98223cd232bc20f4fcad0e7a6bc995ee240241",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "使用自制隔离模块触点或转接件参加检录，可参考哪些答疑？",
+      "start": 0,
+      "answer": "可参考编号102、157规则答疑",
+      "kind": "clarification",
+      "evidence": "可参考编号102、157规则答疑",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

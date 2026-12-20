@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986828",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986828",
+    "number": 109,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "空中机器人是否为不可复活的机器人？",
+    "answer": "空中机器人没有能否复活的概念，参照飞镖。"
+  },
+  "qa_sha256": "012cacb570e27f2bc77e8fdcddbce8e31b02e04a20f79a66de731ab8fc513f7f",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人是否属于不可复活的机器人？",
+      "start": 0,
+      "answer": "空中机器人没有能否复活的概念，参照飞镖。",
+      "kind": "clarification",
+      "evidence": "空中机器人没有能否复活的概念，参照飞镖。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p74.b3",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "9e4a962ba406647f1ada6f37c2ef3636072922dab002e099d12f16e53134e6a6"
+      },
+      "related_targets": []
+    }
+  ]
+}

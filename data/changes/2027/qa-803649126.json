@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803649126",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "803649126",
+    "number": 549,
+    "created_at": "2026-11-19T17:21:12",
+    "question": "哨兵只能接收雷达和裁判系统的数据，超级对抗赛中可以通过雷达链路判断敌方机器人是否处于无敌状态，但是高校联盟赛没有雷达链路，哨兵无法获知敌方机器人是否处于无敌状态。请问官方是否有让哨兵在高校联盟赛获取相关信息的计划？",
+    "answer": "该需求已收到，具体处理请以后续发布的手册为准。"
+  },
+  "qa_sha256": "d5badbd0ff67f9457c919fa37fb2d801068bc2bc820536db49fe5548ec4e3ec0",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "高校联盟赛无雷达链路时，官方是否有让哨兵获取敌方机器人无敌状态的计划？",
+      "start": 0,
+      "answer": "该需求已收到，具体处理请以后续发布的手册为准。",
+      "kind": "under_review",
+      "evidence": "该需求已收到，具体处理请以后续发布的手册为准。",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p21.b4",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "c7160dc0cc27ecbd26e392279f6b4d4c74df77bd5f815614ee130848066522ca"
+      },
+      "related_targets": []
+    }
+  ]
+}

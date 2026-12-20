@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802369227",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "802369227",
+    "number": 420,
+    "created_at": "2026-11-09T18:45:58",
+    "question": "三分钟准备阶段重装机器人的任意部分是否允许接触工作台台面，如不允许，是否允许重装机器人的任意部分投影在工作台内但不接触台面",
+    "answer": "允许。"
+  },
+  "qa_sha256": "1c319a759ed1b18c7167f922aeeec6f496b8f790a19e29b82e27dcaae92927cf",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "三分钟准备阶段调试时，重装机器人能否接触工作台台面？",
+      "start": 0,
+      "answer": "允许。",
+      "kind": "clarification",
+      "evidence": "允许。",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p48.b4",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "a7204a1b31128829f2e781283a4df48d8d9865fe455ebad63ad6f6fe8f2d7400"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-805992196",
+  "revision": 1,
+  "id": "2027-qa-805992196-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 663,
+    "created_on": "2026-12-04",
+    "qa_sha256": "a16850b38c0368f43ac22b17e16197f52d0844bcd48080859c04f30b36051f65",
+    "answer_sha256": "287f2e6f41130cb1c45d1b9de89284e56542dd3b0d067d93d718220224d7371f",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "重装机器人操作手和指挥手能否将官方额外显示器作为自定义终端的扩展副屏并自定义双屏布局？",
+        "answer": "1.是的\n2.是的\n3.是的\n4.自定义终端本身符合规范即可",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p62.b7"
+          }
+        ]
+      }
+    ]
+  }
+}

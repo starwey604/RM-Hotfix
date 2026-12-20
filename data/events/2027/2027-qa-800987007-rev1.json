@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800987007",
+  "revision": 1,
+  "id": "2027-qa-800987007-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 288,
+    "created_on": "2026-10-30",
+    "qa_sha256": "45f5ea3969052e1e3652fcb3dc6021d0075e58e6ba059d8ce2a2a7ff7629e2e8",
+    "answer_sha256": "4b7fbf2a8e2127ce93cf37df925df8b3eed69fe657aa148b0d32adad602ecdc1",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "机库与无人机可见光通信对产生可见光的设备形式有何限制？",
+        "answer": "1、对于空中机器人有颜色要求",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S81"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "机库可见光通信设备亮度及使用屏幕是否受地面机器人屏幕限制？",
+        "answer": "2、300Lux以内\n3、是的",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S24"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "可见光通信的数据形式是否有限制，特殊图案或数字是否可用？",
+        "answer": "4、无限制\n5、无限制需注意不能模拟视觉特征",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S29"
+          }
+        ]
+      }
+    ]
+  }
+}

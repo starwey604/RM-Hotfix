@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986924",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986924",
+    "number": 205,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "镖架是否允许与飞镖通信",
+    "answer": "允许通信，仅允许使用可见光通信、近场无线通信、有线通信（有线通信仅在飞镖镖体与飞镖发射架存在物理连接时可以）"
+  },
+  "qa_sha256": "752e9101ffd6a1459fdb6509691fd60f1c13602833332a28353fc956b8bf099d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "飞镖发射架与飞镖之间是否允许通信，允许使用哪些通信方式？",
+      "start": 0,
+      "answer": "允许通信，仅允许使用可见光通信、近场无线通信、有线通信（有线通信仅在飞镖镖体与飞镖发射架存在物理连接时可以）",
+      "kind": "clarification",
+      "evidence": "允许通信，仅允许使用可见光通信、近场无线通信、有线通信（有线通信仅在飞镖镖体与飞镖发射架存在物理连接时可以）",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S22",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+      },
+      "related_targets": []
+    }
+  ]
+}

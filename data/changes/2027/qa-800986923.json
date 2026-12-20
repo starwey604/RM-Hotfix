@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986923",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986923",
+    "number": 204,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "1：是否允许空中机器人在飞行状态下遮挡己方机器人装甲板/前哨站装甲板/基地装甲板，2：是否允许空中机器人趴在己方机器人装甲板/前哨站装甲板/基地装甲板上",
+    "answer": "均允许。"
+  },
+  "qa_sha256": "0334cbba78a89eb3ceb3070f4578a6273e57a0db6d8876edd6c99841cd662182",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人未固连时能否遮挡己方存活机器人的一块装甲或己方前哨站、基地装甲（参见 #320）？",
+      "start": 0,
+      "answer": "均允许。",
+      "kind": "clarification",
+      "evidence": "均允许。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R45",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "593eedff94b375616234eb74badadc85522adcc0cf8cbb3f336a81361f768572"
+      },
+      "related_targets": [
+        {
+          "book": "RMUC",
+          "block": "R61",
+          "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+          "target_sha256": "cdf0b91d9f0e3f417695e4c4016dead2ae58957c99a1b1d2b5e610e025c21224"
+        }
+      ]
+    }
+  ]
+}

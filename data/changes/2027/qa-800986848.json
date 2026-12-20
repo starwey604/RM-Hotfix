@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986848",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986848",
+    "number": 129,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "制作规范提到了裁判系统的检录方法，提出问题如下：重装机器人引出的裁判系统检录流程是装配了42mm发蛋机构后进行短接，还是拆下发射机构的时候短接。42mm发弹机构检录时，外部电源是参赛队伍自备还是要比赛官方提供。",
+    "answer": "参考规则答疑编号102、157，需自行准备"
+  },
+  "qa_sha256": "b43ea4c7a82af26463703138da9aa5f1594a86e6a831f1467439a6f5f3a2f56a",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "原检录流程中外部电源由谁准备（后续调整见 #567）？",
+      "start": 0,
+      "answer": "参考规则答疑编号102、157，需自行准备",
+      "kind": "clarification",
+      "evidence": "参考规则答疑编号102、157，需自行准备",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

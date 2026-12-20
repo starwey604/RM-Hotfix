@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-805992212",
+  "revision": 1,
+  "id": "2027-qa-805992212-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 669,
+    "created_on": "2026-12-04",
+    "qa_sha256": "502f0d0ba4a1f5fb9ff668093f359054c426f4a420015a26ec5381de3d4b3fc5",
+    "answer_sha256": "9f8d6779ac5e122d9eaa7a0844c944bc2d36917e1bd1dd2fdb66a838403d2e91",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "under_review",
+        "focus": "协议 1.3.1 中的“云台手”是否应为“指挥手”，何时更新？",
+        "answer": "是的，该处描述问题后续版本将更新。感谢反馈。",
+        "targets": [
+          {
+            "book": "RMUP",
+            "md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+            "block": "p34.b4"
+          }
+        ]
+      }
+    ]
+  }
+}

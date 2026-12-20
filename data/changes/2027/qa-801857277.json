@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801857277",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801857277",
+    "number": 344,
+    "created_at": "2026-11-05T17:41:01",
+    "question": "若先前购买的能够提供价格证明的运算平台按照现在市场价整体价格超过8k元，且整体按照制作规范处理器本身通用算力高于额定算力25GHZ，是否可以通过关闭或屏蔽部分核心使得通用算力满足额定算力要求？",
+    "answer": "不可以"
+  },
+  "qa_sha256": "2556180b93b919ae3b9ec926e8946e379a5c8b2d8e1d2fb2ebe2665ed9cd8169",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "运算平台整体通用算力高于25GHz时，能否通过关闭或屏蔽部分核心使通用算力满足要求？",
+      "start": 0,
+      "answer": "不可以",
+      "kind": "clarification",
+      "evidence": "不可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p26.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "f30562da061b6d4ff04c85e2fceec795d0c42dbc3074f85fa116bf6864eb8350"
+      },
+      "related_targets": []
+    }
+  ]
+}

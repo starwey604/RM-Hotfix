@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-801862341",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "801862341",
+    "number": 378,
+    "created_at": "2026-11-05T19:49:55",
+    "question": "1.模块化发射机构的42mm测速模块依旧是使用航空线吗？\n2.与底盘电管之间的连接需要自己制作转接机构吗？\n3.重装机器人的底盘控制板与模块化发射机构的控制板能通过裁判系统进行通讯吗，如果不行的话重装机器人的底盘控制板与模块化发射机构的控制板之间可以采用蓝牙或者其他的无线通信方式吗",
+    "answer": "1.是\n2.需要，可参考规则答疑编号102、157、285\n3.均不可以"
+  },
+  "qa_sha256": "dbc1c8bdbd01140113405356f09022650cdb329351163b192d63b0f47c1d0c7b",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "模块化发射机构的42mm测速模块是否仍使用航空线？",
+      "start": 0,
+      "answer": "1.是",
+      "kind": "clarification",
+      "evidence": "1.是",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p75.b12",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "a4461983f168ce02770f913bf879b14e0bc5ee4cc2f91c43d441fad2aaa50c47"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "与底盘电管之间的连接是否需要自行制作转接机构？",
+      "start": 4,
+      "answer": "2.需要，可参考规则答疑编号102、157、285",
+      "kind": "clarification",
+      "evidence": "2.需要，可参考规则答疑编号102、157、285",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "底盘控制板与模块化发射机构控制板能否通过裁判系统或蓝牙等无线方式通信？",
+      "start": 30,
+      "answer": "3.均不可以",
+      "kind": "clarification",
+      "evidence": "3.均不可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S22",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986865",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986865",
+    "number": 146,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "无人机灯组灯珠最外缘的包络圆直径直说不超过24mm但是没有限制最小值，大小一定上会影响无人机整体的重量计算",
+    "answer": "包络圆直径没有最小值限制"
+  },
+  "qa_sha256": "d6fafca3ce16b8ad2bedf03961ecba5bc18fb9b284f821d618b5ba6449bc3a1b",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "无人机灯组灯珠最外缘的包络圆直径是否有最小值限制？",
+      "start": 0,
+      "answer": "包络圆直径没有最小值限制",
+      "kind": "clarification",
+      "evidence": "包络圆直径没有最小值限制",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p35.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8a5b3c0320cb02cc362139d6eaebcbd521aacca4525d2aef34942f4f3ac3777c"
+      },
+      "related_targets": []
+    }
+  ]
+}

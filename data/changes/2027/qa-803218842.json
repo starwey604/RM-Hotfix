@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803218842",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803218842",
+    "number": 487,
+    "created_at": "2026-11-16T16:24:57",
+    "question": "规则是否允许在机库顶部安装两条可控光效的灯带用于光通信？灯带采用己方阵营配色，地面机器人可能接收到少量漫反射光，但不会对赛场造成明显光干扰。",
+    "answer": "允许，需注意照度要小于300lux"
+  },
+  "qa_sha256": "f97a2a0f3bb1322830842de161c34ede1835b5c64cdc10b88a0c7b572d37a61b",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机库顶部能否安装两条用于光通信的可控灯带？",
+      "start": 0,
+      "answer": "允许，需注意照度要小于300lux",
+      "kind": "clarification",
+      "evidence": "允许，需注意照度要小于300lux",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S25",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e2d1e3f17e14c3c4d0a1c1187bf233c8be36ef879283b87105d621eb95fe9b96"
+      },
+      "related_targets": []
+    }
+  ]
+}

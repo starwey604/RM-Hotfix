@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986835",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986835",
+    "number": 116,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "在规则前瞻预告中提到机库与空中机器人可通过有线或近距离无线的形式通信，但在规则手册中通信形式只写了多机通信只允许与机库通信。那么是否还允许空中机器人与机库无线通信？如允许，是否对无线通信有额外的限制",
+    "answer": "仅允许诸如无线充电等范围的近场无线通信。\n对无线通信的通用限制可参考制作规范条例S22。"
+  },
+  "qa_sha256": "ef6ef861d040c2122e978f010f953eb9e4a969ab320aa2da9fb0bfbb217ddc6b",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人与机库是否允许无线通信及有何限制？",
+      "start": 0,
+      "answer": "仅允许诸如无线充电等范围的近场无线通信。\n对无线通信的通用限制可参考制作规范条例S22。",
+      "kind": "clarification",
+      "evidence": "仅允许诸如无线充电等范围的近场无线通信。\n对无线通信的通用限制可参考制作规范条例S22。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S22",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-804149370",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "804149370",
+    "number": 582,
+    "created_at": "2026-11-23T18:03:38",
+    "question": "重装机器人以外的机器人，是否可以不以最大效率方向为X轴？",
+    "answer": "所有机器人均需以最大效率方向为X轴，规则答疑编号318仅为测量重装机器人最大伸展尺寸时。"
+  },
+  "qa_sha256": "c55e89f3c0f163c8db47798f9cc9373200045929f8e1f3d262f8b91fbbda1899",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "非重装机器人是否可不以最大效率方向为X轴？",
+      "start": 0,
+      "answer": "所有机器人均需以最大效率方向为X轴，规则答疑编号318仅为测量重装机器人最大伸展尺寸时。",
+      "kind": "clarification",
+      "evidence": "所有机器人均需以最大效率方向为X轴，规则答疑编号318仅为测量重装机器人最大伸展尺寸时。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p62.b4",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "4954e5cbae586ca0217bee8d031bf6ae2bb476d9ea1044ffcf0cc3d9b6f4fa88"
+      },
+      "related_targets": []
+    }
+  ]
+}

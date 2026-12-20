@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803226929",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803226929",
+    "number": 515,
+    "created_at": "2026-11-16T18:19:09",
+    "question": "1.重装检录最大伸展尺寸要求二中，①②要同时满足，即机器人X轴方向机体的外边缘要分别去靠限位面，是否就意味着机器人在X轴方向上的伸展都不可超出机体范围。\n2.如图26赛季华农工程，前面摇臂放下时能否当成机体外边缘去靠限位面。",
+    "answer": "1.是的\n2.可以"
+  },
+  "qa_sha256": "7dcdf9250e7e24bf178941843ea755977471f3bc99ce8d4fb02e364aff9e4f4b",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "要求 2 是否正负两侧都要满足，放下的摇臂能否作为外边缘？",
+      "start": 0,
+      "answer": "1.是的\n2.可以",
+      "kind": "clarification",
+      "evidence": "1.是的\n2.可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S68",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e04586f46461ce5095cb827a263d876d422a9de03cd165b48683fdb42d25e75d"
+      },
+      "related_targets": []
+    }
+  ]
+}

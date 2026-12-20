@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-805227988",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "805227988",
+    "number": 632,
+    "created_at": "2026-11-30T18:15:05",
+    "question": "568 号答疑里提到可以用成品模块直接转发。请问这个一定要用成品吗？自己做一块双路隔离 CAN 板，用单片机把收到的裁判报文原样发到另一侧，不改报文，也不和自己的报文混在一起。这样可以吗？",
+    "answer": "可以自制，禁止对数据进行拆包解包"
+  },
+  "qa_sha256": "4def9ed6b8019c5c23db40016e859c0489873827b826f7cf2a524b6f6984087f",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "双路隔离 CAN 板是否必须使用成品模块，能否自制并原样转发裁判报文？",
+      "start": 0,
+      "answer": "可以自制，禁止对数据进行拆包解包",
+      "kind": "clarification",
+      "evidence": "可以自制，禁止对数据进行拆包解包",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

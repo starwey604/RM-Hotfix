@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801860532",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801860532",
+    "number": 351,
+    "created_at": "2026-11-05T18:40:35",
+    "question": "规则中写到，将17mm弹丸置于防护结构的任意位置，应无法穿过，穿过的意思是整个弹丸进入机体，还是弹丸的一部分进入机体也算穿过机体",
+    "answer": "弹丸穿过防护结构进入机体"
+  },
+  "qa_sha256": "a616adf805d14c27fc091fe6b054201f3513869235adb7b4d82fd2d6af3303cd",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "如何理解空中机器人防护结构要求中弹丸“穿过”的判据？",
+      "start": 0,
+      "answer": "弹丸穿过防护结构进入机体",
+      "kind": "clarification",
+      "evidence": "弹丸穿过防护结构进入机体",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S78",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "26cbef2896a6e31437477799649e536e35b9e26e16a58d894987f3b4b448af9e"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800987009",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800987009",
+    "number": 290,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "在制作规范手册中的附录2中出现了基地装甲板和前哨站装甲板的贴纸，而前面2.1.4视觉特征提到“裁判系统装甲模块受击面为点阵屏幕，受击面可以显示对应机器人编号或图案”，想问一下前哨和基地的装甲板也是点阵屏幕，为什么制作规范手册还会出现基地和前哨贴纸的款式？",
+    "answer": "贴纸用于飞镖装甲模块"
+  },
+  "qa_sha256": "0236ce0d0533d3cf39ce199a21648d9468aa7371c5640035ad064fe3e2be9fd5",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "基地和前哨站出现的装甲贴纸有何用途？",
+      "start": 0,
+      "answer": "贴纸用于飞镖装甲模块",
+      "kind": "clarification",
+      "evidence": "贴纸用于飞镖装甲模块",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p39.b3",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "cfe99df31b88dfdb1f08f3ea2e998673565ebd68afe61fe239d6faf541b8cb55"
+      },
+      "related_targets": []
+    }
+  ]
+}

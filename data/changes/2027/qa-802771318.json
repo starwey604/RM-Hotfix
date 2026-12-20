@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802771318",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802771318",
+    "number": 479,
+    "created_at": "2026-11-12T19:50:36",
+    "question": "通讯协议0x020E 在“当前不存在生效中的加固区域”时，fortify_radius 是否仍反馈按当前双方统计计算的我方可加固半径？若不反馈，队伍如何在首次加固前获知可加固面积？",
+    "answer": "当前不可获取，但此需求已收到。"
+  },
+  "qa_sha256": "83788981a88eb0fbada93aa70b29599b12bc04f262c9b27df98b591eeac5cb50",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "无生效加固区域时，fortify_radius 是否反馈可加固半径？",
+      "start": 0,
+      "answer": "当前不可获取，但此需求已收到。",
+      "kind": "clarification",
+      "evidence": "当前不可获取，但此需求已收到。",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p24.b3",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "870d4d71d0a3d0475f247bcf5b875507bf312287cab09b23aa61062b6f894c80"
+      },
+      "related_targets": []
+    }
+  ]
+}

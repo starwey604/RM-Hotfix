@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-805804813",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "805804813",
+    "number": 656,
+    "created_at": "2026-12-03T17:48:40",
+    "question": "运行方式不限且可以配备遥控器调试，那么在比赛的时候是否可以通过遥控器来控制机场何时关闭，何时开启",
+    "answer": "可以，在比赛期间可以由指挥手进行操作。"
+  },
+  "qa_sha256": "914d51056cf9c66e48d6ced47dbce280774802a459c5aeaf2ec002d7d1b852d6",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "比赛期间能否由指挥手遥控机库开关？",
+      "start": 0,
+      "answer": "可以，在比赛期间可以由指挥手进行操作。",
+      "kind": "clarification",
+      "evidence": "可以，在比赛期间可以由指挥手进行操作。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R29",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "1b5ca533fd60cefd73473ffff63752aa8cfac1cdb3003cad82b2ccc8959e4454"
+      },
+      "related_targets": []
+    }
+  ]
+}

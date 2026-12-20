@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-806959121",
+  "revision": 1,
+  "id": "2027-qa-806959121-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 704,
+    "created_on": "2026-12-10",
+    "qa_sha256": "464d04cfc2783f7296fe17767db2759b214b96ca39279c6b3c98811e031cf9df",
+    "answer_sha256": "52aff02db46155f312b5d230aef28c8528a99ffc90af451b9924aa3971795f90",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "换下的电池能否放在机库平台空闲处，回收状态是否也受最大伸展尺寸限制？",
+        "answer": "1、换下的电池应由机库自身的电池架或回收结构可靠留存，回收状态也须满足机库最大伸展尺寸要求",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p36.b1"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "携带备用电池时，应按哪种配置检录？",
+        "answer": "2、需要按照实际拟上场携带的备用电池配置进行检录",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p118.b9"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "同一场比赛两局之间是否允许装填新电池并回收旧电池？",
+        "answer": "3、如果「场间」指的是同一场比赛的两局之间，是允许的",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p120.b1"
+          }
+        ]
+      }
+    ]
+  }
+}

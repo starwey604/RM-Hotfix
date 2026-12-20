@@ -1,0 +1,94 @@
+{
+  "schema_version": 3,
+  "id": "qa-808087769",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "808087769",
+    "number": 750,
+    "created_at": "2026-12-17T17:28:01",
+    "question": "我们计划在机器人上安装一个 24/77 GHz 毫米波测距雷达模块（仅接收测距，不做通讯），用于测量固定目标的距离。请问：\n\n1.它是否被认定为 S22 所述的“无线通讯设备”？\n2.它是否属于 S25 所述的“发射设备”限制范围？\n3.若认定为成品模组，是否可适用 2.3 节“市售通用产品豁免”？",
+    "answer": "1.需证明该模块仅用于测距，不进行通讯功能\n2.不属于\n3.若该产品符合相关的“公开销售要求”和“用途途径要求”，且满足“价格限制”，则适用于““市售通用产品豁免””\n\n如实际比赛过程中需使用，建议提前报备并进行测试，若对赛场设备产生干扰，将不允许使用，建议参赛队准备备用方案"
+  },
+  "qa_sha256": "abbb1a33749a294665d471b6b1ee4e5d4d717e14c58b4276910a2456109d5b9e",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "仅用于测距且不通讯的毫米波模块是否属于 S22 无线通讯设备？",
+      "start": 0,
+      "answer": "1.需证明该模块仅用于测距，不进行通讯功能",
+      "kind": "clarification",
+      "evidence": "1.需证明该模块仅用于测距，不进行通讯功能",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S22",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "该测距雷达模块是否属于 S25 发射设备限制范围？",
+      "start": 22,
+      "answer": "2.不属于",
+      "kind": "clarification",
+      "evidence": "2.不属于",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S25",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e2d1e3f17e14c3c4d0a1c1187bf233c8be36ef879283b87105d621eb95fe9b96"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "24/77 GHz 测距雷达成品模组满足哪些条件可适用市售通用产品豁免？",
+      "start": 28,
+      "answer": "3.若该产品符合相关的“公开销售要求”和“用途途径要求”，且满足“价格限制”，则适用于““市售通用产品豁免””",
+      "kind": "clarification",
+      "evidence": "3.若该产品符合相关的“公开销售要求”和“用途途径要求”，且满足“价格限制”，则适用于““市售通用产品豁免””",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p25.b6",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "f59a79e5813cb7d55de8c9dfdbf2fd1b63d576f43f394c22585ad449620af981"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S65",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "8fc53cb6b9a692442a6fc7e32ce2f82de20e4b9f0ce44ae4c2c16ff126aea504"
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "赛前报备和测试有何建议，干扰赛场设备时还能否使用？",
+      "start": 85,
+      "answer": "如实际比赛过程中需使用，建议提前报备并进行测试，若对赛场设备产生干扰，将不允许使用，建议参赛队准备备用方案",
+      "kind": "clarification",
+      "evidence": "如实际比赛过程中需使用，建议提前报备并进行测试，若对赛场设备产生干扰，将不允许使用，建议参赛队准备备用方案",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R2",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "9b13247046eae6bf8a27e7c894b556ca5fb64acad0cb47e5d53425bf3fc2c9dc"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S23",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "b6b40ed18dbb1d89b53b7647d3a4955460d9d8e40db289c694bbba58475e9844"
+        }
+      ]
+    }
+  ]
+}

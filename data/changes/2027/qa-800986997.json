@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986997",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "800986997",
+    "number": 278,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "若成品模组市售价格超过上限，但通过rm教育优惠的渠道，以低于上限的价格购买，是否被规则允许",
+    "answer": "允许，可以提供购买依据"
+  },
+  "qa_sha256": "3958c87b2f0bd421648eeb094521c2482a94b9f3226dd880318a58629432b695",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "通过RM教育优惠渠道以低于上限价格购买市售价格超限的成品模组是否允许？",
+      "start": 0,
+      "answer": "允许，可以提供购买依据",
+      "kind": "clarification",
+      "evidence": "允许，可以提供购买依据",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p25.b17",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "87ae0be59df1ed7bda6b95fd18cb716f142342c36d76ba05e8a07ae2190a46a5"
+      },
+      "related_targets": []
+    }
+  ]
+}

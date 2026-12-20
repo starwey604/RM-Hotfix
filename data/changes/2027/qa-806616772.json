@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-806616772",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "806616772",
+    "number": 675,
+    "created_at": "2026-12-08T20:16:08",
+    "question": "组委会您好，在东北林业大学提到的581号答疑的反馈中提及对于重装对接板检录第二步“准备好短接用的工具”，这里的短接器形式是否有限制，是否允许类似带纽扣电池和mos的电子短接器以降低危险性。若允许，是否需要与对接板电气隔离设计一同提交原理图。",
+    "answer": "该处要求后续会进行更新，按要求预留出线即可。"
+  },
+  "qa_sha256": "1e3f7396156d62320e2a466c98fafc8d085ac87eaed91a6e4ac3ca33bb57a859",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "对接板短接要求更新前应如何预留出线？",
+      "start": 0,
+      "answer": "该处要求后续会进行更新，按要求预留出线即可。",
+      "kind": "under_review",
+      "evidence": "该处要求后续会进行更新，按要求预留出线即可。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p77.b7",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "ddf0f5e15a2b82e848e7a2a5b048009499cea74fb3017a4bcd850da6039535c1"
+      },
+      "related_targets": []
+    }
+  ]
+}

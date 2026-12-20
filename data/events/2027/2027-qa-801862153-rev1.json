@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-801862153",
+  "revision": 1,
+  "id": "2027-qa-801862153-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 371,
+    "created_on": "2026-11-05",
+    "qa_sha256": "86222aef8fa6e994e66e622b3d365462bc5127c7850d243029dd9684a44eb4bb",
+    "answer_sha256": "87288776fda88d4774098fd309796fe404ed93a5c2e16cf10e9f8eacdff7479d",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "测量伸展尺寸时，X 轴必须沿移动效率最高的方向吗？",
+        "answer": "测量时机器人X轴可以不以最大效率方向为X轴，任选机器人在水平地面移动时的水平方向为X轴即可",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S68"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "under_review",
+        "focus": "测量 X 轴方向的手册表述是否会调整？",
+        "answer": "后续将修改制作规范手册中相关表述。",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S68"
+          }
+        ]
+      }
+    ]
+  }
+}

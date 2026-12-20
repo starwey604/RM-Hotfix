@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-801860830",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801860830",
+    "number": 363,
+    "created_at": "2026-11-05T18:51:11",
+    "question": "规则手册中提到说哨兵机器人只能接收雷达的数据，但数据手册中提到机器人可以通过图传链路向自定义终端发送自定义信息以及接受自定义终端的自定义指令，\n这其中包含哨兵机器人吗？\n即哨兵机器人是否允许从自定义终端接收自定义指令并回传自定义数据？\n如果可以，是否允许通过自定义终端的图传链路间接控制哨兵机器人？",
+    "answer": "哨兵机器人不配置自定义终端。\n操作手不能通过任何非指挥手干预机制外的方式间接控制哨兵机器人。"
+  },
+  "qa_sha256": "6b27067a88aed50616a55f7e0e35d48810bdec76cdbf4a2b064894e6da7db338",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "哨兵机器人是否配置自定义终端？",
+      "start": 0,
+      "answer": "哨兵机器人不配置自定义终端。",
+      "kind": "clarification",
+      "evidence": "哨兵机器人不配置自定义终端。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p21.b5",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "9b33a142564797fb20512868566f89088da413137762a5c6af2e3f53cd21c98f"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "操作手能否通过自定义终端间接控制哨兵机器人？",
+      "start": 15,
+      "answer": "操作手不能通过任何非指挥手干预机制外的方式间接控制哨兵机器人。",
+      "kind": "clarification",
+      "evidence": "操作手不能通过任何非指挥手干预机制外的方式间接控制哨兵机器人。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p109.b17",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "ed79ffa76e666ab27a80970085a43ba7673061c84cc07ff320d766f44cf61e48"
+      },
+      "related_targets": []
+    }
+  ]
+}

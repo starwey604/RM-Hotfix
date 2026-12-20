@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986754",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "800986754",
+    "number": 35,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "工作台上是否可使用无电驱动的机械装置辅助重装安装模块化发射机构，并在完成安装后将该装置留在工作台上？\n模块化发射机构在备场期是否由上场队员自主摆放？\n模块化发射机构及辅助装置的一部分可否超过工作台的俯视投影区域？",
+    "answer": "可以。但需注意此时辅助装置的尺寸重量也会视为模块化42mm发射机构的一部分。\n可以。\n不可以。"
+  },
+  "qa_sha256": "9cd486b28dbee750a27bf067716c631745609bd9dfbffd60cca543ca566b448d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "工作台上可用无电驱动机械装置辅助安装并留台，但辅助装置尺寸重量是否计入模块化发射机构",
+      "start": 0,
+      "answer": "可以。但需注意此时辅助装置的尺寸重量也会视为模块化42mm发射机构的一部分。",
+      "kind": "clarification",
+      "evidence": "可以。但需注意此时辅助装置的尺寸重量也会视为模块化42mm发射机构的一部分。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p30.b3",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "5b799e58422223f9bacdc0830789b9efa923a073871caf9d48e1f1a56e87634d"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "备场期模块化发射机构是否由上场队员在工作台自主摆放",
+      "start": 39,
+      "answer": "可以。",
+      "kind": "clarification",
+      "evidence": "可以。",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p19.b2",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "838cc8546fe1a12b08bd7de1c4fbed5b0301840ede9b1ac4b515fab55c3c5c2c"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "初始摆放时，发射机构及辅助装置可否伸出工作台俯视投影？",
+      "start": 43,
+      "answer": "不可以。",
+      "kind": "clarification",
+      "evidence": "不可以。",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p19.b2",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "838cc8546fe1a12b08bd7de1c4fbed5b0301840ede9b1ac4b515fab55c3c5c2c"
+      },
+      "related_targets": []
+    }
+  ]
+}

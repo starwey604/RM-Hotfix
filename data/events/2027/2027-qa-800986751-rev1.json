@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986751",
+  "revision": 1,
+  "id": "2027-qa-800986751-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 32,
+    "created_on": "2026-10-30",
+    "qa_sha256": "ab36198d26ab36fc85b713ff61f0aeb1b17f6e72acc2c3ad09d3d238159b00cb",
+    "answer_sha256": "26ddc3545fc19d0aca81ca8ff32bbaafad4e80f4a5035389bc4805c7cda0e7e6",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "跨越地形时尺寸示例适用于要求1还是要求2？",
+        "answer": "要求1和要求2都适用",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p29.b1"
+          }
+        ]
+      }
+    ]
+  }
+}

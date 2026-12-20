@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986959",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986959",
+    "number": 240,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "规则手册中“机器人阵容表”中并未将42mm发射机构作为独立机器人，那么42mm发射机构是否不需要粘贴唯一标识。若不需要粘贴，是否允许制作多种类型的发射机构，并在赛前决定携带哪种发射机构上场。若前述都被允许，是否允许检录时携带多个发射机构同时通过检录，并在局间准备阶段决定使用哪种发射机构。",
+    "answer": "模块化42mm发射机构属于重装机器人的一部分。如有更换需求，仅允许以等效部件的形式携带或更换。\n若等效部件是整个模块化42mm发射机构，其数量将受到一定限制，具体以后续手册更新为准。"
+  },
+  "qa_sha256": "af1473ef80d6a19c336c08e5512f707ef61d2e2027b5f9c8edc8073ed896b027",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "模块化 42 mm 发射机构是否属于重装机器人？",
+      "start": 0,
+      "answer": "模块化42mm发射机构属于重装机器人的一部分。",
+      "kind": "clarification",
+      "evidence": "模块化42mm发射机构属于重装机器人的一部分。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p23.b5",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "8d8b3c92ddb5a35853cf82637c11cd0d23356e0d1191343982fd2a68aa6fafc4"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "需要更换模块化 42 mm 发射机构时应以什么形式携带或更换？",
+      "start": 23,
+      "answer": "如有更换需求，仅允许以等效部件的形式携带或更换。",
+      "kind": "clarification",
+      "evidence": "如有更换需求，仅允许以等效部件的形式携带或更换。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p120.b4",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "1598ae51dc06d7d88e5b73a5e84496ee1861db2354159a6d7d06d55c30870955"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "整套模块化发射机构作为等效部件时有何数量限制？",
+      "start": 48,
+      "answer": "若等效部件是整个模块化42mm发射机构，其数量将受到一定限制，具体以后续手册更新为准。",
+      "kind": "under_review",
+      "evidence": "若等效部件是整个模块化42mm发射机构，其数量将受到一定限制，具体以后续手册更新为准。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p120.b4",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "1598ae51dc06d7d88e5b73a5e84496ee1861db2354159a6d7d06d55c30870955"
+      },
+      "related_targets": []
+    }
+  ]
+}

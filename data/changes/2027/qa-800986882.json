@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986882",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986882",
+    "number": 163,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "蓝色的天地飞ET08A是否仍被允许使用",
+    "answer": "允许使用"
+  },
+  "qa_sha256": "1b3be8d2d587c30876d79afe1a10abe887b61fd0e8c3b7cb2505b637dee126fa",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "可以使用蓝色的天地飞 ET08A 遥控器吗？",
+      "start": 0,
+      "answer": "允许使用",
+      "kind": "clarification",
+      "evidence": "允许使用",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p14.b4",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "238b57e94d5b600a4e74a9a51d4b65e79c1ade07668ac1e4628aa0218402aab7"
+      },
+      "related_targets": []
+    }
+  ]
+}

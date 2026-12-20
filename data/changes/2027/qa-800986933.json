@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986933",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986933",
+    "number": 214,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "机库是否强制要求要制作开启和闭合的结构以限制无人机在不可飞行时段的飞行能力，是否需要做成指挥手未发出指令前，机库需要闭合，发出指令后，机库才允许打开，允许无人机起飞的结构？",
+    "answer": "未强制要求"
+  },
+  "qa_sha256": "12d10047e2f429098e1fd90b99c717b9c8a07f2b2fe668ea441ca4ea2d890b99",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "是否强制要求机库制作开合结构以限制无人机在不可飞行时段起飞？",
+      "start": 0,
+      "answer": "未强制要求",
+      "kind": "clarification",
+      "evidence": "未强制要求",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S82",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e9bdf8879b7f9967cfdc5b2304053eafc5f2c8c33451df40c4fa3555b650375c"
+      },
+      "related_targets": []
+    }
+  ]
+}

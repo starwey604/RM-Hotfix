@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986771",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986771",
+    "number": 52,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "1. 空中机器人的最大供电容量为4Wh，请问如果采用电容组进行供电的话如何计算这个容量？\n2. 考虑到空中机器人的重量限制明显，若采用能量密度大的锂离子电容进行供电，则会存在无法完全放电问题，导致标称的大量电能不能被使用，此时计算能量还是使用电容单体的标称电压进行计算吗？\n3. 制作规范中空中机器人的供能方式是允许第三方锂电池，能否采用自主设计的超级电容组，以便后续机场进行无线充电或者有线充电？",
+    "answer": "问题1：现在规则下无法使用电容供电\n问题2：使用标称电压计算\n问题3：允许设计超级电容"
+  },
+  "qa_sha256": "8470f9c1c2eb084f85b8d1505a1e4ea021e8c886146683d661cc05199a05c99e",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人能否仅靠超级电容组供电？",
+      "start": 0,
+      "answer": "问题1：现在规则下无法使用电容供电",
+      "kind": "clarification",
+      "evidence": "问题1：现在规则下无法使用电容供电",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p33.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8a885348935ceb0ca1d71fdae817f021851e8c3a0a27231ef97df81539cd5b63"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "空中机器人采用题述锂离子电容时，容量是否按标称电压计算？",
+      "start": 18,
+      "answer": "问题2：使用标称电压计算",
+      "kind": "clarification",
+      "evidence": "问题2：使用标称电压计算",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p33.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8a885348935ceb0ca1d71fdae817f021851e8c3a0a27231ef97df81539cd5b63"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "空中机器人能否采用自主设计的超级电容组？",
+      "start": 31,
+      "answer": "问题3：允许设计超级电容",
+      "kind": "clarification",
+      "evidence": "问题3：允许设计超级电容",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p12.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "d1e76f44c8aeccf069038e2fafe0b8f937a1638c9f2bdf054e5133a213b7e5f9"
+      },
+      "related_targets": []
+    }
+  ]
+}

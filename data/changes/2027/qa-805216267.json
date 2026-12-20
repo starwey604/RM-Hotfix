@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-805216267",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "805216267",
+    "number": 620,
+    "created_at": "2026-11-30T16:45:29",
+    "question": "图中蓝球是以小测速logo位置为球心直径50mm的球，该球重合范围是否包含规则中“图传模块发射端散热风扇”？",
+    "answer": "包含"
+  },
+  "qa_sha256": "2e645b1304b02830a18a3daaa15d7faf49af747607e27e19eb557de4d266b938",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "以 Logo 为球心、直径 50 mm 的检查区是否包含图传发送端散热风扇？",
+      "start": 0,
+      "answer": "包含",
+      "kind": "clarification",
+      "evidence": "包含",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S144",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "a3cb1ea34771dd5dc79698e1d78e88b10b14dba6f79419c6361595aa13433687"
+      },
+      "related_targets": []
+    }
+  ]
+}

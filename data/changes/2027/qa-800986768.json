@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986768",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "800986768",
+    "number": 49,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "请问发射机构是否独立搭载裁判系统？这个通信问题是指发射机构主体内部的通信？还是发射机构装车后，发射机构与整车上裁判系统主控模块间通信？",
+    "answer": "发射机构上需安装42mm测速模块。\n通信是指测速模块与主控模块间通信。"
+  },
+  "qa_sha256": "bebb34fd612b841f6e258bbead9f785ff1e7014a7a720237635447f623d88679",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "模块化 42 mm 发射机构需装什么裁判系统模块，通信双方是谁？",
+      "start": 0,
+      "answer": "发射机构上需安装42mm测速模块。\n通信是指测速模块与主控模块间通信。",
+      "kind": "clarification",
+      "evidence": "发射机构上需安装42mm测速模块。\n通信是指测速模块与主控模块间通信。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

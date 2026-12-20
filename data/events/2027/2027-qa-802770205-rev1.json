@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802770205",
+  "revision": 1,
+  "id": "2027-qa-802770205-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 458,
+    "created_on": "2026-11-12",
+    "qa_sha256": "0b747de21ae3878b6b1cdb5c33bbe2e5864f6456bf51eb8b0b9e0879784cfe85",
+    "answer_sha256": "41d06e2a4dd7b03d06e32845823c5606d491b79a82464d534e1f592c9dd4c0d0",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "重装机器人有条件遮挡的特殊装甲板在比赛期间能否切换？",
+        "answer": "1.允许",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "R45"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "可活动机构具备进入不可遮挡范围的潜力但比赛期间不实际遮挡是否允许？",
+        "answer": "2.允许",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "R45"
+          }
+        ]
+      }
+    ]
+  }
+}

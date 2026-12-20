@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986984",
+  "revision": 1,
+  "id": "2027-qa-800986984-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 265,
+    "created_on": "2026-10-30",
+    "qa_sha256": "158051db2557637158f0108bbbdcbde4ab94941d01cc3e115c6cec532bfad523",
+    "answer_sha256": "399059f053f0bd5e808b92a52c659528d56cf48832cb44dfe71df5a27f721e68",
+    "units": [
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "空中机器人能否无线充电？",
+        "answer": "2.可以无线充电",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p33.b2"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-805786752",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "805786752",
+    "number": 646,
+    "created_at": "2026-12-03T16:54:05",
+    "question": "用esp32用做空中机器人的主控芯片可以吗，会不会违反s22的制作规范",
+    "answer": "S22 限制的是不得搭载 Wi-Fi、蓝牙这类的通信功能的部件，不限制主控芯片的选型是否为ESP32。"
+  },
+  "qa_sha256": "30e2386c6af8f3e499a3536afe59591a2576360e51d5863d009bb1f8b1a284b1",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "能否选用 ESP32 作为主控芯片，通信功能有什么限制？",
+      "start": 0,
+      "answer": "S22 限制的是不得搭载 Wi-Fi、蓝牙这类的通信功能的部件，不限制主控芯片的选型是否为ESP32。",
+      "kind": "clarification",
+      "evidence": "S22 限制的是不得搭载 Wi-Fi、蓝牙这类的通信功能的部件，不限制主控芯片的选型是否为ESP32。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S22",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+      },
+      "related_targets": []
+    }
+  ]
+}

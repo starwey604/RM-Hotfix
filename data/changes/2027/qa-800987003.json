@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800987003",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800987003",
+    "number": 284,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "在167号规则答疑中要求整个矩形外框底盘与地面完全接触\n1. 在26赛季中各参赛队普遍存在的制作垫高块来垫平飞镖发射架的操作，是否也不符合制作规范\n2. 是否认为飞镖发射架在任意时刻与地面接触的部分都需要是封闭矩形",
+    "answer": "是的，与放置平台接触部分需为封闭矩形"
+  },
+  "qa_sha256": "2d2ee6071fa9e62050ede9eef1537d5b9e2ebecf57350aada1351df10b19b395",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "飞镖发射架用垫高块垫平及接地部分是否需为封闭矩形",
+      "start": 0,
+      "answer": "是的，与放置平台接触部分需为封闭矩形",
+      "kind": "clarification",
+      "evidence": "是的，与放置平台接触部分需为封闭矩形",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p38.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "a76cf92df09c13eabb16461d2416b19a6bc2377c76af94adae18ea8655b995db"
+      },
+      "related_targets": []
+    }
+  ]
+}

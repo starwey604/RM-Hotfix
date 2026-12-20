@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802369281",
+  "revision": 1,
+  "id": "2027-qa-802369281-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 422,
+    "created_on": "2026-11-09",
+    "qa_sha256": "fb1d39f9dddc00925bec4c39fde920ff27c39ac80ed7966938df0b93c45b38ab",
+    "answer_sha256": "9ddf2af47248a66b4800110f8959708439148d291321d3aa7b155b509b654e71",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "重装机器人用推挽隔离电源给发射机构供电，开关节点电压超过30V是否允许？",
+        "answer": "不允许",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p28.b1"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "under_review",
+        "focus": "最大工作电压将如何修改表述（工作电压解释另见 #499、#503）？",
+        "answer": "最大工作电压描述将改为机器人内部任意时刻任意两点电压差均不能大于 30V，后续同步更新手册",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p28.b1"
+          }
+        ]
+      }
+    ]
+  }
+}

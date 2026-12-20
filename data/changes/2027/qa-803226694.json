@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803226694",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803226694",
+    "number": 508,
+    "created_at": "2026-11-16T18:12:55",
+    "question": "当红方前哨阵地被红方完全控制，红方基地获得 100%防御增益，但飞镖伤害不受防御增益影响，那是否意味着蓝方飞镖可以在红方前哨站未被蓝方完全控制时，对红方基地直接造成全额伤害？",
+    "answer": "是的。"
+  },
+  "qa_sha256": "6760f2979d21b10a8930d12f61c8a3d153e4e2a721a961ae622143f70b0bc3a4",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "红方完全控制前哨阵地获得基地防御增益时，蓝方飞镖是否仍可对红方基地造成全额伤害？",
+      "start": 0,
+      "answer": "是的。",
+      "kind": "clarification",
+      "evidence": "是的。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p104.b5",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "a1d18b80ccc7933b0dddffdffea51f31e39a2881d1c24ac9d96b80fbafcc0733"
+      },
+      "related_targets": []
+    }
+  ]
+}

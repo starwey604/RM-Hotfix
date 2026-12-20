@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "id": "qa-801393915",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "801393915",
+    "number": 298,
+    "created_at": "2026-11-02T18:29:43",
+    "question": "在发射机构辅助安装模块上，是否允许使用油缸（液压）？是否允许使用无线通讯模块与重装机器人本体通讯？",
+    "answer": "均不允许使用"
+  },
+  "qa_sha256": "c400a27a8a1fac590c44f3069cde15977a6d3266729682383ae6c15d2aaac488",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "发射机构辅助安装模块是否允许使用液压油缸，以及是否允许使用无线通讯模块与重装机器人本体通讯",
+      "start": 0,
+      "answer": "均不允许使用",
+      "kind": "clarification",
+      "evidence": "均不允许使用",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p11.b8",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8d1157ef89e171569409059961af791b21a0b581c35c28d068d5309b89ece3ba"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S22",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+        }
+      ]
+    }
+  ]
+}

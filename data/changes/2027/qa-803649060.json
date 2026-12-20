@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "id": "qa-803649060",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "803649060",
+    "number": 543,
+    "created_at": "2026-11-19T17:20:05",
+    "question": "参考规则答疑第 105、199 号，请问能否使用自制 MOSFET 电源开关板替代机械继电器？",
+    "answer": "可以。"
+  },
+  "qa_sha256": "3e43b5b118c4d4699d2f91c8dce763fa9efa10b18ec09bc5a84b7ca367d3db79",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "能否使用自制 MOSFET 电源开关板替代机械继电器？",
+      "start": 0,
+      "answer": "可以。",
+      "kind": "clarification",
+      "evidence": "可以。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p57.b11",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "49b598ba7e2ed1fba8ccadea979c42f5619d38e0ebf2a058b5928a8c75fc6a0b"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "p58.b1",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "b7ea1daeb2f6f58591fc1c95277cb0e3951f58cc241c6b7e521397b99553d642"
+        }
+      ]
+    }
+  ]
+}

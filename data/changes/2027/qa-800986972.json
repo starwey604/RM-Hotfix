@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986972",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986972",
+    "number": 253,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "当己方前哨战被摧毁时，若己方在5s内激活前哨阵地，是否只能保持己方临时占领状态而不被对方完全控制，无法重新回到己方完全控制，那么是否只有经过对方完全控制后才能下一轮占领才有回到己方完全控制的可能",
+    "answer": "是的。"
+  },
+  "qa_sha256": "15ffcf0bb048c41675f96df571be08d75148cb837fec1d84e454c664b2f2df22",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "己方前哨站被摧毁后若5秒内激活前哨阵地，是否只能维持临时控制，须经对方完全控制后才能重新回到己方完全控制？",
+      "start": 0,
+      "answer": "是的。",
+      "kind": "clarification",
+      "evidence": "是的。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p97.b12",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "66ac8f978a7bdf32efdf3cb859cbb175ee5009d2c0c9ca15366c8f03b5bf1cbc"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-802770301",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "802770301",
+    "number": 466,
+    "created_at": "2026-11-12T19:16:07",
+    "question": "最小收纳尺寸，检录时，我能不能手动，就是通过机械方面固定外伸的部分，以满足最小收纳尺寸，过检录后在手动将其伸展\n2.检录时，尺寸检录的方法是什么，是通过尺子量还是放在一个收纳盒里判断是否合格",
+    "answer": "无最小收纳尺寸定义。\n若描述为最大收纳尺寸\n1.可以\n2.可以理解为机器人需放置进对应尺寸的“箱子”中，具体检录形式以实际为准"
+  },
+  "qa_sha256": "b044b502b07abc8a5517286766194d69eb18ac8a0b53937d6478d46cc2ee129a",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "最大收纳尺寸下能否用机械固定收拢外伸部分，并在检录后伸展",
+      "start": 0,
+      "answer": "无最小收纳尺寸定义。\n若描述为最大收纳尺寸\n1.可以",
+      "kind": "clarification",
+      "evidence": "无最小收纳尺寸定义。\n若描述为最大收纳尺寸\n1.可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p27.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "bd4fc3a908b5f8f8e0dbc0f663b181e7da8fa0473460eabf743c3b845a9c74ce"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "最大收纳尺寸检录是否通过放入对应尺寸箱子判断",
+      "start": 27,
+      "answer": "2.可以理解为机器人需放置进对应尺寸的“箱子”中，具体检录形式以实际为准",
+      "kind": "clarification",
+      "evidence": "2.可以理解为机器人需放置进对应尺寸的“箱子”中，具体检录形式以实际为准",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p27.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "bd4fc3a908b5f8f8e0dbc0f663b181e7da8fa0473460eabf743c3b845a9c74ce"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-805788341",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "805788341",
+    "number": 648,
+    "created_at": "2026-12-03T17:04:06",
+    "question": "场地交互模块安装在底盘上，在上台阶时，轮组整体将底盘抬高，此时场地交互模块距离地面230mm左右，上台阶完成后，底盘整体下降，场地交互模块距离地面30mm左右，这样是否符合机器人裁判系统安装规范（抬升机构类似于图片）",
+    "answer": "符合安装规范"
+  },
+  "qa_sha256": "0d1c0b4f22cba01e7a0acb8bf4191de03b494b8b8fd30198edb58830831846ed",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "随底盘整体抬起过台阶后再降低是否符合题述安装规范？",
+      "start": 0,
+      "answer": "符合安装规范",
+      "kind": "clarification",
+      "evidence": "符合安装规范",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S146",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8149b33c5cfe675ea58660d02242ec29008439851f262d4cd19023ddb5a40a9a"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-804555741",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "804555741",
+    "number": 606,
+    "created_at": "2026-11-26T17:38:48",
+    "question": "组委会您好，在比赛开始前需将42mm发射机构摆放在工作台上，请问除了需要在投影内是否还有其他要求，是否是由参赛队员自行摆放",
+    "answer": "满足规则要求即可，无额外隐性要求。\n由参赛队员自行摆放。"
+  },
+  "qa_sha256": "3307454937e5857302e5fbb4e21357940c6e3fc7fd631f63bf65246dcca821d4",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "比赛开始前将42mm发射机构摆放在工作台是否有额外要求，是否由参赛队员自行摆放？",
+      "start": 0,
+      "answer": "满足规则要求即可，无额外隐性要求。\n由参赛队员自行摆放。",
+      "kind": "clarification",
+      "evidence": "满足规则要求即可，无额外隐性要求。\n由参赛队员自行摆放。",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p19.b2",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "838cc8546fe1a12b08bd7de1c4fbed5b0301840ede9b1ac4b515fab55c3c5c2c"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-801395225",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801395225",
+    "number": 316,
+    "created_at": "2026-11-02T19:07:44",
+    "question": "问题一：5.6.1中提到“当红方前哨阵地被红方完全控制(蓝方同理)，红方基地获得100%防御增益，否则基地失去该100%防御增益。”是否可以认为在比赛中途两方互换前哨站，即红方完全控制B前哨，蓝方完全控制R前哨时，双方基地都没有100%防御增益；\n问题二：是否可以理解为当红方击毁蓝方完全控制的B前哨后（不论蓝方机器人是否站在对方前哨控制区内），控制权都由蓝方完全控制变为蓝方临时控制；\n问题三：接问题二，若此时蓝方机器人持续站在前哨站控制区内，此时不符合任何一个控制权改变逻辑（规则中由对方临时控制转为己方完全控制需要对方未激活控制区5秒钟），是否可以认为此时蓝方只有不占领增益点5秒钟，将B前哨转化为红方完全控制之后（击毁+蓝方未占领5秒）/（红方占领5秒+击毁）的方式能够取得该前哨完全控制权并重建前哨站。（该问题主要是对于规则中对于己方临时控制到完全控制只有击毁方式，但此时前哨站已被击毁无法再次击毁）",
+    "answer": "1.是的。\n2.是的。\n3.是的。"
+  },
+  "qa_sha256": "2d32c2696093eb013423abee41158f6665d224c179d65c9ce900d3312e047719",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "两方互换前哨站控制权时，双方基地是否都会失去100%防御增益？",
+      "start": 0,
+      "answer": "1.是的。",
+      "kind": "clarification",
+      "evidence": "1.是的。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p95.b5",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "3481b1e9691ceff745ffb0df993f2e25cb8e1cf9e8846dc0925e81207a6d79ec"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "击毁对方完全控制的前哨站后，控制权是否不论控制区内机器人状态都将变为对方临时控制？",
+      "start": 6,
+      "answer": "2.是的。",
+      "kind": "clarification",
+      "evidence": "2.是的。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p97.b12",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "66ac8f978a7bdf32efdf3cb859cbb175ee5009d2c0c9ca15366c8f03b5bf1cbc"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "红方击毁蓝方完全控制的 B 前哨后，若蓝方持续激活增益点，蓝方能否按原问所列先停止激活 5 秒、转红方完全控制再夺回重建的流程操作？",
+      "start": 12,
+      "answer": "3.是的。",
+      "kind": "clarification",
+      "evidence": "3.是的。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p97.b12",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "66ac8f978a7bdf32efdf3cb859cbb175ee5009d2c0c9ca15366c8f03b5bf1cbc"
+      },
+      "related_targets": []
+    }
+  ]
+}

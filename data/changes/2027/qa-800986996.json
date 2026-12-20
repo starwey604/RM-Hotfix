@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986996",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986996",
+    "number": 277,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "可见光通讯的光源仅能安装在无人机上吗？机库上可否安装光源？",
+    "answer": "可以。"
+  },
+  "qa_sha256": "1c8d196b4e9e63f40116305576a2a563be6bcfc53328964a6df81047d348430d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机库端能否安装可见光通信光源（参见 #288、#323）？",
+      "start": 0,
+      "answer": "可以。",
+      "kind": "clarification",
+      "evidence": "可以。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S22",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+      },
+      "related_targets": []
+    }
+  ]
+}

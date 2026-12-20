@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-806958997",
+  "revision": 1,
+  "id": "2027-qa-806958997-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 702,
+    "created_on": "2026-12-10",
+    "qa_sha256": "b3b00925ddf3c25f008ce4f4f2da00c3f1fb6b11df01f2e6602cb787de7ff11b",
+    "answer_sha256": "7010c162b57602936703b644987327a966d21e3c90520f9a3572693e264314c3",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "是否可以让多名操作手共用一台或两台运算端，并各自配置显示设备和输入设备？",
+        "answer": "可以。但需注意该“共用”的运算端会被视为其中某一台自定义终端的一部分，故仍需满足尺寸等限制。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p29.b8"
+          }
+        ]
+      }
+    ]
+  }
+}

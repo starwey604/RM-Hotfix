@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-802369281",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802369281",
+    "number": 422,
+    "created_at": "2026-11-09T18:47:14",
+    "question": "机器人内部任意时刻任意一点电压相对于电池负极均不能大于 30V。如果我用隔离电源给发射机构供电，但隔离电源使用的是推挽或其他拓扑 使得变换器 也就是电路板上的某一点会出现远大于30伏 比如说 推挽电路中的开关节点会有两倍于输入的电压，必定超过30伏，那么此模块会被允许用在重装机器人上吗",
+    "answer": "不允许\n最大工作电压描述将改为机器人内部任意时刻任意两点电压差均不能大于 30V，后续同步更新手册"
+  },
+  "qa_sha256": "fb1d39f9dddc00925bec4c39fde920ff27c39ac80ed7966938df0b93c45b38ab",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人用推挽隔离电源给发射机构供电，开关节点电压超过30V是否允许？",
+      "start": 0,
+      "answer": "不允许",
+      "kind": "clarification",
+      "evidence": "不允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p28.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "40e98a542e599672100fb9028991414cfac757781208e961f879f956db5aec63"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "最大工作电压将如何修改表述（工作电压解释另见 #499、#503）？",
+      "start": 4,
+      "answer": "最大工作电压描述将改为机器人内部任意时刻任意两点电压差均不能大于 30V，后续同步更新手册",
+      "kind": "under_review",
+      "evidence": "最大工作电压描述将改为机器人内部任意时刻任意两点电压差均不能大于 30V，后续同步更新手册",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p28.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "40e98a542e599672100fb9028991414cfac757781208e961f879f956db5aec63"
+      },
+      "related_targets": []
+    }
+  ]
+}

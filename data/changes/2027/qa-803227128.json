@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803227128",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803227128",
+    "number": 526,
+    "created_at": "2026-11-16T18:29:20",
+    "question": "机库是否可以在收纳状态下不满足主控上表面向上的要求，但是在展开状态可以满足要求。以及图片中图片上表面完全侧向，是否是图片出现谬误",
+    "answer": "仅空中系统主控模块可以按照如图所示进行安装。"
+  },
+  "qa_sha256": "e99c4b0db6db86a82c99bc841b715d3837ad09a49ffc5e0f9a3701e82451a301",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "题图中的主控模块安装方式适用于哪些机器人？",
+      "start": 0,
+      "answer": "仅空中系统主控模块可以按照如图所示进行安装。",
+      "kind": "clarification",
+      "evidence": "仅空中系统主控模块可以按照如图所示进行安装。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p52.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "9275ab50bc64afd21f70ec6482cf5ba9753e7fc63dfa8bdf953c231e5a15dcd7"
+      },
+      "related_targets": []
+    }
+  ]
+}

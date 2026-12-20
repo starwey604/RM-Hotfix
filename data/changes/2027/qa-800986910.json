@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986910",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986910",
+    "number": 191,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "底盘功率：基于旋转运动，依赖地面摩擦力，为机器人在平面水平移动或旋转做功的机构的消耗功率。例如：舵轮的舵向电机、足式机器人的关节电机、仅用于攀登台阶或跨越障碍的履带机构，均不计入底盘功率。 \n问：如图所示，是否允许使用电力驱动的涵道风扇作为动力源辅助四轮机器人运动，若允许，是否计入底盘功率。",
+    "answer": "允许，不计入底盘功率"
+  },
+  "qa_sha256": "e209471ea376bf6639d1ebf33d5b0733c1dd859a99bc5588ec1addc19ca34270",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "能否用电力涵道风扇辅助四轮运动，是否计入底盘功率？",
+      "start": 0,
+      "answer": "允许，不计入底盘功率",
+      "kind": "clarification",
+      "evidence": "允许，不计入底盘功率",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p46.b6",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "604051b98c0de6dcc74600f9249cf4ec3cb7ec80e084b9e931e90aab3e9fafd1"
+      },
+      "related_targets": []
+    }
+  ]
+}

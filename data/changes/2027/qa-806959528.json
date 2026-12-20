@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-806959528",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "806959528",
+    "number": 720,
+    "created_at": "2026-12-10T17:49:33",
+    "question": "重装机器人机械臂能不能增加机械限位让机械臂不能完全伸展开，使机械臂不超过所设置的弯曲角度，从而通过要求2检录，同时也会在软件内增加电机角度",
+    "answer": "必须使用机械限位，检录以机械臂在该限位下实际可达的极限姿态为准。"
+  },
+  "qa_sha256": "a53c54ff1e1abbe9210e25b8d1cabb436d092d88cbc4df628f608f971a7d4b75",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人机械臂能否通过增加机械限位和软件角度限制，使其不完全伸展以通过要求2检录？",
+      "start": 0,
+      "answer": "必须使用机械限位，检录以机械臂在该限位下实际可达的极限姿态为准。",
+      "kind": "clarification",
+      "evidence": "必须使用机械限位，检录以机械臂在该限位下实际可达的极限姿态为准。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p28.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "40e98a542e599672100fb9028991414cfac757781208e961f879f956db5aec63"
+      },
+      "related_targets": []
+    }
+  ]
+}

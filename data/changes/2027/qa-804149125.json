@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-804149125",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "804149125",
+    "number": 577,
+    "created_at": "2026-11-23T18:02:18",
+    "question": "是否要求在重装机器人战亡后电管对机械臂断电？如果要求，应该把电管的哪一路接入机械臂的供电？",
+    "answer": "需要，接入Gimbal接口"
+  },
+  "qa_sha256": "269f346bfeb2c946685c0250abcb9776f74709efeb477afaf77d0b1a020ac3c9",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人战亡后是否要求电源管理模块对机械臂断电，若要求机械臂应接入哪一路供电？",
+      "start": 0,
+      "answer": "需要，接入Gimbal接口",
+      "kind": "clarification",
+      "evidence": "需要，接入Gimbal接口",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p58.b5",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "690dd7453fa29d48b31e992e1706625bc524559ac38e0fd4a4118ae928b3e55e"
+      },
+      "related_targets": []
+    }
+  ]
+}

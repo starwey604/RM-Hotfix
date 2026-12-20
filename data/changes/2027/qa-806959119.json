@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-806959119",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "806959119",
+    "number": 703,
+    "created_at": "2026-12-10T17:40:49",
+    "question": "对于R45，如果是在通过隧道时由于云台折叠短暂遮挡装甲板，而正常情况下不会遮挡装甲板，这种情况是否允许",
+    "answer": "比赛过程中出现会按照规则手册进行判罚。"
+  },
+  "qa_sha256": "b5830844aee4bf0d4c3e5914b8b4abbdd73661687915ec02ec784579113fb203",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "R45下通过隧道时因云台折叠短暂遮挡装甲板是否允许",
+      "start": 0,
+      "answer": "比赛过程中出现会按照规则手册进行判罚。",
+      "kind": "clarification",
+      "evidence": "比赛过程中出现会按照规则手册进行判罚。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R45",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "593eedff94b375616234eb74badadc85522adcc0cf8cbb3f336a81361f768572"
+      },
+      "related_targets": []
+    }
+  ]
+}

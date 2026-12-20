@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802368387",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802368387",
+    "number": 398,
+    "created_at": "2026-11-09T18:25:12",
+    "question": "对先前上海交通大学的答疑进行追问\n请问履带需避免与底面剐蹭具体是指以下哪种情形：\n1.履带机构在任意正常战场地面均没有触碰地面的可能性\n2.履带机构在较高坡度的战场地面可能会触碰地面，但操作手会主动避免行驶在此类区域，仅使用履带辅助跨越台阶/起伏路段等地形\n感谢组委会老师的解答",
+    "answer": "情形1."
+  },
+  "qa_sha256": "9f73fc802aecea3e5976cd1f6c2bb9e0e1db2c0fddab1da4b61eb67ab06b17e2",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "履带“避免与底面剐蹭”是指任何正常战场地面均不能触碰吗？",
+      "start": 0,
+      "answer": "情形1.",
+      "kind": "clarification",
+      "evidence": "情形1.",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p46.b6",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "604051b98c0de6dcc74600f9249cf4ec3cb7ec80e084b9e931e90aab3e9fafd1"
+      },
+      "related_targets": []
+    }
+  ]
+}

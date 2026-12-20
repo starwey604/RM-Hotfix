@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986748",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986748",
+    "number": 29,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "自定义终端与雷达运算平台是否需要满足少于8000的这一条要求；规则里前后未声名清楚",
+    "answer": "规范手册24页：“雷达运算平台端和自定义终端所使用的运算平台可以使用成品模组和成品系统，不受此条例限制。”"
+  },
+  "qa_sha256": "98426d3af350138908186c610ac610f96873020a94564e7f88ee1ba86b81679d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "自定义终端的运算平台、雷达运算平台端是否适用成品模组豁免？",
+      "start": 0,
+      "answer": "规范手册24页：“雷达运算平台端和自定义终端所使用的运算平台可以使用成品模组和成品系统，不受此条例限制。”",
+      "kind": "clarification",
+      "evidence": "规范手册24页：“雷达运算平台端和自定义终端所使用的运算平台可以使用成品模组和成品系统，不受此条例限制。”",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p25.b3",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "4cef6d54bec3625c9e66f87cc64e1bed84357109ce24bff47d1a84efc369e1d4"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-805805526",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "805805526",
+    "number": 659,
+    "created_at": "2026-12-03T17:59:36",
+    "question": "制作规范要求装甲板需满足承受60N的力，其偏移角应≤2.5°；\n对于可伸缩的装甲板机构而言， 若伸缩状态分别对应为伸展尺寸状态与收纳尺寸状态，是否需要同时满足上述制作手册要求？还是以最终上场状态为准进行测试。",
+    "answer": "以最终上场状态为准进行测试"
+  },
+  "qa_sha256": "765cd42b1ea13377e28a6aa236b0e307d1026e055ec47ffab8a68cd530b327fe",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "可伸缩装甲板是否需在伸展和收纳状态下都满足60N受力及偏移角≤2.5°要求？",
+      "start": 0,
+      "answer": "以最终上场状态为准进行测试",
+      "kind": "clarification",
+      "evidence": "以最终上场状态为准进行测试",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S122",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "7ddc07228e098cac319eca0ed301d8ba8c35ebfb3d77f156c4723ac580dcd3e0"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986747",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986747",
+    "number": 28,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "是否可以，在同一场对局中机库中作战无人机可以安放两种大小形态不同的无人机，在两种规则都满足机器人制作的要求规范下",
+    "answer": "可以"
+  },
+  "qa_sha256": "fd2b4d1617f4a6c914a1aa6eed4dc3864cf55e860fa2a4bb25f167d55779eba4",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "同一场对局中，机库是否可以安放两种尺寸形态不同且均符合制作规范的作战无人机？",
+      "start": 0,
+      "answer": "可以",
+      "kind": "clarification",
+      "evidence": "可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S82",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e9bdf8879b7f9967cfdc5b2304053eafc5f2c8c33451df40c4fa3555b650375c"
+      },
+      "related_targets": []
+    }
+  ]
+}

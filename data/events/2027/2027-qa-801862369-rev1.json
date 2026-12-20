@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-801862369",
+  "revision": 1,
+  "id": "2027-qa-801862369-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 385,
+    "created_on": "2026-11-05",
+    "qa_sha256": "0de937e695c0aa62c5b5dd85e157d814abaf430cbcb9603f9d69b1ca10b05a73",
+    "answer_sha256": "79130274d76d4437e7452688339e7a9009f72c1194f16ee4a5641415662eb3cc",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "无人机使用合规4Wh电池但拆掉原厂软包、自制电池壳且无容量标识时能否上场及如何检查",
+        "answer": "1.不能上场，不得破坏电池原有结构\n2.需要检查电池上印刷的相关信息",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p33.b2"
+          }
+        ]
+      }
+    ]
+  }
+}

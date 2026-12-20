@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802769780",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802769780",
+    "number": 443,
+    "created_at": "2026-11-12T19:00:47",
+    "question": "已知我方将对面前哨站击毁后，对面的前哨站变成对面的临时控制，此时如果我方占领对方前哨站或者对方未占领前哨站5s，则对面的前哨站自动转化为我方 的前哨站。\n问题：如果在击毁对面前哨站后，对面占领了前哨站5s，会发生什么？",
+    "answer": "将保持为对方的临时控制。"
+  },
+  "qa_sha256": "67142f98435ff1d8abed254ed5e5c118b81cfb1ed36d7cbfbacafafb77df7cc3",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "击毁对面前哨站后，对方占领前哨站5s会有什么结果？",
+      "start": 0,
+      "answer": "将保持为对方的临时控制。",
+      "kind": "clarification",
+      "evidence": "将保持为对方的临时控制。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p97.b12",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "66ac8f978a7bdf32efdf3cb859cbb175ee5009d2c0c9ca15366c8f03b5bf1cbc"
+      },
+      "related_targets": []
+    }
+  ]
+}

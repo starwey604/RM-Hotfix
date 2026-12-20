@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986814",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986814",
+    "number": 95,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "无人机可否让自身在我方基地的飞镖引导灯上飞行，通过阻挡引导灯来防止敌方飞镖攻击我方基地",
+    "answer": "可以"
+  },
+  "qa_sha256": "36039be32b966646323f284f9d6cf3387bc38de490baddd42332c1d297d509b9",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "可以在己方基地飞镖引导灯上方飞行并遮挡引导灯吗？",
+      "start": 0,
+      "answer": "可以",
+      "kind": "clarification",
+      "evidence": "可以",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p97.b4",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "349d46455b44da21d68855307a155c690c20203083a1d7f12af45ce8021196e0"
+      },
+      "related_targets": []
+    }
+  ]
+}

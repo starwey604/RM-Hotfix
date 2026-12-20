@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986787",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986787",
+    "number": 68,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "航行外观灯1.灯组及其供电系统是否算入无人机总重2.是否有照度要求",
+    "answer": "问题1：灯组计入总重\n问题2：照度须满足自测要求，自测要求后续更新"
+  },
+  "qa_sha256": "2b35830ec247cef86600f68d43220c42d922fdade5d6094be0a0630fe7591ae7",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "航行外观灯的灯组及其供电系统是否计入空中机器人总重？",
+      "start": 0,
+      "answer": "问题1：灯组计入总重",
+      "kind": "clarification",
+      "evidence": "问题1：灯组计入总重",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p33.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8a885348935ceb0ca1d71fdae817f021851e8c3a0a27231ef97df81539cd5b63"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "航行外观灯的照度是否有要求，其自测要求如何确定？",
+      "start": 11,
+      "answer": "问题2：照度须满足自测要求，自测要求后续更新",
+      "kind": "under_review",
+      "evidence": "问题2：照度须满足自测要求，自测要求后续更新",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S80",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "f50422cadbf113f2fe79a733a3f14cf02850b627940ca35f65576ce5a6c6e3ca"
+      },
+      "related_targets": []
+    }
+  ]
+}

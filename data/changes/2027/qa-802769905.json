@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-802769905",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802769905",
+    "number": 447,
+    "created_at": "2026-11-12T19:05:46",
+    "question": "1.在之前的规则答疑中说指挥手可通过有线方式间接获取自定义终端画面，具体是如何获取的呢？\n2.在自定义终端通过rj45连接官方客户端的情况下，自定义终端间通信是否仍然必须使用rj45通信，如果是的情况下，能否使用交换机或其他设备进行多自定义终端的互相连接.",
+    "answer": "1.指挥手的自定义终端可以和其他机器人的自定义终端有线连接，从而可以获取其他机器人自定义终端的全部所需信息。\n2.自定义终端间通信协议不限。"
+  },
+  "qa_sha256": "470d115f594b874f522fd1c01e64e42d0e27ec1592235e55a50bb966f61f654c",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "指挥手如何通过有线方式获取其他机器人自定义终端的画面？",
+      "start": 0,
+      "answer": "1.指挥手的自定义终端可以和其他机器人的自定义终端有线连接，从而可以获取其他机器人自定义终端的全部所需信息。",
+      "kind": "clarification",
+      "evidence": "1.指挥手的自定义终端可以和其他机器人的自定义终端有线连接，从而可以获取其他机器人自定义终端的全部所需信息。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p29.b10",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "2be8a9adc42ca012dad1d413702114198b34baf342fa27baefbd8e47f93bae88"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "自定义终端之间的通信协议是否受限（交换机另见 #760）？",
+      "start": 55,
+      "answer": "2.自定义终端间通信协议不限。",
+      "kind": "clarification",
+      "evidence": "2.自定义终端间通信协议不限。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p29.b10",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "2be8a9adc42ca012dad1d413702114198b34baf342fa27baefbd8e47f93bae88"
+      },
+      "related_targets": []
+    }
+  ]
+}

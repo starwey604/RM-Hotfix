@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986891",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986891",
+    "number": 172,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "对于“模块化 42mm 发射机构使用权限的解锁路径：”下的\n“比赛进行(300 − M/50 − 2N/3 )秒后。其中 M 为本局对方基地血量与己方基地血量之差的最高值，N 为本局对方控制度与己方控制度之差的最高值。”\n此处的最高值是理解为“局出现过的最大值”吗（即无论如何在300s时都会解锁），如果不是应该如何理解",
+    "answer": "是的。\n无论如何在300s时都会解锁。"
+  },
+  "qa_sha256": "0e235ef107e2f0f80c56db774a8f2a131b15e6a22e139a3770717d4a4f17d648",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "解锁路径公式中 M、N 的“最高值”是否指本局历史最大值，且到 300 秒必定解锁？",
+      "start": 0,
+      "answer": "是的。\n无论如何在300s时都会解锁。",
+      "kind": "clarification",
+      "evidence": "是的。\n无论如何在300s时都会解锁。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p109.b13",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "7474d7e62c8d99a6213d2f19d14d0e7f8b93f11359c48cd2edab286c7aed0d02"
+      },
+      "related_targets": []
+    }
+  ]
+}

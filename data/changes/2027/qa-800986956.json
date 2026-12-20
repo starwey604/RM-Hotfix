@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986956",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "800986956",
+    "number": 237,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "对问题4的追问：在重装机器人完成装配发射机构之后，在打出42mm弹丸确认安装成功之前，需要调整辅助装配机构的位置或状态，使其投影回到工作台的边界之内吗？",
+    "answer": "不需要"
+  },
+  "qa_sha256": "0588dad9069c59ed56f9f3a5fb73ef286622fe65241aed14b255a00f4f55ecd2",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "装配完成至弹丸确认成功前，辅助装配机构是否必须收回工作台投影内？",
+      "start": 0,
+      "answer": "不需要",
+      "kind": "clarification",
+      "evidence": "不需要",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p39.b2",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "369e078628ce9775d1dcebe1f243b5268de73c29e14086ec32669307cb7d5fc6"
+      },
+      "related_targets": []
+    }
+  ]
+}

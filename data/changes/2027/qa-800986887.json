@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986887",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986887",
+    "number": 168,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "可见光通信的光源安装位置、亮度、光源数量是否有要求？",
+    "answer": "位置，数量无要求。\n亮度要求为：距离空中机器人40mm内测得的照度不得大于300Lux。"
+  },
+  "qa_sha256": "51e8a3aa0ddcd5ab1eb8ee0bebeaf18a61234ec67aa568fdd932b3776843f9d2",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "可见光通信光源的安装位置、光源数量和亮度有何要求？",
+      "start": 0,
+      "answer": "位置，数量无要求。\n亮度要求为：距离空中机器人40mm内测得的照度不得大于300Lux。",
+      "kind": "clarification",
+      "evidence": "位置，数量无要求。\n亮度要求为：距离空中机器人40mm内测得的照度不得大于300Lux。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S81",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "06f9284b6e1db54d4efe11ae841a6ab48c389f6f8bc59bfc67999d5da2e28185"
+      },
+      "related_targets": []
+    }
+  ]
+}

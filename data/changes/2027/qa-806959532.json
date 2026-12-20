@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-806959532",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "806959532",
+    "number": 722,
+    "created_at": "2026-12-10T17:49:44",
+    "question": "1.机库中含有主控模块和图传模块，那么是否允许指挥手通过自定义终端操控机库的部分机构辅助无人机归库\n2.机库内图传安装位置是否有要求",
+    "answer": "1、可以，需注意，该图传画面不会传回操作间\n2、需符合制作规范内的相关要求"
+  },
+  "qa_sha256": "d3104715143720051c857fffab6c89684517ccde1ea915daa33ce3961d794f7d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "是否允许指挥手通过自定义终端操控机库部分机构辅助无人机归库？",
+      "start": 0,
+      "answer": "1、可以，需注意，该图传画面不会传回操作间",
+      "kind": "clarification",
+      "evidence": "1、可以，需注意，该图传画面不会传回操作间",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R29",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "1b5ca533fd60cefd73473ffff63752aa8cfac1cdb3003cad82b2ccc8959e4454"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "机库内图传安装位置是否有要求？",
+      "start": 22,
+      "answer": "2、需符合制作规范内的相关要求",
+      "kind": "clarification",
+      "evidence": "2、需符合制作规范内的相关要求",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p81.b7",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "c56e1b029826e7bc33a1ed1c74cd1438fd469a9139d9464f4768fe2cb8240161"
+      },
+      "related_targets": []
+    }
+  ]
+}

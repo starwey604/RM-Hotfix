@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-804149411",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "804149411",
+    "number": 586,
+    "created_at": "2026-11-23T18:04:59",
+    "question": "制作规范手册上只说灯珠最外缘的包络圆直径不得超过24mm，请问所述“包络圆直径”的定义是灯珠的最边缘直径还是外观灯模块的直径（灯组板可以超出这个包络圆限制吗）？",
+    "answer": "“灯珠的最边缘直径”"
+  },
+  "qa_sha256": "99dfb0f68c5a3ce86de21a9a4c028356dc3482ccbe45b3d158f221ccd32a38d7",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "“灯珠最外缘的包络圆直径”是指灯珠最边缘直径，还是外观灯模块直径？",
+      "start": 0,
+      "answer": "“灯珠的最边缘直径”",
+      "kind": "clarification",
+      "evidence": "“灯珠的最边缘直径”",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S80",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "f50422cadbf113f2fe79a733a3f14cf02850b627940ca35f65576ce5a6c6e3ca"
+      },
+      "related_targets": []
+    }
+  ]
+}

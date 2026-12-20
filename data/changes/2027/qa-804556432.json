@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-804556432",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "804556432",
+    "number": 612,
+    "created_at": "2026-11-26T17:54:32",
+    "question": "根据TI公司开源的无源can中继隔离器，在隔离can_h、can_l信号时需首先转换为can_tx、can_rx信号。请问重装机器人本体与模块化42mm之间的裁判系统连接是否允许采用非can_h、can_l的差分信号，而采用can_tx、can_rx的单端信号？",
+    "answer": "不限制该方式，满足测试要求即可。"
+  },
+  "qa_sha256": "4f0164ad7f8a7654e93094fcdb7cffa7b8e065193df1629b6d21324bd09a6f21",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "题述 CAN 隔离方式是否允许，是否仍需满足测试要求？",
+      "start": 0,
+      "answer": "不限制该方式，满足测试要求即可。",
+      "kind": "clarification",
+      "evidence": "不限制该方式，满足测试要求即可。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

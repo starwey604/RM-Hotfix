@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-801860636",
+  "revision": 1,
+  "id": "2027-qa-801860636-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 358,
+    "created_on": "2026-11-05",
+    "qa_sha256": "73532bdc2af28f4bce33be39e4c281f4995b20a422da330047a6b89906a85cc9",
+    "answer_sha256": "092cf0778a3fc4b598f667e04b01756e28804c12208df12ba4578cd23aff940c",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "under_review",
+        "focus": "安全员是否可在战场外圈随意走动并停留在任意位置",
+        "answer": "以后续更新的规则手册为准",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "R21"
+          }
+        ]
+      }
+    ]
+  }
+}

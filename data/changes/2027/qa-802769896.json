@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-802769896",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802769896",
+    "number": 446,
+    "created_at": "2026-11-12T19:05:33",
+    "question": "对于上坡剐蹭问题\n（1）检录以什么形式检查剐蹭问题\n假设此车过14度坡不会产生剐蹭，但是在23度的梯高坡会剐蹭\n（2）能否以“我不过这个23度坡，如果场上通过23度坡则判罚”过检\n（3）能否以“履带电机只在起伏路段使能，履带不会对上23度坡起到帮助”过检",
+    "answer": "1、不会有对剐蹭情况的检录\n2、如未按照要求进行接线，无法通过检录\n3、需计入底盘功率"
+  },
+  "qa_sha256": "1fa1f5589ddac21cc75e3269b584a2a8986ce13d6bc6211638a28e3a377d7645",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "检录是否检查履带上坡剐蹭（功率归属另见 #399）？",
+      "start": 0,
+      "answer": "1、不会有对剐蹭情况的检录",
+      "kind": "clarification",
+      "evidence": "1、不会有对剐蹭情况的检录",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p46.b6",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "604051b98c0de6dcc74600f9249cf4ec3cb7ec80e084b9e931e90aab3e9fafd1"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "未按要求接线能否通过检录？",
+      "start": 14,
+      "answer": "2、如未按照要求进行接线，无法通过检录",
+      "kind": "clarification",
+      "evidence": "2、如未按照要求进行接线，无法通过检录",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S115",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "056cd43410bca5a8fad8b21e21126c1e116b8cca1b07c9e80eddf0b209265167"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "只在起伏路段使能的履带是否需计入底盘功率？",
+      "start": 34,
+      "answer": "3、需计入底盘功率",
+      "kind": "clarification",
+      "evidence": "3、需计入底盘功率",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p46.b6",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "604051b98c0de6dcc74600f9249cf4ec3cb7ec80e084b9e931e90aab3e9fafd1"
+      },
+      "related_targets": []
+    }
+  ]
+}

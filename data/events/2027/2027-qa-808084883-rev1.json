@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-808084883",
+  "revision": 1,
+  "id": "2027-qa-808084883-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 748,
+    "created_on": "2026-12-17",
+    "qa_sha256": "1248db3e04a428fc6d214cdbf4f01e2b8e516ee08b7f7493231c378d507a987e",
+    "answer_sha256": "2a451c70b0655bce441cc9f1cb77af420d60d0152a0b2fb46f4a244e46590f4e",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "空中机器人冲击飞镖检测模块能否造成伤害？",
+        "answer": "飞镖检测模块不识别弹丸和冲击伤害。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p66.b8"
+          }
+        ]
+      }
+    ]
+  }
+}

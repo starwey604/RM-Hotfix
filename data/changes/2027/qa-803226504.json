@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "id": "qa-803226504",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803226504",
+    "number": 502,
+    "created_at": "2026-11-16T18:08:32",
+    "question": "2027 通信协议规定，0x0305 中某机器人的 x、y 均为 0 时，视为未发送该机器人坐标。若雷达持续按频率发送 0x0305 数据包，但该机器人的坐标一直为 (0,0)，其‘被标记进度’会保持不变，还是按比赛规则中的‘数据中断/错误’衰减？若衰减，从何时开始计算？",
+    "answer": "视为未发送，即与完全未发送（数据中断）效果一致。"
+  },
+  "qa_sha256": "e297a4c863228b9b69e6532b8accea0eabdde2121a704553cf5382bc7a080836",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "0x0305 中坐标持续为 (0,0) 是否等效数据中断并触发被标记进度衰减？",
+      "start": 0,
+      "answer": "视为未发送，即与完全未发送（数据中断）效果一致。",
+      "kind": "clarification",
+      "evidence": "视为未发送，即与完全未发送（数据中断）效果一致。",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p36.b2",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "0daf88b27f54ed046fabd69a47d8cb33def9e04506e4d6ea467a1618157028bd"
+      },
+      "related_targets": [
+        {
+          "book": "RMUC",
+          "block": "p113.b15",
+          "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+          "target_sha256": "1c50762bdbb2cabe6a77f111849d55e62e4632fcf858030d876a2b2240f577cb"
+        }
+      ]
+    }
+  ]
+}

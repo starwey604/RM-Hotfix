@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986722",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986722",
+    "number": 3,
+    "created_at": "2026-10-30T18:45:01",
+    "question": "机库测量收纳尺寸和伸展尺寸时，是否需要装载4个空中机器人？",
+    "answer": "收纳尺寸不需要，伸展尺寸需要装载4空台中机器人。"
+  },
+  "qa_sha256": "766c41b9af2a518a27d858a88d7b0b74b4247500682c44f8c13f55cb61aa35b2",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "测量机库收纳尺寸和伸展尺寸时是否需装载4个空中机器人",
+      "start": 0,
+      "answer": "收纳尺寸不需要，伸展尺寸需要装载4空台中机器人。",
+      "kind": "clarification",
+      "evidence": "收纳尺寸不需要，伸展尺寸需要装载4空台中机器人。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p36.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "74e53010fb2a548cce8f3b8a870b697ae1f5a0c07f82a52b1fe1126dc41236e2"
+      },
+      "related_targets": []
+    }
+  ]
+}

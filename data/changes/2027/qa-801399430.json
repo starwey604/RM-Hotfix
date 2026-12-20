@@ -1,0 +1,135 @@
+{
+  "schema_version": 3,
+  "id": "qa-801399430",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801399430",
+    "number": 320,
+    "created_at": "2026-11-02T21:24:35",
+    "question": "制作规范手册提到：重装机器人允许有至多 1 块装甲模块可以在受击打面上边缘 120°内，左、右边缘 145°内发生有条件遮挡。\n\n请问：1.该条款是对未安装发射机构的重装机器人生效，还是对重装机器人永久生效？\n2.请问“遮挡”这一动作的主语是谁？下述几种情况请问是否符合规则，如果违规，请问如何判罚？（遮挡范围指装甲模块禁止遮挡区域）\n（1）重装机器人本体结构在变形时短暂进入遮挡范围（不超过2s）\n（2）重装机器人所抓取、存储的能量单元进入遮挡范围，但属于重装机器人的所有结构均未进入遮挡范围\n（3）重装机器人将己方无人机拾取并安装在自己或队友的机身上，无人机部分结构位于装甲板遮挡范围内\n（4）己方无人机自主飞行至友方单位装甲板遮挡范围内\n（5）己方无人机主动停靠在己方机器人装甲板遮挡范围内",
+    "answer": "1、永久生效\n2、此条例“遮挡”主语为重装机器人\n（1）属于违规，比赛过程中会根据遮挡情况进行判罚（如口头警告、黄牌警告等）\n（2）符合规则\n（3）空中机器人如与机器人产生固连后属于机器人相关结构，如遮挡装甲模块视为违规\n（4）请参考“任何机器人不可遮挡己方其他存活机器人装甲模块超过1 块装甲模块”\n（5）参考3、4点"
+  },
+  "qa_sha256": "79d7d0898e0dc9235b43b89e0834c65af102d98bbab21543daa90c4cf9c78314",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "该装甲模块有条件遮挡条款是否仅适用于未安装发射机构的重装机器人？",
+      "start": 0,
+      "answer": "1、永久生效",
+      "kind": "clarification",
+      "evidence": "1、永久生效",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S130",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "b4ce2956dce2eb3eaf289033f95f6183ed0746a2bb6bf63931e86f1c53b45091"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "p68.b1",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "c92d9cb1350278abd93a7c536e320bc0cb8f73497c006d2c467e35e4fb8436bd"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "“遮挡”条款的主语是重装机器人还是其他主体？",
+      "start": 7,
+      "answer": "2、此条例“遮挡”主语为重装机器人",
+      "kind": "clarification",
+      "evidence": "2、此条例“遮挡”主语为重装机器人",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S130",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "b4ce2956dce2eb3eaf289033f95f6183ed0746a2bb6bf63931e86f1c53b45091"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "重装机器人变形时本体结构短暂进入装甲遮挡范围是否违规及如何判罚？",
+      "start": 25,
+      "answer": "（1）属于违规，比赛过程中会根据遮挡情况进行判罚（如口头警告、黄牌警告等）",
+      "kind": "clarification",
+      "evidence": "（1）属于违规，比赛过程中会根据遮挡情况进行判罚（如口头警告、黄牌警告等）",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R45",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "593eedff94b375616234eb74badadc85522adcc0cf8cbb3f336a81361f768572"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "重装机器人抓取或存储的能量单元进入遮挡范围而自身结构未进入是否合规？",
+      "start": 63,
+      "answer": "（2）符合规则",
+      "kind": "clarification",
+      "evidence": "（2）符合规则",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R45",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "593eedff94b375616234eb74badadc85522adcc0cf8cbb3f336a81361f768572"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u5",
+      "status": "published",
+      "focus": "己方无人机与重装机器人固连并遮挡装甲模块是否违规？",
+      "start": 71,
+      "answer": "（3）空中机器人如与机器人产生固连后属于机器人相关结构，如遮挡装甲模块视为违规",
+      "kind": "clarification",
+      "evidence": "（3）空中机器人如与机器人产生固连后属于机器人相关结构，如遮挡装甲模块视为违规",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R45",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "593eedff94b375616234eb74badadc85522adcc0cf8cbb3f336a81361f768572"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u6",
+      "status": "published",
+      "focus": "己方无人机自主飞入友方单位装甲遮挡范围如何认定？",
+      "start": 111,
+      "answer": "（4）请参考“任何机器人不可遮挡己方其他存活机器人装甲模块超过1 块装甲模块”",
+      "kind": "clarification",
+      "evidence": "（4）请参考“任何机器人不可遮挡己方其他存活机器人装甲模块超过1 块装甲模块”",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R45",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "593eedff94b375616234eb74badadc85522adcc0cf8cbb3f336a81361f768572"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u7",
+      "status": "published",
+      "focus": "己方空中机器人主动停靠在己方装甲遮挡范围内，如何按本题第 3、4 点区分是否固连？",
+      "start": 151,
+      "answer": "（5）参考3、4点",
+      "kind": "clarification",
+      "evidence": "（5）参考3、4点",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R45",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "593eedff94b375616234eb74badadc85522adcc0cf8cbb3f336a81361f768572"
+      },
+      "related_targets": []
+    }
+  ]
+}

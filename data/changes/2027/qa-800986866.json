@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986866",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986866",
+    "number": 147,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "供电最大总容量是否包含飞行过程中不启用且不参与供电的无人机内部的小电池？比如在机库内会关闭4wh的主电池，启用无人机内部的小电池维持小电脑和飞控运行，起飞时会停用小电池，只使用4wh的主电池供电。",
+    "answer": "最大供电总容量包含空中机器人内部装载的所有电池"
+  },
+  "qa_sha256": "97749b0fc70266fd10f8c2c902348311210bdfbe00c5f8a346570d17d4f1c39b",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "飞行时未启用的机内电池是否计入最大供电总容量？",
+      "start": 0,
+      "answer": "最大供电总容量包含空中机器人内部装载的所有电池",
+      "kind": "clarification",
+      "evidence": "最大供电总容量包含空中机器人内部装载的所有电池",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p33.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8a885348935ceb0ca1d71fdae817f021851e8c3a0a27231ef97df81539cd5b63"
+      },
+      "related_targets": []
+    }
+  ]
+}

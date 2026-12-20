@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-805992208",
+  "revision": 1,
+  "id": "2027-qa-805992208-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 667,
+    "created_on": "2026-12-04",
+    "qa_sha256": "07b25c37ccb9d8833f9dcf9ae5d78019732d558a7206a037421af42ff56ca9cb",
+    "answer_sha256": "e86a1e034c6c159c888db23b60efd718220f18c5dc923dca74ee66ccd11dff8f",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "under_review",
+        "focus": "空中机器人冲击的接触时间、面累积冲量及α、N待定参数何时公布",
+        "answer": "1.将在规则V1.1版本公布",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p65.b9"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "空中机器人冲击是否设有最小接近速度要求",
+        "answer": "2.依赖参数的结构均已给出，无额外参数要求",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p65.b9"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "表5-5区域伤害倍率是否适用于空中机器人冲击",
+        "answer": "3.不适用，规则中已明确写出【已加固区域受到的弹丸伤害将降低，未加固区域受到的弹丸伤害将增加。】",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p73.b2"
+          }
+        ]
+      },
+      {
+        "id": "u4",
+        "kind": "clarification",
+        "focus": "同一目标受到的多次空中机器人冲击伤害能否累加",
+        "answer": "4.每次冲击伤害之间是相互独立的，即可累加。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p66.b8"
+          }
+        ]
+      },
+      {
+        "id": "u5",
+        "kind": "clarification",
+        "focus": "两次有效空中机器人冲击之间是否设有最小间隔",
+        "answer": "有最小间隔，不低于200ms（即不频繁于42mm弹丸）。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p65.b6"
+          }
+        ]
+      },
+      {
+        "id": "u6",
+        "kind": "under_review",
+        "focus": "冲量门槛正式公布前可采用何种设计参考",
+        "answer": "对于担忧：若考虑“冲量门槛”，可用“不低于42mm弹丸常规造成伤害所需要的冲量”作为设计参考，详细请以最新发布的规则为准。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p65.b9"
+          }
+        ]
+      }
+    ]
+  }
+}

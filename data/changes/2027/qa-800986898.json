@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986898",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986898",
+    "number": 179,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "空中机器人是否可以执行以下操作：在比赛开始后通过吸盘等对场地道具无损害的方式吸附在己方基地飞镖引导灯或前哨站引导灯上，并在该局次后续时间内维持此状态。",
+    "answer": "暂无限制，如对场地道具造成影响，将按照规则进行判罚。"
+  },
+  "qa_sha256": "737896853bbfcd4a6da369c3cd7c50146688544e5d3e7202a37154c857ff64c7",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人能否用吸盘无损吸附在己方基地或前哨站的飞镖引导灯上并维持到局末？",
+      "start": 0,
+      "answer": "暂无限制，如对场地道具造成影响，将按照规则进行判罚。",
+      "kind": "clarification",
+      "evidence": "暂无限制，如对场地道具造成影响，将按照规则进行判罚。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R61",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "cdf0b91d9f0e3f417695e4c4016dead2ae58957c99a1b1d2b5e610e025c21224"
+      },
+      "related_targets": []
+    }
+  ]
+}

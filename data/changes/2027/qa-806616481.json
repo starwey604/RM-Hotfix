@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-806616481",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "806616481",
+    "number": 672,
+    "created_at": "2026-12-08T20:05:48",
+    "question": "1.请问是否允许步哨主车互为备车，即在上一小局作为步兵的车，在第二小局作为哨兵上场；在上一小局作为哨兵的车，在第二小局作为步兵上场。或是否允许在两大场比赛之间进行如此更换。如允许，是否需要在检录过程中特殊说明，唯一标识码是否需要改动\n2.请问一辆备车是否能同时作为步哨的备车，如允许，是否需要在检录过程中说明，唯一标识码是否需要改动",
+    "answer": "1、检录时说明即可，不需要特殊标识\n2、检录时说明即可，不需要特殊标识"
+  },
+  "qa_sha256": "711c096f5fadd8503226096666b7b139f2f90fdf0218eff42293ea1eb8efc7fb",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "步兵与哨兵主车能否互为备车，检录时是否需要说明和另设标识？",
+      "start": 0,
+      "answer": "1、检录时说明即可，不需要特殊标识",
+      "kind": "clarification",
+      "evidence": "1、检录时说明即可，不需要特殊标识",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p118.b9",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "b75a1dd9822f563fff4f53bc9c4a05253ed6f030fe42e82f8e223fb504e33845"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "同一辆备车能否同时作为步兵和哨兵的备车，以及是否需要检录说明和修改唯一标识？",
+      "start": 18,
+      "answer": "2、检录时说明即可，不需要特殊标识",
+      "kind": "clarification",
+      "evidence": "2、检录时说明即可，不需要特殊标识",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p118.b9",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "b75a1dd9822f563fff4f53bc9c4a05253ed6f030fe42e82f8e223fb504e33845"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-805788497",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "805788497",
+    "number": 649,
+    "created_at": "2026-12-03T17:07:03",
+    "question": "请问我们的哨兵完全原创 ，并且去年没有上传轻流开源机器人参考，今年可不可以不改动 ，继续上场",
+    "answer": "机器人的知识产权归属为首次上场的队伍，如26赛季完全原创并首次上场，27赛季该队伍可以正常使用并上场。"
+  },
+  "qa_sha256": "a1710d089d47bce496f8d6e7d48186e3b6305a8e2173e0c963d4cef9ff841b85",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "原创机器人由本队首次上场后，下一赛季可否继续使用？",
+      "start": 0,
+      "answer": "机器人的知识产权归属为首次上场的队伍，如26赛季完全原创并首次上场，27赛季该队伍可以正常使用并上场。",
+      "kind": "clarification",
+      "evidence": "机器人的知识产权归属为首次上场的队伍，如26赛季完全原创并首次上场，27赛季该队伍可以正常使用并上场。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S63",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "98fac78e26d869720956859acf5702bf7eeded3a206f4f07808536c227517f65"
+      },
+      "related_targets": []
+    }
+  ]
+}

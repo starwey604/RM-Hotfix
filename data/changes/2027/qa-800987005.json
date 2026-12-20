@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800987005",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800987005",
+    "number": 286,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "问题162所述跨越起伏路段的履带结构会降低机器人的纵向通过角，在重装机器人上坡到达不限于隧道坡（包括不含跨越地形增益点坡道）的坡顶时接触地面，这时驱动履带的电机仍然不计入底盘功率限制吗？并请对问题75中的“常规战场地面”作出更详细的定义。",
+    "answer": "履带结构如上坡时可接触地面，需计入底盘功率"
+  },
+  "qa_sha256": "23ca30fd11f91905100c4d281ef1bdf08a61e9272281fa7accce08bd860d0686",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "上坡至坡顶时可接触地面的履带结构，其驱动电机是否仍不计入底盘功率限制？",
+      "start": 0,
+      "answer": "履带结构如上坡时可接触地面，需计入底盘功率",
+      "kind": "clarification",
+      "evidence": "履带结构如上坡时可接触地面，需计入底盘功率",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p46.b6",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "604051b98c0de6dcc74600f9249cf4ec3cb7ec80e084b9e931e90aab3e9fafd1"
+      },
+      "related_targets": []
+    }
+  ]
+}

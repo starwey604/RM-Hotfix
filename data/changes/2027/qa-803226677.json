@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803226677",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "803226677",
+    "number": 506,
+    "created_at": "2026-11-16T18:11:44",
+    "question": "《199》中提到舵向电机不计入地盘功率，但供电由电源管理模块的chassis输出，根据本人理解裁判系统底盘功率计算来自于电源管理模块，若是这么接意味着裁判系统无法分辨电机实际功能而将整路电机计入功率，与规则本身有所冲突，这是否存在漏洞，或者是否可以理解为电源管理模块会增加一路不计功率的chassis。",
+    "answer": "需使用继电器进行连接。"
+  },
+  "qa_sha256": "529c45876063506ffd83614bb7b65ac59721c423c8d261f42070b7805829c0a3",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "题述舵向电机需要如何接线？",
+      "start": 0,
+      "answer": "需使用继电器进行连接。",
+      "kind": "clarification",
+      "evidence": "需使用继电器进行连接。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p58.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "b7ea1daeb2f6f58591fc1c95277cb0e3951f58cc241c6b7e521397b99553d642"
+      },
+      "related_targets": []
+    }
+  ]
+}

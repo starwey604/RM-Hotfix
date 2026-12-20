@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802369324",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "802369324",
+    "number": 427,
+    "created_at": "2026-11-09T18:49:27",
+    "question": "对于重装机器人，制作一个辅助装配模块，是否允许开始时其辅助装置在工作台俯视投影内，在装配时超出工作台范围，完成装配后不超出（在辅助装置前端有钩爪，装配发射机构时是否允许钩爪超出工作台俯视投影范围，扣在工作台的边缘、侧面，在装配完成后使辅助装置回到工作台辅助投影内。）",
+    "answer": "可以"
+  },
+  "qa_sha256": "c95ee4229b307162254b73e12e1d1db135bb99989832db08650019991c62161c",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "钩爪在装配完成后收回，装配时能否临时超出工作台投影？",
+      "start": 0,
+      "answer": "可以",
+      "kind": "clarification",
+      "evidence": "可以",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "R39",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "28385e6a319acd53667a44e1c5a3b1bdb00cea49cb20b4e4902cc51487f3dd25"
+      },
+      "related_targets": []
+    }
+  ]
+}

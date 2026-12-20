@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986859",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986859",
+    "number": 140,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "S22中限制机器人是否包括空中系统中的空中机器人？如果包括，无人机和机库无线通信方式受限，无人机只能在机库物理连接通信吗？",
+    "answer": "1、包括\n2、空中机器人在机库内可以使用有线通信、近场通信、可见光通信，在机库外可以使用可见光通信"
+  },
+  "qa_sha256": "a593f7539de28608efba9c23b9ca7a1563536c79396e91e3f43a77e25276e262",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "S22 中限制机器人是否包括空中系统中的空中机器人？",
+      "start": 0,
+      "answer": "1、包括",
+      "kind": "clarification",
+      "evidence": "1、包括",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S22",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "空中机器人在机库内外可使用哪些通信方式？",
+      "start": 5,
+      "answer": "2、空中机器人在机库内可以使用有线通信、近场通信、可见光通信，在机库外可以使用可见光通信",
+      "kind": "clarification",
+      "evidence": "2、空中机器人在机库内可以使用有线通信、近场通信、可见光通信，在机库外可以使用可见光通信",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S22",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+      },
+      "related_targets": []
+    }
+  ]
+}

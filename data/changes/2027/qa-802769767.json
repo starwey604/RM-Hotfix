@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "id": "qa-802769767",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802769767",
+    "number": 441,
+    "created_at": "2026-11-12T19:00:29",
+    "question": "规则中在操作间说明界面没有表明是否提供usb接口，是否意味着今年的操作间无法自带外设",
+    "answer": "自带的外设无法接入官方电脑。\n如有特殊需求，可以开发自定义终端。"
+  },
+  "qa_sha256": "acd6088a9fa656b525ea5abaef047dd5b8b693f8cc9fd37d4ef471a80894f4f9",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "操作间未标明 USB 接口，是否意味着不能自带外设接入官方电脑？",
+      "start": 0,
+      "answer": "自带的外设无法接入官方电脑。\n如有特殊需求，可以开发自定义终端。",
+      "kind": "clarification",
+      "evidence": "自带的外设无法接入官方电脑。\n如有特殊需求，可以开发自定义终端。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p62.b6",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "23d26cbe9c7ebd2b442380a0775f52acc771de9a0d4d8e21d4348076a67c777c"
+      },
+      "related_targets": [
+        {
+          "book": "RMUC",
+          "block": "R31",
+          "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+          "target_sha256": "a790b6e93054aaf165ed5bb1577fe0215b5274703b526632a2c65fe61afa0689"
+        }
+      ]
+    }
+  ]
+}

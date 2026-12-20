@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801394182",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801394182",
+    "number": 307,
+    "created_at": "2026-11-02T18:35:07",
+    "question": "请问官方在后续的裁判系统通信协议中是否考虑提供科技核心Q轴旋转角度，以方便操作手能够选择合适的插入位姿？",
+    "answer": "无提供计划"
+  },
+  "qa_sha256": "f6f1516a6e5611f235af6cbd7f54bab8551b39ab8e6f8a0bf048ea5a4238ef78",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "后续裁判系统通信协议是否计划提供科技核心Q轴旋转角度？",
+      "start": 0,
+      "answer": "无提供计划",
+      "kind": "clarification",
+      "evidence": "无提供计划",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p70.b3",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "84dd075e40d6ac780577c538f890f3d73058e0797399398c4ddedbe32398c4c3"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986841",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986841",
+    "number": 122,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "灯组模块有限制最大值为24mm，有没有限制模块的最小值",
+    "answer": "没有最小值限制"
+  },
+  "qa_sha256": "5a877eda6334f866036ec0a6559d7ff6c77c485d90f4c37ba630e535ab88d6f8",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "航行外观灯组的包络圆直径除最大不超过24mm外，是否还有最小值限制？",
+      "start": 0,
+      "answer": "没有最小值限制",
+      "kind": "clarification",
+      "evidence": "没有最小值限制",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p35.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8a5b3c0320cb02cc362139d6eaebcbd521aacca4525d2aef34942f4f3ac3777c"
+      },
+      "related_targets": []
+    }
+  ]
+}

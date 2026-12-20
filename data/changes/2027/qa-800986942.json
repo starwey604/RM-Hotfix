@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986942",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986942",
+    "number": 223,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "制作规范84页s153条定位模块周边 100mm 范围内不得存在会产生强烈磁场的磁体、导磁体、易被磁化的物体或部件， 以避免对定位模块产生干扰。是否允许在过隧道时定位模块短暂被电机影响，如允许被短暂影响，最后允许影响的尺度范围是多大",
+    "answer": "不允许"
+  },
+  "qa_sha256": "ce415242b998cee799b4bf2f8557ec45fa4cbb5ef0bad9d01654dfd7f156a154",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "过隧道时定位模块是否可短暂受电机等强磁场影响？",
+      "start": 0,
+      "answer": "不允许",
+      "kind": "clarification",
+      "evidence": "不允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S153",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3b5fce302ec834f1c25f90c89c27b074ade32842d206461c97fb3b43f2f25394"
+      },
+      "related_targets": []
+    }
+  ]
+}

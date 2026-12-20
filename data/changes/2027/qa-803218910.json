@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803218910",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803218910",
+    "number": 489,
+    "created_at": "2026-11-16T16:25:43",
+    "question": "机器人制作手册S85未约束飞镖发射架可使用电池数量，是否可以在总容量小于300Wh且最大工作电压小于30V的情况下使用多块电池为飞镖发射架的不同区域分开供电(比如分为功率电和数字电)",
+    "answer": "允许"
+  },
+  "qa_sha256": "330db9f0eded052adc57e9701dd949b9e63e645315b74de5dd17462226b64ebe",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "飞镖发射架是否可用多块电池分区供电，只要总容量小于300Wh且工作电压小于30V？",
+      "start": 0,
+      "answer": "允许",
+      "kind": "clarification",
+      "evidence": "允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p37.b7",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "d28e5e9471bd5590e75c362ea83b3bc0826fa37aaea85c103bb5e9d21ebd171c"
+      },
+      "related_targets": []
+    }
+  ]
+}

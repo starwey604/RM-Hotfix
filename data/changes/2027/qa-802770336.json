@@ -1,0 +1,71 @@
+{
+  "schema_version": 3,
+  "id": "qa-802770336",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802770336",
+    "number": 468,
+    "created_at": "2026-11-12T19:18:33",
+    "question": "您好！我队计划将 HTC VIVE 手柄及 Lighthouse 基站作为 RMUC 2027 自定义终端的备选操控方案，用于重装机器人机械臂的遥操作。\n\n根据制作规范手册第 18 页 S50 条款，自定义终端不得使用无线发射/接收装置。\n\n拟采用的方案为：\n\n1. VIVE 手柄通过 Micro-USB 数据线连接电脑，使用有线方式传输控制数据。\n2. Lighthouse 基站通过红外激光扫描实现空间定位，不依靠蓝牙传输定位数据。\n3. 基站内置蓝牙模块，主要用于设备配置和电源管理。我队计划关闭 SteamVR 的蓝牙通信功能，不主动使用蓝牙管理功能。\n\n希望组委会明确以下问题：\n\n1. Lighthouse 基站的红外激光发射及手柄的光学信号接收，是否属于 S50 禁止的无线发射/接收方式？\n2. 基站虽然内置蓝牙模块，但不主动使用蓝牙通信，是否仍被认定为违规？\n3. 在手柄采用 USB 有线通信的前提下，是否允许将 Lighthouse 基站及手柄作为自定义终端的一部分带入操作间使用？\n\n如需满足额外的设备限制或审核要求，也请予以说明。\n\n感谢组委会的解答！",
+    "answer": "1.不属于，但需注意此基站所发射的红外激光需满足S28条例\n2.不会认定违规\n3.允许"
+  },
+  "qa_sha256": "f9abd3ac45ae84b868716f8788535537d06f8a8c0695cdc44e4d8d2f2b8cbde2",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "Lighthouse 基站红外激光发射与手柄光学接收是否属于 S50 禁止的无线发射/接收方式？",
+      "start": 0,
+      "answer": "1.不属于，但需注意此基站所发射的红外激光需满足S28条例",
+      "kind": "clarification",
+      "evidence": "1.不属于，但需注意此基站所发射的红外激光需满足S28条例",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S50",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e63cc7caf4d5cfce916f1598b0b76ad77fcbe27845dd3c455147f84c42e2f9b9"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S28",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "46601d40cfb9af6a872fa195ebf5d13b954be16b30838147df48b2adeaed7344"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "基站内置蓝牙模块但不主动使用蓝牙通信，是否仍认定为违规？",
+      "start": 30,
+      "answer": "2.不会认定违规",
+      "kind": "clarification",
+      "evidence": "2.不会认定违规",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S50",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e63cc7caf4d5cfce916f1598b0b76ad77fcbe27845dd3c455147f84c42e2f9b9"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "手柄采用 USB 有线通信时，是否允许将 Lighthouse 基站及手柄作为自定义终端的一部分带入操作间使用？",
+      "start": 39,
+      "answer": "3.允许",
+      "kind": "clarification",
+      "evidence": "3.允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S50",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e63cc7caf4d5cfce916f1598b0b76ad77fcbe27845dd3c455147f84c42e2f9b9"
+      },
+      "related_targets": []
+    }
+  ]
+}

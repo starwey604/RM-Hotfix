@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-805992236",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "805992236",
+    "number": 670,
+    "created_at": "2026-12-04T20:45:16",
+    "question": "规则中提到，在 Y'轴上任选一个点为 O 点建立 X'Y'Z'坐标系\n那么我在抬腿的时候可以将原点定在车的前方（如图）（这个原点与收腿时的原点不一样），是否理解正确",
+    "answer": "Y'轴需建于外边缘，图示不是机器人外边缘，如还有疑问可以补充坐标系等相关信息"
+  },
+  "qa_sha256": "888160aed0eb61972d9c09a4535c290920b8ced35c04b078be8b98eb084ef1d9",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "Y′ 轴能否偏离机体外边缘？",
+      "start": 0,
+      "answer": "Y'轴需建于外边缘，图示不是机器人外边缘，如还有疑问可以补充坐标系等相关信息",
+      "kind": "clarification",
+      "evidence": "Y'轴需建于外边缘，图示不是机器人外边缘，如还有疑问可以补充坐标系等相关信息",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S68",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e04586f46461ce5095cb827a263d876d422a9de03cd165b48683fdb42d25e75d"
+      },
+      "related_targets": []
+    }
+  ]
+}

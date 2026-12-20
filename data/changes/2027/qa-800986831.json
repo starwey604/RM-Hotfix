@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986831",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "800986831",
+    "number": 112,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "在准备阶段，除发射部分以外的且与底盘链接的部分是否能放在工作台上",
+    "answer": "所有放在工作台的部件都会整体上视为模块化42mm发射机构的一部分且适用相关规范。\n如仍有疑问，请详细描述“除发射部分以外的且与底盘链接的部分”具体是什么功能组件。"
+  },
+  "qa_sha256": "dcfd2470bc21a72a0d14dccd95283f5a6d8eed9a24a7e9568f12d91aead21126",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "准备阶段放在工作台上、与底盘相连但非发射部分的部件如何认定？",
+      "start": 0,
+      "answer": "所有放在工作台的部件都会整体上视为模块化42mm发射机构的一部分且适用相关规范。\n如仍有疑问，请详细描述“除发射部分以外的且与底盘链接的部分”具体是什么功能组件。",
+      "kind": "clarification",
+      "evidence": "所有放在工作台的部件都会整体上视为模块化42mm发射机构的一部分且适用相关规范。\n如仍有疑问，请详细描述“除发射部分以外的且与底盘链接的部分”具体是什么功能组件。",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p19.b2",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "838cc8546fe1a12b08bd7de1c4fbed5b0301840ede9b1ac4b515fab55c3c5c2c"
+      },
+      "related_targets": []
+    }
+  ]
+}

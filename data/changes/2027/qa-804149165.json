@@ -1,0 +1,55 @@
+{
+  "schema_version": 3,
+  "id": "qa-804149165",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "804149165",
+    "number": 579,
+    "created_at": "2026-11-23T18:02:47",
+    "question": "1）灯条是否只需满足此条件，参考是否只是起到建议作用\n2）若灯条从常规竖直安装改为平躺平行于水平地面，在满足S116的情况下，上下方被结构遮挡是否符合制作规定，对完整形态考核和检录是否有影响",
+    "answer": "1）是的\n2）没有影响"
+  },
+  "qa_sha256": "a73fe5249017a51a608316a570c50e07f119c501a9b2cb26242121c64a41e372",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "灯条是否只需满足S116条件，45°可视参考是否仅为建议？",
+      "start": 0,
+      "answer": "1）是的",
+      "kind": "clarification",
+      "evidence": "1）是的",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S116",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "c018e8e2f9e060b9ffc91a1b916c391709718f3b4f5caa8059f48864fb38df75"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "灯条平躺安装且满足S116时，上下方被结构遮挡是否合规，对完整形态考核和检录有无影响？",
+      "start": 5,
+      "answer": "2）没有影响",
+      "kind": "clarification",
+      "evidence": "2）没有影响",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p61.b4",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "6b937fe3f2f44741643aa85c4809402feb94f9fcd93501218e282be225374005"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S116",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "c018e8e2f9e060b9ffc91a1b916c391709718f3b4f5caa8059f48864fb38df75"
+        }
+      ]
+    }
+  ]
+}

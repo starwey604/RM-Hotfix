@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802369287",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "802369287",
+    "number": 424,
+    "created_at": "2026-11-09T18:47:29",
+    "question": "请问，关于重装机器人的一块装甲板遮挡豁免，用于拿取42mm发射机构的夹臂，导轨，机械臂等夹取设备，能否平时收纳时不影响装甲板，在使用时伸出，后不完全遮挡或不遮挡，是否可行，仅为获取42mm发射模块使用",
+    "answer": "不可以"
+  },
+  "qa_sha256": "a85f8cd2f13ab782e9212bde754faa77f976e03f88f24767ae1d0d69c700eb38",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人装甲板遮挡豁免可否用于平时收纳、使用时伸出以获取42mm发射模块的夹取设备？",
+      "start": 0,
+      "answer": "不可以",
+      "kind": "clarification",
+      "evidence": "不可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S130",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "b4ce2956dce2eb3eaf289033f95f6183ed0746a2bb6bf63931e86f1c53b45091"
+      },
+      "related_targets": []
+    }
+  ]
+}

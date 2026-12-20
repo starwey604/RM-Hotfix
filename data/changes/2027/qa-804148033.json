@@ -1,0 +1,93 @@
+{
+  "schema_version": 3,
+  "id": "qa-804148033",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "804148033",
+    "number": 569,
+    "created_at": "2026-11-23T17:43:21",
+    "question": "S22对可见光通信作出例外规定；S28允许安装Class I不可见激光产品；S26规定不得改装激光产品。答疑194提到，其他通信形式可以单独提出进行评估。\n\n现咨询以下两种不可见激光调制通信方案是否允许：\n\n方案A：采用原厂标注为Class I的不可见激光模块，通过厂家提供的原生调制接口输入编码信号。不拆改模块，不更换驱动电路或光学组件，在厂家规定的工作条件内运行，调制过程中始终满足Class I安全等级要求。\n\n方案B：由参赛队伍自行设计、制作不可见激光发射及调制模块，使完整模块在实际调制工作状态下满足Class I安全等级要求。\n\n上述方案均用于空中机器人与己方机库或其他己方机器人之间的数据传输，请问：\n\n1. 是否允许空中机器人飞离机库后，通过上述方式进行通信？还是说S28仅允许安装此类激光产品，并不豁免S22对通信方式的限制？\n\n2. 对于方案A，使用厂家提供的原生调制接口，在厂家规定的工作条件内输入编码信号，是否属于S26所禁止的“改装激光产品”？\n\n3. 对于方案B，S26禁止的是“改装”，是否允许参赛队伍“自制”激光发射及调制模块？若允许，自制模块需通过什么方式证明满足Class I安全等级？是否必须提供第三方检测报告，还是可以依据器件资料、设计资料及检录实测认定？\n\n4. 如允许上述通信方案，除Class I等级外，是否还有波长、峰值/平均光功率、脉冲宽度、频率或占空比限制？检录时需提供哪些材料，采用什么测量方式进行判定？",
+    "answer": "1.允许\n2.不属于\n3.允许自制，需符合国际标准，需提供相关检测报告\n4.目前无其他限制，检录提供的材料和测量方式可参考S26"
+  },
+  "qa_sha256": "aba35af5aaa328a760320358e488ab410ed2f41b0642cbb2a2fc0dc9f5cb7150",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "仅就本题两种 Class I 不可见激光调制方案，离库后能否通信（对照 S22、S26、S28）？",
+      "start": 0,
+      "answer": "1.允许",
+      "kind": "clarification",
+      "evidence": "1.允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S22",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S26",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "034f6deb1e9b331fbef8bd3cccd30cee5567574d9ba90126a85ee9efc306360d"
+        },
+        {
+          "book": "RMU",
+          "block": "S28",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "46601d40cfb9af6a872fa195ebf5d13b954be16b30838147df48b2adeaed7344"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "使用厂家原生调制接口是否属于改装激光产品？",
+      "start": 5,
+      "answer": "2.不属于",
+      "kind": "clarification",
+      "evidence": "2.不属于",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S26",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "034f6deb1e9b331fbef8bd3cccd30cee5567574d9ba90126a85ee9efc306360d"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "能否自制 Class I 不可见激光调制模块及如何证明？",
+      "start": 11,
+      "answer": "3.允许自制，需符合国际标准，需提供相关检测报告",
+      "kind": "clarification",
+      "evidence": "3.允许自制，需符合国际标准，需提供相关检测报告",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S26",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "034f6deb1e9b331fbef8bd3cccd30cee5567574d9ba90126a85ee9efc306360d"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "除 Class I 外是否还有其他限制及检录要求？",
+      "start": 36,
+      "answer": "4.目前无其他限制，检录提供的材料和测量方式可参考S26",
+      "kind": "clarification",
+      "evidence": "4.目前无其他限制，检录提供的材料和测量方式可参考S26",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S26",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "034f6deb1e9b331fbef8bd3cccd30cee5567574d9ba90126a85ee9efc306360d"
+      },
+      "related_targets": []
+    }
+  ]
+}

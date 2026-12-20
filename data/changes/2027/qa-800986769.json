@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986769",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986769",
+    "number": 50,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "装甲板加固面积A是否是实时计算的（即在双方发生攻击装甲板行为时，A按照某更新频率实时更新）？还是在更改加固中心点的时刻采样此时A值作为该场比赛后续本队装甲板的加固面积（直到下次被更改）？",
+    "answer": "实时更新。"
+  },
+  "qa_sha256": "529877ca391a422bd39b4583834114bafab1875acaea8ad6c6332407a1226704",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "自适应装甲机制的加固面积 A 是否随双方命中实时更新",
+      "start": 0,
+      "answer": "实时更新。",
+      "kind": "clarification",
+      "evidence": "实时更新。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p74.b1",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "1da9bdb0eabef884141817398468a95e5bdac7d6ff02f4e7d691274086843af5"
+      },
+      "related_targets": []
+    }
+  ]
+}

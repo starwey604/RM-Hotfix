@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-801860532",
+  "revision": 1,
+  "id": "2027-qa-801860532-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 351,
+    "created_on": "2026-11-05",
+    "qa_sha256": "a616adf805d14c27fc091fe6b054201f3513869235adb7b4d82fd2d6af3303cd",
+    "answer_sha256": "c1aae475d7050c2d85d167ad38528d7fef41297c03e62a9cceef774d6a32a811",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "如何理解空中机器人防护结构要求中弹丸“穿过”的判据？",
+        "answer": "弹丸穿过防护结构进入机体",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S78"
+          }
+        ]
+      }
+    ]
+  }
+}

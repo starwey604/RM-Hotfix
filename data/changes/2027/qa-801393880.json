@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801393880",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801393880",
+    "number": 295,
+    "created_at": "2026-11-02T18:28:39",
+    "question": "39中显示的飞镖装甲模块会和其他装甲板一样替换成新装甲板吗，飞镖装甲模块两边的灯条还会不会继续存在",
+    "answer": "飞镖装甲模块不会更新。"
+  },
+  "qa_sha256": "72f2c3e9c60e224b9e7c2f8c167b92a16d334cc7130b6a32d0158fb54a4e6a15",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "飞镖装甲模块是否会更换为新装甲板，两侧灯条是否保留",
+      "start": 0,
+      "answer": "飞镖装甲模块不会更新。",
+      "kind": "clarification",
+      "evidence": "飞镖装甲模块不会更新。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p39.b3",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "cfe99df31b88dfdb1f08f3ea2e998673565ebd68afe61fe239d6faf541b8cb55"
+      },
+      "related_targets": []
+    }
+  ]
+}

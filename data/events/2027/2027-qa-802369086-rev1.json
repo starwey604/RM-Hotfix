@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802369086",
+  "revision": 1,
+  "id": "2027-qa-802369086-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 413,
+    "created_on": "2026-11-09",
+    "qa_sha256": "eeb7e2c6e5362d615f74557891e0370bd766816bff2d42490b0086d35697d2b4",
+    "answer_sha256": "efd177bff9bc6d5c786543cb4adf4d00954866a85cdc909858476bf779ef57b8",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "轮组可变姿态时，检录按什么状态测量伸展尺寸？",
+        "answer": "1.不符合\n2.实际检录时需按“理论上最大伸展尺寸”进行测量",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S68"
+          }
+        ]
+      }
+    ]
+  }
+}

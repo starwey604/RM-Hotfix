@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802770400",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802770400",
+    "number": 475,
+    "created_at": "2026-11-12T19:23:19",
+    "question": "在规则答疑354中提到“可以通过安装24V转12V模块给42mm测速模块供电”。若采取上述供电方案，裁判系统四芯线的+12V与GND不会被连接到对接机构电气接口，涉及到电气隔离检录的线路数将缩减至+24V、GND、CANH、CANL，其中+24V与GND是发射机构主电源的正负线，此时短接操作应该如何进行？",
+    "answer": "可以使用24V转12V进行供电，同理会对剩余的端口进行短接操作"
+  },
+  "qa_sha256": "5a5a9029bbb27549c56902c43cacee7804a8f4d0488564a19bdf7455589d7495",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "采用24V转12V给42mm测速模块供电后，电气隔离检录时剩余端口应如何短接？",
+      "start": 0,
+      "answer": "可以使用24V转12V进行供电，同理会对剩余的端口进行短接操作",
+      "kind": "clarification",
+      "evidence": "可以使用24V转12V进行供电，同理会对剩余的端口进行短接操作",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

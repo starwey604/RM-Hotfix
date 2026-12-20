@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986798",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986798",
+    "number": 79,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "规则当中提及足式机器人的关节电机不计入底盘功率，若设计一仅有足式机构且无轮电机（类似宇树go2），是否运动机构不计入底盘功率？",
+    "answer": "不计入底盘功率"
+  },
+  "qa_sha256": "684d5dedee4d010e478bbc100bd614262ad085498f2274fdb5778575df61d142",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "纯足式机器人没有轮电机时，关节电机是否计入底盘功率？",
+      "start": 0,
+      "answer": "不计入底盘功率",
+      "kind": "clarification",
+      "evidence": "不计入底盘功率",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p46.b6",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "604051b98c0de6dcc74600f9249cf4ec3cb7ec80e084b9e931e90aab3e9fafd1"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": 3,
+  "id": "qa-805224158",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "805224158",
+    "number": 628,
+    "created_at": "2026-11-30T17:33:24",
+    "question": "您好，关于《RoboMaster 2027 高校系列赛通信协议》V1.0.0 第 1.3.1 节“选手端下发数据”，有以下疑问：\n\n该节规定，“云台手”的发送方式二向己方所有机器人下发信息，两次触发间隔不得低于 0.5 秒；半自动控制机器人对应操作手可向对应机器人下发信息，两次触发间隔不得低于 3 秒。同时，该节说明半自动机器人可以接收上述两种来源的信息。\n\n但《RMUC 2027 比赛规则手册》已取消云台手，并由指挥手通过选手端指令干预哨兵行动。请问：\n1. 通信协议中的“云台手”和“半自动控制方式的机器人对应的操作手”，在 2027 赛季分别对应哪个岗位、哪个选手端入口？\n2. “发送方式二”向己方所有机器人下发的信息，是否包含半自动哨兵？\n3. 如果包含，两种方式均可向哨兵下发目标坐标或敌方目标 ID，那么它们在权限、功能或使用条件上有何区别？为何触发间隔分别为 0.5 秒和 3 秒？\n4. 本节是否存在尚未更新的旧版描述？\n感谢解答。",
+    "answer": "1.云台手替换为指挥手，半自动控制方式的机器人对应的操作手不变\n2.包含\n3.半自动控制状态下向机器人发送信息不需消耗金币\n4.该处描述将在后续版本更新至与规则手册描述一致，感谢反馈"
+  },
+  "qa_sha256": "2147f9d38e031235d09a6ba9e48ea844b3227740192dd4aab6f27d9ef19bb6dd",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "“云台手”和半自动机器人对应操作手在2027赛季分别对应什么岗位？",
+      "start": 0,
+      "answer": "1.云台手替换为指挥手，半自动控制方式的机器人对应的操作手不变",
+      "kind": "clarification",
+      "evidence": "1.云台手替换为指挥手，半自动控制方式的机器人对应的操作手不变",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p35.b2",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "2e1a503cef254adf9cab701f6f014dbb90530fd892d01a604bfca770a91af44f"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "0x0303 发送方式二向己方全体机器人下发时是否包括半自动哨兵？",
+      "start": 32,
+      "answer": "2.包含",
+      "kind": "clarification",
+      "evidence": "2.包含",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p34.b11",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "9f6adc682a5621281deebcf8cffa241b8e2cf78f58d892d8493da107339addee"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "半自动控制状态下向机器人发送信息是否消耗金币？",
+      "start": 37,
+      "answer": "3.半自动控制状态下向机器人发送信息不需消耗金币",
+      "kind": "clarification",
+      "evidence": "3.半自动控制状态下向机器人发送信息不需消耗金币",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p110.b4",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "fa8305a2d607b54f0731b1fb52d80e47402f54f06489adea486cf34c8cf0b686"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "“云台手”等旧版描述是否会按规则手册同步更新？",
+      "start": 62,
+      "answer": "4.该处描述将在后续版本更新至与规则手册描述一致，感谢反馈",
+      "kind": "under_review",
+      "evidence": "4.该处描述将在后续版本更新至与规则手册描述一致，感谢反馈",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p35.b2",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "2e1a503cef254adf9cab701f6f014dbb90530fd892d01a604bfca770a91af44f"
+      },
+      "related_targets": []
+    }
+  ]
+}

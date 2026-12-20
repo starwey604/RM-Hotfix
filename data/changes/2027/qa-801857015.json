@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801857015",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "801857015",
+    "number": 334,
+    "created_at": "2026-11-05T17:33:51",
+    "question": "对于重装电气隔离这能不能使用mcu转发，在这其中不做任何数据修改以实现can对can的隔离？",
+    "answer": "不限制实现形式，以实现效果为准。"
+  },
+  "qa_sha256": "7d057916fff7f15710f9792964ba5168e5c8cdd2ec41a57f61af02be27420e64",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装电气隔离能否使用MCU转发、不改数据实现CAN对CAN隔离？",
+      "start": 0,
+      "answer": "不限制实现形式，以实现效果为准。",
+      "kind": "clarification",
+      "evidence": "不限制实现形式，以实现效果为准。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

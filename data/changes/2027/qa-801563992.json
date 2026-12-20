@@ -1,0 +1,135 @@
+{
+  "schema_version": 3,
+  "id": "qa-801563992",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801563992",
+    "number": 323,
+    "created_at": "2026-11-03T22:44:12",
+    "question": "针对新赛季无人机规则和可见光通信规则，提出一下几点疑问：\n一、机载板载Wi-Fi／蓝牙，怎样处理才满足要求？系统禁用是否满足制作规范手册S22要求，还是要移除此模块？\n二、同一架反复接触、多架同时接触，怎样计数？短暂全部低于α后再次接触，是否立即算新事件？是否存在防抖、合并时间或最小再次检测间隔？两架同时接触同一块装甲怎样计算事件和伤害次数？如有相关判定方式请具体说明一下\n三、无人机伤害是否也遵循装甲板加固区这项规则（场上所有装甲板）？如有应当如何判定？请具体说明\n四、根据制作规范手册S81，空中机器人通信指示灯颜色须与队伍颜色一致。请问：  \n1. 红方、蓝方通信光源是否有规定的主波长／峰值波长范围，或色度坐标及允许偏差？\n2. 颜色检录采用目视、色度测量还是光谱测量？\n3. 机库端通信光源是否也必须采用对应队伍的红／蓝色，还是允许其他可见光颜色？\n4. S80航行外观灯的目标RGB值，是否也适用于S81独立通信灯？",
+    "answer": "一、系统禁用满足S22要求\n二、均以装甲模块判定为准，多架同时接触等价于更大接触面积，最小检测间隔不低于200ms\n三、空中机器人冲击伤害不受自适应装甲机制影响\n四：\n1.无规定\n2.参照后续更新的自测要求\n3.允许使用其他颜色\n4.适用"
+  },
+  "qa_sha256": "0e5ae3667622a0022738790c454ee83f448d9b5c0af3bb8a06121948b061311d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "禁用机载 Wi-Fi/蓝牙是否满足 S22？",
+      "start": 0,
+      "answer": "一、系统禁用满足S22要求",
+      "kind": "clarification",
+      "evidence": "一、系统禁用满足S22要求",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S22",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "装甲接触事件如何计数、判定及最小检测间隔？",
+      "start": 14,
+      "answer": "二、均以装甲模块判定为准，多架同时接触等价于更大接触面积，最小检测间隔不低于200ms",
+      "kind": "clarification",
+      "evidence": "二、均以装甲模块判定为准，多架同时接触等价于更大接触面积，最小检测间隔不低于200ms",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p65.b9",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "6cd0463d273abf852b6987dd12a49d64689a044a8eab00ec7c6db2c5db59bb61"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "空中机器人冲击伤害是否受自适应装甲加固区影响？",
+      "start": 58,
+      "answer": "三、空中机器人冲击伤害不受自适应装甲机制影响",
+      "kind": "clarification",
+      "evidence": "三、空中机器人冲击伤害不受自适应装甲机制影响",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p73.b2",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "6ddc492aebb9168fd233d7f053501c64914f5f9cf87ea83b939ccd6afa9eafc3"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "红蓝方通信光源的波长或色度有无规定？",
+      "start": 81,
+      "answer": "四：\n1.无规定",
+      "kind": "clarification",
+      "evidence": "四：\n1.无规定",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S81",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "06f9284b6e1db54d4efe11ae841a6ab48c389f6f8bc59bfc67999d5da2e28185"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u5",
+      "status": "published",
+      "focus": "通信灯颜色检录采用目视、色度还是光谱测量？",
+      "start": 90,
+      "answer": "2.参照后续更新的自测要求",
+      "kind": "under_review",
+      "evidence": "2.参照后续更新的自测要求",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S81",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "06f9284b6e1db54d4efe11ae841a6ab48c389f6f8bc59bfc67999d5da2e28185"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u6",
+      "status": "published",
+      "focus": "机库端通信光源是否必须采用队伍红/蓝色？",
+      "start": 104,
+      "answer": "3.允许使用其他颜色",
+      "kind": "clarification",
+      "evidence": "3.允许使用其他颜色",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S81",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "06f9284b6e1db54d4efe11ae841a6ab48c389f6f8bc59bfc67999d5da2e28185"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u7",
+      "status": "published",
+      "focus": "S80 航行外观灯目标 RGB 是否适用于 S81 通信灯？",
+      "start": 115,
+      "answer": "4.适用",
+      "kind": "clarification",
+      "evidence": "4.适用",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S81",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "06f9284b6e1db54d4efe11ae841a6ab48c389f6f8bc59bfc67999d5da2e28185"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S80",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "f50422cadbf113f2fe79a733a3f14cf02850b627940ca35f65576ce5a6c6e3ca"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986769",
+  "revision": 1,
+  "id": "2027-qa-800986769-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 50,
+    "created_on": "2026-10-30",
+    "qa_sha256": "529877ca391a422bd39b4583834114bafab1875acaea8ad6c6332407a1226704",
+    "answer_sha256": "1b1dd3d4a3661fa9238431901391650d301b4a1e079b7b5701640c0d6716b06e",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "自适应装甲机制的加固面积 A 是否随双方命中实时更新",
+        "answer": "实时更新。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p74.b1"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802369613",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802369613",
+    "number": 437,
+    "created_at": "2026-11-09T18:59:20",
+    "question": "目前考虑的连接方式为触点对接，但在机器人未完全连接42mm发射机构时，触点处是完全断开了与机器人的连接，无论如何短接都不会损坏裁判系统，但此时触点是处于无电气的状态\n故在电气隔离检录的时候\n1.是否需要检测触点处是否为裁判系统的12V，GND，CANH，CANL？\n2.若我们是触点的连接方式，触点在连接的时候就闭合了，这种情况会使用什么连接方式来短接这几个端子呢？",
+    "answer": "1、不一定，以实际触点为准\n2、需预留用于检录的接口进行检录\n需注意，需具备硬件电气隔离，不允许纯物理隔离。"
+  },
+  "qa_sha256": "03fee51b046bbdb65af2826f9ba91ffbeb23ccb306bd2fcb6d0b3c7bebc12540",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "触点连接如何预留检录接口，能否只做物理隔离？",
+      "start": 0,
+      "answer": "1、不一定，以实际触点为准\n2、需预留用于检录的接口进行检录\n需注意，需具备硬件电气隔离，不允许纯物理隔离。",
+      "kind": "clarification",
+      "evidence": "1、不一定，以实际触点为准\n2、需预留用于检录的接口进行检录\n需注意，需具备硬件电气隔离，不允许纯物理隔离。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

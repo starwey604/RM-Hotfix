@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986786",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986786",
+    "number": 67,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "控制前哨阵地指的是完全控制还是临时控制",
+    "answer": "两种控制方式均属于“控制前哨阵地”"
+  },
+  "qa_sha256": "ab5c17ed6e0293b73e64653bc6106e4b5417cc44956c17d6b3291f7e20655f2b",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "“控制前哨阵地”是否同时包括完全控制和临时控制？",
+      "start": 0,
+      "answer": "两种控制方式均属于“控制前哨阵地”",
+      "kind": "clarification",
+      "evidence": "两种控制方式均属于“控制前哨阵地”",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p97.b9",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "812dd796d3fff1f6ead37fee62e5291ad96f15c5a7f20b99f9f227ee8341ba3b"
+      },
+      "related_targets": []
+    }
+  ]
+}

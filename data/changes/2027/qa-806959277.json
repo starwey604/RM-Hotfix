@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-806959277",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "806959277",
+    "number": 713,
+    "created_at": "2026-12-10T17:45:21",
+    "question": "对于规则s606的追问，42mm发射机构通过辅助安装机构固连在工作台上时，是否允许准备阶段由参赛队员调节辅助安装机构的高度，使42mm发射机构与辅助安装机构在工作台上的总高度超过400mm。",
+    "answer": "允许"
+  },
+  "qa_sha256": "4577799a5f94e25de697c7c464d9aa3ca9c541cfc4d55cc9f7eb9b364cadef19",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "准备阶段调节辅助安装机构使42mm发射机构与辅助安装机构在工作台上的总高度超过400mm是否允许？",
+      "start": 0,
+      "answer": "允许",
+      "kind": "clarification",
+      "evidence": "允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p30.b3",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "5b799e58422223f9bacdc0830789b9efa923a073871caf9d48e1f1a56e87634d"
+      },
+      "related_targets": []
+    }
+  ]
+}

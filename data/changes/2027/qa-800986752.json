@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986752",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986752",
+    "number": 33,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "重装机器人的伸展尺寸是在上场前选择两个要求之一，还是可以在比赛过程中切换满足两个要求的姿态？\n该问题也表述为，若重装机器人的伸展尺寸：\n- 在一些姿态下满足要求1但不满足要求2\n- 在一些姿态下满足要求2但不满足要求1\n- 在一些姿态下满足要求1且满足要求2\n- 没有除了前三种之外的情况，即在所有姿态下不会同时不满足要求1和要求2\n是否符合制作规范？",
+    "answer": "不符合"
+  },
+  "qa_sha256": "84a07305172e08925d839ef47d6b9e94f2d67eb9d17cbd7c32e8a151b4b67fbe",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人伸展尺寸能否在比赛过程中切换姿态，分别满足两个要求之一？",
+      "start": 0,
+      "answer": "不符合",
+      "kind": "clarification",
+      "evidence": "不符合",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p28.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "40e98a542e599672100fb9028991414cfac757781208e961f879f956db5aec63"
+      },
+      "related_targets": []
+    }
+  ]
+}

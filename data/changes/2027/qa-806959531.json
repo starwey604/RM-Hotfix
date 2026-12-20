@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-806959531",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "806959531",
+    "number": 721,
+    "created_at": "2026-12-10T17:49:38",
+    "question": "18页的s48指出，自定义终端不得有带电线材直接裸露在外。\n请问线材在有缠料管（如图）的保护下裸露在外，是否满足需求",
+    "answer": "满足"
+  },
+  "qa_sha256": "04094d60026b564706edd76b71e868b867205dee4777f8269d0c4bf49a425c11",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "题图所示用缠绕管保护线材的方式是否满足要求？",
+      "start": 0,
+      "answer": "满足",
+      "kind": "clarification",
+      "evidence": "满足",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S48",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "d319666f4521eafdba46007dd65c8d961c997a181986b0135085113f66ee070a"
+      },
+      "related_targets": []
+    }
+  ]
+}

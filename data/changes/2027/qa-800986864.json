@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986864",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986864",
+    "number": 145,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "无人机的灯珠是一个3.5mm×2.8mm的大小，那均匀分布的具体定义是什么，对称是要求中心分布对称还是十字轴对称",
+    "answer": "航行外观灯须采用圆形灯组，灯珠需在圆形区域内均匀布设，避免局部聚集或出现较大空缺"
+  },
+  "qa_sha256": "d74d24ede3693b40d9245563a49ffc06d728dd439ca57977a30833f69d1a2c9c",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "无人机的圆形航行外观灯中，灯珠“均匀分布”具体指什么，是否要求中心对称或十字轴对称？",
+      "start": 0,
+      "answer": "航行外观灯须采用圆形灯组，灯珠需在圆形区域内均匀布设，避免局部聚集或出现较大空缺",
+      "kind": "clarification",
+      "evidence": "航行外观灯须采用圆形灯组，灯珠需在圆形区域内均匀布设，避免局部聚集或出现较大空缺",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p35.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8a5b3c0320cb02cc362139d6eaebcbd521aacca4525d2aef34942f4f3ac3777c"
+      },
+      "related_targets": []
+    }
+  ]
+}

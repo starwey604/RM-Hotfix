@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-808084883",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "808084883",
+    "number": 748,
+    "created_at": "2026-12-17T17:16:13",
+    "question": "无人机能否撞击飞镖检测模块造成伤害？",
+    "answer": "飞镖检测模块不识别弹丸和冲击伤害。"
+  },
+  "qa_sha256": "1248db3e04a428fc6d214cdbf4f01e2b8e516ee08b7f7493231c378d507a987e",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "answer": "飞镖检测模块不识别弹丸和冲击伤害。",
+      "evidence": "飞镖检测模块不识别弹丸和冲击伤害。",
+      "start": 0,
+      "kind": "clarification",
+      "focus": "空中机器人冲击飞镖检测模块能否造成伤害？",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p66.b8",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "06979a77a883e60156b840a1bb092e5487d6c4fdd0198ce63e8ba352037bcc21"
+      },
+      "related_targets": []
+    }
+  ]
+}

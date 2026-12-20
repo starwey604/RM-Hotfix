@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986816",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986816",
+    "number": 97,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "自定义终端能收到前哨控制度和累计控制度的数据吗？",
+    "answer": "可以收到双方累计总控制度数据。\n”前哨控制度“在规则中无此概念。"
+  },
+  "qa_sha256": "d0b9276de266d19a510926b8c42aa996f9434325904f2ef5ef78edbe4912479f",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "自定义终端能否接收双方累计控制度数据？",
+      "start": 0,
+      "answer": "可以收到双方累计总控制度数据。",
+      "kind": "clarification",
+      "evidence": "可以收到双方累计总控制度数据。",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p56.b1",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "21638de9a66c32d8e8543446a225a2daa0f9a2701cfde315e9276fa9eeb5470f"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "规则中是否存在“前哨控制度”这一概念？",
+      "start": 16,
+      "answer": "”前哨控制度“在规则中无此概念。",
+      "kind": "clarification",
+      "evidence": "”前哨控制度“在规则中无此概念。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p98.b1",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "b8d2ff46d86f577f7b4c75fc035b8b26fbb10f76b03ee5face603660edfc1909"
+      },
+      "related_targets": []
+    }
+  ]
+}

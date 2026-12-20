@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801857104",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "801857104",
+    "number": 340,
+    "created_at": "2026-11-05T17:37:16",
+    "question": "重装机器如果使用上供弹，弹夹方式有没有限制最小需要携带多少颗弹丸？比如至少1颗，至少5颗。",
+    "answer": "没有限制"
+  },
+  "qa_sha256": "e37f4959065b563e14d4a58756fd655ab4c96530601c54d369bd4d0a76dbf72d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "题述上供弹弹夹有最低携弹数限制吗？",
+      "start": 0,
+      "answer": "没有限制",
+      "kind": "clarification",
+      "evidence": "没有限制",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p19.b2",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "838cc8546fe1a12b08bd7de1c4fbed5b0301840ede9b1ac4b515fab55c3c5c2c"
+      },
+      "related_targets": []
+    }
+  ]
+}

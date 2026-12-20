@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-804149917",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "804149917",
+    "number": 597,
+    "created_at": "2026-11-23T18:12:55",
+    "question": "左到右分别为图一到图四，请问重装在过要求一时以上四种姿态是否需要全部在最大伸展内？",
+    "answer": "将机器人置于水平地面，在变形前、中、后机器人任意形态均不得超过最大伸展尺寸要求"
+  },
+  "qa_sha256": "860615c545a37f1d2dfb2296b8c795e6db5df581f7b3dca772807fd1cf19a62b",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "变形过程中的中间姿态是否也要满足伸展尺寸限制？",
+      "start": 0,
+      "answer": "将机器人置于水平地面，在变形前、中、后机器人任意形态均不得超过最大伸展尺寸要求",
+      "kind": "clarification",
+      "evidence": "将机器人置于水平地面，在变形前、中、后机器人任意形态均不得超过最大伸展尺寸要求",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S68",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e04586f46461ce5095cb827a263d876d422a9de03cd165b48683fdb42d25e75d"
+      },
+      "related_targets": []
+    }
+  ]
+}

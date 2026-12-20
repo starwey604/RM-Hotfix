@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802771318",
+  "revision": 1,
+  "id": "2027-qa-802771318-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 479,
+    "created_on": "2026-11-12",
+    "qa_sha256": "83788981a88eb0fbada93aa70b29599b12bc04f262c9b27df98b591eeac5cb50",
+    "answer_sha256": "37da0f62c16e0c8e5b5a7aa87644550c2c666b9839c554dc971e0a552ae5631a",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "无生效加固区域时，fortify_radius 是否反馈可加固半径？",
+        "answer": "当前不可获取，但此需求已收到。",
+        "targets": [
+          {
+            "book": "RMUP",
+            "md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+            "block": "p24.b3"
+          }
+        ]
+      }
+    ]
+  }
+}

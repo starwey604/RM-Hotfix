@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986931",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986931",
+    "number": 212,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "基地相对飞镖基座的角度改变是否会导致飞镖命中检测概率显著改变，是否经过了测试",
+    "answer": "飞镖检测模块检测飞镖的行为与规则手册描述一致。与基地飞镖发射站角度无关。"
+  },
+  "qa_sha256": "86e176378f02be540df1e4d49947eafbd1dc8f8914eb3f724acdabcc709cff0b",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "基地相对飞镖基座的角度改变是否会影响飞镖命中检测概率？",
+      "start": 0,
+      "answer": "飞镖检测模块检测飞镖的行为与规则手册描述一致。与基地飞镖发射站角度无关。",
+      "kind": "clarification",
+      "evidence": "飞镖检测模块检测飞镖的行为与规则手册描述一致。与基地飞镖发射站角度无关。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p39.b4",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "30ec9bacb998a9ef40e5e9e413790edfd233a87c51b19b1af72e82bc2d671ae9"
+      },
+      "related_targets": []
+    }
+  ]
+}

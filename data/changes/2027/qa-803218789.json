@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803218789",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "803218789",
+    "number": 486,
+    "created_at": "2026-11-16T16:24:45",
+    "question": "对于S121装甲模块安装要求\n1.全向轮机器人的几何中心是否位于平行于Z轴且交于相邻全向轮投影的圆心连线形成的正方形的几何中心的线段上。\n3.若我假设几何中心为1问，xy面装甲模块安装如图所示，是否可行",
+    "answer": "1.几何中心应以机器人包络矩形进行确定\n2.可参考规范手册自行确认，仍有疑问可继续提出"
+  },
+  "qa_sha256": "48eef7f1826615e22127e1f0e044aff1852d64c80496b7efd6a972d8a8dfbfb8",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机器人几何中心按什么确定？",
+      "start": 0,
+      "answer": "1.几何中心应以机器人包络矩形进行确定",
+      "kind": "clarification",
+      "evidence": "1.几何中心应以机器人包络矩形进行确定",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S121",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "752b3b8d956eb6f639f53806ce27e8721d93bc7d129681bea6f54080fd8b37fb"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986774",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986774",
+    "number": 55,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "无人机全自主运行是否允许遮挡飞镖引导灯，是否有遮挡时长限制",
+    "answer": "无限制。"
+  },
+  "qa_sha256": "8b4d0fa8d5bf76f70d004fc8fb9994f9a04e7c988e276860e0d7fd9adc14579f",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "全自主运行的空中机器人能否遮挡飞镖引导灯，遮挡时长是否受限？",
+      "start": 0,
+      "answer": "无限制。",
+      "kind": "clarification",
+      "evidence": "无限制。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p97.b4",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "349d46455b44da21d68855307a155c690c20203083a1d7f12af45ce8021196e0"
+      },
+      "related_targets": []
+    }
+  ]
+}

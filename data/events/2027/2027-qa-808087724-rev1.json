@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-808087724",
+  "revision": 1,
+  "id": "2027-qa-808087724-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 749,
+    "created_on": "2026-12-17",
+    "qa_sha256": "8ea67bcc581b8fe6e01eb373b89967489825f1f2556eb273cf8dd9321f4c0b03",
+    "answer_sha256": "beeeb3c6790d175f7eefda8593c832dc78548c7fd677bcf8a9a4fd7f243b00cd",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "仅在最大收纳尺寸检录时，装甲模块能否临时不满足 S121 的偏移要求？",
+        "answer": "若此状态仅用于检录最大收纳尺寸，比赛过程中全程不出现，允许",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S121"
+          }
+        ]
+      }
+    ]
+  }
+}

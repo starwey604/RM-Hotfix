@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-803226524",
+  "revision": 1,
+  "id": "2027-qa-803226524-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 505,
+    "created_on": "2026-11-16",
+    "qa_sha256": "a8f5c98297af9bc9e7b9d1494519539dfd8e9a9fac830e2cf7cd974da8e51370",
+    "answer_sha256": "8606bde8948bf96c0742be5f3347e271fcf7220ab44e08e76cb1b7a095456bdc",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "操作间的“物理隔离”是否包括语音通信隔离，指挥手与地面机器人操作手能否用官方耳机双向语音交流？",
+        "answer": "不含。可以正常语音交流。\n“物理隔离”仅指指挥手不能直接观看地面机器人操作手的屏幕。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p62.b8"
+          }
+        ]
+      }
+    ]
+  }
+}

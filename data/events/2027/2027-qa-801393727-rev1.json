@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-801393727",
+  "revision": 1,
+  "id": "2027-qa-801393727-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 293,
+    "created_on": "2026-11-02",
+    "qa_sha256": "4f4ef0557a65ac5ae014023caa2c2a73e2c9542920b1731682399d56ba86ca11",
+    "answer_sha256": "fddab359f21c47b2db0da605993c8a941bd674dba4257403472db7e5de65e087",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "S35 圆角要求是否为检录硬性要求，检录方式是什么？",
+        "answer": "1、是的，检录会根据所有的外露结构使用治具进行检查",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S35"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "哪些区域需要进行圆角处理？",
+        "answer": "2、能接触到装甲模块的区域需进行处理",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S35"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "无法进行圆角处理时能否包裹缓冲材料？",
+        "answer": "3、如无法处理可以包裹缓冲材料",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S35"
+          }
+        ]
+      },
+      {
+        "id": "u4",
+        "kind": "clarification",
+        "focus": "除装甲模块要求外，对机器人的安全圆角处理有何建议？",
+        "answer": "4、除了对于装甲模块的要求外，考虑到备赛以及比赛期间的安全考虑建议使用圆角的打印件或者泡棉等材料进行包覆",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S35"
+          }
+        ]
+      },
+      {
+        "id": "u5",
+        "kind": "clarification",
+        "focus": "机载端模块能否布置在机器人外沿，应如何保护？",
+        "answer": "5、机载端模块不应处于机器人外沿可能产生碰撞的位置，需自行做好保护设计",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S35"
+          }
+        ]
+      },
+      {
+        "id": "u6",
+        "kind": "clarification",
+        "focus": "圆角或缓冲材料的硬度有无要求？",
+        "answer": "6、硬度无要求，可包覆泡棉等材料",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S35"
+          }
+        ]
+      }
+    ]
+  }
+}

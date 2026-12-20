@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801862365",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "801862365",
+    "number": 383,
+    "created_at": "2026-11-05T19:50:43",
+    "question": "如果我们的步兵为了穿越隧道而折叠机构，这时某个在装甲板正上方的零件由于竖直运动会短暂进入某一个（有且仅有一个）装甲板的向上方100°-120°的干涉范围，但零件不会遮挡装甲板受攻击面，机构归位后零件完全退出干涉区域，是否符合机器人制作规范？是否会在检录/比赛判罚时认定违规？\n \n补充备注：该设计仅为机构运动路径必经，不存在刻意遮挡装甲、规避受击的设计意图。",
+    "answer": "1.不符合制作规范\n2.会认定违规"
+  },
+  "qa_sha256": "b677c0b4555e6954f2771ba08718041ad5320e4b45ccc1c4590972e4a1bd1e70",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "步兵折叠通过隧道时进入装甲板禁遮区域是否合规？",
+      "start": 0,
+      "answer": "1.不符合制作规范\n2.会认定违规",
+      "kind": "clarification",
+      "evidence": "1.不符合制作规范\n2.会认定违规",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S129",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "205a4336dee28aa32e0b58a2d215e08cde6a1bcd1d7cdf490c73efa7358c84a1"
+      },
+      "related_targets": []
+    }
+  ]
+}

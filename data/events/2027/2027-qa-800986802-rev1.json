@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986802",
+  "revision": 1,
+  "id": "2027-qa-800986802-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 83,
+    "created_on": "2026-10-30",
+    "qa_sha256": "e578b5e2af6d3fd8e890802f3b54ca8bad6b8dbbbdc495d8908fc345390f0b8e",
+    "answer_sha256": "db3ab3cc6bfb7ccd48b5afc9c110a0ae6ab282815e16fea450a93d5ebc03ff39",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "无人机撞击敌方基地时是否属于进入禁区",
+        "answer": "不属于。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "R56"
+          }
+        ]
+      }
+    ]
+  }
+}

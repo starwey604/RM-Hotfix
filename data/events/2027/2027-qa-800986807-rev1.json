@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986807",
+  "revision": 1,
+  "id": "2027-qa-800986807-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 88,
+    "created_on": "2026-10-30",
+    "qa_sha256": "9a0ae01874b137a7519e47632ed8b8c4957b904cd2ce3ca0b9571270127d4c47",
+    "answer_sha256": "3bbaf24480942e1e5c5173f6a363e5d3931696e4ec511c8c571d3d2ec43ab725",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "前哨站满足条件后能否多次重建？",
+        "answer": "没有次数限制，满足条件的情况下可以多次重建。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p95.b6"
+          }
+        ]
+      }
+    ]
+  }
+}

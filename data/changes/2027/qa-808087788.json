@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "id": "qa-808087788",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "808087788",
+    "number": 752,
+    "created_at": "2026-12-17T17:28:13",
+    "question": "电源管理模块mini pc供电是由电池供电直接连通还是中间实际有开关，能够控制其通断。\n重装模块化发射机构以及其他所有机器人的主控板的供电来源是否必须接入电源管理模块的mini pc 还是可以直连电池。\n若我们希望通过电池直接供电，是否需要利用继电器，通过mini pc供电与否来控制断电以及上电。",
+    "answer": "主控板允许直连电池，但需通过继电器或其他手段进行通断控制"
+  },
+  "qa_sha256": "43b0cc29f057a95ccda3866cadafe8f65ef11316b73f8ff59018d84aa87d5609",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "主控板能否直连电池，通断控制有何要求？",
+      "start": 0,
+      "answer": "主控板允许直连电池，但需通过继电器或其他手段进行通断控制",
+      "kind": "clarification",
+      "evidence": "主控板允许直连电池，但需通过继电器或其他手段进行通断控制",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p57.b11",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "49b598ba7e2ed1fba8ccadea979c42f5619d38e0ebf2a058b5928a8c75fc6a0b"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "p58.b1",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "b7ea1daeb2f6f58591fc1c95277cb0e3951f58cc241c6b7e521397b99553d642"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986978",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986978",
+    "number": 259,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "指挥手是否有己方的图传画面或自定义终端画面，如有，摄像头需要安装在哪里",
+    "answer": "不天然拥有。可以通过其他自定义终端有线通信的方式间接获取。"
+  },
+  "qa_sha256": "ae39001359331e1183df5358ccd68052979698d5fb724ece222fb47960a9a09a",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "指挥手是否天然拥有己方图传画面或自定义终端画面，如何获取",
+      "start": 0,
+      "answer": "不天然拥有。可以通过其他自定义终端有线通信的方式间接获取。",
+      "kind": "clarification",
+      "evidence": "不天然拥有。可以通过其他自定义终端有线通信的方式间接获取。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p29.b10",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "2be8a9adc42ca012dad1d413702114198b34baf342fa27baefbd8e47f93bae88"
+      },
+      "related_targets": []
+    }
+  ]
+}

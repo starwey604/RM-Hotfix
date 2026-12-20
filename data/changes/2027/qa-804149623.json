@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-804149623",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "804149623",
+    "number": 596,
+    "created_at": "2026-11-23T18:08:36",
+    "question": "S83中规定了机库必须有最大收纳状态，那么在赛前准备阶段，机库必须处于收纳状态中吗？\nS83中规定了机库必须有最大收纳状态和最大伸展尺寸，那么在赛前准备阶段是否可以处于最大伸展尺寸状态收纳空中机器人",
+    "answer": "1.不必须\n2.可以"
+  },
+  "qa_sha256": "2c3dabcfb6f301fc82472f450779e065af8778ecbb69750529f0f5a3b375b9f4",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "赛前准备阶段机库是否必须处于收纳状态，能否以最大伸展尺寸状态收纳空中机器人",
+      "start": 0,
+      "answer": "1.不必须\n2.可以",
+      "kind": "clarification",
+      "evidence": "1.不必须\n2.可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p36.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "74e53010fb2a548cce8f3b8a870b697ae1f5a0c07f82a52b1fe1126dc41236e2"
+      },
+      "related_targets": []
+    }
+  ]
+}

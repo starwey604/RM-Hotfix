@@ -1,0 +1,62 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986993",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986993",
+    "number": 274,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "基地禁区和其他双方禁区是否对执行非碰撞打击任务的无人机生效，无人机机库是否存在单方禁区。",
+    "answer": "禁区仅对地面机器人生效，机库平台暂无禁区"
+  },
+  "qa_sha256": "0f8ea20d95ab469c7a1887a95b7700f6f20cea5b1518c04ead6d81adf663226b",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "双方禁区定义中的“所有机器人”是否包括执行非碰撞打击任务的空中机器人？",
+      "start": 0,
+      "answer": "禁区仅对地面机器人生效，",
+      "kind": "clarification",
+      "evidence": "禁区仅对地面机器人生效，",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p134.b7",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "82927d78ffe64ae409c95993ddb3572f48179166c0f82f816cf44aa22bc03ed8"
+      },
+      "related_targets": [
+        {
+          "book": "RMUC",
+          "block": "R56",
+          "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+          "target_sha256": "7c26a153721e2db1140680f7ad1caf5710bdefbbee205d17b530196a74b86af9"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "无人机机库平台是否存在单方禁区？",
+      "start": 12,
+      "answer": "机库平台暂无禁区",
+      "kind": "clarification",
+      "evidence": "机库平台暂无禁区",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p134.b9",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "2f843853c54d87c1f0c1d6937b78fe77a696a0a9f94125e4be8d3de1340f0b96"
+      },
+      "related_targets": [
+        {
+          "book": "RMUC",
+          "block": "p54.b2",
+          "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+          "target_sha256": "b7ccce8a4d9225bcd5623d4149d7297ecf98587797f6590cdd936d22a700a84a"
+        }
+      ]
+    }
+  ]
+}

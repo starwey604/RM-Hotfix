@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986964",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986964",
+    "number": 245,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "S22可见光通信部分\n\n对可见光通信设备的发射光功率，发光强度，工作波长是否有明确限制？如有，具体要求是什么？是否还存在其他与光源类型或安装方式有关的限制？",
+    "answer": "有照度要求，参考制作规范S24条例，此外无限制"
+  },
+  "qa_sha256": "032bf30545a0a03fe2e740e90d5dac6a2e9a98c9b0e1e5ecfb91041a1970ea8d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "可见光通信设备的发射光功率、发光强度和工作波长是否有明确限制，是否还有光源类型或安装方式限制？",
+      "start": 0,
+      "answer": "有照度要求，参考制作规范S24条例，此外无限制",
+      "kind": "clarification",
+      "evidence": "有照度要求，参考制作规范S24条例，此外无限制",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S22",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S24",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "a31113bf23cfa638a6f72a3176f041fff7ad0fd2aea16a777a15793cedb50cf1"
+        }
+      ]
+    }
+  ]
+}

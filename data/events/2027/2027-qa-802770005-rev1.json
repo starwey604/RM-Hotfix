@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802770005",
+  "revision": 1,
+  "id": "2027-qa-802770005-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 451,
+    "created_on": "2026-11-12",
+    "qa_sha256": "22f392f1df34cecc54306b1c236b483d6fc0f4586bc2283e9386409a261fd7f2",
+    "answer_sha256": "b023dcf8137947d3d182c2253dd1d853ae08ebd310539302a72c0ff7831d9309",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "安装前后不超限、过程中有超限可能的发射机构，检录和实际安装须满足什么要求？",
+        "answer": "可以通过检录，安装过程中的前、中、后均需满足最大伸展尺寸，",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p27.b3"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "比赛过程中出现超出最大伸展尺寸时如何判罚？",
+        "answer": "如比赛过程中出现超出伸展尺寸的情况安装规则手册进行判罚。",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p27.b3"
+          }
+        ]
+      }
+    ]
+  }
+}

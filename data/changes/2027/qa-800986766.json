@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986766",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986766",
+    "number": 47,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "这个发射机构，在制作规范上明确了部分的尺寸及电路参数。目前想要知晓这个发射机构是否存在明确限制，必须存在某些部分，比如发射机构必须有摩擦轮或者什么模块？举个极端例子，我就认定我的42mm测速模块是我的发射机构，那么这样也可以吗？目前我的设计想法中将绝大部分的弹链留在了车身上，独立的发射机构上仅保留了一小部分的弹链，这样是可以的吗？",
+    "answer": "发射机构是指能够使弹丸以固定路径和一定初速度离开机器人的机构，不能认定42mm测速模块为发射机构。该定义仅规定发射机构应具备的功能，并未要求模块化 42 mm 发射机构必须包含拨弹盘、弹舱等供弹或储弹结构。"
+  },
+  "qa_sha256": "6f10e9251ec49dde22809cb11dad90f03ec49cace2afcb9268e52e342c5fa308",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "42mm测速模块能否被认定为发射机构？",
+      "start": 0,
+      "answer": "发射机构是指能够使弹丸以固定路径和一定初速度离开机器人的机构，不能认定42mm测速模块为发射机构。",
+      "kind": "clarification",
+      "evidence": "发射机构是指能够使弹丸以固定路径和一定初速度离开机器人的机构，不能认定42mm测速模块为发射机构。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p18.b3",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e3f90276d39e5a2c90703d4a0d41fa23d1eda39cbbc2d1baecc8f2fdb890b475"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "模块化42mm发射机构是否必须包含摩擦轮、拨弹盘、弹舱等供弹或储弹结构？",
+      "start": 49,
+      "answer": "该定义仅规定发射机构应具备的功能，并未要求模块化 42 mm 发射机构必须包含拨弹盘、弹舱等供弹或储弹结构。",
+      "kind": "clarification",
+      "evidence": "该定义仅规定发射机构应具备的功能，并未要求模块化 42 mm 发射机构必须包含拨弹盘、弹舱等供弹或储弹结构。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S69",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8e0d539e8a2d73429bc91288dbe7cd43cc536977b2ace5acdb92f1ca79976820"
+      },
+      "related_targets": []
+    }
+  ]
+}

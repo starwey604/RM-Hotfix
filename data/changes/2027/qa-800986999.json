@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986999",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986999",
+    "number": 280,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "飞镖的装甲检测模块是否也使用新版本的装甲模块？",
+    "answer": "飞镖检测模块不会更新"
+  },
+  "qa_sha256": "55cb4be4bc501ae711b48a22e9709974c4157a4546a68fe67615dbf1ea1947d5",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "飞镖检测模块是否也使用新版本装甲模块",
+      "start": 0,
+      "answer": "飞镖检测模块不会更新",
+      "kind": "clarification",
+      "evidence": "飞镖检测模块不会更新",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p39.b3",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "cfe99df31b88dfdb1f08f3ea2e998673565ebd68afe61fe239d6faf541b8cb55"
+      },
+      "related_targets": []
+    }
+  ]
+}

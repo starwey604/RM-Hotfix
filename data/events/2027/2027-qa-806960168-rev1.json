@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-806960168",
+  "revision": 1,
+  "id": "2027-qa-806960168-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 726,
+    "created_on": "2026-12-10",
+    "qa_sha256": "fcdde9987360d3fbd0e1f73110088cb7c45e742c8abcac5856348a1efe6f05ee",
+    "answer_sha256": "ccbdb0fc6324108d6c857b18955da3d25cafb18b9713bb5ae65f3112ac50d2b1",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "仅一路24V用于发射机构测速模块供电时，是否需说明其与裁判系统供电的关系？",
+        "answer": "1、是的，需在检录时向工作人员说明，如有需要可能会查看原理图或者检查实际接线",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "测速模块4P航空线采用12V直供时，是否需证明四触点与裁判系统四线一一对应？",
+        "answer": "2、需在检录时向工作人员说明，如有需要可能会检查实际接线",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "短接测试的具体持续时间或测试方法如何确定？",
+        "answer": "3、短接方式由参赛队伍自行准备，可以自行设计适配机器人的短接方案，短接时间不定",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      }
+    ]
+  }
+}

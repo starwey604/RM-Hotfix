@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986945",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986945",
+    "number": 226,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "将空中机器人置于 500mm 高度，分别从底面、侧面、顶面三个方向自由下坠至覆盖地胶的平面，防护结构及桨叶应无明显变形或损坏。\n其中侧面是从无人机四个侧面中我自己指定一个，还是由检录人员随机指定一个，还是四个侧面都需要测试",
+    "answer": "由检录人员指定其中一个侧面"
+  },
+  "qa_sha256": "a41d2da8380c6bad8e21140f38b7f026629d3e36311d011141b973b1d8f9e130",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人下坠测试的侧面由谁指定？",
+      "start": 0,
+      "answer": "由检录人员指定其中一个侧面",
+      "kind": "clarification",
+      "evidence": "由检录人员指定其中一个侧面",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p34.b4",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "384cec222cee60d63097d4e306437e3849b8a22486c4fa5f90d99882843a0056"
+      },
+      "related_targets": []
+    }
+  ]
+}

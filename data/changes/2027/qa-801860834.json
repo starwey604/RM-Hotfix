@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801860834",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801860834",
+    "number": 364,
+    "created_at": "2026-11-05T18:51:35",
+    "question": "通信协议中0x020E中的radar_info，radar_info_2均有未定义bit，询问这些是否均为保留位",
+    "answer": "是的。"
+  },
+  "qa_sha256": "23cee18610319b6d8351f0cb267a0b1b509b706393952c9e3f8950d1679e8955",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "0x020E 的 radar_info 和 radar_info_2 未定义位是否为保留位？",
+      "start": 0,
+      "answer": "是的。",
+      "kind": "clarification",
+      "evidence": "是的。",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p24.b4",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "f56e21e9ba2958f63268db1d252f333fc8384b30b2f2ac46240862a3ec295654"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-805216217",
+  "revision": 1,
+  "id": "2027-qa-805216217-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 617,
+    "created_on": "2026-11-30",
+    "qa_sha256": "55b3986984448394ad14073251e41d72ade42c5e03a59d69eb8778f6acdeace0",
+    "answer_sha256": "5a962028bbb502cbf087a7143543efd12b7f8265fd44b5ffdb0e14619260ea96",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "42mm发射机构不与车通信、仅接电时，是否仍需做CAN信号隔离和电源隔离？",
+        "answer": "不可以，重装机器人和发射机构连接后，将用于裁判系统通信、供电的端子进行两两短接，并与其他自定义端子任意连接。具体后续将更新规则手册及操作流程。",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      }
+    ]
+  }
+}

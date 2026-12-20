@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801860642",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801860642",
+    "number": 359,
+    "created_at": "2026-11-05T18:44:54",
+    "question": "无人机自动起飞的指令是否可以让安全员通过遥控器拨杆来发送，指挥手仅通过可见光源通知安全员起飞时机",
+    "answer": "禁止。"
+  },
+  "qa_sha256": "d0daa054c36e5713dfbe5043b5c555ad7cf3d5ee6399f3676beedc629bc224bc",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "安全员能否用紧急停桨遥控器拨杆发送无人机自动起飞指令，指挥手仅以可见光源通知起飞时机？",
+      "start": 0,
+      "answer": "禁止。",
+      "kind": "clarification",
+      "evidence": "禁止。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R30",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "bc7dab27f9099450e0f1807bb08c5050ded0a5a55affb921eda9c3ec6d29e33e"
+      },
+      "related_targets": []
+    }
+  ]
+}

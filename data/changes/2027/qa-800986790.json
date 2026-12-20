@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986790",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "800986790",
+    "number": 71,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "我想请问如果我们3v3没有做出来重装或者哨兵，我们可以上两个步兵+一个哨兵或者两个步兵+一个重装吗",
+    "answer": "不可以。须满足手册中阵容的要求。"
+  },
+  "qa_sha256": "cc1178df4b669f324a7c7cc8f6c39c941486d1da95f82349c2aec1ed67e76b6c",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "3V3对抗赛未做出重装或哨兵时，能否用两个步兵加一个哨兵或重装组队？",
+      "start": 0,
+      "answer": "不可以。须满足手册中阵容的要求。",
+      "kind": "clarification",
+      "evidence": "不可以。须满足手册中阵容的要求。",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p17.b7",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "5ef72be0c89228f9ce115165f8548e87e3eee1342061f0f6cacd36e706904022"
+      },
+      "related_targets": []
+    }
+  ]
+}

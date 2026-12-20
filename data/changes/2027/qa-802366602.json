@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-802366602",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802366602",
+    "number": 392,
+    "created_at": "2026-11-09T18:00:14",
+    "question": "为辅助发射机构的自动装配，计划使用辅助定位及固定工装，并通过下面的其中一种方式将工装固定在工作台表面：\n1.使用真空吸盘或其他吸盘类装置，通过负压吸附固定。\n2.使用纳米胶等不留痕、无残胶的可重复使用胶粘材料固定。\n上述两种方式均不会对工作台造成损坏。\n请问：这两种固定方式是否允许在比赛中使用？能否携带辅助工装安装定位的工具？",
+    "answer": "1.允许。\n2.不允许。参考规范S57。禁止使用任何胶类、黏性材料连接机器人与场地或场地道具。\n3.可以，但准备阶段结束时需带离。"
+  },
+  "qa_sha256": "285674390991a266a48713fcab302b9a149c3136c4db7c3478176cfe366abf7d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "真空吸盘类工装固定于工作台是否允许",
+      "start": 0,
+      "answer": "1.允许。",
+      "kind": "clarification",
+      "evidence": "1.允许。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S57",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "9507547aa61d25112ec558006323bcfc352824d12922c70c821a20325e40fa09"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "纳米胶等可重复胶粘材料工装固定是否允许",
+      "start": 6,
+      "answer": "2.不允许。参考规范S57。禁止使用任何胶类、黏性材料连接机器人与场地或场地道具。",
+      "kind": "clarification",
+      "evidence": "2.不允许。参考规范S57。禁止使用任何胶类、黏性材料连接机器人与场地或场地道具。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S57",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "9507547aa61d25112ec558006323bcfc352824d12922c70c821a20325e40fa09"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "辅助工装安装定位工具可否携带及准备阶段结束时带离",
+      "start": 48,
+      "answer": "3.可以，但准备阶段结束时需带离。",
+      "kind": "clarification",
+      "evidence": "3.可以，但准备阶段结束时需带离。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p120.b1",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "ca7c0b4bfb9c992125ff2699631fb231006db58a46eaa8ea33a29c45d8a7f1ef"
+      },
+      "related_targets": []
+    }
+  ]
+}

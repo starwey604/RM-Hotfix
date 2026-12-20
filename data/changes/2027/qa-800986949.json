@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986949",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986949",
+    "number": 230,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "请问无人机在机库外与机库小电脑通信是否可以使用2.4GHz射频天线，拟选用的数传电台产品如下图所示",
+    "answer": "不可以"
+  },
+  "qa_sha256": "c190dfb409e253a69be6ebac6a84e3cfba196bf8aa969d3852e9bc541dbff6f1",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "在机库外能否使用 2.4 GHz 电台向机库小电脑通信？",
+      "start": 0,
+      "answer": "不可以",
+      "kind": "clarification",
+      "evidence": "不可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S22",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+      },
+      "related_targets": []
+    }
+  ]
+}

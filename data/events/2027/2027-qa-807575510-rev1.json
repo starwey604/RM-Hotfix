@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-807575510",
+  "revision": 1,
+  "id": "2027-qa-807575510-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 737,
+    "created_on": "2026-12-14",
+    "qa_sha256": "6e7c372ed73c9fb3d920a5293f49d29a00c3c1df1ebc6d0291b087a5b16a52a3",
+    "answer_sha256": "3fe170e4c3a576b24d4ca55a8e7690729ef0dd9a51b2e05db756a2a46c0959c9",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "可否攀越工作台，有什么场地损坏风险？",
+        "answer": "允许但不建议，该处场地抗破坏能力可能较弱，若攀越方式不当，存在破坏场地的风险。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p47.b3"
+          }
+        ]
+      }
+    ]
+  }
+}

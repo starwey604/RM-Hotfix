@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-802770005",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802770005",
+    "number": 451,
+    "created_at": "2026-11-12T19:07:36",
+    "question": "进一步解释该问题想要表述的含义：\n在安装发射机构过程中，存在超出最大伸展尺寸的潜力，但是在安装前、安装后均不会超出伸展尺寸范围，请问在该种情况下，是否能够通过检录？",
+    "answer": "可以通过检录，安装过程中的前、中、后均需满足最大伸展尺寸，如比赛过程中出现超出伸展尺寸的情况安装规则手册进行判罚。"
+  },
+  "qa_sha256": "22f392f1df34cecc54306b1c236b483d6fc0f4586bc2283e9386409a261fd7f2",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "安装前后不超限、过程中有超限可能的发射机构，检录和实际安装须满足什么要求？",
+      "start": 0,
+      "answer": "可以通过检录，安装过程中的前、中、后均需满足最大伸展尺寸，",
+      "kind": "clarification",
+      "evidence": "可以通过检录，安装过程中的前、中、后均需满足最大伸展尺寸，",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p27.b3",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "491515486f9b4fe549ccc0c20bcbc230c55d7ccc6c7ebd24dfa3f76a24d88cd4"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "比赛过程中出现超出最大伸展尺寸时如何判罚？",
+      "start": 29,
+      "answer": "如比赛过程中出现超出伸展尺寸的情况安装规则手册进行判罚。",
+      "kind": "clarification",
+      "evidence": "如比赛过程中出现超出伸展尺寸的情况安装规则手册进行判罚。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p27.b3",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "491515486f9b4fe549ccc0c20bcbc230c55d7ccc6c7ebd24dfa3f76a24d88cd4"
+      },
+      "related_targets": []
+    }
+  ]
+}

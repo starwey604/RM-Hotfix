@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-803227071",
+  "revision": 1,
+  "id": "2027-qa-803227071-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 520,
+    "created_on": "2026-11-16",
+    "qa_sha256": "c70ed63c3638d4a82f15dc0894cdc970a721f9e154759aa6be3425e9ebd46219",
+    "answer_sha256": "4e3c85e3f4fea265ba4a0b589880f3c8b7f720242747720aeb0b33e82357cf1b",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "哪些方向必须满足圆角要求，如何判断装甲模块边框和裸露位置？",
+        "answer": "1.可能与其他机器人装甲模块检测面发生直接接触的“方向”都需要满足\n2.装甲模块外侧有一圈金属边框，裸露的部分可自行测试并辨别，图纸无法判断",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S35"
+          }
+        ]
+      }
+    ]
+  }
+}

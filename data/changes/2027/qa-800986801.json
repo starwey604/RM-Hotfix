@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986801",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986801",
+    "number": 82,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "无人机的航行外观灯的最低亮度需求是多少mcd",
+    "answer": "航行灯照度需满足自测要求，自测要求后续更新"
+  },
+  "qa_sha256": "d5b36945ebff1a11e6d59aef622da7ee48eecab68152e3c1999437abf51b83c1",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "无人机的航行外观灯最低亮度需求是多少mcd？",
+      "start": 0,
+      "answer": "航行灯照度需满足自测要求，自测要求后续更新",
+      "kind": "under_review",
+      "evidence": "航行灯照度需满足自测要求，自测要求后续更新",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p35.b7",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "9ee13556d3cbd4bb9af81f4073b846b879cb0eecdd40810de16f40b1bd4c3a30"
+      },
+      "related_targets": []
+    }
+  ]
+}

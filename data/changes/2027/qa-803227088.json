@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803227088",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803227088",
+    "number": 525,
+    "created_at": "2026-11-16T18:27:17",
+    "question": "在机库的主控安装图中，主控的朝向并不是水平朝向，那么是否说明机库主控可以不遵循水平安装这一规范",
+    "answer": "仅空中系统主控模块可以按照示例图所示进行安装。"
+  },
+  "qa_sha256": "241d83f89019db14fae8790f4b2e67c52864064fdac735bbdae9f7a595624add",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "哪类主控模块可以采用题图所示机库安装方式？",
+      "start": 0,
+      "answer": "仅空中系统主控模块可以按照示例图所示进行安装。",
+      "kind": "clarification",
+      "evidence": "仅空中系统主控模块可以按照示例图所示进行安装。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p52.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "9275ab50bc64afd21f70ec6482cf5ba9753e7fc63dfa8bdf953c231e5a15dcd7"
+      },
+      "related_targets": []
+    }
+  ]
+}

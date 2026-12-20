@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "id": "qa-803227705",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803227705",
+    "number": 536,
+    "created_at": "2026-11-16T18:30:42",
+    "question": "依照目前规则舵向电机将不计入底盘功率，那么是否需要像轮腿关节电机那样在机器人底盘断电的时候给舵向电机断电或disable。",
+    "answer": "需要"
+  },
+  "qa_sha256": "d4fb6583a6b9f177f999ba784db671cfa3dd92cdc060e7c6cb2c9c8b4d9d0174",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "不计入底盘功率的舵向电机是否也要随底盘断电或禁用？",
+      "start": 0,
+      "answer": "需要",
+      "kind": "clarification",
+      "evidence": "需要",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p58.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "b2c7d6abe4132e72edfc4059e9d784d94b13a502b1c764cb8e56ba68691d776e"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "p58.b1",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "b7ea1daeb2f6f58591fc1c95277cb0e3951f58cc241c6b7e521397b99553d642"
+        }
+      ]
+    }
+  ]
+}

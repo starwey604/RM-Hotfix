@@ -1,0 +1,96 @@
+{
+  "schema_version": 3,
+  "id": "qa-802369082",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802369082",
+    "number": 412,
+    "created_at": "2026-11-09T18:41:14",
+    "question": "操作间中：步兵只有一台显示器，那么如果步兵使用自定义终端（下属问题针对操作间内的步兵操作手位置）\n1.需要自备屏幕嘛，\n2.这个屏幕需要自制吗，还是可以购买成品吗\n3.可以把操作间的原配屏幕直接接自己的自定义终端上吗\n4.可以自带笔记本进去吗（作为自定义终端）\n5.如果4可以，那么可以直接把操作间的原配屏幕接到自己的笔记本吗",
+    "answer": "1.需要\n2.可以购买成品\n3.不可以\n4.可以\n5.不可以"
+  },
+  "qa_sha256": "241bf2977ce627c7684ab89f1fb50e0292fa631652f8f335c1e0717b2a017233",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "步兵使用自定义终端时是否需要自备屏幕？",
+      "start": 0,
+      "answer": "1.需要",
+      "kind": "clarification",
+      "evidence": "1.需要",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p62.b7",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "2f4aea52796a3f58f769e5b5beb2cc353de8c852dd4085b52ac8cf8031dffbbf"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "自定义终端屏幕可以购买成品而非自制吗？",
+      "start": 5,
+      "answer": "2.可以购买成品",
+      "kind": "clarification",
+      "evidence": "2.可以购买成品",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p29.b8",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "8f7aec883493d30e988c2668833a43b4b435c2fdc3a103800b021c3a6cc3edad"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "步兵操作间原配屏幕能否直接改接自定义终端？",
+      "start": 14,
+      "answer": "3.不可以",
+      "kind": "clarification",
+      "evidence": "3.不可以",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p62.b6",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "23d26cbe9c7ebd2b442380a0775f52acc771de9a0d4d8e21d4348076a67c777c"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "可以自带笔记本进入操作间作为自定义终端吗？",
+      "start": 20,
+      "answer": "4.可以",
+      "kind": "clarification",
+      "evidence": "4.可以",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R31",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "a790b6e93054aaf165ed5bb1577fe0215b5274703b526632a2c65fe61afa0689"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u5",
+      "status": "published",
+      "focus": "步兵原配屏幕能否改接作为自定义终端的笔记本？",
+      "start": 25,
+      "answer": "5.不可以",
+      "kind": "clarification",
+      "evidence": "5.不可以",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p62.b6",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "23d26cbe9c7ebd2b442380a0775f52acc771de9a0d4d8e21d4348076a67c777c"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986977",
+  "revision": 1,
+  "id": "2027-qa-800986977-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 258,
+    "created_on": "2026-10-30",
+    "qa_sha256": "027e507bda560a503f0338e158700d03b0b910925a1740b9aff3f554709d88fa",
+    "answer_sha256": "8160acbda64824abd064a4d714c233c892ab431b68154b84dc8518354f3afaaa",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "控制对方基地是否以前哨阵地已被己方控制为前置？",
+        "answer": "无需前置控制前哨阵地。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p97.b9"
+          }
+        ]
+      }
+    ]
+  }
+}

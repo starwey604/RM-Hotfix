@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-802770177",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802770177",
+    "number": 454,
+    "created_at": "2026-11-12T19:10:29",
+    "question": "一、是否可以认为，现在的场地控制转换逻辑中，若因己方前哨站被摧毁导致前哨站控制区由完全控制转为临时控制，只能等待其被转换为对方前哨站并通过：1.先占领再摧毁或2.先摧毁再阻止对方占领 的方式才能重新变回己方完全控制。\n二、考虑到以上情形对防守极端不利，想确认没有在以上情形下没有将己方临时控制直接转换为己方完全控制的方式是否为官方有意为之",
+    "answer": "1.是的\n2.设计如此"
+  },
+  "qa_sha256": "f733a0c5cc7fd2900c40d1246b38b761accf1b3e30bf482c13ed16effdb1e4d5",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "前哨站被摧毁后，是否需待对方重建，再先占领后摧毁或先摧毁再阻止占领以恢复完全控制？",
+      "start": 0,
+      "answer": "1.是的",
+      "kind": "clarification",
+      "evidence": "1.是的",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p97.b12",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "66ac8f978a7bdf32efdf3cb859cbb175ee5009d2c0c9ca15366c8f03b5bf1cbc"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "上述情形下不能将己方临时控制直接转回己方完全控制，是否为官方有意设计？",
+      "start": 5,
+      "answer": "2.设计如此",
+      "kind": "clarification",
+      "evidence": "2.设计如此",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p97.b12",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "66ac8f978a7bdf32efdf3cb859cbb175ee5009d2c0c9ca15366c8f03b5bf1cbc"
+      },
+      "related_targets": []
+    }
+  ]
+}

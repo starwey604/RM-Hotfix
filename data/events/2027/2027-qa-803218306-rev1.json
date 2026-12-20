@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-803218306",
+  "revision": 1,
+  "id": "2027-qa-803218306-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 482,
+    "created_on": "2026-11-16",
+    "qa_sha256": "f903bf4206ba9f48a1475399a27f284ad036be95a0e3188fa960548c92da3a9d",
+    "answer_sha256": "1f184988421774785e68293f9a2204cdb3c695c29c31ebc7483ab7fcd191e875",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "四台无人机能否在检录和完整形态考核时逐台单独完成检录与考核要求？",
+        "answer": "1、允许；",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S77"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "四台空中机器人各自合规时，能否通过机库子结构固连？",
+        "answer": "2、不限制是否连成一个整体，单台机器人需满足制作规范要求即可；",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p33.b2"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "四台无人机固连成整体后，按单个还是四个无人机认定？",
+        "answer": "3、视为四个无人机",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p21.b5"
+          }
+        ]
+      }
+    ]
+  }
+}

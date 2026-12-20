@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986729",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986729",
+    "number": 10,
+    "created_at": "2026-10-30T18:45:01",
+    "question": "空中机器人Z轴垂直于其放置平面，是否意味着只要空中机器人能斜着放，就能以面对角线方向放置并测量最大伸展尺寸",
+    "answer": "放置方式无要求，注意航行外观灯需安装在机器人悬停方向的顶部"
+  },
+  "qa_sha256": "b6a9501842fd597e58e5561989788a7fc23110a82754af2af86df9cf2a9787f9",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人检录时放置方式是否有限制，能否斜放并以对角线方向测量最大伸展尺寸",
+      "start": 0,
+      "answer": "放置方式无要求，",
+      "kind": "clarification",
+      "evidence": "放置方式无要求，",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S77",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "b86b666b5dcfa40b86a5f96f77e397ff7bca006c92f65c75497749ef502ecacb"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "空中机器人航行外观灯应安装在悬停方向的顶部",
+      "start": 8,
+      "answer": "注意航行外观灯需安装在机器人悬停方向的顶部",
+      "kind": "clarification",
+      "evidence": "注意航行外观灯需安装在机器人悬停方向的顶部",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S80",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "f50422cadbf113f2fe79a733a3f14cf02850b627940ca35f65576ce5a6c6e3ca"
+      },
+      "related_targets": []
+    }
+  ]
+}

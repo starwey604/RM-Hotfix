@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802369603",
+  "revision": 1,
+  "id": "2027-qa-802369603-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 436,
+    "created_on": "2026-11-09",
+    "qa_sha256": "d876ce77a2862da9410ec0e07369ede9ba98cf8209cfbec72d1044a384a48151",
+    "answer_sha256": "c303d51129c0d0cd8f0a7e0cd5ac56004f258a3622f570a9f97b4fab1fb59323",
+    "units": [
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "装配时若装甲模块已被工作台战场结构遮挡，是否还需考虑该模块被遮挡",
+        "answer": "3、如在装配过程中装甲模块已被工作台战场结构遮挡，则无需考虑该块装甲模块的遮挡，如有疑问可继续进行提问。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "R45"
+          }
+        ]
+      }
+    ]
+  }
+}

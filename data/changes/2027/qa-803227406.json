@@ -1,0 +1,112 @@
+{
+  "schema_version": 3,
+  "id": "qa-803227406",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803227406",
+    "number": 533,
+    "created_at": "2026-11-16T18:30:16",
+    "question": "关于可见光通信（VLC）光源的照度限制，官方答疑曾回复“参考制作规范S24条例”。对于采用PWM/OOK调制的通信LED，请问：\n1.300Lux是指峰值照度还是平均照度；\n2.若平均照度<300Lux，但峰值略超（如350Lux），是否合规；\n3.对多颗点光源阵列，如何定义阵列的照度；\n4.检录的具体测量手段是什么，官方如何保证检测条件的一致性，如可能，请提供自检手段；\n5.在此处确认：机库确实允许除红蓝以外颜色的灯用于通信，但无人机本体通信只可以发出红蓝光，但指示状态（用于安全员确认无人机状态等，无法进行机间通信）可以用其他颜色的灯；",
+    "answer": "1.检录时使用照度计进行测量\n2.以检录时测量为准\n3.距点光源阵列40mm内测得的照度需小于300lux\n4.检录时使用照度计进行测量，需考虑不同设备测量会有轻微偏差\n5.空中机器人指示灯需要与队伍比赛时的颜色一致，不允许使用其他颜色的灯，机库允许使用红蓝以外的灯用于通信"
+  },
+  "qa_sha256": "1123c6e5ead3cef619c82d3f3662bdeb1af99f433815ad0b17d0bd2006e8f23e",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "300Lux照度限值在检录时如何测量？",
+      "start": 0,
+      "answer": "1.检录时使用照度计进行测量",
+      "kind": "clarification",
+      "evidence": "1.检录时使用照度计进行测量",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S24",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "a31113bf23cfa638a6f72a3176f041fff7ad0fd2aea16a777a15793cedb50cf1"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "峰值或平均照度超标争议以什么为准？",
+      "start": 15,
+      "answer": "2.以检录时测量为准",
+      "kind": "clarification",
+      "evidence": "2.以检录时测量为准",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S24",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "a31113bf23cfa638a6f72a3176f041fff7ad0fd2aea16a777a15793cedb50cf1"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "多颗点光源组成的阵列在 40 mm 内应满足什么照度要求？",
+      "start": 26,
+      "answer": "3.距点光源阵列40mm内测得的照度需小于300lux",
+      "kind": "clarification",
+      "evidence": "3.距点光源阵列40mm内测得的照度需小于300lux",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S24",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "a31113bf23cfa638a6f72a3176f041fff7ad0fd2aea16a777a15793cedb50cf1"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "检录测量条件的一致性及不同设备偏差如何处理？",
+      "start": 54,
+      "answer": "4.检录时使用照度计进行测量，需考虑不同设备测量会有轻微偏差",
+      "kind": "clarification",
+      "evidence": "4.检录时使用照度计进行测量，需考虑不同设备测量会有轻微偏差",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S24",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "a31113bf23cfa638a6f72a3176f041fff7ad0fd2aea16a777a15793cedb50cf1"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u5",
+      "status": "published",
+      "focus": "空中机器人指示灯能否使用其他颜色？",
+      "start": 85,
+      "answer": "5.空中机器人指示灯需要与队伍比赛时的颜色一致，不允许使用其他颜色的灯，",
+      "kind": "clarification",
+      "evidence": "5.空中机器人指示灯需要与队伍比赛时的颜色一致，不允许使用其他颜色的灯，",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S81",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "06f9284b6e1db54d4efe11ae841a6ab48c389f6f8bc59bfc67999d5da2e28185"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u6",
+      "status": "published",
+      "focus": "机库是否允许使用红蓝以外颜色的通信灯？",
+      "start": 121,
+      "answer": "机库允许使用红蓝以外的灯用于通信",
+      "kind": "clarification",
+      "evidence": "机库允许使用红蓝以外的灯用于通信",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S81",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "06f9284b6e1db54d4efe11ae841a6ab48c389f6f8bc59bfc67999d5da2e28185"
+      },
+      "related_targets": []
+    }
+  ]
+}

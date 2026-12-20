@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986889",
+  "revision": 1,
+  "id": "2027-qa-800986889-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 170,
+    "created_on": "2026-10-30",
+    "qa_sha256": "b83ba5dc5d89ca4749ab1921738610a415d07a3b984b5e5fd9469595411ddadf",
+    "answer_sha256": "8da88c9c490a63807713e7ec0cc78eba294c85ef138a164d4b4fcccb479ef851",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "过洞时该锥体可否被短暂遮挡，后果如何？",
+        "answer": "1.允许短暂遮挡，但由此可能产生的功能异常或干扰由参赛队伍自行承担",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p46.b8"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "哨兵的图传发送端是否也须满足 60° 锥体要求？",
+        "answer": "2.哨兵机器人的相机图传模块需要满足此安装规范",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p81.b9"
+          }
+        ]
+      }
+    ]
+  }
+}

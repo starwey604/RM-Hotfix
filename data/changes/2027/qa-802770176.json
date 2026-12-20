@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802770176",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802770176",
+    "number": 453,
+    "created_at": "2026-11-12T19:10:20",
+    "question": "S129关于步兵机器人装甲模块遮挡范围的描述，在26赛季全国赛检录实际执行过程中，存在一种解释“此姿态不满足装甲模块遮挡范围,仅过洞时出现【有问题可上场】”，请问在2027赛季中，这种解释是否还继续执行",
+    "answer": "在比赛过程中，如出现遮挡的情况会按照规则进行判罚。"
+  },
+  "qa_sha256": "8311a9e6ace71cef94c305986712aed8b0f238b5e36390bcc652fdd45b9a09b0",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "比赛中出现装甲模块遮挡是否按规则判罚？",
+      "start": 0,
+      "answer": "在比赛过程中，如出现遮挡的情况会按照规则进行判罚。",
+      "kind": "clarification",
+      "evidence": "在比赛过程中，如出现遮挡的情况会按照规则进行判罚。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R45",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "593eedff94b375616234eb74badadc85522adcc0cf8cbb3f336a81361f768572"
+      },
+      "related_targets": []
+    }
+  ]
+}

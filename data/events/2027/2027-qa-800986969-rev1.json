@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986969",
+  "revision": 1,
+  "id": "2027-qa-800986969-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 250,
+    "created_on": "2026-10-30",
+    "qa_sha256": "4371946bc463746b031493fef02cc11d6e4740c6f2a701226df243e75da3327b",
+    "answer_sha256": "888768b6026a8799ebc20ad080b32e6c5f75d92653dc507555f5534bdf9dd1dc",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "重装机器人最大伸展尺寸检录是否需上电，下电机械限位、上电电控限位是否合规",
+        "answer": "检录最大伸展尺寸时不需要上电，使用电控限位不符合要求",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p27.b3"
+          }
+        ]
+      }
+    ]
+  }
+}

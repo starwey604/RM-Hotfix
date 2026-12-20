@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803649155",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "803649155",
+    "number": 550,
+    "created_at": "2026-11-19T17:21:43",
+    "question": "1，新赛季推出了新电池，有规定必须使用新电池吗，老电池是否可以继续使用",
+    "answer": "无指定型号，符合制作规范要求即可。"
+  },
+  "qa_sha256": "96b56b25f49c61388163258bec40848664a1d48cb3b052d08456816778b336a4",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "是否必须使用新赛季新电池，老电池能否继续使用",
+      "start": 0,
+      "answer": "无指定型号，符合制作规范要求即可。",
+      "kind": "clarification",
+      "evidence": "无指定型号，符合制作规范要求即可。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S4",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "13581492be027add071db7cb615658b41f14a045bfeeca70a4140abca873a21f"
+      },
+      "related_targets": []
+    }
+  ]
+}

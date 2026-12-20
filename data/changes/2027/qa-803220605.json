@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "id": "qa-803220605",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "803220605",
+    "number": 495,
+    "created_at": "2026-11-16T16:35:41",
+    "question": "制作规范手册23页-24页，第三方成品模组与成品系统的定义和适用范围中，在满足市售通用产品豁免后，是否还需满足价格限制",
+    "answer": "需要"
+  },
+  "qa_sha256": "4536317b8176a6b640dc2eca1c629ce797662e56bbcc3d26a89301d5d5571ba7",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "市售通用产品满足豁免条件后是否仍需满足价格限制？",
+      "start": 0,
+      "answer": "需要",
+      "kind": "clarification",
+      "evidence": "需要",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p25.b14",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "a4577b1cffa6cf20bed789d0dc6124e5f5111cd525006918b7bcfbaba2e6ac65"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S65",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "8fc53cb6b9a692442a6fc7e32ce2f82de20e4b9f0ce44ae4c2c16ff126aea504"
+        }
+      ]
+    }
+  ]
+}

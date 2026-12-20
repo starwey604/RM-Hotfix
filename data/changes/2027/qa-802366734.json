@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802366734",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802366734",
+    "number": 396,
+    "created_at": "2026-11-09T18:03:13",
+    "question": "《比赛规则手册》第46页图4-23展示了工作台的结构，但未明确工作台表面的材料及处理方式，为设计辅助发射机构装配的固定工装，需要确认工作台的实际表面特性。\n请问：\n1、工作台水平工作表面的具体材质是什么？\n2、是否存在喷漆、地胶或其他表面处理？",
+    "answer": "没有提供的计划，亦不建议设计强依赖表面材质的机构。"
+  },
+  "qa_sha256": "25fb407547cd8296c5c4abecbb82022b4e38340ac6a95d41ed24883c343496a4",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "工作台水平表面材质及表面处理是否有官方说明，机构设计能否强依赖其材质？",
+      "start": 0,
+      "answer": "没有提供的计划，亦不建议设计强依赖表面材质的机构。",
+      "kind": "clarification",
+      "evidence": "没有提供的计划，亦不建议设计强依赖表面材质的机构。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p47.b3",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "54b9bd9969e64a05e57a6da0e92e9c088608c8b2ee66776be83872d36ed280fb"
+      },
+      "related_targets": []
+    }
+  ]
+}

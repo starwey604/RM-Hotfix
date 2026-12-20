@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-801862696",
+  "revision": 1,
+  "id": "2027-qa-801862696-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 386,
+    "created_on": "2026-11-05",
+    "qa_sha256": "e575bf44826f95051cc0b7c6ccbd2d676655a2a059e4e0e635c4444fa437e252",
+    "answer_sha256": "c5fe47cf45cd2fa33e6d9c93ebde9204673bd721ae92ca9d1a3f152ef51a51d5",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "第三方正规厂家电池能否改装结构或接口？",
+        "answer": "第三方正规厂家生产的电池不允许修改其结构，允许修改接口。安全认证与电池无关",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S4"
+          }
+        ]
+      }
+    ]
+  }
+}

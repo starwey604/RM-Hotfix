@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986721",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986721",
+    "number": 2,
+    "created_at": "2026-10-30T18:45:01",
+    "question": "是否允许己方的地面机器人携带己方的空中机器人（例如从地上捡起己方的空中机器人）？若允许，单个地面机器人携带的空中机器人数量有无要求？",
+    "answer": "允许。无要求。"
+  },
+  "qa_sha256": "20ff929d3050de8e964a67ff31cfc36646e4f6a474c9abbc1a40833329f83de3",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "己方地面机器人能否携带己方空中机器人，数量是否有限制？",
+      "start": 0,
+      "answer": "允许。无要求。",
+      "kind": "clarification",
+      "evidence": "允许。无要求。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R55",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "f1b6bd35cf7e2bbffc58e20f08f7c9fcd30f88c63d67e759f2021f01babeecbc"
+      },
+      "related_targets": []
+    }
+  ]
+}

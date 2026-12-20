@@ -1,0 +1,80 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986936",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986936",
+    "number": 217,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "对于53号答疑我们存在以下疑问：\n1.制作规范和规则手册上似乎没有关于近场无线的技术规范，后续是否会添加\n2.限制WIFI覆盖范围是否算作近场无线\n3.近场无线是否专指NFC之类的感应式通信\n4.无人机是否可以通过有线方式与机库通信",
+    "answer": "1、后续会进行更新\n2、不属于\n3、是的\n4、在机库内允许"
+  },
+  "qa_sha256": "8671296d2ba179c157a96791a02fc415d7d24a6c55250f7ed848ca4c4e402575",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "近场无线技术规范是否会补充更新",
+      "start": 0,
+      "answer": "1、后续会进行更新",
+      "kind": "under_review",
+      "evidence": "1、后续会进行更新",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S22",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "限制WiFi覆盖范围是否属于近场无线",
+      "start": 10,
+      "answer": "2、不属于",
+      "kind": "clarification",
+      "evidence": "2、不属于",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S22",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "近场无线是否专指NFC等感应式通信",
+      "start": 16,
+      "answer": "3、是的",
+      "kind": "clarification",
+      "evidence": "3、是的",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S22",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "无人机能否通过有线方式与机库通信",
+      "start": 21,
+      "answer": "4、在机库内允许",
+      "kind": "clarification",
+      "evidence": "4、在机库内允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p33.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8a885348935ceb0ca1d71fdae817f021851e8c3a0a27231ef97df81539cd5b63"
+      },
+      "related_targets": []
+    }
+  ]
+}

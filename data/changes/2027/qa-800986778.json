@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986778",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986778",
+    "number": 59,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "规则原文中提到：\n在满足以下任一条件后，重装机器人解锁发射机构使用权，可前往补给区的工作台处安装模块化42mm发\n射机构\n其并未说明“使用权”仅指使用发射机构发射42mm弹丸，还是指装配发射机构与发射42mm弹丸这两个动作\n是否允许重装机器人在未解锁发射机构使用权时先行装配发射机构，装配完成并获得使用权后再发射弹丸",
+    "answer": "允许。但获得发射机构使用权前发射机构不会解锁，且对方屏蔽42mm弹丸伤害。"
+  },
+  "qa_sha256": "32afa55f3ecdd4a6a8a5a1791d93997540122bc38f37a157f1a7c8dcc1f4d96a",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "未解锁发射机构使用权时能否先装配模块化42mm发射机构？",
+      "start": 0,
+      "answer": "允许。但获得发射机构使用权前发射机构不会解锁，且对方屏蔽42mm弹丸伤害。",
+      "kind": "clarification",
+      "evidence": "允许。但获得发射机构使用权前发射机构不会解锁，且对方屏蔽42mm弹丸伤害。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p109.b10",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "63c16e87fcc361ead5174525c2e373bd7b7e4b84dd7aa4039ef9adc8cd546141"
+      },
+      "related_targets": []
+    }
+  ]
+}

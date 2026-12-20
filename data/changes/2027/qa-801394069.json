@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-801394069",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801394069",
+    "number": 302,
+    "created_at": "2026-11-02T18:33:48",
+    "question": "1.P46页工作台是否上表面是否为平整表面，无凸起\n2.可否提供工作台上表面材质",
+    "answer": "1.是平整表面\n2.无提供计划，亦不建议设计强依赖表面材质的机构。"
+  },
+  "qa_sha256": "7e27361665d5a21720d9f90a08accbea3517d39b26943526ca6a6399422d5a9b",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "工作台上表面是否为平整表面、无凸起？",
+      "start": 0,
+      "answer": "1.是平整表面",
+      "kind": "clarification",
+      "evidence": "1.是平整表面",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p47.b3",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "54b9bd9969e64a05e57a6da0e92e9c088608c8b2ee66776be83872d36ed280fb"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "是否提供工作台上表面的材质信息？",
+      "start": 8,
+      "answer": "2.无提供计划，亦不建议设计强依赖表面材质的机构。",
+      "kind": "clarification",
+      "evidence": "2.无提供计划，亦不建议设计强依赖表面材质的机构。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p47.b3",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "54b9bd9969e64a05e57a6da0e92e9c088608c8b2ee66776be83872d36ed280fb"
+      },
+      "related_targets": []
+    }
+  ]
+}

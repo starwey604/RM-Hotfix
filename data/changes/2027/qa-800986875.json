@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986875",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986875",
+    "number": 156,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "是否允许空中机器人直接趴在信号灯上干扰飞镖的视觉识别",
+    "answer": "允许，如照成场地道具故障会按照规则手册进行判罚"
+  },
+  "qa_sha256": "c8e182dc371cdd9bd38a6f93144da16ef777bd4a165708a6d385ec885b75b070",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人能否直接趴在信号灯上干扰飞镖的视觉识别",
+      "start": 0,
+      "answer": "允许，如照成场地道具故障会按照规则手册进行判罚",
+      "kind": "clarification",
+      "evidence": "允许，如照成场地道具故障会按照规则手册进行判罚",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R61",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "cdf0b91d9f0e3f417695e4c4016dead2ae58957c99a1b1d2b5e610e025c21224"
+      },
+      "related_targets": []
+    }
+  ]
+}

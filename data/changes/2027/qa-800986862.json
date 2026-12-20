@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986862",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986862",
+    "number": 143,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "针对空中系统机库主控模块的红外接收区需要朝向水平的红外发射区域一条，是否与前面提及的机器人工作状态下主控模块保持水平相矛盾，还是说空中系统机场的主控模块可以在工作状态下不保持水平",
+    "answer": "仅空中系统主控模块可以按照如图所示进行安装。"
+  },
+  "qa_sha256": "81c0e290aaececb8a019ff3e8645be6b0377210972a5af42c51b8c1e5b43e9de",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中系统主控模块是否可不保持水平，按图朝向红外发射区域安装？",
+      "start": 0,
+      "answer": "仅空中系统主控模块可以按照如图所示进行安装。",
+      "kind": "clarification",
+      "evidence": "仅空中系统主控模块可以按照如图所示进行安装。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S109",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "833dbf6ff98da45dec131249a574058cf2afeffe394b3e1229dfaec1b866ddfd"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "p52.b2",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "9275ab50bc64afd21f70ec6482cf5ba9753e7fc63dfa8bdf953c231e5a15dcd7"
+        }
+      ]
+    }
+  ]
+}

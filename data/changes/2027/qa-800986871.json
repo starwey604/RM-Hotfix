@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986871",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986871",
+    "number": 152,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "机库是否允许搭载相机，mcu，和符合要求的运算平台，以及其他附加的子结构？",
+    "answer": "允许搭载相机、mcu、运算平台。请补充描述子结构具体指什么"
+  },
+  "qa_sha256": "ece9a7171a1e5abbb1cfb2d8fa3702887bcab3aa6ad01f036be125e0b112e129",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机库是否允许搭载相机、MCU和符合要求的运算平台？",
+      "start": 0,
+      "answer": "允许搭载相机、mcu、运算平台。",
+      "kind": "clarification",
+      "evidence": "允许搭载相机、mcu、运算平台。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p36.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "74e53010fb2a548cce8f3b8a870b697ae1f5a0c07f82a52b1fe1126dc41236e2"
+      },
+      "related_targets": []
+    }
+  ]
+}

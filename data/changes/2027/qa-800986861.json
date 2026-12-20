@@ -1,0 +1,80 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986861",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986861",
+    "number": 142,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "1.无人机在赛场上的起飞条件是什么\n2.无人机的起飞时长有做限制吗\n3.无人机是否有相应特殊机制\n4.无人机于机场通信是否需要经过裁判系统判定，如果需要的话相应的通信协议是什么。",
+    "answer": "1.开始比赛后即可起飞\n2.暂无时长限制\n3.如指“机器人特殊机制”，空中机器人暂无特殊机制\n4.空中机器人与机库通信不需经过裁判系统，但需满足制作规范S22的要求"
+  },
+  "qa_sha256": "d19810baa25f4cdbd794ed581ae940a11e3bcc01c642121bbeeaa334b3436365",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人在赛场上何时可以起飞？",
+      "start": 0,
+      "answer": "1.开始比赛后即可起飞",
+      "kind": "clarification",
+      "evidence": "1.开始比赛后即可起飞",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p28.b5",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "345729c2ff4d3d35ad19a4ff5e3373abab38d68d33cf36ff8e43ed3bc266cacc"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "空中机器人的起飞时长是否有限制？",
+      "start": 12,
+      "answer": "2.暂无时长限制",
+      "kind": "clarification",
+      "evidence": "2.暂无时长限制",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p28.b5",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "345729c2ff4d3d35ad19a4ff5e3373abab38d68d33cf36ff8e43ed3bc266cacc"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "空中机器人是否具有机器人特殊机制？",
+      "start": 21,
+      "answer": "3.如指“机器人特殊机制”，空中机器人暂无特殊机制",
+      "kind": "clarification",
+      "evidence": "3.如指“机器人特殊机制”，空中机器人暂无特殊机制",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p14.b21",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "61e9e64e8edd8dccd9ca3fe261ac413d23a4d900bd2acadaea4adf1aa9787458"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "空中机器人与机库通信是否需经过裁判系统，需满足什么规范？",
+      "start": 47,
+      "answer": "4.空中机器人与机库通信不需经过裁判系统，但需满足制作规范S22的要求",
+      "kind": "clarification",
+      "evidence": "4.空中机器人与机库通信不需经过裁判系统，但需满足制作规范S22的要求",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S22",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+      },
+      "related_targets": []
+    }
+  ]
+}

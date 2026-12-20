@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986992",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986992",
+    "number": 273,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "针对中国科学技术大学问过的问题（编号103）：\n重装机器人在抓取或携带可移动道具时，允许被携带的可移动道具和相关自身结构遮挡其中1块自身装甲模块。在重装机器人安装模块化42mm发射机构后，是否仍然允许携带能量单元时遮挡1块自身装甲模块？\n官方回答为：允许\n\n请问：是只在已安装42mm发射机构，但还为完成升变时允许？还是在已经安装42mm发射机构并且完成升变以后也允许？\n因为重装可能存在完成升变后依然持有能量单元的情况。",
+    "answer": "允许"
+  },
+  "qa_sha256": "bfde041bb3b00ea4374dab5c6d20f2f89c147767637f44c2c354349b6c4f7090",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人安装模块化42mm发射机构（包括完成升变后）携带能量单元时，是否仍可遮挡1块自身装甲模块？",
+      "start": 0,
+      "answer": "允许",
+      "kind": "clarification",
+      "evidence": "允许",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R45",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "593eedff94b375616234eb74badadc85522adcc0cf8cbb3f336a81361f768572"
+      },
+      "related_targets": []
+    }
+  ]
+}

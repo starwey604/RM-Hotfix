@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-806948032",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "806948032",
+    "number": 691,
+    "created_at": "2026-12-10T17:26:32",
+    "question": "请问模块化发射机构可以分成两部分吗？（一部分与重装机器人连接；另一部分发挥的作用只是垫高发射机构，装头成功后，该部分留在工作台）\n两个部分（分体式，没有刚性连接）可以放在收纳尺寸内。",
+    "answer": "1、可以，辅助支架可以留在工作台上\n2、检录时，辅助支架仍计入模块化 42 mm 发射机构的收纳尺寸和重量。 两部分须能同时放入同一个 400 × 400 × 400 mm 的收纳空间"
+  },
+  "qa_sha256": "d613edd3d73763df24db10102fd251fba5eb877300b1ba4af0128410b8af5061",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "模块化发射机构能否分成两部分，辅助支架能否留在工作台上？",
+      "start": 0,
+      "answer": "1、可以，辅助支架可以留在工作台上",
+      "kind": "clarification",
+      "evidence": "1、可以，辅助支架可以留在工作台上",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S66",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "65572ac75ac4d2ac6615db1f69aec8507211419e8e7b5938ecf5d358da98e9e5"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "检录时辅助支架是否计入模块化发射机构的收纳尺寸和重量，两部分应如何收纳？",
+      "start": 18,
+      "answer": "2、检录时，辅助支架仍计入模块化 42 mm 发射机构的收纳尺寸和重量。 两部分须能同时放入同一个 400 × 400 × 400 mm 的收纳空间",
+      "kind": "clarification",
+      "evidence": "2、检录时，辅助支架仍计入模块化 42 mm 发射机构的收纳尺寸和重量。 两部分须能同时放入同一个 400 × 400 × 400 mm 的收纳空间",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p30.b3",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "5b799e58422223f9bacdc0830789b9efa923a073871caf9d48e1f1a56e87634d"
+      },
+      "related_targets": []
+    }
+  ]
+}

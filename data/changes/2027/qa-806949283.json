@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-806949283",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "806949283",
+    "number": 697,
+    "created_at": "2026-12-10T17:32:01",
+    "question": "关于灯条模块的安装规范，能否不使用灯条自带的固定支架而是使用自己制作的固定支架固定灯条",
+    "answer": "可以不使用，不允许拆除原有支架"
+  },
+  "qa_sha256": "498d00513fadf9c8de9888c4e9228bbf6f16e19085002bd6b97f1c00f7d34e4b",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "能否不用灯条自带固定支架而改用自制支架？",
+      "start": 0,
+      "answer": "可以不使用，不允许拆除原有支架",
+      "kind": "clarification",
+      "evidence": "可以不使用，不允许拆除原有支架",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p60.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "1e22d34a0985ec477619e5623b8e7e6b4761b93b1ed0a4f0538017719b034b90"
+      },
+      "related_targets": []
+    }
+  ]
+}

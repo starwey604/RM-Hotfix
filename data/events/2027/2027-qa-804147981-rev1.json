@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-804147981",
+  "revision": 1,
+  "id": "2027-qa-804147981-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 567,
+    "created_on": "2026-11-23",
+    "qa_sha256": "ebc301cd06de49d82c610e90b5002e6333e2da4b881f496272d895cedd667390",
+    "answer_sha256": "8f4e44ee1e66a46b7920e4294b253710f2a781a57647a4fabac75a79814c7e02",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "42 mm 测速模块的 CAN 针脚能否直接耐受 24 V，能否不做保护？",
+        "answer": "1.不允许\n2.不允许",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "under_review",
+        "focus": "外部电源和短接测试流程拟如何调整？",
+        "answer": "后续不再使用外部电源，重装机器人和发射机构连接后，将用于裁判系统通信、供电的端子进行两两短接，并与其他自定义端子任意连接。具体后续将更新规则手册及操作流程。",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      }
+    ]
+  }
+}

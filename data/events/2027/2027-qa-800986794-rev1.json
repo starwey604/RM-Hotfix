@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986794",
+  "revision": 1,
+  "id": "2027-qa-800986794-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 75,
+    "created_on": "2026-10-30",
+    "qa_sha256": "9ba4940ff7ea4948ef41bece1ce78d347c8675438d8611379a52d6fc1e543028",
+    "answer_sha256": "10972202e3e7aedad1986f12607b7f2590fda0454b4845b68b2241d8f8e0ab3f",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "通过起伏路段的履带电机是否计入底盘功率限制？",
+        "answer": "如果“通过起伏路段”也包括在常规战场地面通行，则计入。\n如果为“仅通过起伏路段但不涉及战场地面”，请详细描述构型如何实现这一功能，以辅助判断。",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p46.b6"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-801857077",
+  "revision": 1,
+  "id": "2027-qa-801857077-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 337,
+    "created_on": "2026-11-05",
+    "qa_sha256": "dddef88fab2f960f73b08d86f36577f920855a1ddbc22cfa717e6a9df10790a4",
+    "answer_sha256": "ddfcc775c014a5a239a45df9fd2e87be7170bc4bafe25dfde5460fe9c3432a7c",
+    "units": [
+      {
+        "id": "u2",
+        "kind": "under_review",
+        "focus": "2027赛季装甲板点阵屏的显示内容是否单局固定，存活期间是否会出现动态显示？",
+        "answer": "视觉特征以后续更新手册为准",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p16.b11"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986866",
+  "revision": 1,
+  "id": "2027-qa-800986866-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 147,
+    "created_on": "2026-10-30",
+    "qa_sha256": "97749b0fc70266fd10f8c2c902348311210bdfbe00c5f8a346570d17d4f1c39b",
+    "answer_sha256": "fb57069588bcfde872965a4a9f4875bf53a1155341b4337a7616cbe1db1b395c",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "飞行时未启用的机内电池是否计入最大供电总容量？",
+        "answer": "最大供电总容量包含空中机器人内部装载的所有电池",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p33.b2"
+          }
+        ]
+      }
+    ]
+  }
+}

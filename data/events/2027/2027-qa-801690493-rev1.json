@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-801690493",
+  "revision": 1,
+  "id": "2027-qa-801690493-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T13:13:12Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 329,
+    "created_on": "2026-11-04",
+    "qa_sha256": "0a90af285f80bafc2c9938f21766cd5dcbe422e4c895b796a27d35c63e398ac5",
+    "answer_sha256": "6861280a8d4708a87084a9f6d2ea813f03c4c7e61cdf481c7aab399023094532",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "通过隧道时能否短暂遮挡相机图传模块发送端？",
+        "answer": "2、如描述为机器人在通过隧道时的姿态，则相机图传模块（发送端）允许被短暂遮挡，但由此可能产生的功能异常或干扰由参赛队伍自行承担",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p46.b8"
+          }
+        ]
+      }
+    ]
+  }
+}

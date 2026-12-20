@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-804149605",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "804149605",
+    "number": 590,
+    "created_at": "2026-11-23T18:08:05",
+    "question": "通信协议中由服务器发给哨兵的己方队友位置数据信息0x020B是和其他信息一样哨兵可以直接获得吗，还是有什么前提条件",
+    "answer": "可以直接获得。"
+  },
+  "qa_sha256": "8450a68357161faa51038f5cd4251a1bc2df1ab65640e77459d248069691c936",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "哨兵能否直接获得服务器发送的0x020B己方队友位置数据",
+      "start": 0,
+      "answer": "可以直接获得。",
+      "kind": "clarification",
+      "evidence": "可以直接获得。",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p7.b1",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "2172d78d608a322b76c7813aadfe66842f3ac8d3498198912d7681a8e92baaf6"
+      },
+      "related_targets": []
+    }
+  ]
+}
