@@ -2,7 +2,10 @@
   "name": "rm-hotfix",
   "main": "./dist/client/_worker.js",
   "compatibility_date": "2026-12-01",
-  "workers_dev": true,
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "rmhotfix.tech", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./dist/client",
     "binding": "ASSETS",

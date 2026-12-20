@@ -191,22 +191,22 @@ python -m rm_hotfix.agent 550 --mode units --retrieval hybrid --verify --live
 
 **首次配置**
 
-1. 在 [Workers & Pages](https://dash.cloudflare.com/?to=/:account/workers-and-pages) 选择目标账户，复制 [Account ID](https://developers.cloudflare.com/fundamentals/account/find-account-and-zone-ids/)，并查看或注册 [`workers.dev` 子域名](https://developers.cloudflare.com/workers/configuration/routing/workers-dev/)。例如账户子域名是 `team.workers.dev`，站点根地址就是 `https://rm-hotfix.team.workers.dev`。
-2. [Wrangler 配置](../apps/web/wrangler.jsonc)指定 Worker 名为 `rm-hotfix`。首次部署会创建 Worker，已有同名 Worker 时将更新它。若同名服务另有用途，请先改配置中的 `name` 和上一步的站点地址。若已有绑定此 Worker 的自定义域名，可用其 HTTPS 根地址。`RM_HOTFIX_SITE_URL` 只用于生成 RSS 链接，不会绑定域名。
-3. 在 [Account API Tokens](https://dash.cloudflare.com/?to=/:account/api-tokens) 选择 **Create Token → Edit Cloudflare Workers**，按[官方指引](https://developers.cloudflare.com/workers/ci-cd/external-cicd/github-actions/)将资源限制到目标账户。复制生成的令牌。不要把令牌写进命令行、仓库或前端变量。
-4. 在终端用有仓库管理权限的账号登录 `gh`。将下面的示例域名换成实际域名，两个 secret 命令分别按提示粘贴账户 ID 和令牌。
+1. 在 [Workers & Pages](https://dash.cloudflare.com/?to=/:account/workers-and-pages) 选择托管 `rmhotfix.tech` 的账户，复制 [Account ID](https://developers.cloudflare.com/fundamentals/account/find-account-and-zone-ids/)。确认域名状态为 Active，根域名没有冲突的 DNS 记录或其他服务绑定。若有冲突，先确认原服务的迁移方案。
+2. [Wrangler 配置](../apps/web/wrangler.jsonc)指定 Worker 名为 `rm-hotfix`。首次部署会创建或更新同名 Worker，通过 [Custom Domain](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/) 绑定根域名 `rmhotfix.tech`，由 Cloudflare 创建 DNS 记录并签发 HTTPS 证书。无需预先添加 A 或 CNAME 记录。配置关闭了默认的 `workers.dev` 地址，不包含 `www.rmhotfix.tech`。
+3. 在 [Account API Tokens](https://dash.cloudflare.com/?to=/:account/api-tokens) 选择 **Create Token → Edit Cloudflare Workers**。限制到目标账户，并按[权限说明](https://developers.cloudflare.com/workers/authorization/workers/)确认令牌能够创建和编辑 Worker，且对 `rmhotfix.tech` 区域有 **Workers Routes** 写入权限。已有令牌时直接检查其权限。不要把令牌写进命令行、仓库或前端变量。
+4. 用有仓库管理权限的账号登录 `gh`，按提示填写缺少的密钥。`RM_HOTFIX_SITE_URL` 用于生成 RSS 链接。切换域名时需要同时修改此变量和 Wrangler 的 `routes`。
 
 ```sh
 repo=starwey604/RM-Hotfix
 gh auth status
-gh variable set RM_HOTFIX_SITE_URL -R "$repo" --body 'https://rm-hotfix.team.workers.dev'
+gh variable set RM_HOTFIX_SITE_URL -R "$repo" --body 'https://rmhotfix.tech'
 gh secret set CLOUDFLARE_ACCOUNT_ID -R "$repo"
 gh secret set CLOUDFLARE_API_TOKEN -R "$repo"
 ```
 
 **发布与排查**
 
-提交工作流和站点改动后执行 `git push origin main`。在 [Actions](https://github.com/starwey604/RM-Hotfix/actions/workflows/deploy-worker.yml) 或命令行查看结果。首次部署后检查首页、`/2027/rmuc/rules/R31` 和 `/rss.xml` 的链接。
+提交工作流和站点改动后执行 `git push origin main`。在 [Actions](https://github.com/starwey604/RM-Hotfix/actions/workflows/deploy-worker.yml) 或命令行查看结果。首次部署后在 **Workers & Pages → rm-hotfix → Settings → Domains & Routes** 检查域名绑定。待证书生效后检查 [首页](https://rmhotfix.tech/)、[条款深链接](https://rmhotfix.tech/2027/rmuc/rules/R31) 和 [RSS](https://rmhotfix.tech/rss.xml)。
 
 ```sh
 gh run list -R "$repo" --workflow deploy-worker.yml --limit 3
