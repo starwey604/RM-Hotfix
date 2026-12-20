@@ -1,0 +1,13 @@
+{
+  "fingerprint": "bc88ccb42bdedbbc4712411e7f5e0587eab306c52c1eaf6f04009a9ac3e17069",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "雷达基座位于战场外，比赛中空中机器人不得飞往雷达基座降落。",
+      "refs": [
+        "524.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

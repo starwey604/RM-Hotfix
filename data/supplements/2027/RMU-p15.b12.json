@@ -1,0 +1,13 @@
+{
+  "fingerprint": "6b5de26676fbb929985efe564d68bc58afaad61f83a2d5eebf2c91419d0aaa08",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "机库外部可安装常亮不闪、颜色随队伍的低亮度状态指示灯，尺寸、数量和安装位置不限。在距指示灯 40 mm 以内测得的照度不得超过 300 lx。",
+      "refs": [
+        "236.u2"
+      ]
+    }
+  ],
+  "omitted": []
+}

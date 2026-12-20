@@ -1,0 +1,13 @@
+{
+  "fingerprint": "c627adc24ba8d504fab1833c1cbd543775ded0cef0c2ce999872e6e53686bd7f",
+  "notes": [
+    {
+      "tone": "info",
+      "text": "42 mm 测速模块本身不能认定为发射机构。",
+      "refs": [
+        "47.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

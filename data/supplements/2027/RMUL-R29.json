@@ -1,0 +1,13 @@
+{
+  "fingerprint": "7f3fc40c8283cb3403b71544cb1ca82f59f5ad2cc25df183ebc7e101ea748e8e",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "用作自定义终端的笔记本电脑仅连接操作间提供的一个 RJ45 网口，不接其他设备或外网，符合网口使用要求。",
+      "refs": [
+        "631.u3"
+      ]
+    }
+  ],
+  "omitted": []
+}

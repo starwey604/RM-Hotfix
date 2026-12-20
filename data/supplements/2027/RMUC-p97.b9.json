@@ -1,0 +1,20 @@
+{
+  "fingerprint": "919d476e68ada0eeeefb5815f280ec7fefa453c5f4eb7c26033290c512a8308a",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "控制对方基地前，无须先控制前哨阵地。",
+      "refs": [
+        "258.u1"
+      ]
+    },
+    {
+      "tone": "info",
+      "text": "临时控制和完全控制都属于“控制前哨阵地”。",
+      "refs": [
+        "67.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

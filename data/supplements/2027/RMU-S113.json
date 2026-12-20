@@ -1,0 +1,36 @@
+{
+  "fingerprint": "7e826200bb3da51c5d7584efadb50bf8b5033154fb5dd4015bd6a1c0da0f4839",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "裁判系统 12 V 供电经过滑环时，不得与其他电源共用地线或接地用的滑环通道。",
+      "refs": [
+        "706.u1"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "Mini PC 接口可以连接其他器件，但因战亡后不断电，不得直连执行机构。可由电池给器件供电，用 Mini PC 接口通过继电器或 MOS 管控制关断。",
+      "refs": [
+        "695.u2",
+        "695.u3",
+        "695.u4"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "可将 24 V 降至 12 V 为 42 mm 测速模块供电。",
+      "refs": [
+        "630.u3"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "舵向电机应使用继电器，通过电源管理模块的 Chassis 接口控制。",
+      "refs": [
+        "199.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

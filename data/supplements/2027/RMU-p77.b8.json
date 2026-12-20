@@ -1,0 +1,13 @@
+{
+  "fingerprint": "6fb15da92514536caa6168aed58300bad3e53eecb9648a3150592bcc4b6b7b10",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "按原外接电源流程检录时，对四芯端子做连接测试期间，重装机器人本体与模块化 42 mm 发射机构须保持连接。",
+      "refs": [
+        "411.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

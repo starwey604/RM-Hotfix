@@ -1,0 +1,13 @@
+{
+  "fingerprint": "8afa84d5afb7c5f60f67841e76ead9a85ba4f6f386ddb3fd31a8f9a560d50355",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "3V3 对抗赛三分钟准备阶段，重装机器人的任意部分均可接触工作台台面。",
+      "refs": [
+        "420.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

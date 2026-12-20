@@ -1,0 +1,13 @@
+{
+  "fingerprint": "86296ee6fdd0d837b8407e1f118854af6668dcb79a24556e465a92556714de11",
+  "notes": [
+    {
+      "tone": "info",
+      "text": "前哨站中部装甲停止旋转后会回到初始位置。",
+      "refs": [
+        "206.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

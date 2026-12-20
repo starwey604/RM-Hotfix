@@ -1,0 +1,13 @@
+{
+  "fingerprint": "250ecd3c8541865a8f4ac8c3eb5276bf35d4bde1ffff47cea30cb146891d4cc3",
+  "notes": [
+    {
+      "tone": "info",
+      "text": "模块化 42 mm 发射机构的测速模块仍使用航空线连接。",
+      "refs": [
+        "378.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

@@ -1,0 +1,13 @@
+{
+  "fingerprint": "a6d5359fae1a347fb3ca464919c76f2498a49360c7bd5e7dfe6a8d30edd78d97",
+  "notes": [
+    {
+      "tone": "info",
+      "text": "自定义终端可以接收阵地控制状态数据，包括前哨阵地的控制状态。",
+      "refs": [
+        "301.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

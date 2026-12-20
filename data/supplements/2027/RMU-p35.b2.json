@@ -1,0 +1,21 @@
+{
+  "fingerprint": "2d9fd8b742fd25c76b740867b22a9527a95e31fbcf0a8e4dba95571f0dc65ee6",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "航行外观灯组的灯珠最外缘包络圆直径没有最小值限制。",
+      "refs": [
+        "146.u1",
+        "122.u1"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "航行外观灯须采用圆形灯组，灯珠应在圆形区域内均匀布设，避免局部聚集或出现较大空缺。",
+      "refs": [
+        "145.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

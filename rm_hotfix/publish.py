@@ -10,6 +10,7 @@ from jsonschema import Draft202012Validator, ValidationError
 from .fetch_qa import SOURCE, atomic_write
 from .layout import BASE, SHARED_BOOKS
 from .statistics import statistics
+from .supplements import compile_notes
 from .updates import artifacts
 from .versions import build_versions
 
@@ -134,6 +135,9 @@ def compile_data(data=DATA, qa_path=None):
 
 def publish(check=False, qa_path=None):
     books, index = compile_data(qa_path=qa_path)
+    index["supplements"] = compile_notes(
+        books, index, DATA / "supplements" / str(index["season"])
+    )
     pairs = build_versions(check=check)
     updates, feeds = artifacts(DATA, books, index, pairs)
     stats = statistics(DATA, books, updates)

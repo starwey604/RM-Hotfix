@@ -1,0 +1,20 @@
+{
+  "fingerprint": "5158e7cc9fdebaeba7eeddb5fb35b2d7c1a5e0433394117031942ca8acb99732",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "不得修改指定遥控器的原厂固件来实现一台遥控器控制多架空中机器人。",
+      "refs": [
+        "598.u1"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "不得给 ET16S 遥控器加装 ELRS 高频头来控制多架空中机器人。",
+      "refs": [
+        "138.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

@@ -1,0 +1,14 @@
+{
+  "fingerprint": "0631a4779be1e6389865ad469fdc58d82686c275098ed0439d02bf0fcdbd63db",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "重装机器人可以安装超级电容模组，最多 1 组。",
+      "refs": [
+        "115.u2",
+        "69.u2"
+      ]
+    }
+  ],
+  "omitted": []
+}

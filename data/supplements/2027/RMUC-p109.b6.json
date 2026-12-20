@@ -1,0 +1,20 @@
+{
+  "fingerprint": "fcebe9a9b7b9d795cfafa7938f2b686e3a6682a09e3d03bf39da131b97c364bb",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "重装机器人可从工作台侧面安装发射机构。",
+      "refs": [
+        "450.u1"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "重装机器人拆装子系统或子机构时，全程不必都在工作台正投影范围内，但只要仍存在子系统或子机构，就不得完全脱离工作台。",
+      "refs": [
+        "275.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

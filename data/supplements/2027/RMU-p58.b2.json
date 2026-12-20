@@ -1,0 +1,13 @@
+{
+  "fingerprint": "5da72c87cedeec8174c862e31dca27e8f2027aea7b14051c281377f5c588e72a",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "即使舵向电机不计入底盘功率，也须在底盘断电时一并断电或禁用。",
+      "refs": [
+        "536.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

@@ -1,0 +1,20 @@
+{
+  "fingerprint": "f0307b814cabba871c2e9a8ce2d8d04d50eda8bc8fec3fe9a3d88e3cbc5639b6",
+  "notes": [
+    {
+      "tone": "info",
+      "text": "前哨站和基地使用的装甲模块与机器人一致。",
+      "refs": [
+        "181.u1"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "可消耗 1 次加固机会取消当前加固效果，使己方装甲板恢复默认状态。",
+      "refs": [
+        "45.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

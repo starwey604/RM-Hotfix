@@ -1,0 +1,13 @@
+{
+  "fingerprint": "dedf14de7612dc5441c07c59ac99f6349956098887cd1cb68d3d49a80ac08229",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "安全员不得通过紧急停桨遥控器的拨杆发送空中机器人自动起飞指令。",
+      "refs": [
+        "359.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

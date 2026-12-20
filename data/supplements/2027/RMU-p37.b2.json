@@ -1,0 +1,13 @@
+{
+  "fingerprint": "682623f0e8cf0e833da809ba12cb9687f489de68fe5f3ef3239a83650262e4ab",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "飞镖触发装置竖装时，仍按图中 Y 方向测量翼展、Z 方向测量高度。",
+      "refs": [
+        "4.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

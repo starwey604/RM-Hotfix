@@ -20,7 +20,13 @@ type Change = {
     }
   | { schema_version: 3; units: Unit[] }
 )
+export interface Supplement {
+  tone: 'info' | 'condition' | 'risk'
+  text: string
+  refs: string[]
+}
 interface Index {
+  supplements?: Record<string, Supplement[]>
   season: number
   qa_url: string
   books: Record<Code, { id: string; path: string }>
@@ -84,6 +90,9 @@ const files = import.meta.glob<string>(
 )
 const read = (path: string) => JSON.parse(files['../../../../data/assets/' + path])
 const feed: Index = read('data/index.json')
+export function supplementsFor(book: Book, id: string) {
+  return feed.supplements?.[book.code + '-' + id] ?? []
+}
 export const season = String(feed.season)
 export const books: Book[] = codes.map((code) => read(feed.books[code].path))
 export const all: Hit[] = books.flatMap((book) =>

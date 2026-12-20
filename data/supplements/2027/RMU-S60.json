@@ -1,0 +1,20 @@
+{
+  "fingerprint": "5aea37ecfff4378567fac78803ace7f10affb7a3192906e9be538553e085a8d8",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "采用安卓系统时，只允许使用原生安卓。",
+      "refs": [
+        "584.u1"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "自定义终端也受开源操作系统要求约束，不得使用 Windows 等闭源操作系统。",
+      "refs": [
+        "347.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

@@ -1,0 +1,13 @@
+{
+  "fingerprint": "f5cfc3e80d45d9e622651b4c86b1ec49e27b96723026f503345cfa8b5a48c4b4",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "4 架空中机器人可在机库内自动拼接成整体。每架仍须独立满足尺寸、持续悬停至少 10 秒等制作要求。",
+      "refs": [
+        "1.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

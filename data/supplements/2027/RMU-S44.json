@@ -1,0 +1,13 @@
+{
+  "fingerprint": "0a3c51bddef025e8437969f62e124257649ca0e86a695d2bd78c05126ebcd5b5",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "重装机器人采用独立弹夹供弹时，弹夹内的弹丸数量没有最低限制。",
+      "refs": [
+        "404.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

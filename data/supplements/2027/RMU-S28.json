@@ -1,0 +1,13 @@
+{
+  "fingerprint": "b77d25f9ff996b23e05b1b30c088b9c87658ff3be80f90f33d7e780a477a9ced",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "机库可以安装激光雷达，仍须满足 Class I 不可见激光产品的要求。",
+      "refs": [
+        "372.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

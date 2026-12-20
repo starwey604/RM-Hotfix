@@ -1,0 +1,15 @@
+{
+  "fingerprint": "190037a13a980d4cceaaaee10afa6dc30992e2d93fdf8a1d45af3ba60461f483",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "仅空中系统的主控模块可按机库安装示意图竖直安装。",
+      "refs": [
+        "707.u1",
+        "526.u1",
+        "525.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

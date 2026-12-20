@@ -1,0 +1,18 @@
+{
+  "fingerprint": "6cc81f33259bf9c73144384bfa0beebc2b281039ff70f83d4c1d3b1eec8701d5",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "参赛队可以制作备用的模块化 42 mm 发射机构。",
+      "refs": [
+        "232.u1"
+      ]
+    }
+  ],
+  "omitted": [
+    {
+      "ref": "232.u3",
+      "reason": "备用数量限制待后续手册明确。"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "fingerprint": "cb9cfd2c0f6db20f2c832f6f6be33af5072df2e8cd94a09928b1d3e56815ab42",
+  "notes": [
+    {
+      "tone": "info",
+      "text": "重装机器人获得性能属性提升后，拆下模块化 42 mm 发射机构不会移除已获得的加成。",
+      "refs": [
+        "34.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

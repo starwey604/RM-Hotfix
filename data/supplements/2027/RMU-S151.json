@@ -1,0 +1,13 @@
+{
+  "fingerprint": "492d8241d74a017efe906bb23a1d348adf65e7407f318dd2517ab0ea0dd53b4e",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "定位模块满足刚性连接要求后，可随机器人变形而移动。变形前、中、后均须满足遮挡要求。",
+      "refs": [
+        "276.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

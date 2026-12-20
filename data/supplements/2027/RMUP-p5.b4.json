@@ -1,0 +1,13 @@
+{
+  "fingerprint": "7eb04a7bc8c21a2db38a37e8467bf8e1cad663fb557029ab82a837a3747d3b5f",
+  "notes": [
+    {
+      "tone": "info",
+      "text": "指挥手的裁判系统选手端可以接收机库图传模块发送的自定义数据。",
+      "refs": [
+        "599.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

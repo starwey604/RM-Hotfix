@@ -1,0 +1,13 @@
+{
+  "fingerprint": "018be5bf0483b48961f1931d38c5fdf6c0ecf2c0fd0f26b0b431ab8b35ecc62d",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "连接舵向电机的供电控制电路时，须使用继电器。",
+      "refs": [
+        "506.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

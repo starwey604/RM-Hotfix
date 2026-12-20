@@ -1,0 +1,27 @@
+{
+  "fingerprint": "4cb8f218d486fddcddef56c6947f874c756faa376c549f2a13110c6eaf7e6f1f",
+  "notes": [
+    {
+      "tone": "info",
+      "text": "RMUC 指挥手的自定义终端收到的 CustomByteBlock 来自机库。",
+      "refs": [
+        "614.u3"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "参赛队可利用现有链路开发合规的重装机器人第二图传方案。",
+      "refs": [
+        "607.u1"
+      ]
+    },
+    {
+      "tone": "info",
+      "text": "雷达可向自定义终端单向发送信息。",
+      "refs": [
+        "43.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

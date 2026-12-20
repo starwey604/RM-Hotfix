@@ -1,0 +1,13 @@
+{
+  "fingerprint": "bc2d8f1b8b7122484f19d36410f9b4279eae562dfc50c7e89d7b004133bd2ce9",
+  "notes": [
+    {
+      "tone": "info",
+      "text": "命令码 0x020E 中，radar_info 和 radar_info_2 的未定义位均为保留位。",
+      "refs": [
+        "364.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

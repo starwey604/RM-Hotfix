@@ -1,0 +1,14 @@
+{
+  "fingerprint": "25e32708fa923a7986a56c367694fa44d2e7f07394f30536a93ffee0b4b10fd9",
+  "notes": [
+    {
+      "tone": "info",
+      "text": "云台电机自带减速箱，输出轴直接连接 Pitch 轴等传动轴时，仍按直驱认定。",
+      "refs": [
+        "660.u1",
+        "616.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

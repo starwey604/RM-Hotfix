@@ -1,0 +1,13 @@
+{
+  "fingerprint": "c0c763aa11287af1c468198e3c6ddab8e380abfd6eafb161311197405a675d7b",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "除指挥手干预机制外，操作手不得通过自定义终端等方式间接控制哨兵机器人。",
+      "refs": [
+        "363.u2"
+      ]
+    }
+  ],
+  "omitted": []
+}

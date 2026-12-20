@@ -1,0 +1,13 @@
+{
+  "fingerprint": "be971afca796ee7a966383d100717069f6739343edd20100f44b5d7dbf8b297a",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "比赛中允许装甲模块因机器人整体姿态变化而偏移，禁止单独制作专门旋转装甲模块的机构。",
+      "refs": [
+        "432.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

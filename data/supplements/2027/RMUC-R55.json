@@ -1,0 +1,13 @@
+{
+  "fingerprint": "94eed283b5f7af4ceedf3973cfec09aa2bcbe78bf6558460d0d3451ee2598348",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "地面机器人可携带己方空中机器人，单台地面机器人的携带数量不限。",
+      "refs": [
+        "2.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

@@ -1,0 +1,27 @@
+{
+  "fingerprint": "dac8cd0a67fb3f387e7be33eaf25223515b5b7c563c53c3d796ea4362bfd5ba1",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "未指定电池型号，符合制作规范的旧电池仍可使用。",
+      "refs": [
+        "550.u1"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "空中机器人使用的第三方正规厂家电池可修改接口，不得修改电池结构。",
+      "refs": [
+        "386.u1"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "空中机器人的能量来源须为锂电池，可以搭载电容。",
+      "refs": [
+        "210.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

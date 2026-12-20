@@ -1,0 +1,13 @@
+{
+  "fingerprint": "9b37ad91ac26e17d91e23fd497e7843a92d23f13f17cbabed53874674e8b86bb",
+  "notes": [
+    {
+      "tone": "info",
+      "text": "自定义终端可通过 Event 获取重装机器人成功安装模块化 42 mm 发射机构的信息。",
+      "refs": [
+        "174.u2"
+      ]
+    }
+  ],
+  "omitted": []
+}

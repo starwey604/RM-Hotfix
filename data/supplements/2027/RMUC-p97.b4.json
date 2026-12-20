@@ -1,0 +1,26 @@
+{
+  "fingerprint": "a7fb1aa6ad96bfd0c8a354d4d63a14e32b4a62c3dc4b2bf6d9b1c72bceb59db8",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "空中机器人可在己方基地飞镖引导灯上方飞行或悬停，允许完全遮挡引导灯。",
+      "refs": [
+        "198.u1",
+        "95.u1"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "全自主运行的空中机器人遮挡飞镖引导灯没有时长限制。",
+      "refs": [
+        "55.u1"
+      ]
+    }
+  ],
+  "omitted": [
+    {
+      "ref": "200.u1",
+      "reason": "后续评估反馈，未给出现行调整。"
+    }
+  ]
+}

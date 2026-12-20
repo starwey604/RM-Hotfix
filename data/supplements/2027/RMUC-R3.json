@@ -1,0 +1,13 @@
+{
+  "fingerprint": "ac75b6024f04e3abbc64f74250a6650c353c5a661e9ab96079cd32e5ac662da9",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "不得在机库内架设 Wi-Fi 接入点，让空中机器人通过自建无线局域网与机库通信。",
+      "refs": [
+        "53.u5"
+      ]
+    }
+  ],
+  "omitted": []
+}

@@ -1,0 +1,13 @@
+{
+  "fingerprint": "b09e3b46a25d6459ab1af1286702c540a50b26e5d38bf980b457bda6297bc992",
+  "notes": [
+    {
+      "tone": "info",
+      "text": "安装模块化 42 mm 发射机构不会清除或刷新重装机器人已有的地形跨越增益。",
+      "refs": [
+        "54.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

@@ -59,7 +59,7 @@ export function Reader({ book, page, focus, qaNumber }: LocationProps) {
   const [zoom, setZoom] = useState(100)
   const [collapsed, setCollapsed] = useState(false)
   const [drawer, setDrawer] = useState('')
-  const [noteBlock, setNoteBlock] = useState<string>()
+  const [selection, setSelection] = useState<{ block: string; number?: number }>()
   const [query, setQuery] = useState('')
   const [panel, setPanel] = useState('章节')
   const input = useRef<HTMLInputElement>(null)
@@ -122,12 +122,19 @@ export function Reader({ book, page, focus, qaNumber }: LocationProps) {
     return () => window.removeEventListener('keydown', onKey)
   }, [go, num, drawer])
 
-  useLayoutEffect(() => setNoteBlock(undefined), [page, focus, qaNumber])
+  useLayoutEffect(() => setSelection(undefined), [page, focus, qaNumber])
 
-  function showNotes(block: string) {
-    setNoteBlock(block)
+  function showNotes(block: string, number?: number) {
+    setSelection({ block, number })
     if (window.matchMedia('(max-width:1200px)').matches) setDrawer('aside')
-    requestAnimationFrame(() => document.querySelector('aside')?.scrollTo(0, 0))
+    requestAnimationFrame(() => {
+      const aside = document.querySelector('aside')
+      if (number) {
+        const entry = aside?.querySelector<HTMLDetailsElement>(`details[data-qa="${number}"]`)
+        if (entry) entry.open = true
+      }
+      aside?.scrollTo(0, 0)
+    })
   }
   return (
     <div id="app">
@@ -324,8 +331,10 @@ export function Reader({ book, page, focus, qaNumber }: LocationProps) {
           </div>
         </main>
         <References
-          {...{ book, page, focus, close, noteBlock, qaNumber }}
-          showPage={() => setNoteBlock('')}
+          {...{ book, page, focus, close }}
+          noteBlock={selection?.block}
+          qaNumber={selection ? selection.number : qaNumber}
+          showPage={() => setSelection({ block: '' })}
           open={drawer === 'aside'}
         />
       </div>

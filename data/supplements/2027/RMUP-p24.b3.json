@@ -1,0 +1,13 @@
+{
+  "fingerprint": "8bc9c30625439e72ad70281e4ef04d1ca503c120b0ad7c2419c95bf14dac5348",
+  "notes": [
+    {
+      "tone": "info",
+      "text": "没有生效中的加固区域时，暂时无法通过 0x020E 的 fortify_radius 获取当前可加固半径。",
+      "refs": [
+        "479.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

@@ -1,0 +1,13 @@
+{
+  "fingerprint": "91d12c8faacc90d6b96df5d5781a3d157dd46062e2288cb8e3fa404d6f2dafd2",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "空中机器人正常自主降落到比赛场地后，若系统正常且未被罚下，可再次起飞。",
+      "refs": [
+        "81.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

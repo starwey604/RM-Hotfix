@@ -1,0 +1,13 @@
+{
+  "fingerprint": "6d3bef3264120e3feb4c9fa495cefb775ac10feb8cc38dcd48e82a25e7f5120d",
+  "notes": [
+    {
+      "tone": "info",
+      "text": "在 0x0305 数据中，某台机器人的 x、y 坐标同时为 0 时，效果与完全未发送该机器人坐标相同。",
+      "refs": [
+        "502.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

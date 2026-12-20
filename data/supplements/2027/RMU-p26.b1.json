@@ -1,0 +1,13 @@
+{
+  "fingerprint": "32c53871c01e3f266a7fbc4c6e2238cd0593707bd3ebe18b3776e0d314058950",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "运算平台的通用算力超过 25 GHz 时，不得通过关闭或屏蔽部分核心来满足算力要求。",
+      "refs": [
+        "344.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

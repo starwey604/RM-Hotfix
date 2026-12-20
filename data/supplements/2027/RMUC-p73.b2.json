@@ -1,0 +1,14 @@
+{
+  "fingerprint": "d7db6e399ea108737c6ddf08f3dbb63d7d5c3a0c044fc2c2815e1f63d8751f18",
+  "notes": [
+    {
+      "tone": "info",
+      "text": "自适应装甲的区域伤害倍率不适用于空中机器人的冲击伤害。",
+      "refs": [
+        "667.u3",
+        "323.u3"
+      ]
+    }
+  ],
+  "omitted": []
+}

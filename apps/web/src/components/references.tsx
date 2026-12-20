@@ -35,10 +35,10 @@ export function References({
   const onPage = page.blocks.flatMap((b) => notesFor(book, b.id))
   const label = selection && Object.hasOwn(book.rules, selection) ? selection + ' ' : '本段'
   const notes = selected.length ? [...selected] : onPage
-  const pinned = selection === focus ? qaNumber : undefined
   notes.sort(
     (a, b) =>
-      Number(b.qa.number === pinned) - Number(a.qa.number === pinned) || b.qa.number - a.qa.number,
+      Number(b.qa.number === qaNumber) - Number(a.qa.number === qaNumber) ||
+      b.qa.number - a.qa.number,
   )
   const groups = new Map<string, typeof notes>()
   for (const note of notes) {

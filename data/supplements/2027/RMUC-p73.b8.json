@@ -1,0 +1,20 @@
+{
+  "fingerprint": "1c8100730b7d8f2e8a1bcb61dc1d7c47a6fb850a7c3f9fbac73e2a054f02b8ee",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "装甲板受击信息可经雷达无线链路，通过 CustomByteBlock 自定义数据流传到自定义终端显示。",
+      "refs": [
+        "395.u1"
+      ]
+    },
+    {
+      "tone": "info",
+      "text": "重装机器人或处于无敌状态的机器人受击时，即使未扣血，裁判系统也会上报命中事件。",
+      "refs": [
+        "44.u3"
+      ]
+    }
+  ],
+  "omitted": []
+}

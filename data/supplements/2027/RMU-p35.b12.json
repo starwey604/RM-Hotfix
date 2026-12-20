@@ -1,0 +1,15 @@
+{
+  "fingerprint": "8d351ea6ab33548ea4c38dfbcbbe442f22f697666aaa74a3808a1fc4e2947dc8",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "机库可储备多块单块容量小于 4 Wh 的空中机器人电池用于换电。备用电池计入机库供电总量，合计不得超过 300 Wh。",
+      "refs": [
+        "135.u1",
+        "135.u2",
+        "177.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

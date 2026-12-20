@@ -1,0 +1,13 @@
+{
+  "fingerprint": "50b006813f8f4a23de24cbc73f00c1834f34c60c2f0b8984fe985c8949cbb344",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "有底盘功率限制的机器人如果未按要求接线，就无法通过检录。",
+      "refs": [
+        "446.u2"
+      ]
+    }
+  ],
+  "omitted": []
+}

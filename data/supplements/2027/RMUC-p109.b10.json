@@ -1,0 +1,13 @@
+{
+  "fingerprint": "da0e0b8e6de85f0d05adc0c0b13c73bbf2367a97818908eafbda550e76d17a14",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "重装机器人可以提前装配模块化 42 mm 发射机构。获得使用权前，发射机构仍处于锁定状态，对方屏蔽 42 mm 弹丸伤害。",
+      "refs": [
+        "59.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

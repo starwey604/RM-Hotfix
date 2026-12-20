@@ -1,0 +1,13 @@
+{
+  "fingerprint": "ac2040b9bbfc7e525ad82a8f38fc74aa2f1df0d088a0f0c3eda5e35c7254cbb2",
+  "notes": [
+    {
+      "tone": "info",
+      "text": "裁判系统对装甲模块的命中判定与机器人是否实际受到伤害相互独立。",
+      "refs": [
+        "397.u3"
+      ]
+    }
+  ],
+  "omitted": []
+}

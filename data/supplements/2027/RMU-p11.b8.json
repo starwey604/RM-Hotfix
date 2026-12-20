@@ -1,0 +1,20 @@
+{
+  "fingerprint": "6c187631c6fcc3ec3f2b9398ff615ed09d8211b5e47a2586841d7addc9af52a2",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "发射机构的辅助安装模块不得使用液压油缸，也不得使用无线通信模块与重装机器人本体通信。",
+      "refs": [
+        "298.u1"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "重装机器人可采用液压联动限位，但不得以液压作为动力源。",
+      "refs": [
+        "19.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

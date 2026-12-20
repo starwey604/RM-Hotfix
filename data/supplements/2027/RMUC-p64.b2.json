@@ -1,0 +1,13 @@
+{
+  "fingerprint": "5ca88b3f68abf90e5d5314425c2cb306667c5a22ab2fac1f468820c533d273fa",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "比赛中，机库的相机图传发送端可连接操作间内指挥手对应的图传接收端。",
+      "refs": [
+        "516.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

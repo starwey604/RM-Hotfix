@@ -1,0 +1,20 @@
+{
+  "fingerprint": "a062484b48342946e88df7a8527fb8a98ce839215a16c71ef849735095439cb9",
+  "notes": [
+    {
+      "tone": "info",
+      "text": "为 42 mm 测速模块选用 CAN 通信器件时，建议选择支持高于 1 Mbps 波特率的模块。",
+      "refs": [
+        "393.u1"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "可在 42 mm 发射模块上加装降压装置，将 24 V 降至 12 V 为 42 mm 测速模块供电。",
+      "refs": [
+        "354.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

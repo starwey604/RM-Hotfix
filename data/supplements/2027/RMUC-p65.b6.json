@@ -1,0 +1,13 @@
+{
+  "fingerprint": "f9f4f94dad394e4785dd0432a1a7efff3716c614e141dbc0d3ce5a8156f9f975",
+  "notes": [
+    {
+      "tone": "info",
+      "text": "装甲模块对空中机器人两次有效冲击的最小检测间隔不低于 200 ms。",
+      "refs": [
+        "667.u5"
+      ]
+    }
+  ],
+  "omitted": []
+}

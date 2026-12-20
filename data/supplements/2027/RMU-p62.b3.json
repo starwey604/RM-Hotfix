@@ -1,0 +1,13 @@
+{
+  "fingerprint": "a72d549d7b41c17de206ec75b41b1ff79de54db5d36e0f1d8eedc080b23bde24",
+  "notes": [
+    {
+      "tone": "info",
+      "text": "判定重装机器人的底盘结构时，装甲模块和保险杠也计入底盘。",
+      "refs": [
+        "467.u2"
+      ]
+    }
+  ],
+  "omitted": []
+}

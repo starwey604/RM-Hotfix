@@ -1,6 +1,6 @@
 # RM-Hotfix
 
-将 RoboMaster 中文规则手册解析为可检索、可追溯的 JSON，并将公开规则答疑作为独立注释关联到原文。当前固定版本为 RMUC、RMUL 2027 比赛规则手册、共用的机器人制作规范手册和通信协议 V1.0.0，共 388 页、348 个目录节点、271 个编号条款。
+将 RoboMaster 中文规则手册解析为可检索、可追溯的 JSON，在对应条款和表格下展示可追溯的[答疑补充](docs/supplements.md)。当前固定版本为 RMUC、RMUL 2027 比赛规则手册、共用的机器人制作规范手册和通信协议 V1.0.0，共 388 页、348 个目录节点、271 个编号条款。
 
 [服务器到前端的发布流程](docs/workflow.md) · [人工复核指南](docs/review.md) · [Cloud Run 每日任务](docs/cloud-run.md) · [实测结果](eval/2027/README.md) · [手册数据格式](docs/book-format.md) · [采集和更新](docs/collection.md) · [更新统计与换版设计](docs/updates.md) · [手册 Schema](schemas/book-v1.schema.json) · [答疑快照](schemas/qa-v1.schema.json) · [单元级注释](schemas/change-v3.schema.json)
 
@@ -50,9 +50,10 @@ pnpm --dir apps/web dev
 | `/versions` | [2026 历史版本对比](docs/updates.md#第三阶段使用指南)、原页核对与答疑迁移样本 |
 | `/stats` | 每周动态、活动日历、答疑分布、变动排行和生效依据 |
 | `/rss.xml` | 全部新发布的更新，首次导入的历史问答不推送 |
+| `/2027/rmuc/pages/27?block=p28.b5&qa=142` | 表 3-7 下的起飞与通信补充，定位到答疑 #142 |
 | `/2027/rmuc/rules/R31` | 超级对抗赛操作间规范和答疑 #580 |
 | `/2027/rmul/rules/R31` | 高校联盟赛同编号条款及跨页判罚 |
-| `/2027/specs/rules/S153` | 机器人制作规范及两条关联答疑 |
+| `/2027/specs/rules/S153` | 机器人制作规范及关联答疑 |
 | `/2027/protocol/pages/46?block=p47.b17` | 通信协议表 2-1，键鼠输入指令的 QoS 和频率 |
 | `/2027/rmuc/pages/28?block=p29.b10` | 印刷第 28 页，定位到自定义终端段落 |
 
@@ -79,6 +80,7 @@ pnpm --dir apps/web preview
 | `tests/` | 采集与全书完整性测试，含人工确认的答疑定位摘要 | 是 |
 | `docs/` | 数据格式、采集、版本迁移说明 | 是 |
 | `data/changes/2027/` | 经过校验的答疑关联，每条答疑一个 JSON | 是 |
+| `data/supplements/2027/` | [阅读版答疑整理](docs/supplements.md)，按主要位置合并并关联问答单元 | 是 |
 | `data/events/2027/` | 只追加的公开事件，每次发布一个[版本化快照](schemas/event-v1.schema.json) | 是 |
 | `data/effects/2027.json` | [生效变动与排除记录](schemas/effects-v1.schema.json)，按独立要求去重 | 是 |
 | `data/qa/` | 答疑快照、历史版本和反馈图片 | 本地 |

@@ -1,0 +1,13 @@
+{
+  "fingerprint": "8f527db2bf6c787230b2cf074187d28cc86353a29817255179b5e0ad0e9fa03f",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "哨兵处于半自动控制状态时，向其发送信息无需消耗金币。",
+      "refs": [
+        "628.u3"
+      ]
+    }
+  ],
+  "omitted": []
+}

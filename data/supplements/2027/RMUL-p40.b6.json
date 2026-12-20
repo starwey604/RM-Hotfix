@@ -1,0 +1,18 @@
+{
+  "fingerprint": "5108f632a2604f8611c20c00064eb93eafeed10b34ed38d86bda7bf0fd004373",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "步兵对抗赛不设备用机器人，每支队伍最多可携带 1 台机器人参加预检录。",
+      "refs": [
+        "218.u1"
+      ]
+    }
+  ],
+  "omitted": [
+    {
+      "ref": "218.u2",
+      "reason": "仅预告附录将修正，尚待更新。"
+    }
+  ]
+}

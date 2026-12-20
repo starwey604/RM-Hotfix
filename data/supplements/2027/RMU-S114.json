@@ -1,0 +1,14 @@
+{
+  "fingerprint": "17360baa692994816ade79d34488149e67c1984db1b18ffac02098b9b4f03161",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "重装机器人模块化 42 mm 发射机构上的俯仰轴电机和 Mini PC 可从 Ammo-Booster 或 Gimbal 接口取电，仍须满足发射机构同步断电的要求。",
+      "refs": [
+        "100.u1",
+        "695.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

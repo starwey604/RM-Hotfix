@@ -1,0 +1,13 @@
+{
+  "fingerprint": "4c355e675dbc9c548e516f040e55f6a3fce34da4d639f5a8cd88d96c2f152802",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "场地交互模块装在底盘上，过台阶时随底盘整体抬升、通过后再随底盘下降，符合安装要求。",
+      "refs": [
+        "648.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

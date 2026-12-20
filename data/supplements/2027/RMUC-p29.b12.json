@@ -1,0 +1,13 @@
+{
+  "fingerprint": "f9a33af0a76179cf05ffe4fb223f0fb127d370ed41c50b9a11eb2b1414f8a089",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "除指挥手花费金币干预外，自定义终端不得自主向雷达或哨兵发送信息。",
+      "refs": [
+        "43.u2"
+      ]
+    }
+  ],
+  "omitted": []
+}

@@ -1,0 +1,13 @@
+{
+  "fingerprint": "ace6448f235cf0085831019c0f71ddce6b315be67969adc94a0926b1307e4fe3",
+  "notes": [
+    {
+      "tone": "info",
+      "text": "重装机器人开局默认的底盘功率上限确为 50 W。",
+      "refs": [
+        "150.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

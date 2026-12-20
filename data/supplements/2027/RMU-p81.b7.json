@@ -1,0 +1,14 @@
+{
+  "fingerprint": "b369f4b34000fa22d7ec4f21351c2db3eed0a9201e71a65a5343aa1d14689537",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "机库的相机图传模块发送端须符合安装规范，无需传输特定比赛画面。",
+      "refs": [
+        "722.u2",
+        "321.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

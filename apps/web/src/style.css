@@ -573,10 +573,102 @@ footer span + span {
   border-left: 3px solid #97a8bd;
   font-size: 0.94em;
 }
-.paper-block.linked,
-.paper-block.target:not(.heading) {
-  background: #eaf5ff;
-  box-shadow: 0 0 0 6px #eaf5ff;
+.paper-block.target:not(.heading, .rule) {
+  box-shadow: -3px 0 0 var(--blue);
+}
+.block-notes {
+  text-align: left;
+  overflow-wrap: anywhere;
+  font-family: MiSans, 'PingFang SC', sans-serif;
+  margin: 0 0 1.2em;
+}
+.paper-block:has(+ .block-notes) {
+  margin-bottom: 0.4em;
+}
+.note-tools {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.35em;
+}
+.note-tools span {
+  color: #526581;
+  font-size: 0.79em;
+  font-weight: 600;
+  line-height: 1.6;
+  letter-spacing: 0.06em;
+}
+.reading-notes {
+  font-size: 0.91em;
+  line-height: 1.75;
+}
+.reading-note {
+  --accent: #825500;
+  --stripe: #e7ac22;
+  --paper-tint: #fff7d9;
+  display: flex;
+  gap: 0.9em;
+  align-items: baseline;
+  color: #252d39;
+  background: var(--paper-tint);
+  border-left: 3px solid var(--stripe);
+  padding: 0.55em 0.85em;
+}
+.reading-note[data-tone='info'] {
+  --accent: #215d9b;
+  --stripe: #629ce1;
+  --paper-tint: #edf5ff;
+}
+.reading-note[data-tone='risk'] {
+  --accent: #a62d24;
+  --stripe: #df5f55;
+  --paper-tint: #fff0ed;
+}
+.reading-note + .reading-note {
+  margin-top: 4px;
+}
+.reading-note strong {
+  flex-shrink: 0;
+  font-weight: 650;
+  font-size: 0.86em;
+  color: var(--accent);
+}
+.reading-note button {
+  color: var(--accent);
+  font:
+    650 0.88em/1.7 MiSans,
+    sans-serif;
+  margin-left: 0.5em;
+  text-decoration: underline;
+  text-underline-offset: 0.21em;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--stripe);
+}
+.reading-note button:hover {
+  text-decoration-color: currentColor;
+}
+.reading-notes summary {
+  display: flex;
+  width: fit-content;
+  gap: 5px;
+  align-items: center;
+  padding: 0.5em 0;
+  font-size: 0.9em;
+  color: #365988;
+  cursor: pointer;
+}
+.reading-notes svg {
+  width: 1.12em;
+  height: 1.12em;
+}
+.reading-notes details[open] svg {
+  transform: rotate(180deg);
+}
+@container (max-width: 400px) {
+  .reading-note {
+    gap: 0.6em;
+    padding: 0.5em 0.65em;
+  }
 }
 .paper-block.target.heading h2 {
   text-decoration: underline solid #a8d3ff 4px;
@@ -590,7 +682,7 @@ footer span + span {
   display: inline-flex;
   gap: 2px;
   align-items: center;
-  padding-left: 6px;
+  padding: 0.12em 0;
 }
 .footnote svg {
   width: 14px;

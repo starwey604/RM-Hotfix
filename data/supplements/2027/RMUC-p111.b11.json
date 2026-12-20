@@ -1,0 +1,13 @@
+{
+  "fingerprint": "826b0c0af4b44df142960dfe34e0efc7a52d86ddff1a9a742dbe2bedfd5daa15",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "飞镖初始目标为基地时，闸门开启后即使已经命中，也不得更换目标。",
+      "refs": [
+        "510.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

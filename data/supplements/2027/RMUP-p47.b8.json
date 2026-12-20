@@ -1,0 +1,13 @@
+{
+  "fingerprint": "98528ff7699a14dbf913b9a61331fad24b3b0d42c78fad88ce777024a53ffe53",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "每台自定义终端只能使用一个 MQTT 客户端 ID 进行订阅。",
+      "refs": [
+        "664.u2"
+      ]
+    }
+  ],
+  "omitted": []
+}

@@ -1,0 +1,27 @@
+{
+  "fingerprint": "55acc11cd763676bb0889a333afec15fa03db2e97e6abd811d6adcf596e93648",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "空中机器人使用原厂 Class I 不可见激光模块时，在厂家规定的工作条件下通过原生调制接口输入编码信号，不算改装。",
+      "refs": [
+        "569.u2"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "空中机器人可使用自制的 Class I 不可见激光发射及调制模块，须符合国际标准并提供相关检测报告。",
+      "refs": [
+        "569.u3"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "空中机器人使用 Class I 不可见激光通信时，目前没有额外的光学参数限制。检录材料及测量方式可参考 S26。",
+      "refs": [
+        "569.u4"
+      ]
+    }
+  ],
+  "omitted": []
+}

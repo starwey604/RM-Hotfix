@@ -1,0 +1,34 @@
+{
+  "fingerprint": "b815bae08d5de744e68ffecadf16aa46a7cc15e6aeebd218f2d54e9985295b9e",
+  "notes": [
+    {
+      "tone": "info",
+      "text": "哨兵通过 0x0307 发送路径数据时，“对应操作手选手端”指指挥手选手端。",
+      "refs": [
+        "668.u1"
+      ]
+    },
+    {
+      "tone": "info",
+      "text": "RMUL 没有指挥手，0x0307 哨兵路径数据和 RobotPathPlanInfo 等在该赛项无对应概念的协议无效，或所发数据无实际意义。",
+      "refs": [
+        "668.u2"
+      ]
+    },
+    {
+      "tone": "info",
+      "text": "哨兵机器人可直接获取服务器通过 0x020B 发送的己方队友位置数据。",
+      "refs": [
+        "590.u1"
+      ]
+    },
+    {
+      "tone": "info",
+      "text": "常规链路暂不提供对方重装机器人的 42 mm 发射机构装配状态。",
+      "refs": [
+        "174.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

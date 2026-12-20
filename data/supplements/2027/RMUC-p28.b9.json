@@ -1,0 +1,13 @@
+{
+  "fingerprint": "8062202002da0b532bdca7caf8d919fb86a16e2f7336db9de9dd3db27b964724",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "飞镖可以主动识别对方空中机器人的航标灯，据此制导并击打该空中机器人。",
+      "refs": [
+        "279.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

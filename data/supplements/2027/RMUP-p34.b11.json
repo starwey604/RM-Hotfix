@@ -1,0 +1,13 @@
+{
+  "fingerprint": "70825a4823310b4ecdac8f2cb91a5b8609f8cb454cafa6c15c0c3b9010a70a66",
+  "notes": [
+    {
+      "tone": "info",
+      "text": "通过 0x0303 的第二种方式点击小地图发送信息时，接收对象包括己方半自动哨兵。",
+      "refs": [
+        "628.u2"
+      ]
+    }
+  ],
+  "omitted": []
+}

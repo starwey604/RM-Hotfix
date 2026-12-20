@@ -1,0 +1,20 @@
+{
+  "fingerprint": "0657f1c429c3c6f5ce91dfa3badb9c699d597041da7385e0d4dbcd1e0c4a0a22",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "可用符合制作规范的自制电池架替换 RoboMaster 电池架 2。",
+      "refs": [
+        "134.u1"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "电池须稳定安装在电池架上，不能直接放在没有防护的机库平台上。",
+      "refs": [
+        "635.u2"
+      ]
+    }
+  ],
+  "omitted": []
+}

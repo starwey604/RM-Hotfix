@@ -1,0 +1,20 @@
+{
+  "fingerprint": "180d32c56e9fd66481ef57caed3b07fac83e475a88b297b1f79b00d36e06570e",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "重装机器人的机械臂须接入 Gimbal 接口，机器人战亡后由电源管理模块切断机械臂供电。",
+      "refs": [
+        "577.u1"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "即使电池总容量不超过 300 Wh，地面机器人的小电脑也不得绕过电源管理模块的 MiniPC 接口另用电池单独供电。",
+      "refs": [
+        "380.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

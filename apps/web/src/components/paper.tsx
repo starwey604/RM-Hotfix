@@ -1,8 +1,17 @@
-import { useState } from 'react'
+import { Fragment, useState } from 'react'
 import { Dialog } from '@base-ui/react/dialog'
 import { Link } from '@tanstack/react-router'
-import { ArrowUpRight, Maximize2, X } from 'lucide-react'
-import { destination, notesFor, pathFor, season, type Block, type Page } from '@/lib/library'
+import { ArrowUpRight, ChevronDown, Maximize2, X } from 'lucide-react'
+import {
+  destination,
+  notesFor,
+  pathFor,
+  season,
+  supplementsFor,
+  type Supplement,
+  type Block,
+  type Page,
+} from '@/lib/library'
 import { cn } from '@/lib/utils'
 import { Crop } from './crop'
 import { Button } from './ui/button'
@@ -11,7 +20,7 @@ import type { LocationProps } from './reader'
 interface PaperProps extends LocationProps {
   zoom: number
   raw: boolean
-  showNotes: (block: string) => void
+  showNotes: (block: string, number?: number) => void
 }
 interface Detail {
   page: Page
@@ -34,6 +43,76 @@ function Original({ page, focus }: Pick<LocationProps, 'page' | 'focus'>) {
             height: ((b - y) / page.height) * 100 + '%',
           }}
         />
+      )}
+    </div>
+  )
+}
+
+const labels = { info: '释义', condition: '补充', risk: '风险' }
+
+function ReadingNotes({
+  notes,
+  select,
+}: {
+  notes: Supplement[]
+  select: (number: number) => void
+}) {
+  const line = (note: Supplement) => {
+    const numbers = new Set(note.refs.map((ref) => Number(ref.split('.')[0])))
+    return (
+      <div className="reading-note" data-tone={note.tone} key={note.refs[0]}>
+        <strong>{labels[note.tone]}</strong>
+        <div>
+          {note.text}
+          {[...numbers].map((number) => (
+            <button key={number} aria-label={'查看答疑 #' + number} onClick={() => select(number)}>
+              #{number}
+            </button>
+          ))}
+        </div>
+      </div>
+    )
+  }
+  const risks = notes.filter((n) => n.tone === 'risk')
+  const rest = notes.filter((n) => n.tone !== 'risk')
+  const limit = Math.max(3 - risks.length, 0)
+  const visible = [...risks, ...rest.slice(0, limit)]
+  const more = rest.slice(limit)
+  return (
+    <div className="reading-notes" role="group" aria-label="答疑补充，非官方整理">
+      {visible.map(line)}
+      {more.length > 0 && (
+        <details>
+          <summary>
+            <ChevronDown />
+            另有 {more.length} 条补充
+          </summary>
+          {more.map(line)}
+        </details>
+      )}
+    </div>
+  )
+}
+
+function BlockNotes({
+  book,
+  id,
+  showNotes,
+}: Pick<PaperProps, 'book' | 'showNotes'> & { id: string }) {
+  const numbers = new Set(notesFor(book, id).map((n) => n.qa.number))
+  if (!numbers.size) return null
+  const notes = supplementsFor(book, id)
+  return (
+    <div className="block-notes" data-block={id}>
+      <div className="note-tools">
+        {notes.length > 0 && <span>答疑整理</span>}
+        <button onClick={() => showNotes(id)} className="footnote">
+          {notes.length ? '原答' : '答疑'} {numbers.size} 条
+          <ArrowUpRight />
+        </button>
+      </div>
+      {notes.length > 0 && (
+        <ReadingNotes notes={notes} select={(number) => showNotes(id, number)} />
       )}
     </div>
   )
@@ -128,28 +207,27 @@ export function Paper({ book, page, focus, zoom, raw, showNotes }: PaperProps) {
             ) : (
               section && first.type !== 'heading' && <h2 className="continued">{section.title}</h2>
             )}
-            {blocks.map((b) => {
-              const numbers = [...new Set(notesFor(book, b.id).map((n) => '#' + n.qa.number))]
+            {blocks.map((b, i) => {
+              // Keep an official penalty directly under its rule.
+              const defer = b.type === 'rule' && blocks[i + 1]?.type === 'penalty'
+              const preceding =
+                b.type === 'penalty' && blocks[i - 1]?.type === 'rule' ? blocks[i - 1] : null
               return (
-                <div
-                  key={b.id}
-                  id={'block-' + b.id}
-                  className={cn(
-                    'paper-block',
-                    b.type,
-                    focus === b.id && 'target',
-                    numbers.length > 0 && 'linked',
-                    b.facsimile && 'raster',
-                  )}
-                >
-                  {content(b, source)}
-                  {numbers.length > 0 && (
-                    <button onClick={() => showNotes(b.id)} className="footnote">
-                      答疑 {numbers.length > 2 ? numbers.length + ' 条' : numbers.join(' · ')}
-                      <ArrowUpRight />
-                    </button>
-                  )}
-                </div>
+                <Fragment key={b.id}>
+                  <div
+                    id={'block-' + b.id}
+                    className={cn(
+                      'paper-block',
+                      b.type,
+                      focus === b.id && 'target',
+                      b.facsimile && 'raster',
+                    )}
+                  >
+                    {content(b, source)}
+                  </div>
+                  {preceding && <BlockNotes book={book} id={preceding.id} showNotes={showNotes} />}
+                  {!defer && <BlockNotes book={book} id={b.id} showNotes={showNotes} />}
+                </Fragment>
               )
             })}
             <footer>
