@@ -1,0 +1,178 @@
+import assert from 'node:assert/strict'
+import { mkdirSync, readFileSync } from 'node:fs'
+import { preview } from 'vite'
+import { chromium } from 'playwright-core'
+import { manuals } from './src/lib/catalog.ts'
+
+const read = (path) => readFileSync('dist/client/' + path, 'utf8')
+const index = JSON.parse(read('data/index.json'))
+const images = []
+const pagePaths = []
+let ruleCount = 0
+for (const [code, file] of Object.entries(index.books)) {
+  const book = JSON.parse(read(file.path))
+  const base = index.season + '/' + manuals[code].slug
+  for (const page of book.pages) {
+    const path = base + '/pages/' + (page.printed_page ?? 0)
+    pagePaths.push('/' + path)
+    const html = read(path + '.html')
+    assert(html.includes('<article') && html.includes(book.code))
+    if (!['cover', 'contents', 'back'].includes(page.blocks[0].type)) {
+      for (const b of page.blocks) assert(html.includes('id="block-' + b.id + '"'), b.id)
+    } else assert(html.includes(page.image))
+    images.push('/' + page.image)
+  }
+  for (const [id, rule] of Object.entries(book.rules)) {
+    const html = read(base + '/rules/' + id + '.html')
+    assert(html.includes('<title>' + id + ' '))
+    const article = html.split('<article')[1].split('</article>')[0]
+    for (const block of rule.blocks)
+      assert(article.includes('id="block-' + block + '"'), code + ' ' + id + ' ' + block)
+    ruleCount++
+  }
+}
+console.log('静态正文已验证', images.length, '页，', ruleCount, '条')
+const server = await preview({
+  configFile: 'preview.config.ts',
+  preview: { host: '127.0.0.1', port: 0 },
+})
+const url = server.resolvedUrls.local[0].replace(/\/$/, '')
+const shots = '.cache/shots/'
+mkdirSync(shots, { recursive: true })
+let browser
+try {
+  browser = await chromium.launch({ executablePath: process.env.CHROMIUM || '/usr/bin/chromium' })
+  const errors = []
+  const p = await browser.newPage({ viewport: { width: 1440, height: 930 } })
+  p.setDefaultTimeout(6000)
+  p.on('pageerror', (e) => errors.push(e.message))
+  p.on('response', (r) => {
+    if (r.status() >= 400) errors.push([r.status(), r.url()])
+  })
+  p.on('console', (m) => {
+    if (m.type() === 'error') errors.push(m.text().slice(0, 200))
+  })
+  const shot = async (name) => {
+    await p.waitForLoadState('load')
+    await p.screenshot({ path: shots + name + '.png' })
+  }
+  const open = async (path) => {
+    assert.equal((await p.goto(url + path)).status(), 200)
+    await p.waitForLoadState('networkidle')
+  }
+  const jump = async (n) => {
+    const field = p.getByRole('spinbutton')
+    await field.fill(String(n))
+    await field.press('Enter')
+    await p.waitForURL('**/pages/' + n)
+  }
+  await open('/')
+  await shot('home')
+  await p.locator('button.picture').first().click()
+  await p.getByRole('dialog').waitFor()
+  await p.keyboard.press('Escape')
+  await p.getByRole('dialog').waitFor({ state: 'hidden' })
+  await p.locator('.thumb').first().click()
+  await p.waitForURL('**/rmuc/pages/29?block=*')
+  await p.keyboard.press('Control+k')
+  const search = p.getByRole('textbox')
+  await p.locator('input[aria-label="搜索三本手册"]:focus').waitFor()
+  await search.fill('S153')
+  await p.locator('.hit').first().click()
+  await p.waitForURL('**/specs/rules/S153')
+  await p.locator('.notes > details').nth(1).waitFor()
+  await p.getByTitle('添加书签').click()
+  await open('/2027/specs/rules/S153')
+  await shot('specs')
+  await p.getByText('书签', { exact: true }).click()
+  assert.equal(await p.locator('.hit').count(), 1)
+  await search.fill('R31')
+  assert((await p.locator('.hit').count()) >= 2)
+  await p.locator('.hit').first().click()
+  await p.waitForURL('**/rmuc/rules/R31')
+  await p.locator('#block-R31.target').waitFor()
+  await p.getByTitle('下一页').click()
+  await p.waitForURL('**/rmuc/pages/130')
+  await p.goBack()
+  await p.locator('#block-R31.target').waitFor()
+  await p.locator('nav a').nth(1).click()
+  await p.waitForURL('**/rmul/pages/9?block=*')
+  await p.getByText('条款', { exact: true }).click()
+  assert.equal(await p.locator('.hit').count(), 47)
+  await p.locator('.hit[href$="/rules/R31"]').click()
+  await p.locator('.from-page').waitFor()
+  assert.match(await p.locator('article').innerText(), /违规判罚：当场判负/)
+  await jump(0)
+  await p.locator('.original img').waitFor()
+  await p.keyboard.press('ArrowRight')
+  await p.waitForURL('**/rmul/pages/1')
+  await open('/2027/rmuc/pages/28?block=p29.b10')
+  assert.equal(await p.locator('.target .footnote').innerText(), '答疑 #760')
+  await shot('table')
+  await open('/2027/rmuc/rules/R31')
+  await shot('r31')
+  await p.getByText('原页', { exact: true }).click()
+  await p.locator('.original .box').waitFor()
+  await p.locator('.original img').evaluate((img) => img.decode())
+  await p.getByRole('button', { name: '放大', exact: true }).click()
+  await p.getByText('110%').waitFor()
+  await p.getByTitle('重置缩放').click()
+  await p.getByText('阅读版', { exact: true }).click()
+  await p.setViewportSize({ width: 390, height: 844 })
+  await p.locator('.footnote').click()
+  await p.locator('aside.reveal .question summary').click()
+  await p.locator('.question p').waitFor()
+  await p.keyboard.press('Escape')
+  await p.getByRole('button', { name: '打开目录' }).click()
+  await search.fill('自定义终端')
+  await p.locator('.hit').first().click()
+  await p.locator('.sidebar').waitFor({ state: 'hidden' })
+  assert(await p.evaluate(() => document.documentElement.scrollWidth <= 390))
+  await open('/2027/rmuc/rules/R31')
+  await shot('mobile')
+  await p.evaluate(async (sources) => {
+    for (const src of sources) {
+      const img = new Image()
+      img.src = src
+      await img.decode()
+    }
+  }, images)
+  assert.deepEqual(errors, [])
+  console.log('阅读器交互及全部页图已验证')
+  if (process.argv.includes('--layout')) await checkLayout(browser)
+} finally {
+  await browser?.close()
+  await server.close()
+}
+
+async function checkLayout(browser) {
+  for (const width of [1366, 390]) {
+    const items = [...pagePaths]
+    const bad = []
+    await Promise.all(
+      Array.from({ length: 5 }, async () => {
+        const p = await browser.newPage({
+          viewport: { width, height: 850 },
+          javaScriptEnabled: false,
+        })
+        await p.route('**/*.{jpg,js}', (r) => r.abort())
+        while (items.length) {
+          const path = items.pop()
+          await p.goto(url + path, { waitUntil: 'load' })
+          const check = await p.evaluate(() => {
+            const a = document.querySelector('article')
+            return [
+              a.scrollWidth - a.clientWidth,
+              document.documentElement.scrollWidth - window.innerWidth,
+              !!a.innerText.trim() || !!a.querySelector('img,.crop'),
+            ]
+          })
+          if (check[0] > 5 || check[1] > 0 || !check[2]) bad.push([path, ...check])
+        }
+        await p.close()
+      }),
+    )
+    assert.deepEqual(bad, [])
+    console.log('静态排版已验证', width, 'px')
+  }
+}

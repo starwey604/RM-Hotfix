@@ -1,6 +1,6 @@
 # 定时采集、版本控制与静态发布
 
-目标流程为服务器定时采集，Agent 选定变更和证据，Git 记录差异，CI 离线构建静态数据，前端将原文和答疑分开呈现。此仓库已实现数据校验和静态构建。定时任务、Agent、正式前端和 Cloudflare 部署另行配置。
+目标流程为服务器定时采集，Agent 选定变更和证据，Git 记录差异，CI 离线构建静态数据，前端将原文和答疑分开呈现。此仓库已实现数据校验、阅读器和静态构建。定时任务、Agent 和 Cloudflare 部署另行配置。
 
 ## 1. 服务器工作区
 
@@ -21,9 +21,9 @@
 - `kind` 区分 `clarification` 解释、`under_review` 尚在评估、`amendment` 正式修订。类别由整理者判断，校验器不判断条文是否已正式生效。所有类别均作为补充信息，不改写官方 PDF 和原文块。
 - `status` 为 `published` 的记录进入索引。撤回时改为 `withdrawn`，保留文件及历史。**撤回不会从 Git 历史中删除原文。** 不要提交私密内容、未审核草稿、原始快照或密钥。
 
-## 3. CI 与未来前端
+## 3. CI 与前端静态发布
 
-CI 从同一提交读取全部发布输入。构建环境需要 Git LFS、Python 3.12 和 Poppler。不要在 CI 中重新抓取最新规则或答疑，否则相同提交可能得到不同结果。
+CI 从同一提交读取全部发布输入。构建环境需要 Git LFS、Python 3.12、Poppler、Node.js 26、pnpm 12 和用于浏览器测试的 Chromium。不要在 CI 中重新抓取最新规则或答疑，否则相同提交可能得到不同结果。
 
 ```sh
 git lfs pull
@@ -31,10 +31,15 @@ git lfs fsck --objects --pointers HEAD
 python -m pip install -r requirements.txt
 python -m rm_hotfix.build
 python -m unittest
+pnpm --dir apps/web install --frozen-lockfile
+pnpm --dir apps/web build
+pnpm --dir apps/web test
 ```
 
 `build` 生成原文、页图并调用 `publish`。日常仅变更答疑且已构建手册时，可单独运行 `python -m rm_hotfix.publish`。发布步骤先验证全部记录，遇错返回非零退出码。只有构建和测试均成功后才切换线上版本。
 
-未来的 `apps/web/` 可以将 `data/assets/` 作为 Vite 的静态资源目录。构建从 `data/index.json` 读取 `books` 和 `changes`，按 `books[code].path` 加载手册，按 `page.image` 加载原页。资源路径均相对于站点根目录。按赛项过滤有效变更，再按手册代号和块 ID 分组。问答与解读按纯文本显示，避免把外部内容作为 HTML 执行。
+[Vite 配置](../apps/web/vite.config.ts) 以 `data/assets/` 为静态资源根目录，从 `data/index.json` 读取手册和发布记录，按 `books[code].path` 加载手册。前端将三本手册分别打包，用于本地全文搜索。页图按需读取。答疑按手册、原件摘要、原文块和正文摘要匹配，提问与回答按纯文本渲染。
 
-CI 最后单独构建前端，把包含静态数据的前端产物交给 Cloudflare。不要发布整个仓库或 `data/`。如果目标构建环境不具备 LFS 或 Poppler，可在独立 CI 环境构建后上传静态产物。回滚时重新部署上一个通过校验的提交。
+TanStack Start 在构建期枚举首页、所有印刷页和编号条款，生成带正文的 HTML。条款链接以赛季、手册代号和编号定位。页码和段落 ID 会随版本变化，长期分享优先使用条款链接。更改发布记录后需要重新构建前端，单独替换线上 JSON 不会更新预渲染的正文和随应用打包的索引。
+
+最后将 `apps/web/dist/client/` 作为站点根目录发布到 Cloudflare。托管环境要将无扩展名的请求映射到对应的 `.html` 文件，例如 `/2027/rmuc/rules/R31` 对应 `2027/rmuc/rules/R31.html`。本地 `pnpm --dir apps/web preview` 仅使用静态产物，可用于验证深链接。不要发布 `dist/server/`、整个仓库或原始 `data/`。如果目标构建环境不具备 LFS 或 Poppler，可在独立 CI 环境构建后上传静态产物。回滚时重新部署上一个通过校验的提交。

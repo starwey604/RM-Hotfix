@@ -1,0 +1,251 @@
+import { useMemo, useRef, useState, useLayoutEffect } from 'react'
+import { Link, useNavigate } from '@tanstack/react-router'
+import { BookOpen, ChevronRight, Search, X } from 'lucide-react'
+import {
+  all,
+  blockName,
+  books,
+  destination,
+  lookup,
+  pageKey,
+  pageTitle,
+  pathFor,
+  season,
+  sectionBlock,
+  type Hit,
+} from '@/lib/library'
+import { cn } from '@/lib/utils'
+import type { LocationProps } from './reader'
+
+interface DirectoryProps extends LocationProps {
+  query: string
+  setQuery: (q: string) => void
+  panel: string
+  setPanel: (p: string) => void
+  input: React.RefObject<HTMLInputElement | null>
+  open: boolean
+  close: () => void
+  marks: string[]
+  storageError: boolean
+}
+
+function excerpt(h: Hit, query: string) {
+  const text = blockName(h.block)
+  const at = text.toLowerCase().indexOf(query.trim().toLowerCase())
+  return at > 16 ? '…' + text.slice(at - 12) : text
+}
+export function Directory({
+  book,
+  page,
+  focus,
+  query,
+  setQuery,
+  panel,
+  setPanel,
+  open,
+  close,
+  marks,
+  storageError,
+  input,
+}: DirectoryProps) {
+  const navigate = useNavigate()
+  const active = page.blocks.find((b) => b.id === focus) ?? page.blocks[0]
+  const selected = useMemo(
+    () => pathFor(book, active.section).map((s) => s.id),
+    [book, active.section],
+  )
+  const [expanded, setExpanded] = useState(selected)
+  const branches = new Set(book.sections.map((s) => s.parent))
+  const tree = useRef<HTMLDivElement>(null)
+  const hits = useMemo(
+    () =>
+      query
+        ? lookup(query)
+        : panel === '条款'
+          ? all.filter((h) => h.book === book && h.block.type === 'rule')
+          : [],
+    [query, panel, book],
+  )
+  const favorites = books.flatMap((b) =>
+    b.pages.filter((p) => marks.includes(pageKey(b, p))).map((p) => ({ b, p })),
+  )
+
+  const lastBook = useRef(book)
+  useLayoutEffect(() => {
+    const changed = lastBook.current !== book
+    lastBook.current = book
+    setExpanded((prev) =>
+      changed ? selected : prev.concat(selected.filter((id) => !prev.includes(id))),
+    )
+  }, [book, selected])
+  useLayoutEffect(() => {
+    if (!tree.current) return
+    const el = tree.current.querySelector('.active')
+    if (el) el.scrollIntoView({ block: 'nearest' })
+    else tree.current.scrollTop = 0
+  }, [page, focus, panel, open, query, expanded])
+
+  function toggle(id: string) {
+    setExpanded((prev) => (prev.includes(id) ? prev.filter((k) => k !== id) : [...prev, id]))
+  }
+  return (
+    <div className={cn('sidebar', open && 'reveal')}>
+      <div className="book">
+        <div>RoboMaster {season}</div>
+        <span>{book.version}</span>
+        <button className="mobile icon" aria-label="关闭目录" onClick={close}>
+          <X />
+        </button>
+      </div>
+      <div className="search">
+        <Search />
+        <input
+          ref={input}
+          value={query}
+          aria-label="搜索三本手册"
+          placeholder="搜索三本手册"
+          onChange={(e) => setQuery(e.target.value)}
+          onKeyDown={(e) => {
+            if (e.key === 'Enter' && !e.nativeEvent.isComposing && query && hits[0]) {
+              const h = hits[0]
+              close()
+              void navigate(destination(h.book, h.page.pdf_page, h.block.id))
+            }
+          }}
+        />
+        {query ? (
+          <button
+            aria-label="清空搜索"
+            onClick={() => {
+              setQuery('')
+              input.current?.focus()
+            }}
+          >
+            <X />
+          </button>
+        ) : (
+          <kbd>Ctrl K</kbd>
+        )}
+      </div>
+      {query ? (
+        <div className="found" aria-live="polite">
+          全文搜索 · {hits.length} 个结果
+        </div>
+      ) : (
+        <div className="tabs">
+          {['章节', '条款', '书签'].map((t) => (
+            <button
+              key={t}
+              aria-pressed={panel === t}
+              className={panel === t ? 'on' : ''}
+              onClick={() => setPanel(t)}
+            >
+              {t}
+            </button>
+          ))}
+        </div>
+      )}
+      <div className="tree" ref={tree}>
+        {query && !hits.length && (
+          <p className="empty">未找到相关内容，请尝试条款编号或更短的关键词。</p>
+        )}
+        {hits.map(({ book: b, block, page: p }) => (
+          <Link
+            key={b.code + block.id}
+            {...destination(b, p.pdf_page, block.id)}
+            className={cn(
+              'hit',
+              book === b && block.id === (query ? focus : active.rule) && 'active',
+            )}
+            onClick={close}
+          >
+            <small>
+              {query ? b.code : block.label}　·　第 {p.printed_page} 页
+            </small>
+            <span>
+              {query ? excerpt({ book: b, block, page: p }, query) : b.rules[block.id].body}
+            </span>
+          </Link>
+        ))}
+        {!query && panel === '章节' && (
+          <>
+            <Link
+              {...destination(book, 1)}
+              className={cn('entry cover', page.pdf_page === 1 && 'active')}
+              onClick={close}
+            >
+              <BookOpen />
+              封面
+            </Link>
+            {book.sections
+              .filter((s) => pathFor(book, s.parent).every((t) => expanded.includes(t.id)))
+              .map((s) => (
+                <div
+                  key={s.id}
+                  className={cn(
+                    'entry',
+                    active.section === s.id && 'active',
+                    s.level === 1 && 'root',
+                    selected.includes(s.id) && 'ancestor',
+                  )}
+                  style={{ paddingLeft: 8 + 14 * (s.level - 1) }}
+                >
+                  {branches.has(s.id) ? (
+                    <button
+                      aria-label={'展开或收起' + s.title}
+                      aria-expanded={expanded.includes(s.id)}
+                      className="fold"
+                      onClick={() => toggle(s.id)}
+                    >
+                      <ChevronRight className={expanded.includes(s.id) ? 'open' : ''} />
+                    </button>
+                  ) : (
+                    <span className="pad" />
+                  )}
+                  <Link
+                    className="title"
+                    {...destination(book, s.page, sectionBlock(book, s))}
+                    onClick={close}
+                  >
+                    <span>{s.title}</span>
+                    <small>{s.page - 1}</small>
+                  </Link>
+                </div>
+              ))}
+            <Link
+              {...destination(book, book.pages.length)}
+              className={cn('entry cover', page.pdf_page === book.pages.length && 'active')}
+              onClick={close}
+            >
+              <BookOpen />
+              封底
+            </Link>
+          </>
+        )}
+        {!query && panel === '书签' && (
+          <>
+            {!favorites.length && (
+              <p className="empty">还没有书签。点击阅读区上方的书签图标，保存当前页。</p>
+            )}
+            {favorites.map(({ b, p }) => (
+              <Link
+                className="hit"
+                key={pageKey(b, p)}
+                {...destination(b, p.pdf_page)}
+                onClick={close}
+              >
+                <small>
+                  {b.code}　·　{p.printed_page ?? '封面'}
+                </small>
+                <span>{pageTitle(b, p)}</span>
+              </Link>
+            ))}
+          </>
+        )}
+      </div>
+      <div className="disclaimer">
+        {storageError ? '浏览器未允许保存书签' : '非官方整理 · 以组委会原文为准'}
+      </div>
+    </div>
+  )
+}

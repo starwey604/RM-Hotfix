@@ -1,0 +1,164 @@
+import { codes, manuals, type Code } from './catalog'
+
+interface Change {
+  event: string
+  kind: 'under_review' | 'amendment' | 'clarification'
+  qa: { id: string; number: number; question: string; answer: string; created_at: string }
+  targets: { book: Code; block: string; base_pdf_md5: string; target_sha256: string }[]
+}
+interface Index {
+  season: number
+  qa_url: string
+  books: Record<Code, { id: string; path: string }>
+  changes: Change[]
+}
+export type Box = [number, number, number, number]
+export interface Block {
+  id: string
+  type: string
+  text: string
+  bbox: Box
+  section: string | null
+  label?: string
+  rule?: string
+  facsimile?: boolean
+  continues?: string
+  sha256: string
+  rows?: { col: number; colspan: number; rowspan: number; text: string }[][]
+}
+export interface Page {
+  pdf_page: number
+  printed_page: number | null
+  width: number
+  height: number
+  image: string
+  blocks: Block[]
+}
+export interface Section {
+  id: string
+  title: string
+  page: number
+  parent: string | null
+  level: number
+  bbox: Box
+}
+export interface Book {
+  code: Code
+  id: string
+  title: string
+  version: string
+  source: { url: string; date: string; md5: string }
+  sections: Section[]
+  pages: Page[]
+  rules: Record<
+    string,
+    { body: string; penalty: string | null; section: string; page: number; blocks: string[] }
+  >
+}
+export interface Hit {
+  book: Book
+  page: Page
+  block: Block
+}
+const files = import.meta.glob<string>('../../../../data/assets/data/*.json', {
+  eager: true,
+  query: '?raw',
+  import: 'default',
+})
+const read = (path: string) => JSON.parse(files['../../../../data/assets/' + path])
+const feed: Index = read('data/index.json')
+export const season = String(feed.season)
+export const books: Book[] = codes.map((code) => read(feed.books[code].path))
+export const all: Hit[] = books.flatMap((book) =>
+  book.pages.flatMap((page) => page.blocks.map((block) => ({ book, page, block }))),
+)
+export const compact = (s: string) => s.toLowerCase().replace(/\s/g, '')
+export const blockName = (b: Block) => [b.type === 'rule' ? b.label : '', b.text].join(' ').trim()
+export const annotations = feed.changes.flatMap((change) =>
+  change.targets.map((target) => ({ ...change, ...target })),
+)
+export const sourceQA = feed.qa_url
+export function lookup(q: string) {
+  const query = compact(q)
+  if (!query) return []
+  return all
+    .filter(
+      ({ book, block: b }) =>
+        b.type !== 'contents' &&
+        b.type !== 'cover' &&
+        compact(b.type === 'rule' ? b.label + ' ' + book.rules[b.id].body : blockName(b)).includes(
+          query,
+        ),
+    )
+    .sort(
+      (a, b) =>
+        Number(compact(b.block.label || '') === query) -
+        Number(compact(a.block.label || '') === query),
+    )
+}
+
+export function notesFor(book: Book, b: Block) {
+  return annotations.filter(
+    (a) =>
+      a.book === book.code &&
+      a.base_pdf_md5 === book.source.md5 &&
+      a.block === b.id &&
+      a.target_sha256 === b.sha256,
+  )
+}
+
+export function pathFor(book: Book, id?: string | null) {
+  const result: Section[] = []
+  while (id) {
+    const s = book.sections.find((s) => s.id === id)
+    if (!s) break
+    result.unshift(s)
+    id = s.parent
+  }
+  return result
+}
+export function pageTitle(book: Book, p: Page) {
+  return (
+    pathFor(book, p.blocks[0].section).at(-1)?.title ??
+    (p.pdf_page === 1 ? '封面' : p.blocks[0].type === 'back' ? '封底' : '原书目录')
+  )
+}
+export function sectionBlock(book: Book, s: Section) {
+  return book.pages[s.page - 1].blocks.find((b) => b.type === 'heading' && b.section === s.id)?.id
+}
+export const pageKey = (b: Book, p: Page) => b.id + ':' + p.pdf_page
+
+// 书页链接使用印刷页码。条款链接不绑定版次对应的页码。
+export const readerRoute = '/{-$season}/{-$manual}/{-$kind}/{-$id}'
+export function destination(book: Book, num: number, block?: string) {
+  const rule = block && Object.hasOwn(book.rules, block)
+  return {
+    to: readerRoute,
+    params: {
+      season,
+      manual: manuals[book.code].slug,
+      kind: rule ? 'rules' : 'pages',
+      id: rule ? block : String(num - 1),
+    },
+    search: { block: rule ? undefined : block },
+  } as const
+}
+export function resolveAddress(params: {
+  season?: string
+  manual?: string
+  kind?: string
+  id?: string
+}) {
+  const { manual, kind, id } = params
+  if (!params.season && !manual && !kind && !id) {
+    const home = books.find((b) => b.code === 'RMUC')!
+    const battlefield = home.pages.find((p) => p.blocks.some((b) => b.label === '图4-2'))
+    return { code: home.code, num: battlefield?.pdf_page ?? 1, rule: undefined }
+  }
+  const book = books.find((b) => manuals[b.code].slug === manual)
+  if (!book || params.season !== season || !id) return
+  if (kind === 'rules' && Object.hasOwn(book.rules, id))
+    return { code: book.code, num: book.rules[id].page, rule: id }
+  if (kind === 'pages' && /^(0|[1-9]\d*)$/.test(id) && book.pages[Number(id)])
+    return { code: book.code, num: Number(id) + 1, rule: undefined }
+}

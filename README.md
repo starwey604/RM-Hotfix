@@ -29,10 +29,37 @@ rule = book["rules"]["R31"]
 print(rule["body"], rule["penalty"])
 ```
 
+## 前端阅读器
+
+完成数据重建后，在仓库根目录执行以下命令。前端使用 React、Vite、TanStack Start 静态预渲染、shadcn/ui、Base UI 和 Tailwind CSS 4。项目使用 Node.js 26 和 pnpm 12 在本地验证。
+
+```sh
+pnpm --dir apps/web install --frozen-lockfile
+pnpm --dir apps/web dev
+```
+
+首页展示 RMUC 战场概述。按 Ctrl+K 或 ⌘K 搜索三本手册，点击条款编号即可打开可分享的独立链接。方向键翻页，数字输入框按印刷页码跳转，0 对应封面。书签按浏览器和手册版本保存在本地。
+
+| 示例路径 | 展示内容 |
+| --- | --- |
+| `/2027/rmuc/rules/R31` | 超级对抗赛操作间规范和答疑 #580 |
+| `/2027/rmul/rules/R31` | 高校联盟赛同编号条款及跨页判罚 |
+| `/2027/specs/rules/S153` | 机器人制作规范及两条关联答疑 |
+| `/2027/rmuc/pages/28?block=p29.b10` | 印刷第 28 页，定位到自定义终端段落 |
+
+生产构建和本地静态预览使用以下命令。测试使用系统 Chromium，默认路径为 `/usr/bin/chromium`，也可以通过 `CHROMIUM` 指定。加上 `--layout` 会在禁用 JavaScript 的浏览器中逐页验证桌面和手机排版。测试截图保存在 `apps/web/.cache/shots/`。
+
+```sh
+pnpm --dir apps/web build
+pnpm --dir apps/web test --layout
+pnpm --dir apps/web preview
+```
+
 ## 目录与版本管理
 
 | 路径 | 用途 | 纳入 Git |
 | --- | --- | --- |
+| `apps/web/` | 阅读器源码、静态构建配置、pnpm 锁文件和浏览器测试 | 是 |
 | `rm_hotfix/` | 轻流答疑、手册下载、PDF 版面提取、结构解析与构建入口 | 是 |
 | `schemas/` | 版本化 JSON Schema，供数据生产者和前端共用 | 是 |
 | `data/manuals/2027/` | [固定清单](data/manuals/2027/manifest.json)与三份来源 PDF | 清单用 Git，PDF 用 LFS |
@@ -44,7 +71,7 @@ print(rule["body"], rule["penalty"])
 | `data/assets/` | 前端静态数据、发布索引与原页 JPEG | 本地重建 |
 | `.cache/geometry/` | 书签、表格线和图片坐标缓存 | 本地重建 |
 
-后续前端计划独立放在 `apps/web/`，自行管理 Vite、依赖和构建流程。将 `data/assets/` 作为静态资源根目录，由 `data/index.json` 列出手册地址与有效变更。日常提交只需更新 `data/changes/2027/`，CI 可从 Git 和 LFS 中的输入重建前端数据。当前数据构建不依赖前端。
+前端只依赖已发布的 `data/assets/`，日常答疑更新只需提交 `data/changes/2027/` 下的变更记录。CI 重新生成数据和网页，部署目录为 `apps/web/dist/client/`。
 
 ## 当前边界
 

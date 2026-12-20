@@ -22,3 +22,8 @@ __pycache__/
 /reader/
 node_modules/
 dist/
+
+# TanStack Start and Vite
+.tanstack/
+.output/
+.vite/
