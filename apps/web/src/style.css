@@ -382,10 +382,21 @@ kbd {
   line-height: 1.9;
 }
 .disclaimer {
-  padding: 15px 19px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 3px 6px 3px 19px;
   font-size: 12px;
   color: var(--muted);
   border-top: 1px solid var(--edge);
+}
+.disclaimer .icon {
+  width: 44px;
+  height: 44px;
+}
+.disclaimer .icon:hover {
+  background: var(--desk);
 }
 main {
   min-width: 0;

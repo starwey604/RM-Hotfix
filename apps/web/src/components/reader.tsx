@@ -10,8 +10,8 @@ import {
   ArrowUpRight,
   Download,
   FileText,
-  Images,
   Menu,
+  MessageSquareText,
   Minus,
   PanelLeft,
   Plus,
@@ -198,7 +198,7 @@ export function Reader({ book, page, focus, qaNumber }: LocationProps) {
           aria-label="查看本页信息"
           onClick={() => setDrawer('aside')}
         >
-          <Images />
+          <MessageSquareText />
         </button>
       </header>
       <div className={collapsed ? 'shell collapsed' : 'shell'}>
@@ -291,7 +291,7 @@ export function Reader({ book, page, focus, qaNumber }: LocationProps) {
               {bookmarked ? <BookmarkCheck /> : <Bookmark />}
             </Button>
             <button className="icon tablet" title="查看本页信息" onClick={() => setDrawer('aside')}>
-              <Images />
+              <MessageSquareText />
             </button>
           </div>
           <div className="viewport" ref={viewport}>

@@ -2,6 +2,7 @@ import { AskButton } from '@/ask/entry'
 import { useMemo, useRef, useState, useLayoutEffect } from 'react'
 import { Link, useNavigate } from '@tanstack/react-router'
 import { BookOpen, ChevronRight, Search, X } from 'lucide-react'
+import github from '@/github.svg?inline'
 import {
   all,
   blockName,
@@ -15,6 +16,7 @@ import {
   sectionBlock,
   type Hit,
 } from '@/lib/library'
+import { repository } from '@/lib/repository'
 import { cn } from '@/lib/utils'
 import type { LocationProps } from './reader'
 
@@ -262,7 +264,17 @@ export function Directory({
         )}
       </div>
       <div className="disclaimer">
-        {storageError ? '浏览器未允许保存书签' : '非官方整理 · 以组委会原文为准'}
+        <span>{storageError ? '浏览器未允许保存书签' : '非官方整理 · 以组委会原文为准'}</span>
+        <a
+          className="icon"
+          href={repository}
+          target="_blank"
+          rel="noopener"
+          title="在 GitHub 查看项目"
+          aria-label="GitHub 项目仓库"
+        >
+          <img src={github} width="18" alt="" />
+        </a>
       </div>
     </div>
   )
