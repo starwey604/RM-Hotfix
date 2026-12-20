@@ -107,14 +107,11 @@ function publishedUnits(change: Change): Unit[] {
   )
 }
 
+const hits = new Map(all.map((hit) => [hit.book.code + ':' + hit.block.id, hit]))
 function relatedHit(target: Target) {
-  return all.find(
-    ({ book, block }) =>
-      book.code === target.book &&
-      block.id === target.block &&
-      book.source.md5 === target.base_pdf_md5 &&
-      block.sha256 === target.target_sha256,
-  )
+  const hit = hits.get(target.book + ':' + target.block)
+  if (hit?.book.source.md5 === target.base_pdf_md5 && hit.block.sha256 === target.target_sha256)
+    return hit
 }
 
 export const annotations = feed.changes.flatMap((change) =>
@@ -146,14 +143,22 @@ export function lookup(q: string) {
     )
 }
 
-export function notesFor(book: Book, b: Block) {
-  return annotations.filter(
-    (a) =>
-      a.book === book.code &&
-      a.base_pdf_md5 === book.source.md5 &&
-      a.block === b.id &&
-      a.target_sha256 === b.sha256,
-  )
+// A rule includes its tables and continuation blocks, matching the statistics index.
+const byBlock = new Map<string, typeof annotations>()
+for (const note of annotations) {
+  const hit = relatedHit(note)
+  if (!hit) continue
+  for (const id of new Set([note.block, hit.block.rule])) {
+    if (!id) continue
+    const key = note.book + ':' + id
+    const list = byBlock.get(key) ?? []
+    list.push(note)
+    byBlock.set(key, list)
+  }
+}
+
+export function notesFor(book: Book, id: string) {
+  return byBlock.get(book.code + ':' + id) ?? []
 }
 
 export function pathFor(book: Book, id?: string | null) {

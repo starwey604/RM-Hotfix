@@ -11,7 +11,7 @@ import type { LocationProps } from './reader'
 interface PaperProps extends LocationProps {
   zoom: number
   raw: boolean
-  showNotes: () => void
+  showNotes: (block: string) => void
 }
 interface Detail {
   page: Page
@@ -129,7 +129,7 @@ export function Paper({ book, page, focus, zoom, raw, showNotes }: PaperProps) {
               section && first.type !== 'heading' && <h2 className="continued">{section.title}</h2>
             )}
             {blocks.map((b) => {
-              const notes = notesFor(book, b)
+              const numbers = [...new Set(notesFor(book, b.id).map((n) => '#' + n.qa.number))]
               return (
                 <div
                   key={b.id}
@@ -138,14 +138,14 @@ export function Paper({ book, page, focus, zoom, raw, showNotes }: PaperProps) {
                     'paper-block',
                     b.type,
                     focus === b.id && 'target',
-                    notes.length > 0 && 'linked',
+                    numbers.length > 0 && 'linked',
                     b.facsimile && 'raster',
                   )}
                 >
                   {content(b, source)}
-                  {notes.length > 0 && (
-                    <button onClick={showNotes} className="footnote">
-                      答疑 {[...new Set(notes.map((n) => '#' + n.qa.number))].join(' · ')}
+                  {numbers.length > 0 && (
+                    <button onClick={() => showNotes(b.id)} className="footnote">
+                      答疑 {numbers.length > 2 ? numbers.length + ' 条' : numbers.join(' · ')}
                       <ArrowUpRight />
                     </button>
                   )}

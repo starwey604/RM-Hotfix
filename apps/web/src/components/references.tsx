@@ -16,9 +16,12 @@ export function References({
   book,
   page,
   focus,
+  noteBlock,
+  showPage,
+  qaNumber,
   open,
   close,
-}: LocationProps & { open: boolean; close: () => void }) {
+}: LocationProps & { noteBlock?: string; showPage: () => void; open: boolean; close: () => void }) {
   const aside = useRef<HTMLElement>(null)
   const active = page.blocks.find((b) => b.id === focus) ?? page.blocks[0]
   const parents = pathFor(book, active.section)
@@ -27,7 +30,16 @@ export function References({
     parents.length ? s.parent === parents[0].id || s.id === parents[0].id : s.level === 1,
   )
   const rules = page.blocks.filter((b) => b.type === 'rule')
-  const notes = page.blocks.flatMap((b) => notesFor(book, b))
+  const selection = noteBlock ?? focus
+  const selected = selection ? notesFor(book, selection) : []
+  const onPage = page.blocks.flatMap((b) => notesFor(book, b.id))
+  const label = selection && Object.hasOwn(book.rules, selection) ? selection + ' ' : '本段'
+  const notes = selected.length ? [...selected] : onPage
+  const pinned = selection === focus ? qaNumber : undefined
+  notes.sort(
+    (a, b) =>
+      Number(b.qa.number === pinned) - Number(a.qa.number === pinned) || b.qa.number - a.qa.number,
+  )
   const groups = new Map<string, typeof notes>()
   for (const note of notes) {
     const group = groups.get(note.qa.id) ?? []
@@ -49,7 +61,7 @@ export function References({
     if (aside.current) aside.current.scrollTop = 0
     if (!notes.length)
       aside.current?.querySelector('.selected')?.scrollIntoView({ block: 'nearest' })
-  }, [page, focus, open, notes.length])
+  }, [page, focus, noteBlock, qaNumber, open, notes.length])
 
   return (
     <aside ref={aside} className={open ? 'reveal' : ''}>
@@ -57,15 +69,23 @@ export function References({
         <X />
       </button>
       {notes.length > 0 && (
-        <div className="notes">
-          <h3>关联答疑</h3>
-          {[...groups.values()].map((items) => {
+        <div className="notes" key={[focus, noteBlock, qaNumber].join(':')}>
+          <h3>
+            {selected.length ? label : '本页'}答疑 <small>{groups.size} 条</small>
+            {selected.length > 0 && onPage.some((n) => !selected.includes(n)) && (
+              <button className="all-notes" onClick={showPage}>
+                本页全部
+              </button>
+            )}
+          </h3>
+          {[...groups.values()].map((items, index) => {
             const { qa, event } = items[0]
             const sameKind = items.every((n) => n.unit.kind === items[0].unit.kind)
             return (
-              <details key={qa.id} open>
+              <details key={qa.id} data-qa={qa.number} open={index === 0 || groups.size <= 2}>
                 <summary>
                   #{qa.number}　{sameKind ? kinds[items[0].unit.kind] : `${items.length} 项答疑`}
+                  <span className="qa-preview">{items[0].unit.focus}</span>
                 </summary>
                 {items.map(({ unit, related }) => (
                   <div className="qa-unit" key={unit.id}>
@@ -96,6 +116,7 @@ export function References({
                 </small>
                 <details className="question">
                   <summary>查看完整问答</summary>
+                  <small>以下为公示原文，仅上方摘录的答复作为本页批注。</small>
                   <p>{qa.question}</p>
                   <p>{qa.answer}</p>
                 </details>

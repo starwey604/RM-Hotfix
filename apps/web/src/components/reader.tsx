@@ -26,6 +26,7 @@ export interface LocationProps {
   book: Book
   page: Page
   focus?: string
+  qaNumber?: number
 }
 const storageKey = 'rm-hotfix:bookmarks:v1'
 
@@ -53,11 +54,12 @@ function useBookmarks(id: string) {
   return { marks, storageError, bookmarked, toggle }
 }
 
-export function Reader({ book, page, focus }: LocationProps) {
+export function Reader({ book, page, focus, qaNumber }: LocationProps) {
   const [raw, setRaw] = useState(false)
   const [zoom, setZoom] = useState(100)
   const [collapsed, setCollapsed] = useState(false)
   const [drawer, setDrawer] = useState('')
+  const [noteBlock, setNoteBlock] = useState<string>()
   const [query, setQuery] = useState('')
   const [panel, setPanel] = useState('章节')
   const input = useRef<HTMLInputElement>(null)
@@ -120,11 +122,12 @@ export function Reader({ book, page, focus }: LocationProps) {
     return () => window.removeEventListener('keydown', onKey)
   }, [go, num, drawer])
 
-  function showNotes() {
+  useLayoutEffect(() => setNoteBlock(undefined), [page, focus, qaNumber])
+
+  function showNotes(block: string) {
+    setNoteBlock(block)
     if (window.matchMedia('(max-width:1200px)').matches) setDrawer('aside')
-    requestAnimationFrame(() =>
-      document.querySelector('.notes')?.scrollIntoView({ block: 'nearest' }),
-    )
+    requestAnimationFrame(() => document.querySelector('aside')?.scrollTo(0, 0))
   }
   return (
     <div id="app">
@@ -320,7 +323,11 @@ export function Reader({ book, page, focus }: LocationProps) {
             </small>
           </div>
         </main>
-        <References {...{ book, page, focus, close }} open={drawer === 'aside'} />
+        <References
+          {...{ book, page, focus, close, noteBlock, qaNumber }}
+          showPage={() => setNoteBlock('')}
+          open={drawer === 'aside'}
+        />
       </div>
     </div>
   )

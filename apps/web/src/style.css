@@ -777,9 +777,28 @@ h3 small {
   font-weight: 600;
 }
 .notes {
+  overflow-wrap: anywhere;
   margin-bottom: 24px;
   padding-bottom: 18px;
   border-bottom: 1px solid var(--edge);
+}
+.all-notes {
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 500;
+  margin-left: auto;
+}
+.notes > details + details {
+  border-top: 1px solid var(--edge);
+  padding-top: 12px;
+}
+.qa-preview {
+  display: block;
+  color: #34465c;
+  margin-top: 4px;
+}
+details[open] > summary .qa-preview {
+  display: none;
 }
 .notes a,
 .notes summary {
@@ -848,6 +867,9 @@ h3 small {
     position: absolute;
     right: 14px;
     top: 16px;
+  }
+  aside.reveal .notes h3 {
+    margin-right: 44px;
   }
   aside.reveal {
     display: block;

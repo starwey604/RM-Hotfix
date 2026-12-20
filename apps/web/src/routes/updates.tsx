@@ -121,14 +121,21 @@ function Subscriptions() {
   )
 }
 
-function Evidence({ unit }: { unit: Unit }) {
+function Evidence({ unit, number }: { unit: Unit; number?: number }) {
   return (
     <>
       <p>{unit.answer}</p>
       <div className="news-links">
-        {unit.links.map((link) =>
+        {unit.links.map((link, i) =>
           link.href ? (
-            <a key={link.href} href={link.href}>
+            <a
+              key={link.href}
+              href={
+                i === 0 && number
+                  ? link.href + (link.href.includes('?') ? '&' : '?') + 'qa=' + number
+                  : link.href
+              }
+            >
               {link.label}
               <ArrowUpRight />
             </a>
@@ -157,7 +164,7 @@ function RecordItem({ item }: { item: Entry }) {
         {!item.current && item.type !== 'qa.withdrawn' && <small>历史版本</small>}
       </div>
       <h2>{item.title}</h2>
-      {first && <Evidence unit={first} />}
+      {first && <Evidence unit={first} number={item.number} />}
       {rest.length > 0 && (
         <details>
           <summary>
@@ -168,7 +175,7 @@ function RecordItem({ item }: { item: Entry }) {
               <strong>
                 {unit.label} · {unit.focus}
               </strong>
-              <Evidence unit={unit} />
+              <Evidence unit={unit} number={item.number} />
             </div>
           ))}
         </details>
@@ -269,6 +276,7 @@ function Updates() {
     },
   ]
   const q = compact(query)
+  const exactNumber = /^#\d+$/.test(q)
   const kinds: Record<string, string> = {
     规则解释: 'clarification',
     评估中: 'under_review',
@@ -278,8 +286,11 @@ function Updates() {
   const visible = scoped.flatMap((item) => {
     if (filter === '手册更新' && !item.book) return []
     if (filter === '修改与撤回' && !['qa.updated', 'qa.withdrawn'].includes(item.type)) return []
+    if (exactNumber && '#' + item.number !== q) return []
     const fullMatch =
-      !q || (item.number ? ('#' + item.number).includes(q) : compact(item.title).includes(q))
+      !q ||
+      exactNumber ||
+      (item.number ? String(item.number).includes(q) : compact(item.title).includes(q))
     const matches = item.units.filter(
       (u) =>
         (!kinds[filter] || u.kind === kinds[filter]) &&
@@ -365,7 +376,12 @@ function Updates() {
               </div>
             </div>
             <Timeline history={false} items={visible.filter((i) => !archive(i))} />
-            <Timeline history items={visible.filter(archive)} />
+            <Timeline
+              history
+              items={visible
+                .filter(archive)
+                .sort((a, b) => b.day.localeCompare(a.day) || (b.number ?? 0) - (a.number ?? 0))}
+            />
             {!visible.length && (
               <div className="news-empty">
                 暂无符合条件的更新
