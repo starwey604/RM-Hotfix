@@ -10,6 +10,7 @@ from pathlib import Path
 from . import agent, triage
 from .fetch_qa import SOURCE, atomic_write
 from .publish import DATA, ROOT, load_books, read, validate_change
+from .review_report import render_report
 
 
 def save(path, data):
@@ -160,6 +161,7 @@ def write_queue(directory, packets):
         "usage": tokens,
         "items": entries,
     }
+    atomic_write(directory / "review.md", render_report(summary, packets).encode())
     save(directory / "queue.json", summary)
     return summary
 
@@ -203,6 +205,7 @@ def main():
         print(n, item["priority"], *item["reasons"], flush=True)
     summary = write_queue(directory, packets)
     print(directory / "queue.json", summary["counts"], summary["usage"]["total_tokens"])
+    print("人工复核单", directory / "review.md")
 
 
 if __name__ == "__main__":

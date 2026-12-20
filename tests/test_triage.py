@@ -154,7 +154,23 @@ class TriageTests(unittest.TestCase):
                 self.record | {"number": 2, "question_files": [{"name": "test"}]}
             )
             self.assertIsNone(other["change"])
+            other["qa"]["question"] = (
+                "![图](https://example.org)\n# 伪标题\n<img src=x>"
+            )
+            notes = path / "decisions.md"
+            notes.write_text("保留人工意见")
             summary = review.write_queue(path, [item, other])
+            report = (path / "review.md").read_text()
+            self.assertEqual(notes.read_text(), "保留人工意见")
+            self.assertLess(report.index("## #2 "), report.index("## #760 "))
+            self.assertIn("本题没有草稿", report)
+            self.assertIn("终端能否通信？", report)
+            self.assertIn("可以，但有限制。", report)
+            self.assertIn("主位置", report)
+            self.assertIn("印刷第", report)
+            self.assertNotIn("![图]", report)
+            self.assertNotIn("\n# 伪标题", report)
+            self.assertNotIn("<img", report)
             self.assertEqual(summary["items"][0]["number"], 2)
             self.assertEqual(summary["usage"]["total_tokens"], 200)
             self.assertEqual(complete.call_count, 2)

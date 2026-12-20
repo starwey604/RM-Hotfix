@@ -2,11 +2,11 @@
 
 将 RoboMaster 中文规则手册解析为可检索、可追溯的 JSON，并将公开规则答疑作为独立注释关联到原文。当前固定版本为 RMUC、RMUL 2027 比赛规则手册、共用的机器人制作规范手册和通信协议 V1.0.0，共 388 页、348 个目录节点、271 个编号条款。
 
-[服务器到前端的发布流程](docs/workflow.md) · [批量复核](docs/workflow.md#批量生成-gpt-复核队列) · [实测结果](eval/2027/README.md) · [手册数据格式](docs/book-format.md) · [采集和更新](docs/collection.md) · [更新统计与换版设计](docs/updates.md) · [手册 Schema](schemas/book-v1.schema.json) · [答疑快照](schemas/qa-v1.schema.json) · [单元级注释](schemas/change-v3.schema.json)
+[服务器到前端的发布流程](docs/workflow.md) · [人工复核指南](docs/review.md) · [实测结果](eval/2027/README.md) · [手册数据格式](docs/book-format.md) · [采集和更新](docs/collection.md) · [更新统计与换版设计](docs/updates.md) · [手册 Schema](schemas/book-v1.schema.json) · [答疑快照](schemas/qa-v1.schema.json) · [单元级注释](schemas/change-v3.schema.json)
 
-## 在 Dot 云电脑上试跑
+## 复核一批答疑
 
-从[云端试跑与 GPT 复核指南](docs/dot.md)开始。它包含干净检出的安装步骤、无需密钥的检索验证、三题付费试跑和可以直接交给 Dot 的复核说明。脚本生成本地草稿，发布与推送由后续工作流控制。
+DeepSeek 生成草稿和 Markdown 复核单，维护者对照手册逐题决定是否发布。已有批次时，直接打开 `.cache/review/<批次名>/review.md`，按[人工复核指南](docs/review.md)记录意见。指南末尾也有首次安装和三题试跑步骤。
 
 ## 本地重建
 
