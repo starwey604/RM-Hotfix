@@ -1,6 +1,6 @@
 # 定时采集、版本控制与静态发布
 
-服务器负责采集和生成草稿，维护者负责复核与发布，Git 记录差异，CI 从已批准的输入离线构建静态站。仓库已实现采集、DeepSeek 分析、人工复核单、数据校验和静态构建。[Cloud Run 每日任务](cloud-run.md)已支持增量采集和私有交接。Cloudflare 部署尚未接入。
+服务器负责采集和生成草稿，维护者负责复核与发布，Git 记录差异，CI 从已批准的输入离线构建静态站。仓库已实现采集、DeepSeek 分析、人工复核单、数据校验和静态构建。[Cloud Run 每日任务](cloud-run.md)已支持增量采集和私有交接。推送到 `main` 后由 GitHub Actions [自动部署到 Cloudflare Workers](#cloudflare-workers-自动部署)。
 
 ## 1. 采集和人工交接
 
@@ -185,14 +185,48 @@ python -m rm_hotfix.agent 550 --mode units --retrieval hybrid --verify --live
 
 ## 3. CI 与前端静态发布
 
+### Cloudflare Workers 自动部署
+
+[GitHub Actions 工作流](../.github/workflows/deploy-worker.yml)在推送到 `main` 或手动选择 `main` 运行时构建、测试并发布。部署任务串行执行，最后核对远端分支，过期提交会跳过发布。密钥只传给最后的 `wrangler deploy`。无需配置 DeepSeek、轻流、Cloud Run 或 GitHub PAT，也无需在 Cloudflare 再连接 Git 仓库。
+
+**首次配置**
+
+1. 在 [Workers & Pages](https://dash.cloudflare.com/?to=/:account/workers-and-pages) 选择目标账户，复制 [Account ID](https://developers.cloudflare.com/fundamentals/account/find-account-and-zone-ids/)，并查看或注册 [`workers.dev` 子域名](https://developers.cloudflare.com/workers/configuration/routing/workers-dev/)。例如账户子域名是 `team.workers.dev`，站点根地址就是 `https://rm-hotfix.team.workers.dev`。
+2. [Wrangler 配置](../apps/web/wrangler.jsonc)指定 Worker 名为 `rm-hotfix`。首次部署会创建 Worker，已有同名 Worker 时将更新它。若同名服务另有用途，请先改配置中的 `name` 和上一步的站点地址。若已有绑定此 Worker 的自定义域名，可用其 HTTPS 根地址。`RM_HOTFIX_SITE_URL` 只用于生成 RSS 链接，不会绑定域名。
+3. 在 [Account API Tokens](https://dash.cloudflare.com/?to=/:account/api-tokens) 选择 **Create Token → Edit Cloudflare Workers**，按[官方指引](https://developers.cloudflare.com/workers/ci-cd/external-cicd/github-actions/)将资源限制到目标账户。复制生成的令牌。不要把令牌写进命令行、仓库或前端变量。
+4. 在终端用有仓库管理权限的账号登录 `gh`。将下面的示例域名换成实际域名，两个 secret 命令分别按提示粘贴账户 ID 和令牌。
+
+```sh
+repo=starwey604/RM-Hotfix
+gh auth status
+gh variable set RM_HOTFIX_SITE_URL -R "$repo" --body 'https://rm-hotfix.team.workers.dev'
+gh secret set CLOUDFLARE_ACCOUNT_ID -R "$repo"
+gh secret set CLOUDFLARE_API_TOKEN -R "$repo"
+```
+
+**发布与排查**
+
+提交工作流和站点改动后执行 `git push origin main`。在 [Actions](https://github.com/starwey604/RM-Hotfix/actions/workflows/deploy-worker.yml) 或命令行查看结果。首次部署后检查首页、`/2027/rmuc/rules/R31` 和 `/rss.xml` 的链接。
+
+```sh
+gh run list -R "$repo" --workflow deploy-worker.yml --limit 3
+```
+
+已推送工作流后，若只修改了变量或密钥，可以运行 `gh workflow run deploy-worker.yml -R "$repo" --ref main` 手动重新发布。
+
+若 GitHub 拒绝通过 HTTPS 推送工作流，使用经典 OAuth 令牌的 gh 用户可运行 `gh auth refresh -h github.com -s workflow`，确认 Git 使用该凭据后再推送。若构建失败，查看对应运行日志并修复后推送。需要回滚时，在 `main` 上用 `git revert` 撤销有问题的提交后推送。
+
+### 在本地复现构建
+
 CI 从同一提交读取全部发布输入。Python 构建前将 `RM_HOTFIX_SITE_URL` 设为包含协议的正式站点根地址，供 RSS 生成绝对链接。CI 中不执行 `events --write`。构建环境需要 Git LFS、Python 3.12、Poppler、Node.js 26、pnpm 12 和用于浏览器测试的 Chromium。不要在 CI 中重新抓取最新规则或答疑，否则相同提交可能得到不同结果。
 
 ```sh
 git lfs pull
 git lfs fsck --objects --pointers HEAD
-python -m pip install -r requirements.txt
+python -m pip install -r requirements.txt -c requirements-vectors.txt Pillow
 python -m rm_hotfix.build
 python -m unittest
+python -m rm_hotfix.publish --check
 pnpm --dir apps/web install --frozen-lockfile
 pnpm --dir apps/web build
 pnpm --dir apps/web test
@@ -204,7 +238,7 @@ pnpm --dir apps/web test
 
 TanStack Start 在构建期枚举首页、更新动态、统计分析、所有印刷页、评审原帖和编号条款，生成带正文的 HTML。条款链接以赛季、手册代号和编号定位。页码和段落 ID 会随版本变化，长期分享优先使用条款链接。更改发布记录后需要重新构建前端，单独替换线上 JSON 不会更新预渲染的正文和随应用打包的索引。
 
-最后将 `apps/web/dist/client/` 作为站点根目录发布到 Cloudflare。托管环境要将无扩展名的请求映射到对应的 `.html` 文件，例如 `/2027/rmuc/rules/R31` 对应 `2027/rmuc/rules/R31.html`。本地 `pnpm --dir apps/web preview` 提供静态页面和轻流跳转，可用于验证深链接。不要发布 `dist/server/`、整个仓库或原始 `data/`。如果目标构建环境不具备 LFS 或 Poppler，可在独立 CI 环境构建后上传静态产物。回滚时重新部署上一个通过校验的提交。
+构建后可在 `apps/web/` 下运行 `npx --yes wrangler@4.176.0 deploy --dry-run` 检查打包，或用 `npx --yes wrangler@4.176.0 dev --local` 检查路由。Worker 使用 [Static Assets](https://developers.cloudflare.com/workers/static-assets/binding/) 托管 `dist/client/`，无扩展名的请求自动映射到对应的 HTML，例如 `/2027/rmuc/rules/R31` 对应 `2027/rmuc/rules/R31.html`。不要发布 `dist/server/`、整个仓库或原始 `data/`。
 
 ## 轻流附图
 
@@ -218,6 +252,6 @@ python -m rm_hotfix.answers 242 question 1 '提问中的尺寸图一'
 python -m rm_hotfix.publish --check --qa data/qa/latest.json
 ```
 
-**线上读取**　轻流原图需要临时签名。构建不访问轻流，`pnpm --dir apps/web build` 会把 [跳转逻辑](../apps/web/qa-redirect.mjs) 和清单写入 `dist/client/_worker.js`，并生成只匹配 `/qa-image/*` 的 `_routes.json`。发布到 [Cloudflare Pages 高级模式](https://developers.cloudflare.com/pages/functions/advanced-mode/) 时一并上传。阅读器按需请求跳转，Worker 按升序每页 50 条读取公开公示，在内存短暂复用同页解析结果。核对轻流 ID、公示编号、问答摘要、附件位置、路径摘要、域名和有效期后返回 302。浏览器直接向轻流下载图片，轻流会接收浏览器的图片请求。Worker 不下载、存储或转发原图。仓库不保存临时签名。
+**线上读取**　轻流原图需要临时签名。构建不访问轻流，`pnpm --dir apps/web build` 会把 [跳转逻辑](../apps/web/qa-redirect.mjs) 和清单写入 `dist/client/_worker.js`，并生成只匹配 `/qa-image/*` 的 `_routes.json`。Workers 通过 Wrangler 配置将 `/qa-image/*` 优先交给该脚本处理。构建同时生成 `.assetsignore`，将脚本和 Pages 路由文件排除在公开静态资源之外。阅读器按需请求跳转，Worker 按升序每页 50 条读取公开公示，在内存短暂复用同页解析结果。核对轻流 ID、公示编号、问答摘要、附件位置、路径摘要、域名和有效期后返回 302。浏览器直接向轻流下载图片，轻流会接收浏览器的图片请求。Worker 不下载、存储或转发原图。仓库不保存临时签名。
 
 公示重排、来源被修改、轻流限流或未部署跳转服务时，阅读器保留官方公示入口。核实新快照后重新生成受影响的登记项，再执行发布校验。原始公示快照、私有图片、模型输入和复核意见均不可发布。

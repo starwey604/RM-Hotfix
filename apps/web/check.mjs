@@ -21,6 +21,7 @@ assert.deepEqual(
 assert.equal(stats.views.all.doubts, stats.doubts.length)
 assert.equal(stats.views.all.doubts - stats.views.all.mixed, index.coverage.doubtful.length)
 assert.deepEqual(JSON.parse(read('_routes.json')).include, ['/qa-image/*'])
+assert.deepEqual(read('.assetsignore').trim().split('\n'), ['_worker.js', '_routes.json'])
 assert(!read('_worker.js').includes('qingflow-expire-time='))
 assert.equal(index.coverage.published, index.changes.length)
 assert.equal(

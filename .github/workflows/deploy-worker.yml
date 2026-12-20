@@ -1,0 +1,89 @@
+name: Deploy Cloudflare Worker
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    concurrency:
+      group: rm-hotfix-production
+      cancel-in-progress: false
+    env:
+      RM_HOTFIX_SITE_URL: ${{ vars.RM_HOTFIX_SITE_URL }}
+    steps:
+      - name: Check production URL
+        run: |
+          if [[ "$RM_HOTFIX_SITE_URL" != https://* ]]; then
+            echo "::error::Set RM_HOTFIX_SITE_URL to the public HTTPS origin in Actions variables."
+            exit 1
+          fi
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          lfs: true
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: 'requirements*.txt'
+
+      - name: Rebuild manuals and validate published data
+        run: |
+          git lfs fsck --objects --pointers HEAD
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends poppler-utils fonts-noto-cjk
+          # Include the optional image test without installing the vector search stack.
+          python -m pip install -r requirements.txt -c requirements-vectors.txt Pillow
+          python -m rm_hotfix.build
+          python -m unittest
+          python -m rm_hotfix.publish --check
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '26'
+
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          package_json_file: apps/web/package.json
+
+      - name: Build and test the reader
+        working-directory: apps/web
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm build
+          CHROMIUM="$(command -v google-chrome)" pnpm test
+
+      - name: Validate Worker bundle
+        working-directory: apps/web
+        run: |
+          npm install --global wrangler@4.176.0
+          wrangler deploy --dry-run
+
+      - name: Check that this commit is still the tip of main
+        id: revision
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          head=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)
+          echo "head=$head" >> "$GITHUB_OUTPUT"
+
+      - name: Deploy Worker and static assets
+        if: steps.revision.outputs.head == github.sha
+        working-directory: apps/web
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          : "${CLOUDFLARE_API_TOKEN:?Set CLOUDFLARE_API_TOKEN in Actions secrets}"
+          : "${CLOUDFLARE_ACCOUNT_ID:?Set CLOUDFLARE_ACCOUNT_ID in Actions secrets}"
+          wrangler deploy

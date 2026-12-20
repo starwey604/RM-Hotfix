@@ -14,3 +14,5 @@ writeFileSync(
   output + '_routes.json',
   JSON.stringify({ version: 1, include: ['/qa-image/*'], exclude: [] }),
 )
+// Workers 复用 Pages 入口，禁止将脚本和路由配置作为静态文件公开。
+writeFileSync(output + '.assetsignore', '_worker.js\n_routes.json\n')

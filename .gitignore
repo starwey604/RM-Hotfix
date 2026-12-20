@@ -30,3 +30,6 @@ dist/
 .tanstack/
 .output/
 .vite/
+.wrangler/
+.dev.vars
+.dev.vars.*

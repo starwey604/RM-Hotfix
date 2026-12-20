@@ -2,7 +2,7 @@
 
 将 RoboMaster 中文规则手册解析为可检索、可追溯的 JSON，在对应条款和表格下展示可追溯的[答疑补充](docs/supplements.md)。2027 赛季收录 RMUC、RMUL 比赛规则、机器人制作规范和通信协议 V1.0.0，以及两本参赛手册 V1.1.0。六册共 453 页、413 个目录节点、289 个编号条款。另收录 [BBS 技术评审](docs/collection.md#技术评审网页) 9 篇、19 张表。
 
-[服务器到前端的发布流程](docs/workflow.md) · [人工复核指南](docs/review.md) · [Cloud Run 每日任务](docs/cloud-run.md) · [实测结果](eval/2027/README.md) · [手册数据格式](docs/book-format.md) · [采集和更新](docs/collection.md) · [更新统计与换版设计](docs/updates.md) · [手册 Schema](schemas/book-v1.schema.json) · [答疑快照](schemas/qa-v1.schema.json) · [单元级注释](schemas/change-v3.schema.json)
+[服务器到前端的发布流程](docs/workflow.md) · [Cloudflare Workers 自动部署](docs/workflow.md#cloudflare-workers-自动部署) · [人工复核指南](docs/review.md) · [Cloud Run 每日任务](docs/cloud-run.md) · [实测结果](eval/2027/README.md) · [手册数据格式](docs/book-format.md) · [采集和更新](docs/collection.md) · [更新统计与换版设计](docs/updates.md) · [手册 Schema](schemas/book-v1.schema.json) · [答疑快照](schemas/qa-v1.schema.json) · [单元级注释](schemas/change-v3.schema.json)
 
 ## 收录说明
 
@@ -79,7 +79,7 @@ pnpm --dir apps/web test --layout
 pnpm --dir apps/web preview
 ```
 
-答疑附图由浏览器从轻流加载。构建产物中的 Cloudflare Pages Worker 仅为已登记图片解析临时地址并跳转。纯静态环境没有这个跳转服务，仍可查看正文和官方公示。[附图登记和部署](docs/workflow.md#轻流附图)
+答疑附图由浏览器从轻流加载。Cloudflare Worker 仅为已登记图片解析临时地址并跳转。纯静态环境没有这个跳转服务，仍可查看正文和官方公示。[附图登记和部署](docs/workflow.md#轻流附图)
 
 ## 目录与版本管理
 
@@ -112,7 +112,7 @@ pnpm --dir apps/web preview
 
 每条答疑可以拆成多个单元，每个发布单元有一个主要位置和最多两个参考位置。主要位置显示注释，参考位置仅提供跳转。阅读器按公示编号分组展示已发布单元及完整问答。
 
-前端只依赖已发布的 `data/assets/`，日常审核通过后，用 `python -m rm_hotfix.events` 预览，核对后加 `--write` 追加事件。运行 `python -m rm_hotfix.effects` 查看待核对来源，按[生效变动复核流程](docs/updates.md#第二阶段使用指南)更新统计依据。将变更、事件和本次复核过的生效记录一起提交。CI 只读构建网页与十个 RSS 源，部署目录为 `apps/web/dist/client/`。在 Python 构建前设置 `RM_HOTFIX_SITE_URL` 为正式站点根地址。参见[事件发布与订阅](docs/updates.md#第一阶段使用指南)。
+前端只依赖已发布的 `data/assets/`，日常审核通过后，用 `python -m rm_hotfix.events` 预览，核对后加 `--write` 追加事件。运行 `python -m rm_hotfix.effects` 查看待核对来源，按[生效变动复核流程](docs/updates.md#第二阶段使用指南)更新统计依据。将变更、事件和本次复核过的生效记录一起提交。首次推送前按[自动部署指南](docs/workflow.md#cloudflare-workers-自动部署)配置两个 Actions Secrets 和站点根地址 `RM_HOTFIX_SITE_URL`。推送到 `main` 后，GitHub Actions 从已提交的数据构建网页与十个 RSS 源，通过测试后自动部署到 Cloudflare Workers。参见[事件发布与订阅](docs/updates.md#第一阶段使用指南)。
 
 ## 当前边界
 
