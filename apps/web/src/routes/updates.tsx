@@ -50,8 +50,6 @@ type Feed = { id: string; name: string; path: string }
 const updates: { season: number; tracking_since: string; items: Entry[]; feeds: Feed[] } =
   JSON.parse(raw)
 const start = new Date(Date.parse(updates.tracking_since) + 8 * 3600000).toISOString().slice(0, 10)
-const archive = (item: Entry) => item.type === 'baseline' || item.type === 'qa.backfill'
-const historical = new Set(updates.items.filter(archive).map((i) => i.source))
 
 export const Route = createFileRoute('/updates')({
   head: () => ({
@@ -86,7 +84,7 @@ function Subscriptions() {
       <h2>
         <Rss /> RSS 订阅
       </h2>
-      <p>复制地址到阅读器，接收新答疑和手册更新。历史补录不推送。</p>
+      <p>复制地址到阅读器，接收新答疑和手册更新。</p>
       {updates.feeds.map((feed) => (
         <div key={feed.id} className="feed-row">
           <a href={feed.path}>
@@ -157,7 +155,7 @@ function RecordItem({ item }: { item: Entry }) {
     <li id={item.id} className="news-entry">
       <div className="news-meta">
         {first && <span data-kind={first.kind}>{first.label}</span>}
-        {(!archive(item) || !first) && <span>{item.label}</span>}
+        <span>{item.label}</span>
         {item.number && (
           <a href={'#' + item.id}>
             {item.competition} · #{item.number}
@@ -204,7 +202,7 @@ function RecordItem({ item }: { item: Entry }) {
   )
 }
 
-function Timeline({ items, history }: { items: Entry[]; history: boolean }) {
+function Timeline({ items }: { items: Entry[] }) {
   const groups = new Map<string, Entry[]>()
   for (const item of items) {
     const day = groups.get(item.day) ?? []
@@ -215,8 +213,8 @@ function Timeline({ items, history }: { items: Entry[]; history: boolean }) {
   return (
     <section className="news-timeline">
       <div className="news-caption">
-        {history ? '历史收录' : '发布记录'}
-        <span>{history ? '按答疑创建日期' : '按本站发布时间 · 北京时间'}</span>
+        发布记录
+        <span>北京时间</span>
       </div>
       {[...groups].map(([day, rows]) => (
         <div className="news-day" key={day}>
@@ -252,7 +250,7 @@ function Updates() {
     )
   const newQuestions = new Set(
     scoped
-      .filter((i) => i.type === 'qa.published' && !historical.has(i.source))
+      .filter((i) => i.type === 'qa.published')
       .map((i) => i.source),
   )
   const count = (type: string) => scoped.filter((i) => i.type === type).length
@@ -390,13 +388,7 @@ function Updates() {
               </div>
             </div>
             {exactNumber && <CoverageHint number={Number(q.slice(1))} />}
-            <Timeline history={false} items={visible.filter((i) => !archive(i))} />
-            <Timeline
-              history
-              items={visible
-                .filter(archive)
-                .sort((a, b) => b.day.localeCompare(a.day) || (b.number ?? 0) - (a.number ?? 0))}
-            />
+            <Timeline items={visible} />
             {!visible.length && (
               <div className="news-empty">
                 暂无符合条件的更新
@@ -418,7 +410,7 @@ function Updates() {
               <h2>
                 <History /> 跟踪记录
               </h2>
-              <p>从 {start} 起统计，不含历史补录。答疑按题计，解释与评估按回答单元计。</p>
+              <p>从 {start} 起统计。答疑按题计，解释与评估按回答单元计。</p>
               <dl>
                 {[
                   ['新增答疑', newQuestions.size],

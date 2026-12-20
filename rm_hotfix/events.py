@@ -9,7 +9,8 @@ from pathlib import Path
 from jsonschema import Draft202012Validator, ValidationError
 
 SCHEMA = Path(__file__).resolve().parents[1] / "schemas/event.schema.json"
-SILENT = {"baseline", "qa.backfill", "annotation.corrected"}
+# Season baselines and site-side corrections are not updates to the official material.
+SILENT = {"baseline", "annotation.corrected"}
 
 
 def snapshots(books, index):
@@ -62,12 +63,12 @@ def snapshots(books, index):
 def transitions(old, snapshot):
     if "book" in snapshot:
         if old is None:
-            return {"baseline", "manual.released"}
+            return {"baseline"}
         if old["snapshot"]["version"] != snapshot["version"]:
             return {"manual.released"}
         return {"manual.replaced"} if old["snapshot"] != snapshot else set()
     if old is None:
-        return {"baseline", "qa.backfill", "qa.published"}
+        return {"qa.published"}
     if old["type"] == "qa.withdrawn":
         return {"qa.published"}
     if old["snapshot"] == snapshot:
@@ -132,20 +133,15 @@ def pending(
     index,
     events,
     *,
-    baseline=False,
-    backfill=(),
     edited=(),
     corrected=(),
     withdrawn=(),
 ):
     season = index["season"]
     latest = validate(events, season)
-    if baseline and events:
-        raise ValueError("已有历史，禁止重新初始化基线")
     current = dict(snapshots(books, index))
     decisions = {}
     for ids, action in [
-        (backfill, "qa.backfill"),
         (edited, "qa.updated"),
         (corrected, "annotation.corrected"),
         (withdrawn, "qa.withdrawn"),
@@ -175,13 +171,9 @@ def pending(
             snap = old["snapshot"]
         elif old and old["snapshot"] == snap and old["type"] != "qa.withdrawn":
             continue
-        elif baseline:
-            action = "baseline"
         elif action is None:
             options = transitions(old, snap)
-            if not old or old["type"] == "qa.withdrawn":
-                action = "manual.released" if "book" in snap else "qa.published"
-            elif len(options) == 1:
+            if len(options) == 1:
                 action = next(iter(options))
             else:
                 raise ValueError(
@@ -212,8 +204,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--qa", type=Path, help="校验轻流快照")
     parser.add_argument("--write", action="store_true", help="追加记录，默认只预览")
-    parser.add_argument("--baseline", action="store_true", help="仅在首次建档时使用")
-    for name in ("backfill", "edited", "corrected", "withdrawn"):
+    for name in ("edited", "corrected", "withdrawn"):
         parser.add_argument(f"--{name}", action="append", default=[], metavar="ID")
     args = vars(parser.parse_args())
     write = args.pop("write")

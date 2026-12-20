@@ -32,7 +32,6 @@
     "type": {
       "enum": [
         "baseline",
-        "qa.backfill",
         "qa.published",
         "qa.updated",
         "qa.withdrawn",

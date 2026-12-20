@@ -3,7 +3,7 @@
   "source": "qa-800986889",
   "revision": 1,
   "id": "2027-qa-800986889-rev1",
-  "type": "qa.backfill",
+  "type": "qa.published",
   "published_at": "2026-12-20T13:13:12Z",
   "snapshot": {
     "competition": "RMUC",

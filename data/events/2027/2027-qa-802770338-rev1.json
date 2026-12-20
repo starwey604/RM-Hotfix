@@ -3,7 +3,7 @@
   "source": "qa-802770338",
   "revision": 1,
   "id": "2027-qa-802770338-rev1",
-  "type": "qa.backfill",
+  "type": "qa.published",
   "published_at": "2026-12-20T14:45:19Z",
   "snapshot": {
     "competition": "RMUL",

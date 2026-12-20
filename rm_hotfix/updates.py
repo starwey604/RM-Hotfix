@@ -26,8 +26,7 @@ FEEDS = {
     "important": ("重要更新", "/rss/important.xml"),
 }
 LABELS = {
-    "baseline": "历史收录",
-    "qa.backfill": "历史补录",
+    "baseline": "赛季建档",
     "qa.published": "新增答疑",
     "qa.updated": "答复修改",
     "qa.withdrawn": "答疑撤回",
@@ -135,8 +134,6 @@ def project(event, previous, books, pages):
             title=units[0]["focus"],
             created_on=snap["created_on"],
         )
-        if kind in ("baseline", "qa.backfill"):
-            result["day"] = snap["created_on"]
     if important:
         scopes.add("important")
     result["scopes"] = sorted(scopes)

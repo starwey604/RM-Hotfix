@@ -42,7 +42,7 @@ class UpdateTests(unittest.TestCase):
                 "rules": {},
             },
         }
-        self.record(baseline=True)
+        self.record()
         self.index["changes"].append(self.change)
         env = patch.dict(os.environ, RM_HOTFIX_SITE_URL="https://rm.example.org/")
         env.start()
@@ -62,16 +62,14 @@ class UpdateTests(unittest.TestCase):
     def feed(self, name="rss.xml"):
         return ET.fromstring(self.build()[1][name]).findall("channel/item")
 
-    def test_baseline_and_backfill_are_silent(self):
-        self.record(backfill=["804149208"])
-        updates, feeds = self.build()
+    def test_season_baseline_is_silent_and_new_questions_are_published(self):
+        updates, feeds = artifacts(self.data, self.books, {"season": 2027, "changes": []})
         self.assertEqual(len(feeds), 10)
-        self.assertEqual([i["type"] for i in updates["items"]], ["qa.backfill"])
-        self.assertTrue(
-            all(not ET.fromstring(f).findall("channel/item") for f in feeds.values())
-        )
-        with self.assertRaisesRegex(ValueError, "基线"):
-            self.record(baseline=True)
+        self.assertEqual(updates["items"], [])
+        (event,) = self.record()
+        self.assertEqual(event["type"], "qa.published")
+        (item,) = self.feed()
+        self.assertEqual(item.findtext("guid"), event["id"])
 
     def test_single_entry_per_question_and_stable_rebuild(self):
         with self.assertRaisesRegex(ValueError, "缺少发布事件"):
