@@ -1,0 +1,96 @@
+{
+  "schema_version": 3,
+  "id": "qa-806958651",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "806958651",
+    "number": 700,
+    "created_at": "2026-12-10T17:36:21",
+    "question": "关于RMUL27完整形态考核的机器人制作规范展示细则，假设我队使用自带笔记本作为自定义终端，那么这里要求展示的：\n1.“数据传输接口”是指笔记本上的RJ45网口吗？若是，只需在考核中拍摄到RJ45网口就可以了吗，无需展示演示数据收发功能？\n2.如果使用笔记本自带电池，那么是否需要拆开笔记本后盖以展示“电池安装位置”和“电池相关参数”？\n3.如果使用外置充电宝（作为自定义终端的一部分）给笔记本供电，那么是否只需展示接上笔记本的充电宝即可作为“电池安装位置”？\n4.上一条中的充电宝是否受到制作规范手册中S3的“电池需稳定安装在电池架上”的限制？若受到，是否需要将充电宝固定在笔记本上？\n另外，规则答疑#469中官方回答是“如有自定义终端需进行展示”，那么：\n5.若本次完整形态考核中我队未展示自定义终端，是否影响我队正式比赛时使用自定义终端？",
+    "answer": "1、是的，无需展示数据收发\n2、如为笔记本电脑，可以提供电池相关参数，不用特殊展示\n3、需要提供充电宝、笔记本电脑自带电池的相关参数\n4、如使用充电宝进行供电可不需要使用电池架固定\n5、不影响"
+  },
+  "qa_sha256": "55cb7f22dc7df9b8b2f4fa05c69f01dc7b14f32514e3c6b101c32f3084664185",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "拍摄 RJ45 网口时要演示数据收发吗？",
+      "start": 0,
+      "answer": "1、是的，无需展示数据收发",
+      "kind": "clarification",
+      "evidence": "1、是的，无需展示数据收发",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "内置电池需拆开后盖展示吗？",
+      "start": 14,
+      "answer": "2、如为笔记本电脑，可以提供电池相关参数，不用特殊展示",
+      "kind": "clarification",
+      "evidence": "2、如为笔记本电脑，可以提供电池相关参数，不用特殊展示",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "外接充电宝时要提供哪些电池参数？",
+      "start": 42,
+      "answer": "3、需要提供充电宝、笔记本电脑自带电池的相关参数",
+      "kind": "clarification",
+      "evidence": "3、需要提供充电宝、笔记本电脑自带电池的相关参数",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "充电宝需要用电池架固定吗？",
+      "start": 67,
+      "answer": "4、如使用充电宝进行供电可不需要使用电池架固定",
+      "kind": "clarification",
+      "evidence": "4、如使用充电宝进行供电可不需要使用电池架固定",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u5",
+      "status": "published",
+      "focus": "未展示自定义终端会影响正式比赛使用吗？",
+      "start": 91,
+      "answer": "5、不影响",
+      "kind": "clarification",
+      "evidence": "5、不影响",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 import re
 
 from .agent_tools import Library, compact, pairs, rule_labels
-from .layout import SHARED_BOOKS
+from .layout import allowed_books
 
 
 class RankedLibrary(Library):
@@ -66,7 +66,7 @@ class RankedLibrary(Library):
         if self.index is not None:
             scores, tokens = self.index.search(expanded)
             for k in sorted(scores, key=scores.get, reverse=True):
-                if k.partition(":")[0] not in {event, *SHARED_BOOKS}:
+                if k.partition(":")[0] not in allowed_books(event):
                     continue
                 dest = self.anchor(k)
                 if dest not in dense:
@@ -107,6 +107,15 @@ class RankedLibrary(Library):
                 "参数|尺寸|重量|功率|电压|容量|数量|表格", query
             ):
                 rank += 0.08
+            code = key.partition(":")[0]
+            if code == event + "A" and re.search(
+                "考核|技术评审|展示细则|评分|必做项|选做项", query
+            ):
+                rank += 0.65
+            if code == event + "P" and re.search(
+                "报名|参赛手册|正式队员|获奖|证书|参赛资格", query
+            ):
+                rank += 0.65
             scores[key] = rank
         result = []
         for key in sorted(scores, key=scores.get, reverse=True)[:limit]:

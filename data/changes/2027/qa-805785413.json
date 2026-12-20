@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-805785413",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "805785413",
+    "number": 636,
+    "created_at": "2026-12-03T16:37:08",
+    "question": "1. 关于自定义终端，我们使用的是笔记本电脑，是否到时候直接展示笔记本的接口即可\n2. 关于运算平台，我们所有机器人都没有搭载视觉，雷达等，也就是没有小电脑(minipc)，那么关于这一必做项， 我们该怎么展示",
+    "answer": "1、是的\n2、如无运算平台可不展示"
+  },
+  "qa_sha256": "6fb4ef18d734cad640e886cb78bd51b37b058073868df030bd10402ac0265837",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "使用笔记本作自定义终端时可以直接展示接口吗？",
+      "start": 0,
+      "answer": "1、是的",
+      "kind": "clarification",
+      "evidence": "1、是的",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "未搭载运算平台时如何展示？",
+      "start": 5,
+      "answer": "2、如无运算平台可不展示",
+      "kind": "clarification",
+      "evidence": "2、如无运算平台可不展示",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": []
+    }
+  ]
+}

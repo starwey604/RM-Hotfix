@@ -1,0 +1,13 @@
+{
+  "fingerprint": "ff7a0fda6a091c571910659db941f2c5edf8f45ad1fc5861cb9890ec635db773",
+  "notes": [
+    {
+      "refs": [
+        "98.u1"
+      ],
+      "text": "重装机器人输出方向与装配方向的机器人竞技奖获奖人数相互独立。",
+      "tone": "info"
+    }
+  ],
+  "omitted": []
+}

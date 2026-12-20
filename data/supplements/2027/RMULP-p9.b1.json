@@ -1,0 +1,18 @@
+{
+  "fingerprint": "457f61142fbbaded5a305c842514cf4fa7a201d435f5f2559ec6b5c5458aba74",
+  "notes": [
+    {
+      "refs": [
+        "162.u1"
+      ],
+      "text": "正式队员均有获奖资格，人员以最终提交的报名参赛名单为准。",
+      "tone": "info"
+    }
+  ],
+  "omitted": [
+    {
+      "ref": "98.u2",
+      "reason": "正式队员人数与表格一致。"
+    }
+  ]
+}

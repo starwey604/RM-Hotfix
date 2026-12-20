@@ -34,7 +34,7 @@ assert.equal(
 )
 assert.equal(stats.views.all.totals.question, index.changes.length)
 assert(read('updates.html').includes('更新动态'))
-assert.equal(updates.feeds.length, 6)
+assert.equal(updates.feeds.length, Object.keys(manuals).length + 2)
 for (const feed of updates.feeds) assert(read(feed.path.slice(1)).includes('<rss version="2.0">'))
 assert(read('versions.html').includes('历史版本对比'))
 const history = JSON.parse(read('versions/index.json')).pairs
@@ -60,14 +60,16 @@ for (const [code, file] of Object.entries(index.books)) {
   const book = JSON.parse(read(file.path))
   const base = index.season + '/' + manuals[code].slug
   for (const page of book.pages) {
-    const path = base + '/pages/' + (page.printed_page ?? 0)
+    const path =
+      base + (page.post_id ? '/posts/' + page.post_id : '/pages/' + (page.printed_page ?? 0))
     pagePaths.push('/' + path)
     const html = read(path + '.html')
     assert(html.includes('<article') && html.includes(book.code))
     if (!['cover', 'contents', 'back'].includes(page.blocks[0].type)) {
       for (const b of page.blocks) assert(html.includes('id="block-' + b.id + '"'), b.id)
     } else assert(html.includes(page.image))
-    images.push('/' + page.image)
+    if (page.image) images.push('/' + page.image)
+    else assert(page.url && html.includes(page.url))
   }
   for (const [id, rule] of Object.entries(book.rules)) {
     const html = read(base + '/rules/' + id + '.html')
@@ -224,7 +226,7 @@ try {
     await p.locator('.comparison').count(),
     stats.views.RMUL.conflicts.total + stats.views.RMUL.conflicts.possible,
   )
-  await p.getByRole('combobox').selectOption('RMUP')
+  await p.getByRole('combobox', { name: '筛选赛项与手册' }).selectOption('RMUP')
   await p.waitForURL('**/conflicts?scope=RMUP#doubts')
   await p.locator('#tab-doubts[aria-current]').waitFor()
   await selectGroup(/本站待核实/)
@@ -261,7 +263,7 @@ try {
     .filter({ hasText: stats.views.all.rankings.question_other[0].name })
     .first()
     .waitFor()
-  const statsScope = p.getByRole('combobox')
+  const statsScope = p.getByRole('combobox', { name: '筛选赛项与手册' })
   await statsScope.selectOption('RMU')
   assert.equal(
     await p.locator('.stat-metrics strong').first().innerText(),
@@ -505,6 +507,48 @@ try {
   assert(await p.evaluate(() => document.documentElement.scrollWidth <= 390))
   await open('/2027/rmuc/rules/R31')
   await shot('mobile')
+  const rail = p.getByRole('navigation', { name: '手册' })
+  assert.equal(await rail.getByRole('link').count(), 8)
+  assert.equal(await rail.locator('select').count(), 0)
+  assert(await rail.evaluate((el) => el.scrollWidth > el.clientWidth))
+  const pos = await rail.boundingBox()
+  const x = pos.x + pos.width - 30,
+    y = pos.y + pos.height / 2
+  await p.mouse.move(x, y)
+  await p.mouse.down()
+  await p.mouse.move(x - 240, y, { steps: 8 })
+  await p.mouse.up()
+  assert(await rail.evaluate((el) => el.scrollLeft > 100))
+  assert(p.url().includes('/rmuc/rules/R31'))
+  await rail.hover()
+  await p.mouse.wheel(0, 350)
+  await p.waitForFunction(() => document.querySelector('.manual-rail').scrollLeft > 300)
+  await rail.getByRole('link', { name: 'RMUL 参赛手册' }).click()
+  await p.waitForURL('**/rmul-participant/pages/1')
+  await jump(13)
+  await p.locator('[data-block="p13.b4"] .footnote').waitFor()
+  await rail.getByRole('link', { name: 'RMUL 技术评审' }).click()
+  await p.waitForURL('**/rmul-assessment/posts/2290105')
+  await p.getByRole('spinbutton').fill('2')
+  await p.getByRole('spinbutton').press('Enter')
+  await p.waitForURL('**/rmul-assessment/posts/1970940')
+  assert.equal(await p.getByText('原页', { exact: true }).count(), 0)
+  await p.locator('.bbs-paper td[rowspan]:not([rowspan="1"])').first().waitFor()
+  await p.getByRole('button', { name: '查看答疑 #469', exact: true }).click()
+  await p.locator('aside.reveal [data-qa="469"][open]').waitFor()
+  await p.keyboard.press('Escape')
+  await open('/2027/rmuc-participant/pages/7?block=p7.b5')
+  await p.locator('[data-block="p7.b5"] .reading-note').first().waitFor()
+  await open('/2027/rmuc-assessment/posts/1971755?block=p1971755.b31')
+  await p.locator('[data-block="p1971755.b31"] .reading-note').first().waitFor()
+  assert(
+    await rail.evaluate((el) => {
+      const active = el.querySelector('.current').getBoundingClientRect(),
+        bounds = el.getBoundingClientRect()
+      return active.left >= bounds.left && active.right <= bounds.right
+    }),
+  )
+  await shot('assessment-mobile')
   await p.evaluate(async (sources) => {
     for (const src of sources) {
       const img = new Image()

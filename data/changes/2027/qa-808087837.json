@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-808087837",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "808087837",
+    "number": 754,
+    "created_at": "2026-12-17T17:28:30",
+    "question": "空中系统完整形态考核，是否可以在目标装甲板上方放一个飞镖引导灯作为辅助识别的标志物？",
+    "answer": "可以，但需注意引导灯的布置应符合正式比赛的实际场地条件"
+  },
+  "qa_sha256": "9122a4042ccb034b36e94f6ebea612c84e5c92f929494b8b18ad36d5ad5d70e3",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "能否在目标装甲板上方布置飞镖引导灯辅助识别？",
+      "start": 0,
+      "answer": "可以，但需注意引导灯的布置应符合正式比赛的实际场地条件",
+      "kind": "clarification",
+      "evidence": "可以，但需注意引导灯的布置应符合正式比赛的实际场地条件",
+      "primary_target": {
+        "book": "RMUCA",
+        "block": "p1971755.b31",
+        "base_pdf_md5": "6dc349b8509d152d164ba956dfb6b6c9",
+        "target_sha256": "b368e4cf28be26f922bf331d63a9695a2fe6d187dda975d8bd7468f187eb4793"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -149,6 +149,19 @@ export function Paper({ book, page, focus, zoom, raw, showNotes }: PaperProps) {
     }
   }
 
+  function articleText(text: string, p: Page) {
+    if (!p.url) return text
+    return text.split('〔示意图见原帖〕').map((piece, i) => (
+      <Fragment key={i}>
+        {i > 0 && (
+          <a className="bbs-diagram" target="_blank" rel="noopener" href={p.url}>
+            查看原帖示意图 ↗
+          </a>
+        )}
+        {piece}
+      </Fragment>
+    ))
+  }
   function content(b: Block, p: Page) {
     if (b.type === 'heading')
       return <h2 className={'h' + pathFor(book, b.section).at(-1)?.level}>{b.text}</h2>
@@ -180,7 +193,7 @@ export function Paper({ book, page, focus, zoom, raw, showNotes }: PaperProps) {
                 <tr key={i}>
                   {row.map((cell) => (
                     <td key={cell.col} rowSpan={cell.rowspan} colSpan={cell.colspan}>
-                      {cell.text}
+                      {articleText(cell.text, p)}
                     </td>
                   ))}
                 </tr>
@@ -196,7 +209,7 @@ export function Paper({ book, page, focus, zoom, raw, showNotes }: PaperProps) {
             {b.label}
           </Link>
         )}
-        {b.text}
+        {articleText(b.text, p)}
       </>
     )
   }
@@ -210,12 +223,20 @@ export function Paper({ book, page, focus, zoom, raw, showNotes }: PaperProps) {
         <Original page={page} focus={focus} />
       ) : (
         parts.map(({ source, blocks }) => (
-          <div className="paper" key={source.pdf_page}>
+          <div className={source.url ? 'paper bbs-paper' : 'paper'} key={source.pdf_page}>
             <div className="running">
               <span>
-                {book.code} {season}　{book.title}
+                {book.code.slice(0, 4)} {season}　{book.title}
               </span>
-              <i>{book.version}</i>
+              <i>
+                {source.url ? (
+                  <a href={source.url} target="_blank" rel="noopener">
+                    官方原帖 <ArrowUpRight size={14} />
+                  </a>
+                ) : (
+                  book.version
+                )}
+              </i>
             </div>
             {source !== page ? (
               <Link className="from-page" {...destination(book, source.pdf_page, blocks[0].id)}>
@@ -248,7 +269,11 @@ export function Paper({ book, page, focus, zoom, raw, showNotes }: PaperProps) {
               )
             })}
             <footer>
-              <span>{book.source.date} 发布</span>
+              <span>
+                {source.updated_at
+                  ? source.updated_at.slice(0, 10) + ' 更新（UTC）'
+                  : book.source.date + ' 发布'}
+              </span>
               <span>{source.printed_page}</span>
             </footer>
           </div>

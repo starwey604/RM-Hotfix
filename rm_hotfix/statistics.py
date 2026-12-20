@@ -52,7 +52,7 @@ def aggregate(rows, scope):
             monday = (day - timedelta(days=day.weekday())).isoformat()
             weekly.setdefault(monday, []).append(row["id"])
         for target in row["targets"]:
-            if scope in ("RMU", "RMUP") and target["book"] != scope:
+            if scope not in ("all", "RMUC", "RMUL") and target["book"] != scope:
                 continue
             series = kind if target["numbered"] else kind + "_other"
             groups = [(series, target["key"], target["name"])]

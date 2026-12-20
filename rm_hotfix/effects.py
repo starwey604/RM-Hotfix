@@ -50,14 +50,14 @@ def check_evidence(effect, available, blocks):
             pos = (code, snap["md5"], ref["block"])
             if pos not in blocks or ref["quote"] not in blocks[pos]["text"]:
                 raise ValueError(f"{key} 手册引文不匹配")
-            scopes.update(["RMUC", "RMUL"] if code in ("RMU", "RMUP") else [code])
+            scopes.update(["RMUC", "RMUL"] if code in ("RMU", "RMUP") else [code[:4]])
             matched |= pos == primary
             label = f"{code} {snap['version']} · {ref['block']}"
         citations.append({"event": event["id"], "label": label, "quote": ref["quote"]})
     if not matched or primary not in blocks:
         raise ValueError("主位置必须有正式修订单元或换版手册作为依据")
-    if primary[0] in ("RMUC", "RMUL"):
-        scopes &= {primary[0]}
+    if primary[0][:4] in ("RMUC", "RMUL"):
+        scopes &= {primary[0][:4]}
     if not set(effect["competitions"]) <= scopes:
         raise ValueError("来源无法支持该适用赛项")
     return citations

@@ -1,0 +1,99 @@
+{
+  "season": 2027,
+  "from": "V1.0.0",
+  "to": "V1.1.0",
+  "manuals": [
+    {
+      "event": "RMUC",
+      "kind": "participant",
+      "title": "参赛手册",
+      "page": "https://bbs.robomaster.com/wiki/20204847/1969149?source=7",
+      "version": "V1.0.0",
+      "date": "2026-10-15",
+      "name": "RoboMaster 2027 机甲大师超级对抗赛参赛手册V1.0.0（20261015）.pdf",
+      "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/e6b4f4bbb6db4f6a8b05dac2407e49ef1792056738415/RoboMaster%202027%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV1.0.0%EF%BC%8820261015%EF%BC%89.pdf",
+      "md5": "5ef9fcc4938723ce3db7aed3fe4501c6",
+      "size": 1196653,
+      "versions": [
+        "V1.1.0",
+        "V1.0.0"
+      ],
+      "file": "RMUC-participant-V1.0.0-5ef9fcc4938723ce3db7aed3fe4501c6.pdf",
+      "code": "RMUCP",
+      "rule_count": 9,
+      "contents": [
+        3,
+        5
+      ]
+    },
+    {
+      "event": "RMUL",
+      "kind": "participant",
+      "title": "参赛手册",
+      "page": "https://bbs.robomaster.com/wiki/20204847/1969150?source=7",
+      "version": "V1.0.0",
+      "date": "2026-10-15",
+      "name": "RoboMaster 2027 机甲大师高校联盟赛参赛手册V1.0.0（20261015）.pdf",
+      "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/4b00d5379a0c43bc8903f30fe58b9a2e1792049443405/RoboMaster%202027%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV1.0.0%EF%BC%8820261015%EF%BC%89.pdf",
+      "md5": "b51b4a5839401dbc334531d0409b3d15",
+      "size": 1130880,
+      "versions": [
+        "V1.1.0",
+        "V1.0.0"
+      ],
+      "file": "RMUL-participant-V1.0.0-b51b4a5839401dbc334531d0409b3d15.pdf",
+      "code": "RMULP",
+      "rule_count": 9,
+      "contents": [
+        3,
+        4
+      ]
+    },
+    {
+      "event": "RMUC",
+      "kind": "participant",
+      "title": "参赛手册",
+      "page": "https://bbs.robomaster.com/wiki/20204847/1969149?source=7",
+      "version": "V1.1.0",
+      "date": "2026-12-17",
+      "name": "RoboMaster 2027 机甲大师超级对抗赛参赛手册V1.1.0（20261217）.pdf",
+      "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/7100a691a123420ba7cb9b5545f6da741797492337585/RoboMaster%202027%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV1.1.0%EF%BC%8820261217%EF%BC%89.pdf",
+      "md5": "c84ebb8c1e330e2a063c43e7be5b7627",
+      "size": 1184303,
+      "versions": [
+        "V1.1.0",
+        "V1.0.0"
+      ],
+      "file": "RMUC-participant-V1.1.0-c84ebb8c1e330e2a063c43e7be5b7627.pdf",
+      "code": "RMUCP",
+      "rule_count": 9,
+      "contents": [
+        3,
+        5
+      ]
+    },
+    {
+      "event": "RMUL",
+      "kind": "participant",
+      "title": "参赛手册",
+      "page": "https://bbs.robomaster.com/wiki/20204847/1969150?source=7",
+      "version": "V1.1.0",
+      "date": "2026-12-17",
+      "name": "RoboMaster 2027 机甲大师高校联盟赛参赛手册V1.1.0（20261217）.pdf",
+      "url": "https://hz-rm-bbs-web-prod.oss-cn-hangzhou.aliyuncs.com/51ab89d1062c41a69fe8a54eefaf6d0c1797496328642/RoboMaster%202027%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E8%81%94%E7%9B%9F%E8%B5%9B%E5%8F%82%E8%B5%9B%E6%89%8B%E5%86%8CV1.1.0%EF%BC%8820261217%EF%BC%89.pdf",
+      "md5": "4b954ef55ed6812acb7c9bc1886dca66",
+      "size": 1131167,
+      "versions": [
+        "V1.1.0",
+        "V1.0.0"
+      ],
+      "file": "RMUL-participant-V1.1.0-4b954ef55ed6812acb7c9bc1886dca66.pdf",
+      "code": "RMULP",
+      "rule_count": 9,
+      "contents": [
+        3,
+        4
+      ]
+    }
+  ]
+}

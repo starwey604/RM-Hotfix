@@ -28,7 +28,7 @@ export function CoverageHint({ number }: { number: number }) {
   const message = awaiting.includes(number)
     ? '待官方明确，暂未收录到手册。'
     : skipped.includes(number)
-      ? '复核后已跳过，未纳入四本手册。'
+      ? '复核后已跳过，未纳入手册或评审细则。'
       : partial.includes(number)
         ? '已收录部分问点，其他问点仍待补证。'
         : unreviewed.includes(number)

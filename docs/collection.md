@@ -28,7 +28,7 @@ python -m rm_hotfix.fetch_qa --answer-images
 
 ## 官方手册同步
 
-从 [RoboMaster 资料中心](https://bbs.robomaster.com/wiki/20204847) 自动发现 RMUC、RMUL 赛季页面，分别查找正式中文版比赛规则手册和机器人制作规范手册，并从独立的 [RMU 通信协议页面](https://bbs.robomaster.com/wiki/20204847/1969151?source=7) 获取协议。手册同步和答疑采集都只依赖 Python 标准库。
+从 [RoboMaster 资料中心](https://bbs.robomaster.com/wiki/20204847) 自动发现 RMUC、RMUL 赛季页面，分别查找正式中文版比赛规则手册、参赛手册和机器人制作规范手册，并从独立的 [RMU 通信协议页面](https://bbs.robomaster.com/wiki/20204847/1969151?source=7) 获取协议。手册同步和答疑采集都只依赖 Python 标准库。
 
 ```sh
 # 仅查看最新赛季的版本和直链，不下载
@@ -42,9 +42,20 @@ python -m rm_hotfix.fetch_manuals --season 2027
 ```
 
 - 默认按资料中心目录的最高赛季年份查找。若新赛季只发布了部分文件，脚本会报错，避免混用不同赛季。可用 `--season` 指定已发布的赛季。
-- 按附件名称、赛事和手册种类筛选，按三段版本号数值选择最高版本，同版本取文件名日期最新的一份。范围不含英文版、前瞻版和参赛手册。自 2026 赛季起，资料中心应包含独立的 RMU 通信协议页，缺失时停止更新。资料中心页面结构和文件命名变化可能需要调整脚本。
-- 默认清单位于 `data/manuals/<赛季>/latest.json`，可用 `--output` 更换根目录。用 `manuals` 中的 `event` 和 `kind` 查找对应赛项的 `rules` 或 `specs`。通信协议使用 `event=RMU` 和 `kind=protocol`，解析器与答疑的手册代号为 `RMUP`，供两赛项共用。每条提供官网页、PDF 地址、版本、日期、该页列出的版本号、文件大小、MD5 和相对清单的文件路径。
+- 按附件名称、赛事和手册种类筛选，按三段版本号数值选择最高版本，同版本取文件名日期最新的一份。范围不含英文版和前瞻版。自 2027 赛季起同时采集 RMUC、RMUL 正式参赛手册，按赛项分别维护。自 2026 赛季起，资料中心应包含独立的 RMU 通信协议页，缺失时停止更新。资料中心页面结构和文件命名变化可能需要调整脚本。
+- 默认清单位于 `data/manuals/<赛季>/latest.json`，可用 `--output` 更换根目录。用 `manuals` 中的 `event` 和 `kind` 查找对应赛项的 `rules`、`participant` 或 `specs`。通信协议使用 `event=RMU` 和 `kind=protocol`，解析器与答疑的手册代号为 `RMUP`，供两赛项共用。每条提供官网页、PDF 地址、版本、日期、该页列出的版本号、文件大小、MD5 和相对清单的文件路径。
 - 脚本按资料中心提供的大小、MD5 和 PDF 文件头校验下载，复用已校验的本地文件。清单变化时归档旧清单并保留旧 PDF。首次运行只下载各类最新版。清单的 `saved_at` 表示清单写入时间，不代表手册生效时间。
+
+### 技术评审网页
+
+```sh
+python -m rm_hotfix.fetch_bbs --season 2027
+diff -ru data/bbs/2027 .cache/bbs/2027
+```
+
+从资料中心目录发现对应赛项的帖子，排除规则文件下载页。逐篇核对编号和标题，忽略空帖与仅含「后续更新」的占位帖。输出[结构化正文和表格](book-format.md#bbs-技术评审)，无需登录。默认只写入 `.cache/bbs/<赛季>/`。可用 `--output` 指定其他根目录。
+
+核对新增、下线、时间戳与正文后，将需要更新的快照复制到 `data/bbs/2027/`，在 `rm_hotfix/layout.py` 更新对应的摘要。先在独立工作区解析新资料，按[换版流程](updates.md#新手册到达时)检查受影响的答疑、补充和事件。日常离线构建只读已固定快照。
 
 ### 指定历史版本
 

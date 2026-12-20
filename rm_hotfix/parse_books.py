@@ -8,11 +8,19 @@ from collections import Counter
 
 from jsonschema import Draft202012Validator
 
+from .fetch_bbs import compile_book
 from .layout import BASE, layout
 from .pdf_assets import CACHE, PDFS, ROOT, sources
 
 OUT = ROOT / "data/books"
-CONTENTS = {"RMUP": (3, 3), "RMUC": (4, 12), "RMUL": (4, 9), "RMU": (3, 9)}
+CONTENTS = {
+    "RMUCP": (3, 5),
+    "RMULP": (3, 4),
+    "RMUP": (3, 3),
+    "RMUC": (4, 12),
+    "RMUL": (4, 9),
+    "RMU": (3, 9),
+}
 CAP = re.compile(r"^((?:图|表)\s*\d+-\d+|附录图\s*\d+)")
 RULE = re.compile(r"^([RS]\d+)\b")
 
@@ -473,9 +481,16 @@ def parse(code, m, raw, *, season=2027, contents=None, charts=CHARTS):
 
 def main():
     validator = Draft202012Validator(load(ROOT / "schemas/book-v1.schema.json"))
+    OUT.mkdir(parents=True, exist_ok=True)
+    for code in ("RMUCA", "RMULA"):
+        book = compile_book(ROOT / "data/bbs/2027" / f"{code}.json")
+        validator.validate(book)
+        (OUT / f"{code}.json").write_text(
+            json.dumps(book, ensure_ascii=False, indent=2) + "\n", encoding="utf8"
+        )
     for code, m in sources().items():
         if m["md5"] != BASE[code]:
-            raise ValueError("此版解析器只支持已核对的 2027 V1.0.0，需复核版面和目录")
+            raise ValueError("此版解析器只支持已核对的 2027 版本，需复核版面和目录")
         raw = layout(PDFS / m["file"], code)
         book = parse(code, m, raw)
         validator.validate(book)

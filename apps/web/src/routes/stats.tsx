@@ -356,7 +356,7 @@ function Dashboard({ scope }: { scope: Scope }) {
   const undated = rows.filter((r) => !r.day)
   const effects = rows.filter((r) => r.kind === 'effect')
   const editions = rows.filter((r) => r.kind === 'manual')
-  const [other, setOther] = useState(scope === 'RMUP')
+  const [other, setOther] = useState(['RMUP', 'RMUCA', 'RMULA'].includes(scope))
   const rank = view.rankings
   return (
     <>
@@ -459,12 +459,13 @@ function Dashboard({ scope }: { scope: Scope }) {
               (b) =>
                 scope === 'all' ||
                 scope === b.code ||
-                (['RMUC', 'RMUL'].includes(scope) && ['RMU', 'RMUP'].includes(b.code)),
+                (['RMUC', 'RMUL'].includes(scope) &&
+                  (['RMU', 'RMUP'].includes(b.code) || b.code.startsWith(scope))),
             )
             .map((b) => (
               <a key={b.id} href={b.source.url}>
                 {manuals[b.code].title}
-                <b>{b.version}</b>
+                <b>{b.source.kind ? 'BBS' : b.version}</b>
                 <ArrowUpRight />
               </a>
             ))}

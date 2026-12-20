@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801857004",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "801857004",
+    "number": 332,
+    "created_at": "2026-11-05T17:33:33",
+    "question": "重装发射机构完整形态考核时要交的电气隔离原理图，考核有没有什么具体的要求，比如说必须要做信号隔离，DCDC隔离，防反击，防倒灌，缓启动之类的",
+    "answer": "需要考虑满足检录要求。"
+  },
+  "qa_sha256": "0e87a8ac9f4a9b811af1e5e8ed3b4916dce9a9ec3e8623d6cc0249a95f85bda0",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装发射机构电气隔离方案要考虑什么要求？",
+      "start": 0,
+      "answer": "需要考虑满足检录要求。",
+      "kind": "clarification",
+      "evidence": "需要考虑满足检录要求。",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": []
+    }
+  ]
+}

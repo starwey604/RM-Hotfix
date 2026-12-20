@@ -9,9 +9,13 @@ BASE = {
     "RMUL": "d75e932a7d69dd2fa53906dfc67512be",
     "RMU": "39175fdc1c263b10ec44727c5689c329",
     "RMUP": "1ce2ec4322d6eb989122f6b651ef96a1",
+    "RMUCP": "c84ebb8c1e330e2a063c43e7be5b7627",
+    "RMULP": "4b954ef55ed6812acb7c9bc1886dca66",
+    "RMUCA": "6dc349b8509d152d164ba956dfb6b6c9",
+    "RMULA": "2bb6aaef3011f1750ba2196167d78657",
 }
 SHARED_BOOKS = ("RMU", "RMUP")
-COUNTS = {"RMUC": 64, "RMUL": 47, "RMU": 160, "RMUP": 0}
+COUNTS = {"RMUCP": 9, "RMULP": 9, "RMUC": 64, "RMUL": 47, "RMU": 160, "RMUP": 0}
 
 
 def layout(pdf, code, *, rule_count=None, split_footer=False):
@@ -75,3 +79,9 @@ def layout(pdf, code, *, rule_count=None, split_footer=False):
     if any(p["printed_page"] is None for p in pages[1:]):
         raise ValueError(f"{code} 页码检查未通过")
     return {"fonts": fonts, "pages": pages, "starts": starts}
+
+
+def allowed_books(event):
+    if event not in ("RMUC", "RMUL"):
+        raise ValueError("未知赛项")
+    return (event, *SHARED_BOOKS, event + "P", event + "A")

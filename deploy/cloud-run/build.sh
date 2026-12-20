@@ -11,7 +11,7 @@ mkdir "$stage"/{books,rm_hotfix,embeddings}
 cp "$dir"/{Dockerfile,instructions.md} "$stage/"
 cp -r schemas "$stage/"
 cp rm_hotfix/*.py "$stage/rm_hotfix/"
-cp data/books/{RMUC,RMUL,RMU,RMUP}.json "$stage/books/"
+cp data/books/{RMUC,RMUL,RMU,RMUP,RMUCP,RMULP,RMUCA,RMULA}.json "$stage/books/"
 cp .cache/embeddings/bge-small-zh-v1.5/{model.onnx,tokenizer.json} "$stage/embeddings/"
 for index in .cache/embeddings/bge-small-zh-v1.5/*.npz; do
     if [[ -f "$index" ]]; then cp "$index" "$stage/embeddings/"; fi

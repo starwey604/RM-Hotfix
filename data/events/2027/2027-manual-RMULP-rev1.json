@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "manual-RMULP",
+  "revision": 1,
+  "id": "2027-manual-RMULP-rev1",
+  "type": "baseline",
+  "published_at": "2026-12-20T14:45:19Z",
+  "snapshot": {
+    "book": "RMULP",
+    "version": "V1.1.0",
+    "md5": "4b954ef55ed6812acb7c9bc1886dca66"
+  }
+}

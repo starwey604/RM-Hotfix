@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-805785535",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "805785535",
+    "number": 643,
+    "created_at": "2026-12-03T16:39:15",
+    "question": "1.如果准备了两套不一样体系的无人机，可否分别参加完整形态考核？\n2.如果1允许，最后的完整形态考核的评分应该如何计算",
+    "answer": "1、可以、但需满足制作规范等相关要求；\n2、可参考219号问题的回复；"
+  },
+  "qa_sha256": "7fb507d701788fb89e95df8cea1c72df430e5bd8db0ba8f5a6de7eef9e5feb67",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "两套不同体系的空中机器人可以分别参加考核吗？",
+      "start": 0,
+      "answer": "1、可以、但需满足制作规范等相关要求；",
+      "kind": "clarification",
+      "evidence": "1、可以、但需满足制作规范等相关要求；",
+      "primary_target": {
+        "book": "RMUCA",
+        "block": "p1971755.b5",
+        "base_pdf_md5": "6dc349b8509d152d164ba956dfb6b6c9",
+        "target_sha256": "ab6c23d194c2026b35460fecfb9b1fba111a490503497857c0b36442016dfb26"
+      },
+      "related_targets": []
+    }
+  ]
+}

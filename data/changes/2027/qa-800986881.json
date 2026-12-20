@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986881",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "800986881",
+    "number": 162,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "正式队员中3v3是4-18人，请问18个人都会有获奖证书吗，我记得上年是12人",
+    "answer": "请以当前发布的最新参赛手册内容为准，正式队员均有获奖资格，人员以最终提交的报名参赛名单为准。"
+  },
+  "qa_sha256": "333e20f34defbc43e78df38b243238190cf3a8ce877ff616727fbff0526239e4",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "3V3 正式队员的获奖资格以哪份名单为准？",
+      "start": 0,
+      "answer": "请以当前发布的最新参赛手册内容为准，正式队员均有获奖资格，人员以最终提交的报名参赛名单为准。",
+      "kind": "clarification",
+      "evidence": "请以当前发布的最新参赛手册内容为准，正式队员均有获奖资格，人员以最终提交的报名参赛名单为准。",
+      "primary_target": {
+        "book": "RMULP",
+        "block": "p9.b1",
+        "base_pdf_md5": "4b954ef55ed6812acb7c9bc1886dca66",
+        "target_sha256": "5c5a0b45ede96dad3bf82c81bd4e68e0cc1b95dfce1ff070104dc39614845659"
+      },
+      "related_targets": [
+        {
+          "book": "RMULP",
+          "block": "p8.b5",
+          "base_pdf_md5": "4b954ef55ed6812acb7c9bc1886dca66",
+          "target_sha256": "6341a50d2c2a36a89b324a5181b064cb341f012ee117525b6afa591327ad724a"
+        }
+      ]
+    }
+  ]
+}

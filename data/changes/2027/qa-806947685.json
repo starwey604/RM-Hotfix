@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-806947685",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "806947685",
+    "number": 682,
+    "created_at": "2026-12-10T17:19:51",
+    "question": "RMUL 2027完整形态考核细则中，1.哨兵机器人展示细则序号1和序号2是否要求全自动   2.佐证材料是否允许等同装甲板大小复写纸  3.当前RMUL 2027完整形态考核细则前言中提到具体拍摄细则以考核须知更新为准，请问拍摄细则具体更新日期可以提供吗",
+    "answer": "1、是的；2、只要能够清晰准确展示命中情况即可，包括但不限于复写纸；3、暂未确定"
+  },
+  "qa_sha256": "9525047772816bd2395198305e9866d9690b5efb660823586cfe7a39d814d9ed",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "哨兵展示第 1、2 项是否要求全自动？",
+      "start": 0,
+      "answer": "1、是的；",
+      "kind": "clarification",
+      "evidence": "1、是的；",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b21",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "0bd7e9b723133aff0e36ac4e75c81b878b2ead94cfd28be20833c247a6fe4e9f"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "能否用复写纸证明命中情况？",
+      "start": 5,
+      "answer": "2、只要能够清晰准确展示命中情况即可，包括但不限于复写纸；",
+      "kind": "clarification",
+      "evidence": "2、只要能够清晰准确展示命中情况即可，包括但不限于复写纸；",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b21",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "0bd7e9b723133aff0e36ac4e75c81b878b2ead94cfd28be20833c247a6fe4e9f"
+      },
+      "related_targets": []
+    }
+  ]
+}

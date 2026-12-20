@@ -1,12 +1,12 @@
 # RM-Hotfix
 
-将 RoboMaster 中文规则手册解析为可检索、可追溯的 JSON，在对应条款和表格下展示可追溯的[答疑补充](docs/supplements.md)。当前固定版本为 RMUC、RMUL 2027 比赛规则手册、共用的机器人制作规范手册和通信协议 V1.0.0，共 388 页、348 个目录节点、271 个编号条款。
+将 RoboMaster 中文规则手册解析为可检索、可追溯的 JSON，在对应条款和表格下展示可追溯的[答疑补充](docs/supplements.md)。2027 赛季收录 RMUC、RMUL 比赛规则、机器人制作规范和通信协议 V1.0.0，以及两本参赛手册 V1.1.0。六册共 453 页、413 个目录节点、289 个编号条款。另收录 [BBS 技术评审](docs/collection.md#技术评审网页) 9 篇、19 张表。
 
 [服务器到前端的发布流程](docs/workflow.md) · [人工复核指南](docs/review.md) · [Cloud Run 每日任务](docs/cloud-run.md) · [实测结果](eval/2027/README.md) · [手册数据格式](docs/book-format.md) · [采集和更新](docs/collection.md) · [更新统计与换版设计](docs/updates.md) · [手册 Schema](schemas/book-v1.schema.json) · [答疑快照](schemas/qa-v1.schema.json) · [单元级注释](schemas/change-v3.schema.json)
 
 ## 收录说明
 
-[官方公示](https://qingflow.com/appView/g79clgn1kk02/shareView/g79clh9dkk02)按快照实有条目计数。一个问点已收录就计一条，同题不重复计数。2026-12-20 公示 760 条，收录 645 条。其余 115 条包括整题疑惑 16 条、待官方明确 14 条、本站待核实 18 条和[已跳过 67 条](docs/skipped-sources.md)（如技术评审、报名流程或重复提交）。
+[官方公示](https://qingflow.com/appView/g79clgn1kk02/shareView/g79clh9dkk02)按快照实有条目计数。一个问点已收录就计一条，同题不重复计数。2026-12-20 公示 760 条，收录 680 条。其余 80 条包括整题疑惑 16 条、待官方明确 19 条、本站待核实 21 条和[已跳过 24 条](docs/skipped-sources.md)（如重复提交或技术支持）。
 
 「异常答疑」集中展示本站待核实、疑惑答复（无正文或官方要求补充说明）和冲突答复。仅部分问点有疑惑的仍计入收录，冲突按争议点分组。在更新动态输入 `#编号` 可查收录状态，也可[提交核实依据](CONTRIBUTING.md)。
 
@@ -48,12 +48,12 @@ pnpm --dir apps/web install --frozen-lockfile
 pnpm --dir apps/web dev
 ```
 
-首页展示 RMUC 比赛规则手册封面。按 Ctrl+K 或 ⌘K 搜索四本手册，点击条款编号即可打开可分享的独立链接。方向键翻页，数字输入框按印刷页码跳转，0 对应封面。书签按浏览器和手册版本保存在本地。
+首页展示 RMUC 比赛规则手册封面。左右滑动顶部导航可切换手册和评审原帖。按 Ctrl+K 或 ⌘K 搜索全部资料，点击条款编号即可打开可分享的独立链接。方向键翻页，数字输入框按印刷页码跳转，比赛规则、制作规范和通信协议从 0 开始，参赛手册从 1 开始。书签按浏览器和手册版本保存在本地。
 
 | 示例路径 | 展示内容 |
 | --- | --- |
 | `/updates` | 更新动态、基础统计、历史答疑和 RSS 订阅 |
-| `/versions` | [2026 历史版本对比](docs/updates.md#第三阶段使用指南)、原页核对与答疑迁移样本 |
+| `/versions` | [2026、2027 历史版本对比](docs/updates.md#第三阶段使用指南)、原页核对与答疑迁移样本 |
 | `/stats` | 每周动态、活动日历、答疑分布、变动排行、生效依据和异常答疑 |
 | `/conflicts` | 异常答疑，默认显示本站待核实条目，支持按赛项和手册筛选 |
 | `/conflicts#conflicts` | 冲突答复、后续澄清和对应条款 |
@@ -63,6 +63,10 @@ pnpm --dir apps/web dev
 | `/2027/rmuc/pages/27?block=p28.b5&qa=142` | 表 3-7 下的起飞与通信补充，定位到答疑 #142 |
 | `/2027/rmuc/rules/R31` | 超级对抗赛操作间规范和答疑 #580 |
 | `/2027/rmul/rules/R31` | 高校联盟赛同编号条款及跨页判罚 |
+| `/2027/rmuc-participant/pages/7?block=p7.b5&qa=40` | 超级对抗赛报名条件与主奖项范围 |
+| `/2027/rmul-participant/pages/13?block=p13.b4&qa=38` | 联盟赛甲级队伍参赛资格 |
+| `/2027/rmuc-assessment/posts/1971755?block=p1971755.b31&qa=292` | 空中系统完整形态考核评分 |
+| `/2027/rmul-assessment/posts/1970940?block=p1970940.b12&qa=469` | 联盟赛制作规范展示与自定义终端 |
 | `/2027/specs/rules/S153` | 机器人制作规范及关联答疑 |
 | `/2027/protocol/pages/46?block=p47.b17` | 通信协议表 2-1，键鼠输入指令的 QoS 和频率 |
 | `/2027/rmuc/pages/28?block=p29.b10` | 印刷第 28 页，定位到自定义终端段落 |
@@ -84,7 +88,8 @@ pnpm --dir apps/web preview
 | `apps/web/` | 阅读器源码、静态构建配置、pnpm 锁文件和浏览器测试 | 是 |
 | `rm_hotfix/` | 轻流答疑、手册下载、PDF 版面提取、结构解析与构建入口 | 是 |
 | `schemas/` | 版本化 JSON Schema，供数据生产者和前端共用 | 是 |
-| `data/manuals/2027/` | [固定清单](data/manuals/2027/manifest.json)与四份来源 PDF | 清单用 Git，PDF 用 LFS |
+| `data/manuals/2027/` | [固定清单](data/manuals/2027/manifest.json)与[参赛手册历史清单](data/manuals/2027/history.json) | 清单用 Git，8 份 PDF 用 LFS |
+| `data/bbs/2027/` | 两个赛项的技术评审正文与评分表快照 | 是 |
 | `data/manuals/2026/` | [历史清单](data/manuals/2026/history.json)与两版四册原件 | 清单用 Git，8 份 PDF 用 LFS |
 | `data/migrations/2026/` | 按[单元迁移格式](schemas/migration-v1.schema.json)核对的历史样本 | 是 |
 | `eval/2027/` | 参考标注、逐题评分和实验报告 | 是 |
@@ -107,7 +112,7 @@ pnpm --dir apps/web preview
 
 每条答疑可以拆成多个单元，每个发布单元有一个主要位置和最多两个参考位置。主要位置显示注释，参考位置仅提供跳转。阅读器按公示编号分组展示已发布单元及完整问答。
 
-前端只依赖已发布的 `data/assets/`，日常审核通过后，用 `python -m rm_hotfix.events` 预览，核对后加 `--write` 追加事件。运行 `python -m rm_hotfix.effects` 查看待核对来源，按[生效变动复核流程](docs/updates.md#第二阶段使用指南)更新统计依据。将变更、事件和本次复核过的生效记录一起提交。CI 只读构建网页与六个 RSS 源，部署目录为 `apps/web/dist/client/`。在 Python 构建前设置 `RM_HOTFIX_SITE_URL` 为正式站点根地址。参见[事件发布与订阅](docs/updates.md#第一阶段使用指南)。
+前端只依赖已发布的 `data/assets/`，日常审核通过后，用 `python -m rm_hotfix.events` 预览，核对后加 `--write` 追加事件。运行 `python -m rm_hotfix.effects` 查看待核对来源，按[生效变动复核流程](docs/updates.md#第二阶段使用指南)更新统计依据。将变更、事件和本次复核过的生效记录一起提交。CI 只读构建网页与十个 RSS 源，部署目录为 `apps/web/dist/client/`。在 Python 构建前设置 `RM_HOTFIX_SITE_URL` 为正式站点根地址。参见[事件发布与订阅](docs/updates.md#第一阶段使用指南)。
 
 ## 当前边界
 

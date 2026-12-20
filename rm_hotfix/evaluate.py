@@ -5,7 +5,7 @@ from collections import Counter
 from pathlib import Path
 
 from .agent_units import fragments
-from .layout import SHARED_BOOKS
+from .layout import allowed_books
 from .publish import load_books, read, validate_change
 
 
@@ -87,7 +87,7 @@ def validate_reference(case, change, blocks):
             or len(targets) != len(set(targets))
             or any(
                 tuple(key.split(":", 1)) not in blocks
-                or key.partition(":")[0] not in (change["event"], *SHARED_BOOKS)
+                or key.partition(":")[0] not in allowed_books(change["event"])
                 for key in targets
             )
             or (len(targets) > 1 and not unit.get("reason"))

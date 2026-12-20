@@ -22,13 +22,16 @@ for (const code of codes) {
   if (book.id !== index.books[code].id || book.code !== code)
     throw Error('手册与发布索引不一致 ' + code)
   const base = '/' + index.season + '/' + manuals[code].slug
-  for (const page of book.pages) pages.push({ path: base + '/pages/' + (page.printed_page ?? 0) })
+  for (const page of book.pages)
+    pages.push({
+      path: base + (page.post_id ? '/posts/' + page.post_id : '/pages/' + (page.printed_page ?? 0)),
+    })
   for (const id of Object.keys(book.rules)) pages.push({ path: base + '/rules/' + id })
 }
 
 export default defineConfig({
   publicDir: assets,
-  // 答疑更新时可复用四个按内容散列的手册文件。
+  // 答疑更新时可复用按内容散列的手册文件。
   build: {
     rolldownOptions: {
       output: {

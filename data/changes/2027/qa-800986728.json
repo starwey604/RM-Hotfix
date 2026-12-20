@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986728",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "800986728",
+    "number": 9,
+    "created_at": "2026-10-30T18:45:01",
+    "question": "新装甲板的详细数据（尺寸，显示内容\n，固定方式）及借用申请方式何时公布",
+    "answer": "1.预计在12月中下旬公布\n2.借用申请方式将在参赛手册“赛事日程”中所述的“获得裁判系统借用权限”时间点前公布"
+  },
+  "qa_sha256": "90e02dd6d1db0ce58148ff5c6c65eb294c91eb6618143b424e23d43686a34253",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "新装甲板借用申请方式何时公布？",
+      "start": 14,
+      "answer": "2.借用申请方式将在参赛手册“赛事日程”中所述的“获得裁判系统借用权限”时间点前公布",
+      "kind": "clarification",
+      "evidence": "2.借用申请方式将在参赛手册“赛事日程”中所述的“获得裁判系统借用权限”时间点前公布",
+      "primary_target": {
+        "book": "RMULP",
+        "block": "p13.b8",
+        "base_pdf_md5": "4b954ef55ed6812acb7c9bc1886dca66",
+        "target_sha256": "a9f874c58adbc311a35032d3187e3ca26a02a5ef4b147091798dbd25c7955e12"
+      },
+      "related_targets": []
+    }
+  ]
+}

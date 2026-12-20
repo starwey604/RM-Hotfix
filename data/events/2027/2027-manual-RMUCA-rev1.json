@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "manual-RMUCA",
+  "revision": 1,
+  "id": "2027-manual-RMUCA-rev1",
+  "type": "baseline",
+  "published_at": "2026-12-20T14:45:19Z",
+  "snapshot": {
+    "book": "RMUCA",
+    "version": "V2026.12.15",
+    "md5": "6dc349b8509d152d164ba956dfb6b6c9"
+  }
+}

@@ -64,7 +64,13 @@ export function Directory({
         : panel === '条款'
           ? all.filter(
               (h) =>
-                h.book === book && h.block.type === (book.code === 'RMUP' ? 'caption' : 'rule'),
+                h.book === book &&
+                h.block.type ===
+                  (book.source.kind === 'bbs'
+                    ? 'table'
+                    : book.code === 'RMUP'
+                      ? 'caption'
+                      : 'rule'),
             )
           : [],
     [query, panel, book],
@@ -95,7 +101,7 @@ export function Directory({
     <div className={cn('sidebar', open && 'reveal')}>
       <div className="book">
         <div>RoboMaster {season}</div>
-        <span>{book.version}</span>
+        <span>{book.source.kind ? 'BBS' : book.version}</span>
         <button className="mobile icon" aria-label="关闭目录" onClick={close}>
           <X />
         </button>
@@ -143,7 +149,7 @@ export function Directory({
               className={panel === t ? 'on' : ''}
               onClick={() => setPanel(t)}
             >
-              {t === '条款' && book.code === 'RMUP' ? '表格' : t}
+              {t === '条款' && (book.source.kind === 'bbs' || book.code === 'RMUP') ? '表格' : t}
             </button>
           ))}
         </div>
@@ -159,13 +165,17 @@ export function Directory({
             className={cn(
               'hit',
               book === b &&
-                block.id === (query || book.code === 'RMUP' ? focus : active.rule) &&
+                block.id ===
+                  (query || book.source.kind === 'bbs' || book.code === 'RMUP'
+                    ? focus
+                    : active.rule) &&
                 'active',
             )}
             onClick={close}
           >
             <small>
-              {query ? b.code : block.label}　·　第 {p.printed_page} 页
+              {query ? b.code : (block.label ?? pathFor(b, block.section).at(-1)?.title)}　·　第{' '}
+              {p.printed_page} 页
             </small>
             <span>
               {query
@@ -176,14 +186,16 @@ export function Directory({
         ))}
         {!query && panel === '章节' && (
           <>
-            <Link
-              {...destination(book, 1)}
-              className={cn('entry cover', page.pdf_page === 1 && 'active')}
-              onClick={close}
-            >
-              <BookOpen />
-              封面
-            </Link>
+            {!book.source.kind && (
+              <Link
+                {...destination(book, 1)}
+                className={cn('entry cover', page.pdf_page === 1 && 'active')}
+                onClick={close}
+              >
+                <BookOpen />
+                封面
+              </Link>
+            )}
             {book.sections
               .filter((s) => pathFor(book, s.parent).every((t) => expanded.includes(t.id)))
               .map((s) => (
@@ -215,18 +227,20 @@ export function Directory({
                     onClick={close}
                   >
                     <span>{s.title}</span>
-                    <small>{s.page - 1}</small>
+                    <small>{book.pages[s.page - 1].printed_page}</small>
                   </Link>
                 </div>
               ))}
-            <Link
-              {...destination(book, book.pages.length)}
-              className={cn('entry cover', page.pdf_page === book.pages.length && 'active')}
-              onClick={close}
-            >
-              <BookOpen />
-              封底
-            </Link>
+            {!book.source.kind && (
+              <Link
+                {...destination(book, book.pages.length)}
+                className={cn('entry cover', page.pdf_page === book.pages.length && 'active')}
+                onClick={close}
+              >
+                <BookOpen />
+                封底
+              </Link>
+            )}
           </>
         )}
         {!query && panel === '书签' && (

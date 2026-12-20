@@ -29,7 +29,7 @@
       "type": "object", "additionalProperties": false,
       "required": ["book", "md5", "block"],
       "properties": {
-        "book": {"enum": ["RMUC", "RMUL", "RMU", "RMUP"]},
+        "book": {"enum": ["RMUC", "RMUL", "RMU", "RMUP", "RMUCP", "RMULP", "RMUCA", "RMULA"]},
         "md5": {"type": "string", "pattern": "^[a-f0-9]{32}$"},
         "block": {"$ref": "#/$defs/text"}
       }

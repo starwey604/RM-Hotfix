@@ -1,0 +1,1209 @@
+{
+  "season": 2027,
+  "event": "RMUL",
+  "articles": [
+    {
+      "post": "2290105",
+      "title": "RMUL 2027 裁判系统基础测评 Referee System (Basics) Assessment",
+      "updated_at": "2026-12-08T04:10:00.000+00:00",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "一、参与对象："
+        },
+        {
+          "type": "paragraph",
+          "text": "1、RMUL 2027已通过报名审核的队伍："
+        },
+        {
+          "type": "item",
+          "text": "非甲级队伍必做"
+        },
+        {
+          "type": "item",
+          "text": "甲级队伍选做"
+        },
+        {
+          "type": "paragraph",
+          "text": "建议队伍内相关同学均进行裁判系统基础知识学习，便于后续裁判系统借用验收和基础使用。"
+        },
+        {
+          "type": "paragraph",
+          "text": "二、通过条件："
+        },
+        {
+          "type": "paragraph",
+          "text": "以队伍为单位，每支参赛队伍满足对应报名赛项的问卷数量要求后视为环节通过。"
+        },
+        {
+          "type": "paragraph",
+          "text": "1、3V3对抗赛赛项通过标准：至少4份答卷分数达到35分视为通过，答卷填写人须为正式队员，通过的答卷中必须包含一份队长的问卷。"
+        },
+        {
+          "type": "paragraph",
+          "text": "2、步兵对抗赛赛项通过标准：至少2份答卷分数达到35分视为通过。答卷填写人须为正式队员，通过的答卷中必须包含一份队长的问卷。"
+        },
+        {
+          "type": "paragraph",
+          "text": "参赛名单提交说明：本次测评前开放名单更新窗口，正式队员及队长名单以报名系统最新参赛名单为准。如队伍需修改参赛名单，可使用队长账号前往论坛【我的战队-报名比赛-对应赛项环节】提交最新版参赛名单。如未提交则默认使用报名期间提交的参赛名单进行身份匹配。"
+        },
+        {
+          "type": "paragraph",
+          "text": "开放时间：即日起 - 2026年12月7日15：00，逾期视为本次不进行提交。"
+        },
+        {
+          "type": "paragraph",
+          "text": "三、参与方式："
+        },
+        {
+          "type": "paragraph",
+          "text": "1、测评时间：2026年12月9日15:00 - 2026年12月10日15:00（北京时间）"
+        },
+        {
+          "type": "paragraph",
+          "text": "2、中文测评链接：https://djistore.wjx.cn/vm/t5XdJsE.aspx"
+        },
+        {
+          "type": "paragraph",
+          "text": "英文测评链接：https://djistore.wjx.cn/vm/hEXYMeS.aspx"
+        },
+        {
+          "type": "paragraph",
+          "text": "（中文）已提交问卷查询入口：https://djistore.wjx.cn/resultquery.aspx?activity=402388436"
+        },
+        {
+          "type": "paragraph",
+          "text": "（英文）已提交问卷查询入口：https://djistore.wjx.cn/resultquery.aspx?activity=402442690"
+        },
+        {
+          "type": "paragraph",
+          "text": "问卷填写须知："
+        },
+        {
+          "type": "paragraph",
+          "text": "（1） 测评问卷需通过3V3对抗赛或步兵对抗赛任一赛项报名号核验进入。海外队伍使用密码进入。"
+        },
+        {
+          "type": "paragraph",
+          "text": "报名号查询入口： 在 RoboMaster 论坛中通过队长账号进入“我的战队”-“参赛记录”查询"
+        },
+        {
+          "type": "paragraph",
+          "text": "（2）问卷防作弊设置含：①问卷最长作答时间为3600秒 ②答题超过180秒无新操作则终止考试 ③切屏超过2次会终止作答 ④同一手机或电脑每小时最多作答4次"
+        },
+        {
+          "type": "paragraph",
+          "text": "3、测评范围："
+        },
+        {
+          "type": "item",
+          "text": "《RoboMaster 2027 机甲大师高校系列赛机器人制作规范》"
+        },
+        {
+          "type": "item",
+          "text": "《RoboMaster 2027机甲大师高校联盟赛比赛规则手册》"
+        },
+        {
+          "type": "item",
+          "text": "《RoboMaster 裁判系统用户手册》"
+        },
+        {
+          "type": "item",
+          "text": "RoboMaster 2027机甲大师高校系列赛物资购买说明"
+        },
+        {
+          "type": "item",
+          "text": "RoboMaster 组委会高校系列赛渠道汇总及答疑规范"
+        },
+        {
+          "type": "item",
+          "text": "《RoboMaster 裁判系统 FAQ 》"
+        },
+        {
+          "type": "item",
+          "text": "RoboMaster 裁判系统概述"
+        },
+        {
+          "type": "item",
+          "text": "RoboMaster 裁判系统各模块说明页面及说明书"
+        },
+        {
+          "type": "item",
+          "text": "《RoboMaster 赛事引擎联网操作说明》"
+        },
+        {
+          "type": "item",
+          "text": "RoboMaster 裁判系统验收注意事项"
+        },
+        {
+          "type": "item",
+          "text": "RoboMaster 2026机甲大师高校系列赛裁判系统借用申请流程"
+        },
+        {
+          "type": "paragraph",
+          "text": "注：RoboMaster 2027 机甲大师高校系列赛裁判系统借用申请流程以后续本赛季发布为准。"
+        },
+        {
+          "type": "paragraph",
+          "text": "4、测评形式：35道题目（随机生成），满分35分，每道题1分。参赛队伍需在60分钟内提交答卷。"
+        },
+        {
+          "type": "paragraph",
+          "text": "5、测评次数：环节有效时间内可重复做题，测评结束后问卷数量达到通过条件则可通过该环节，名单以公示为准。甲级队伍默认自动通过该环节。"
+        },
+        {
+          "type": "paragraph",
+          "text": "四、通过权限："
+        },
+        {
+          "type": "paragraph",
+          "text": "获得 RMUL 2027 完整形态考核的提交权限"
+        }
+      ]
+    },
+    {
+      "post": "1970940",
+      "title": "RMUL 2027 完整形态考核细则 Final Robot Assessment Criteria",
+      "updated_at": "2026-10-23T11:45:00.000+00:00",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 1,
+          "text": "前言"
+        },
+        {
+          "type": "item",
+          "text": "技术评审细则分为两部分：机器人制作规范展示细则和机器人功能展示细则。"
+        },
+        {
+          "type": "item",
+          "text": "组委会将优先评审机器人制作规范展示细则对应的内容，如必做项有缺失，则对应机器人的功能展示均不得分。"
+        },
+        {
+          "type": "item",
+          "text": "严禁虚报数据或弄虚作假等不诚信行为，违者最高直接取消比赛资格。"
+        },
+        {
+          "type": "item",
+          "text": "关于机器人功能展示内容，如有缺失或者功能欠缺，将酌情扣分，如有要求之外的特色功能，将酌情加分；若兵种必做项在展示内容中缺失，则该兵种所有选做项不得分；允许在同一机器人兵种项目下拍摄多台机器人，每台参与拍摄的机器人均须通过必做项目，否则此机器人不得分，最终此兵种得分将根据多台机器人的综合表现赋分。"
+        },
+        {
+          "type": "item",
+          "text": "正式拍摄开始前仔细阅读展示内容要求和模板中的视频拍摄要求，严谨展示其中要求展示的尺寸和效果依据，如有缺失，将会视情节轻重扣分，最高扣除此项目全部分数。"
+        },
+        {
+          "type": "item",
+          "text": "建议各参赛队使机器人状态尽量贴合实战状态，避免电气元件、线材裸露杂乱情况。"
+        },
+        {
+          "type": "item",
+          "text": "对于加速视频，需在对应视频中标明具体倍速。"
+        },
+        {
+          "type": "item",
+          "text": "具体拍摄细则以考核须知更新为准。"
+        },
+        {
+          "type": "heading",
+          "level": 1,
+          "text": "机器人制作规范展示细则"
+        },
+        {
+          "type": "table",
+          "columns": 4,
+          "rows": [
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "赛项",
+                "header": true
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "机器人或自制模块",
+                "header": true
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示内容",
+                "header": true
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "类型",
+                "header": true
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 4,
+                "text": "RMUL全阵容",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 2,
+                "text": "自定义终端",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示数据传输接口（按照规范手册要求正确安装）",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示电池安装位置及电池相关参数（按照规范手册要求正确安装）",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "运算平台",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "各机器人运算平台符合《RMU 2027 机器人制作规范手册》（以下简称“规范手册”）的相关要求",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "开源审查",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "各机器人符合《RMU 2027 机器人制作规范手册》（以下简称“规范手册”）开源审查相关要求",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 5,
+                "text": "RMUL 3V3 对抗赛",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 2,
+                "text": "步兵机器人/哨兵机器人",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "测速模块、灯条模块及其安装支架的安装区域（按照规范手册要求正确安装）",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "电源管理模块底盘接线拓扑图",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 3,
+                "text": "重装机器人",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "测速模块、灯条模块及其安装支架的安装区域（按照规范手册要求正确安装）",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "电源管理模块底盘接线拓扑图",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "模块化42mm发射机构电器隔离原理图",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 2,
+                "text": "RMUL 步兵对抗赛",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 2,
+                "text": "步兵机器人",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "测速模块、灯条模块及其安装支架的安装区域（按照规范手册要求正确安装）",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "电源管理模块底盘接线拓扑图",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 1,
+          "text": "3V3 对抗赛：机器人功能展示细则"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "全阵容展示细则"
+        },
+        {
+          "type": "table",
+          "columns": 4,
+          "rows": [
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "序号",
+                "header": true
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示内容",
+                "header": true
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "类型",
+                "header": true
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "分数",
+                "header": true
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "1",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示队伍已制作的全阵容机器人，视频拍摄机器人合照，可选择同时上电或机器人逐一上电",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "/",
+                "header": false
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "步兵机器人展示细则"
+        },
+        {
+          "type": "table",
+          "columns": 4,
+          "rows": [
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "序号",
+                "header": true
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示内容",
+                "header": true
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "类型",
+                "header": true
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "分数",
+                "header": true
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "1",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "按照图示划定六个位置，包含起始位置、终点位置与中间的转弯标志物，六个位置遵循横向距离6米、纵向距离1米的方式排布，机器人在项目起始时放置于起始位置，项目开始后机器人全速按照虚线的轨迹到达终点位置，过程中机器人底盘功率不限，机器人不可与转弯标志物接触，必须绕过每个转弯标志物。机器人从起始位置到达终点位置所用的时间作为本项目成绩参考依据。〔示意图见原帖〕",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "15",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "2",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "设置距离3米处旋转速度大于0.4转/秒的小装甲模块，连续发射15发弹丸击打小装甲模块，统计命中率并展示证明材料，项目完成前不可触碰或者干涉机器人运行。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "15",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "3",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "连续3次登上并跳下高度差为200mm的台阶",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "5",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "4",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "连续3次穿过高度为250mm的隧道",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "5",
+                "header": false
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "重装机器人展示细则"
+        },
+        {
+          "type": "table",
+          "columns": 4,
+          "rows": [
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "序号",
+                "header": true
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示内容",
+                "header": true
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "类型",
+                "header": true
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "分数",
+                "header": true
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "1",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "按照图示划定六个位置，包含起始位置、终点位置与中间的转弯标志物，六个位置遵循横向距离6米、纵向距离1米的方式排布，在项目起始时，将装配了发射机构的重装机器人放置于起始位置，项目开始后机器人全速按照虚线的轨迹到达终点位置，过程中机器人底盘功率不限，机器人不可与转弯标志物接触，必须绕过每个转弯标志物。机器人从起始位置到达终点位置所用的时间作为本项目成绩参考依据。〔示意图见原帖〕",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "15",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "2",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "设置距离3米处旋转速度大于0.4转/秒的小装甲模块，开始前机器人需要先完成发射机构装配（装配要求详见“备注”），随后连续发射10发弹丸击打小装甲模块，统计命中率并展示证明材料，项目完成前不可触碰或者干涉机器人运行。\n备注：\n重装机器人发射机构装配流程如下：\n1、参赛队伍自行制作工作台，最大尺寸为长 75cm、宽 45cm、高 40cm，台面须水平、稳固，机器人拾取与安装过程中不得发生移动或翻倒；\n2、将模块化 42mm 发射机构放置于工作台台面上，机器人需在工作台处完成自行拾取并安装发射机构，全程不可人工扶持或其他手段干预。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "15",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "3",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "连续3次登上并跳下高度差为200mm的台阶",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "5",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "4",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "连续3次穿过高度为250mm的隧道",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "5",
+                "header": false
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "哨兵机器人展示细则"
+        },
+        {
+          "type": "table",
+          "columns": 4,
+          "rows": [
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "序号",
+                "header": true
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示内容",
+                "header": true
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "类型",
+                "header": true
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "分数",
+                "header": true
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "1",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "按照图示划定六个位置，包含起始位置、终点位置与中间的转弯标志物，六个位置遵循横向距离6米、纵向距离1米的方式排布，机器人在项目起始时放置于起始位置，项目开始后机器人全速按照虚线的轨迹到达终点位置，过程中机器人底盘功率不限，机器人不可与转弯标志物接触，必须绕过每个转弯标志物。机器人从起始位置到达终点位置所用的时间作为本项目成绩参考依据。〔示意图见原帖〕",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "10",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "2",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "设置距离3米处旋转速度大于0.4转/秒的小装甲模块，连续发射50发弹丸击打小装甲模块，统计命中率并展示证明材料，项目完成前不可触碰或者干涉机器人运行。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "15",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "3",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示哨兵机器人在比赛场地中移动、定位、避障、路径规划的自动运行效果与可视化程序运行效果，其中程序运行效果的数据与展示的机器人实际运行相对应",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "5",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "4",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "连续3次登上并跳下高度差为200mm的台阶",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "5",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "5",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "连续3次穿过高度为250mm的隧道",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "5",
+                "header": false
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 1,
+          "text": "步兵对抗赛：机器人功能展示细则"
+        },
+        {
+          "type": "table",
+          "columns": 4,
+          "rows": [
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "序号",
+                "header": true
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示内容",
+                "header": true
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "类型",
+                "header": true
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "分数",
+                "header": true
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "1",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "按照图示划定六个位置，包含起始位置、终点位置与中间的转弯标志物，六个位置遵循横向距离6米、纵向距离1米的方式排布，机器人在项目起始时放置于起始位置，项目开始后机器人全速按照虚线的轨迹到达终点位置，过程中机器人底盘功率不限，机器人不可与转弯标志物接触，必须绕过每个转弯标志物。机器人从起始位置到达终点位置所用的时间作为本项目成绩参考依据。〔示意图见原帖〕",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "10",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "2",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "发射两轮每轮50发（两轮共100发）弹丸，攻击距离5米处与小装甲模块尺寸相同的目标，统计命中率并展示相关证明材料",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "10",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "3",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "设置距离5米处旋转速度大于0.4转/秒的小装甲模块，连续发射50发弹丸击打小装甲模块，统计命中率并展示证明材料，过程中机器人可以移动但项目完成前不可触碰或者干涉机器人运行。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "10",
+                "header": false
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

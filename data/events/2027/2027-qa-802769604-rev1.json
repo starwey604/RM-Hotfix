@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802769604",
+  "revision": 1,
+  "id": "2027-qa-802769604-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:45:19Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 439,
+    "created_on": "2026-11-12",
+    "qa_sha256": "7055ad706e4d2098fd68e829ef08b7095f340e83b321b557a6fc33cb7cb4554c",
+    "answer_sha256": "d5d7a8bbe3535c966281b7ee6a60916b915ad22201cede4dfaa21c02e56d493b",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "赛季规划是否另交进度安排和团队预算 Excel？",
+        "answer": "以最新须知为准即可，赛季规划无需提交“进度安排”和“团队预算”Excel文件",
+        "targets": [
+          {
+            "book": "RMUCP",
+            "md5": "c84ebb8c1e330e2a063c43e7be5b7627",
+            "block": "p18.b4"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -24,7 +24,7 @@ deploy/cloud-run/fetch.sh
 
 - 初次部署从已确认的历史快照生成 `2027/progress.json`，使用 `books=rm_hotfix.layout.BASE`、`seen=rm_hotfix.daily.fingerprints(基线记录)`。要留给首次试跑的记录从基线里排除。用 `gcloud storage cp --if-generation-match=0` 初始化一次。历史基线仅用于检测后续变化，不等于历史题均已复核。进度丢失或书籍摘要不符时任务会停止。
 - 每题完成即保存私有缓存。整批文件写完才推进采集进度。中断后重新触发，可复用已完成的同输入题目，未完成题可能重新付费。快照里未见的 ID 保留原摘要。当天草稿完成后重跑只补缺失的摘要，次日才重新抓取。历史复核单保留在原日期目录。
-- 镜像固定四册手册的结构化数据。新版 PDF 仍须按[换版流程](updates.md#新手册到达时)人工处理，再更新基线版本和镜像。没有自动更新镜像、同步审核结论或发送通知。
+- 镜像固定六册手册和两组 BBS 技术评审快照。新版 PDF 或网页快照仍须按[换版流程](updates.md#新手册到达时)人工处理，再更新基线版本和镜像。没有自动更新镜像、同步审核结论或发送通知。
 
 ## Codex 登录和隔离
 
@@ -48,7 +48,7 @@ gcloud run jobs execute rmh-daily --project="$PROJECT_ID" --region=us-central1 -
 
 Google Cloud 需启用 Cloud Run、Artifact Registry、Secret Manager、Cloud Storage、IAM 和 Cloud Scheduler。使用私有桶 `${PROJECT_ID}-private`，启用统一桶级权限并禁止公开访问。运行身份 `rmh-run` 只需该桶的 objectUser、两个 Secret 的 secretAccessor 和 Codex Secret 的 secretVersionAdder。调度身份 `rmh-clock` 仅需目标 Job 的 run.invoker。两个账号均无需导出长期密钥。
 
-本地准备四册 JSON、校验过的 BGE 编码器和索引，安装 Docker 和 uv，设置 `CODEX_BINARY` 为 Linux x86_64 原生 Codex CLI 0.179.0 可执行文件。执行 `deploy/cloud-run/build.sh`。脚本只将明确列出的文件交给 Docker。依赖锁来自 Python 3.12 和仓库两份 requirements 加上 `deploy/cloud-run/requirements.txt`。先审查镜像，再推送到私有仓库并按摘要部署。
+本地准备八份 JSON、校验过的 BGE 编码器和索引，安装 Docker 和 uv，设置 `CODEX_BINARY` 为 Linux x86_64 原生 Codex CLI 0.179.0 可执行文件。执行 `deploy/cloud-run/build.sh`。从旧镜像迁移时，暂停调度并备份 `2027/progress.json`，核对新资料后只更新 `books` 为新版 `rm_hotfix.layout.BASE`，保留已有 `seen` 和交接进度。使用对象代际条件写入，部署匹配的镜像并试跑后恢复调度。脚本只将明确列出的文件交给 Docker。依赖锁来自 Python 3.12 和仓库两份 requirements 加上 `deploy/cloud-run/requirements.txt`。先审查镜像，再推送到私有仓库并按摘要部署。
 
 ```sh
 export REGION=us-central1

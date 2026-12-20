@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802369321",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "802369321",
+    "number": 426,
+    "created_at": "2026-11-09T18:49:22",
+    "question": "关于《机器人制作规范手册》S145 条「模块化 42mm 发射机构与重装机器人之间的电气隔离」，我想确认在高校联盟赛完整形态审核中的具体验证要求. 提问如下： \n在高校联盟赛完整形态审核时，重装机器人除了提交电气隔离原理图之外，是否还需要在机器人上现场演示该功能？ 例如，审核时是否需要实际进行端子短接、以及接入不超过 30V 的外部电源进行测试？还是仅需提供原理图说明即可？",
+    "answer": "仅需提供原理图说明"
+  },
+  "qa_sha256": "8e576af24323122f3c99c137331256c996a3a5c79bbe1e6f7216fbb0a2a5ba89",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "完整形态考核如何验证重装发射机构的电气隔离？",
+      "start": 0,
+      "answer": "仅需提供原理图说明",
+      "kind": "clarification",
+      "evidence": "仅需提供原理图说明",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": []
+    }
+  ]
+}

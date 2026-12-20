@@ -1,0 +1,80 @@
+{
+  "schema_version": 3,
+  "id": "qa-805785477",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "805785477",
+    "number": 641,
+    "created_at": "2026-12-03T16:38:16",
+    "question": "根据此前第469号答疑，自定义终端并非必须制作项目，如有则需要进行展示，未制作不影响机器人制作规范部分得分。但目前我们对自定义终端需要实现的功能和完成程度还不明确，希望组委会能够进一步说明\n最低完成要求： 如果队伍选择制作自定义终端，至少需要实现哪些功能才算完成？是否只需要具备基本界面和部分功能，还是需要实现完整的赛事数据接收、机器人图传显示、机器人控制及赛事交互功能？\n数据真实性要求：展示时是否必须连接真实裁判系统，接收实时比赛数据和机器人数据？能否使用本地模拟数据进行功能展示？\n展示及评分要求：自定义终端在中期检测或完整形态考核中具体需要展示哪些内容？是否有单独的评分标准或功能完成度要求？仅完成部分功能是否会影响制作规范部分得分？\n多兵种共用问题： 是否允许一套自定义终端统一显示步兵、重装和哨兵的数据，并通过界面切换不同兵种？是否需要每个兵种分别配置独立的终端？\n感谢组委会百忙之中抽空回答，感谢！！！",
+    "answer": "1、只要是自定义终端相关的功能都可展示；2、不强制要求连接裁判系统；3、按照各学校整体情况进行排序赋分；4、允许"
+  },
+  "qa_sha256": "1592b9b9944540883ae9f937da8853e2ff734c33e70af9cab012adb098394a12",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "自定义终端可以展示哪些功能？",
+      "start": 0,
+      "answer": "1、只要是自定义终端相关的功能都可展示；",
+      "kind": "clarification",
+      "evidence": "1、只要是自定义终端相关的功能都可展示；",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "是否必须连接真实裁判系统？",
+      "start": 20,
+      "answer": "2、不强制要求连接裁判系统；",
+      "kind": "clarification",
+      "evidence": "2、不强制要求连接裁判系统；",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "如何给自定义终端展示评分？",
+      "start": 34,
+      "answer": "3、按照各学校整体情况进行排序赋分；",
+      "kind": "clarification",
+      "evidence": "3、按照各学校整体情况进行排序赋分；",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "一套终端能否切换显示多个兵种的数据？",
+      "start": 52,
+      "answer": "4、允许",
+      "kind": "clarification",
+      "evidence": "4、允许",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -65,7 +65,7 @@ class UpdateTests(unittest.TestCase):
     def test_baseline_and_backfill_are_silent(self):
         self.record(backfill=["804149208"])
         updates, feeds = self.build()
-        self.assertEqual(len(feeds), 6)
+        self.assertEqual(len(feeds), 10)
         self.assertEqual([i["type"] for i in updates["items"]], ["qa.backfill"])
         self.assertTrue(
             all(not ET.fromstring(f).findall("channel/item") for f in feeds.values())

@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-807572763",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "807572763",
+    "number": 732,
+    "created_at": "2026-12-14T16:55:21",
+    "question": "重装在UC和UL的完整形态考核中，需要发射10发大弹丸，若我方机器人弹丸容量仅有5发，5发打完是人工手动快换还是机器人自己换弹。",
+    "answer": "不限制换弹方式，但需注意项目完成前不可干预机器人；"
+  },
+  "qa_sha256": "3992b74ea18167742d434631c8e755fca0a1f492cb6d088441c931cf29060179",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装弹容量不足十发时，考核中怎样换弹？",
+      "start": 0,
+      "answer": "不限制换弹方式，但需注意项目完成前不可干预机器人；",
+      "kind": "clarification",
+      "evidence": "不限制换弹方式，但需注意项目完成前不可干预机器人；",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b19",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "998504935c45d4d485ec4ef71316ac641f374d8170d4f33f1b84dfe44212da9b"
+      },
+      "related_targets": []
+    }
+  ]
+}

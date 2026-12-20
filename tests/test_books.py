@@ -12,6 +12,8 @@ EXPECTED = {
     "RMUL": (68, 91, 47),
     "RMU": (91, 79, 160),
     "RMUP": (85, 49, 0),
+    "RMUCP": (37, 39, 9),
+    "RMULP": (28, 26, 9),
 }
 
 
@@ -44,7 +46,10 @@ class TestBooks(unittest.TestCase):
             seen = set()
             for n, p in enumerate(doc["pages"], 1):
                 self.assertEqual(p["pdf_page"], n)
-                self.assertEqual(p["printed_page"], n - 1 if n > 1 else None)
+                self.assertEqual(
+                    p["printed_page"],
+                    n if code in ("RMUCP", "RMULP") else n - 1 if n > 1 else None,
+                )
                 file = ROOT / "data/assets" / p["image"]
                 with file.open("rb") as f:
                     self.assertEqual(f.read(2), b"\xff\xd8")
@@ -90,7 +95,7 @@ class TestBooks(unittest.TestCase):
                 self.assertTrue(r["body"])
                 for key in r["blocks"]:
                     self.assertEqual(blocks[key]["rule"], label)
-                if code != "RMU":
+                if code in ("RMUC", "RMUL"):
                     self.assertTrue(r["penalty"].endswith("。"), label)
         self.assertIn("0.5m/s", self.books["RMU"]["rules"]["S123"]["body"])
         self.assertIn("120", self.books["RMU"]["rules"]["S130"]["body"])

@@ -75,6 +75,9 @@ export interface Page {
   printed_page: number | null
   width: number
   height: number
+  post_id?: string
+  url?: string
+  updated_at?: string
   image: string
   blocks: Block[]
 }
@@ -91,7 +94,7 @@ export interface Book {
   id: string
   title: string
   version: string
-  source: { url: string; date: string; md5: string }
+  source: { kind?: 'bbs'; url: string; date: string; md5: string }
   sections: Section[]
   pages: Page[]
   rules: Record<
@@ -224,13 +227,14 @@ export const pageKey = (b: Book, p: Page) => b.id + ':' + p.pdf_page
 export const readerRoute = '/{-$season}/{-$manual}/{-$kind}/{-$id}'
 export function destination(book: Book, num: number, block?: string) {
   const rule = block && Object.hasOwn(book.rules, block)
+  const page = book.pages[num - 1]
   return {
     to: readerRoute,
     params: {
       season,
       manual: manuals[book.code].slug,
-      kind: rule ? 'rules' : 'pages',
-      id: rule ? block : String(num - 1),
+      kind: rule ? 'rules' : page.post_id ? 'posts' : 'pages',
+      id: rule ? block : (page.post_id ?? String(page.printed_page ?? 0)),
     },
     search: { block: rule ? undefined : block },
   } as const
@@ -247,8 +251,16 @@ export function resolveAddress(params: {
   }
   const book = books.find((b) => manuals[b.code].slug === manual)
   if (!book || params.season !== season || !id) return
+  if (book.source.kind === 'bbs') {
+    const page = book.pages.find((p) => p.post_id === id)
+    return kind === 'posts' && page
+      ? { code: book.code, num: page.pdf_page, rule: undefined }
+      : undefined
+  }
   if (kind === 'rules' && Object.hasOwn(book.rules, id))
     return { code: book.code, num: book.rules[id].page, rule: id }
-  if (kind === 'pages' && /^(0|[1-9]\d*)$/.test(id) && book.pages[Number(id)])
-    return { code: book.code, num: Number(id) + 1, rule: undefined }
+  if (kind === 'pages' && /^(0|[1-9]\d*)$/.test(id)) {
+    const page = book.pages.find((p) => (p.printed_page ?? 0) === Number(id))
+    if (page) return { code: book.code, num: page.pdf_page, rule: undefined }
+  }
 }

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-807572763",
+  "revision": 1,
+  "id": "2027-qa-807572763-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:45:19Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 732,
+    "created_on": "2026-12-14",
+    "qa_sha256": "3992b74ea18167742d434631c8e755fca0a1f492cb6d088441c931cf29060179",
+    "answer_sha256": "d8f14ecc5754741193faaec49ee106aba133c87fc7f1d1c61db3dff1dfd2dc04",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "重装弹容量不足十发时，考核中怎样换弹？",
+        "answer": "不限制换弹方式，但需注意项目完成前不可干预机器人；",
+        "targets": [
+          {
+            "book": "RMULA",
+            "md5": "2bb6aaef3011f1750ba2196167d78657",
+            "block": "p1970940.b19"
+          }
+        ]
+      }
+    ]
+  }
+}

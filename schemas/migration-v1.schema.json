@@ -25,7 +25,11 @@
           "RMUC",
           "RMUL",
           "RMU",
-          "RMUP"
+          "RMUP",
+          "RMUCP",
+          "RMULP",
+          "RMUCA",
+          "RMULA"
         ]
       },
       "additionalProperties": {
@@ -41,7 +45,11 @@
           "RMUC",
           "RMUL",
           "RMU",
-          "RMUP"
+          "RMUP",
+          "RMUCP",
+          "RMULP",
+          "RMUCA",
+          "RMULA"
         ]
       },
       "additionalProperties": {
@@ -179,7 +187,11 @@
             "RMUC",
             "RMUL",
             "RMU",
-            "RMUP"
+            "RMUP",
+            "RMUCP",
+            "RMULP",
+            "RMUCA",
+            "RMULA"
           ]
         },
         "block": {

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-801857020",
+  "revision": 1,
+  "id": "2027-qa-801857020-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:45:19Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 335,
+    "created_on": "2026-11-05",
+    "qa_sha256": "778413d9d6933f481e61c9abf6b438f614f898139101e6946b76b93f56f666be",
+    "answer_sha256": "33217a5d151eed1e475d62c7fcd4c9728e22291d9f4b4ae95ebf21e019d6e7ed",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "同一架空中机器人重复越线怎样计架次？",
+        "answer": "三、是的、但需注意同一架空中机器人越过判定线后需要返航降落在机库并再次起飞越线，才能计为新的 1 架次；",
+        "targets": [
+          {
+            "book": "RMUCA",
+            "md5": "6dc349b8509d152d164ba956dfb6b6c9",
+            "block": "p1971755.b31"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "无有效冲击时两项合计最多多少分？",
+        "answer": "四、是的",
+        "targets": [
+          {
+            "book": "RMUCA",
+            "md5": "6dc349b8509d152d164ba956dfb6b6c9",
+            "block": "p1971755.b31"
+          }
+        ]
+      }
+    ]
+  }
+}

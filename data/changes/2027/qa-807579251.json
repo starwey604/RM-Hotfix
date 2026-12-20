@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-807579251",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "807579251",
+    "number": 739,
+    "created_at": "2026-12-14T18:02:18",
+    "question": "对于重装机器人在完整性测评中写到“1、参赛队伍自行制作工作台，最大尺寸为长 75cm、宽 45cm、高 40cm，台面须水平、稳固，机器人拾取与安装过程中不得发生移动或翻倒；”对此产生了疑问\n1.这里“移动”、“翻到”是指重装机器人上场之后底盘不能移动只能移动云台吗？还是指工作台不能移动翻到？\n2.能否采用移动机器人靠近发射机构并连接？\n3.在工作台上放置的发射机构能否超出工作台投影范围？",
+    "answer": "1、指工作台；\n2、发射机构的装配方式不做要求，但需要满足制作规范和考核细则等要求；\n3、在开始装配前，发射机构必须在工作台范围内放置；在装配过程中，允许超出工作台范围，但不能完全离开工作台。"
+  },
+  "qa_sha256": "df39d407ba9a299cebb98a083b45be67882de9951e9140c638c38f52812d1e9c",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "装配时不得移动或翻倒指的是哪个物体？",
+      "start": 0,
+      "answer": "1、指工作台；",
+      "kind": "clarification",
+      "evidence": "1、指工作台；",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b19",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "998504935c45d4d485ec4ef71316ac641f374d8170d4f33f1b84dfe44212da9b"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "发射机构的装配方式是否受限？",
+      "start": 8,
+      "answer": "2、发射机构的装配方式不做要求，但需要满足制作规范和考核细则等要求；",
+      "kind": "clarification",
+      "evidence": "2、发射机构的装配方式不做要求，但需要满足制作规范和考核细则等要求；",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b19",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "998504935c45d4d485ec4ef71316ac641f374d8170d4f33f1b84dfe44212da9b"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "装配前和装配中发射机构能否超出工作台？",
+      "start": 43,
+      "answer": "3、在开始装配前，发射机构必须在工作台范围内放置；在装配过程中，允许超出工作台范围，但不能完全离开工作台。",
+      "kind": "clarification",
+      "evidence": "3、在开始装配前，发射机构必须在工作台范围内放置；在装配过程中，允许超出工作台范围，但不能完全离开工作台。",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b19",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "998504935c45d4d485ec4ef71316ac641f374d8170d4f33f1b84dfe44212da9b"
+      },
+      "related_targets": []
+    }
+  ]
+}

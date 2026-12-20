@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-806954210",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "806954210",
+    "number": 699,
+    "created_at": "2026-12-10T17:33:54",
+    "question": "评审时的装甲板允许跟官方装甲板的尺寸或者像素有差异吗，测击打方案可使用压力传感器或者麦克风检测吗",
+    "answer": "1、装甲板相关要求详见677号问题的回答；\n2、只需要确保能够清晰展示命中率，具体形式不做要求；"
+  },
+  "qa_sha256": "fee957e08661a4430d3a982b5b6d30cdb16f00ccf90e4ad5afa6533c5e260e51",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "命中率证明材料的展示形式有何要求？",
+      "start": 22,
+      "answer": "2、只需要确保能够清晰展示命中率，具体形式不做要求；",
+      "kind": "clarification",
+      "evidence": "2、只需要确保能够清晰展示命中率，具体形式不做要求；",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b6",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "ab6c23d194c2026b35460fecfb9b1fba111a490503497857c0b36442016dfb26"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -369,7 +369,7 @@ function Versions() {
           >
             {pairs.map((p) => (
               <option key={p.id} value={p.id}>
-                {manuals[p.code].title} · {p.old.version} → {p.new.version}
+                {p.season} · {manuals[p.code].title} · {p.old.version} → {p.new.version}
               </option>
             ))}
           </select>

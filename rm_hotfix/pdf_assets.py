@@ -16,7 +16,12 @@ def sources():
     index = json.loads((PDFS / "manifest.json").read_bytes())
     seen = {}
     for m in index["manuals"]:
-        code = {"protocol": "RMUP", "rules": m["event"], "specs": "RMU"}[m["kind"]]
+        code = {
+            "participant": m["event"] + "P",
+            "protocol": "RMUP",
+            "rules": m["event"],
+            "specs": "RMU",
+        }[m["kind"]]
         if code in seen and seen[code]["md5"] != m["md5"]:
             raise ValueError("不同赛项的制作规范不同，请拆分文档标识")
         seen.setdefault(code, m)

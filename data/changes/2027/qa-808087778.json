@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-808087778",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "808087778",
+    "number": 751,
+    "created_at": "2026-12-17T17:28:07",
+    "question": "您好，我们看到答疑的问题里有说，UL完整形态考核统一使用与AM02小装甲板模块尺寸一致的装甲板或等价指示物，视觉特征不做要求，那我们是否可以直接用AM02小装甲板，并保留侧边灯条的特征，不做更改，来通过完整形态考核",
+    "answer": "可以"
+  },
+  "qa_sha256": "bb574c33d4fb7a55bb439c821c17f94037eacc74515aae4771824beb9e08bfd0",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "能否保留侧边灯条直接使用 AM02 小装甲板？",
+      "start": 0,
+      "answer": "可以",
+      "kind": "clarification",
+      "evidence": "可以",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b6",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "ab6c23d194c2026b35460fecfb9b1fba111a490503497857c0b36442016dfb26"
+      },
+      "related_targets": []
+    }
+  ]
+}

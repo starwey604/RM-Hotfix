@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802369321",
+  "revision": 1,
+  "id": "2027-qa-802369321-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:45:19Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 426,
+    "created_on": "2026-11-09",
+    "qa_sha256": "8e576af24323122f3c99c137331256c996a3a5c79bbe1e6f7216fbb0a2a5ba89",
+    "answer_sha256": "3d9b3404e2f94c7d5d76dfde6044910c2f095c163e168d6b5c12fdd0cab2e3fc",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "完整形态考核如何验证重装发射机构的电气隔离？",
+        "answer": "仅需提供原理图说明",
+        "targets": [
+          {
+            "book": "RMULA",
+            "md5": "2bb6aaef3011f1750ba2196167d78657",
+            "block": "p1970940.b12"
+          }
+        ]
+      }
+    ]
+  }
+}

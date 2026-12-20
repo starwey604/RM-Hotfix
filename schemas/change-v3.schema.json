@@ -205,7 +205,11 @@
             "RMUC",
             "RMUL",
             "RMU",
-            "RMUP"
+            "RMUP",
+            "RMUCP",
+            "RMULP",
+            "RMUCA",
+            "RMULA"
           ]
         },
         "block": {

@@ -11,7 +11,7 @@ from .answers import diagrams, doubts, pending_reviews
 from .conflicts import conflict_links
 from .coverage import coverage
 from .fetch_qa import SOURCE, atomic_write
-from .layout import BASE, SHARED_BOOKS
+from .layout import BASE, allowed_books
 from .statistics import statistics
 from .supplements import compile_notes
 from .updates import artifacts
@@ -69,7 +69,7 @@ def validate_change(change, stem, blocks, snapshot=None):
 def validate_targets(targets, event, blocks):
     for target in targets:
         code, key = target["book"], target["block"]
-        if code not in (event, *SHARED_BOOKS):
+        if code not in allowed_books(event):
             raise ValueError("赛项与手册不符")
         if target["base_pdf_md5"] != BASE[code]:
             raise ValueError(f"{code} 手册已换版，请重新定位")

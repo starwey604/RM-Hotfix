@@ -8,7 +8,17 @@ from collections import Counter
 
 from jsonschema import Draft202012Validator
 
-from .layout import SHARED_BOOKS
+from .layout import BASE, allowed_books
+
+SCOPE_PROMPT = "报名、资格与奖项查本赛项参赛手册 RMUCP 或 RMULP，技术评审、完整形态考核与评分查本赛项 BBS 细则 RMUCA 或 RMULA，按兵种定位具体表格。同名条号要区分手册。不得跨赛项推断。无实质答复的流程咨询、售后、资料预计发布时间用 skip，引用失配且结论不独立用 review。"
+SOURCE_LABELS = {
+    "RMU": "制作规范",
+    "RMUP": "通信协议",
+    "RMUCP": "参赛手册",
+    "RMULP": "参赛手册",
+    "RMUCA": "技术评审",
+    "RMULA": "技术评审",
+}
 
 
 def tool(name, description, properties, *required):
@@ -30,10 +40,10 @@ def tool(name, description, properties, *required):
 TOOLS = [
     tool(
         "search_rules",
-        "检索手册原文。用条号或少量关键短语，空格分隔。可指定手册或印刷页码。RMUP 是共用通信协议，RMU 是共用制作规范，RMUC 和 RMUL 是各自比赛规则。",
+        "检索手册原文。用条号或少量关键短语，空格分隔。可指定手册或印刷页码。RMUP 是共用通信协议，RMU 是共用制作规范，RMUC 和 RMUL 是各自比赛规则。RMUCP、RMULP 为参赛手册，RMUCA、RMULA 为技术评审细则。",
         {
             "query": {"type": "string", "minLength": 1, "maxLength": 120},
-            "book": {"enum": ["RMUC", "RMUL", *SHARED_BOOKS]},
+            "book": {"enum": list(BASE)},
             "page": {"type": "integer", "minimum": 1, "maximum": 500},
         },
         "query",
@@ -172,7 +182,7 @@ class Library:
         groups = {}
         for key, (terms, body, title) in self.terms.items():
             code, block = key.split(":")
-            if code not in {event, *SHARED_BOOKS}:
+            if code not in allowed_books(event):
                 continue
             matched = sorted(terms & words)
             if not matched and block not in labels:
@@ -186,9 +196,7 @@ class Library:
             score = weight + 0.18 * sum(
                 self.weights[w] for w in matched if w in title_words
             )
-            if record["source"].startswith(
-                {"RMU": "制作规范", "RMUP": "通信协议"}.get(code, "规则手册")
-            ):
+            if record["source"].startswith(SOURCE_LABELS.get(code, "规则手册")):
                 score *= 1.10
             if doc["page"] in pages:
                 score += 18
@@ -233,12 +241,23 @@ class Library:
     def conflicts(self, record, event, targets):
         """Only official answer citations can block a proposed annotation."""
         answer = record["answer"]
+        # R1–R9 are also used in participant manuals. Resolve citations in context.
+        selected = {self.owners.get(key, key) for key in targets}
+        participant = event + "P"
         cited = {
-            ("RMU" if label.startswith("S") else event) + ":" + label
+            (
+                "RMU"
+                if label.startswith("S")
+                else participant
+                if "参赛手册" in answer
+                or (participant + ":" + label in selected and "比赛规则" not in answer)
+                else event
+            )
+            + ":"
+            + label
             for label in rule_labels(answer)
         }
         issues = []
-        selected = {self.owners.get(key, key) for key in targets}
         for key in sorted(cited):
             if key not in self.docs:
                 issues.append(f"答复引用 {key}，当前手册不存在该编号")
@@ -333,7 +352,7 @@ class Library:
 class Session:
     def __init__(self, library, event, number, options):
         self.library = library
-        self.allowed = {event, *SHARED_BOOKS}
+        self.allowed = allowed_books(event)
         self.number = number
         self.visible = {o["key"]: o for o in options}
         self.trace = []

@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-806947935",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "806947935",
+    "number": 685,
+    "created_at": "2026-12-10T17:24:32",
+    "question": "请问在进行RMUC完整形态考核过程中，重装机器人的发射模块（如2摩擦轮发射机构，6摩擦轮发射机构）是否可以视为可更换模块；是否在发射机构装配和远距离吊射项目中采用不同的发射机构进行拍摄（底盘和机械臂不变)；或者说拍摄远距离吊射基地的视频中可以不包含装配发射机构的过程；",
+    "answer": "问题1＆2：在满足制作规范等要求的前提下、不同项目可以更换不同的发射机构进行拍摄；\n问题3：拍摄需要满足“重装机器人发射机构装配流程”等要求；"
+  },
+  "qa_sha256": "cbced4e74a4daaa7ff423b13a16fd356831238e41fdbb6af65df2b975d89de41",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "不同考核项目能否换用不同发射机构拍摄？",
+      "start": 0,
+      "answer": "问题1＆2：在满足制作规范等要求的前提下、不同项目可以更换不同的发射机构进行拍摄；",
+      "kind": "clarification",
+      "evidence": "问题1＆2：在满足制作规范等要求的前提下、不同项目可以更换不同的发射机构进行拍摄；",
+      "primary_target": {
+        "book": "RMUCA",
+        "block": "p1971755.b25",
+        "base_pdf_md5": "6dc349b8509d152d164ba956dfb6b6c9",
+        "target_sha256": "95850c67553b6a279e2730c3f3bb238d80c05b21027ebb491078741831656e00"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "拍摄时应遵循什么装配流程？",
+      "start": 42,
+      "answer": "问题3：拍摄需要满足“重装机器人发射机构装配流程”等要求；",
+      "kind": "clarification",
+      "evidence": "问题3：拍摄需要满足“重装机器人发射机构装配流程”等要求；",
+      "primary_target": {
+        "book": "RMUCA",
+        "block": "p1971755.b18",
+        "base_pdf_md5": "6dc349b8509d152d164ba956dfb6b6c9",
+        "target_sha256": "9e1b98d1c3d6157705fc4289d4fe5d3383df688ec35ddd4bc25037e4183b9e8c"
+      },
+      "related_targets": []
+    }
+  ]
+}

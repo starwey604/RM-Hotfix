@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-807579251",
+  "revision": 1,
+  "id": "2027-qa-807579251-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:45:19Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 739,
+    "created_on": "2026-12-14",
+    "qa_sha256": "df39d407ba9a299cebb98a083b45be67882de9951e9140c638c38f52812d1e9c",
+    "answer_sha256": "d2e0cddc7c54ea45f3c5b9f3598cf199fb7642c898fcf9432d95b78cb2959114",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "装配时不得移动或翻倒指的是哪个物体？",
+        "answer": "1、指工作台；",
+        "targets": [
+          {
+            "book": "RMULA",
+            "md5": "2bb6aaef3011f1750ba2196167d78657",
+            "block": "p1970940.b19"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "发射机构的装配方式是否受限？",
+        "answer": "2、发射机构的装配方式不做要求，但需要满足制作规范和考核细则等要求；",
+        "targets": [
+          {
+            "book": "RMULA",
+            "md5": "2bb6aaef3011f1750ba2196167d78657",
+            "block": "p1970940.b19"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "装配前和装配中发射机构能否超出工作台？",
+        "answer": "3、在开始装配前，发射机构必须在工作台范围内放置；在装配过程中，允许超出工作台范围，但不能完全离开工作台。",
+        "targets": [
+          {
+            "book": "RMULA",
+            "md5": "2bb6aaef3011f1750ba2196167d78657",
+            "block": "p1970940.b19"
+          }
+        ]
+      }
+    ]
+  }
+}

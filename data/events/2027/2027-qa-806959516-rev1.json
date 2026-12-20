@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-806959516",
+  "revision": 1,
+  "id": "2027-qa-806959516-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:45:19Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 716,
+    "created_on": "2026-12-10",
+    "qa_sha256": "1549b6aad46fbc755d907fd89ece5d95db78aed5d238119c6aca692743948cce",
+    "answer_sha256": "155f02adefabcb925f27cb022a8fddc9147889b263ad0d83211182809ed3220d",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "展示哨兵自动运行效果是否必须搭建等比例场地？",
+        "answer": "不强制要求",
+        "targets": [
+          {
+            "book": "RMULA",
+            "md5": "2bb6aaef3011f1750ba2196167d78657",
+            "block": "p1970940.b21"
+          }
+        ]
+      }
+    ]
+  }
+}

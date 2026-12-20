@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-805785482",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "805785482",
+    "number": 642,
+    "created_at": "2026-12-03T16:38:25",
+    "question": "完整形态中提到自定义终端为必做项，那么如果没有自定义需求的话还需要制作吗",
+    "answer": "不需要"
+  },
+  "qa_sha256": "410ca24b51effd0e1ab709b96f85a7a7af014657ee40dd34521f1471bb0fdb66",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "没有自定义需求时是否仍须制作终端？",
+      "start": 0,
+      "answer": "不需要",
+      "kind": "clarification",
+      "evidence": "不需要",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": []
+    }
+  ]
+}

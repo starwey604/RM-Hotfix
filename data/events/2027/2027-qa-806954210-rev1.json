@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-806954210",
+  "revision": 1,
+  "id": "2027-qa-806954210-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:45:19Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 699,
+    "created_on": "2026-12-10",
+    "qa_sha256": "fee957e08661a4430d3a982b5b6d30cdb16f00ccf90e4ad5afa6533c5e260e51",
+    "answer_sha256": "39300c8546ddaf30354715dcdbacf6e697bdbbe0d0fdbbee324e5c8b0bc64d32",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "命中率证明材料的展示形式有何要求？",
+        "answer": "2、只需要确保能够清晰展示命中率，具体形式不做要求；",
+        "targets": [
+          {
+            "book": "RMULA",
+            "md5": "2bb6aaef3011f1750ba2196167d78657",
+            "block": "p1970940.b6"
+          }
+        ]
+      }
+    ]
+  }
+}

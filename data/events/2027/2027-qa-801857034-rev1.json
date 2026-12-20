@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-801857034",
+  "revision": 1,
+  "id": "2027-qa-801857034-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:45:19Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 336,
+    "created_on": "2026-11-05",
+    "qa_sha256": "7f8b897ea3b12d3b469b7a78f78cfaf8730149e182d111e4c386be57a4eac634",
+    "answer_sha256": "62e898979ba5f56bdef2778f7f4faea84afbb2ae8cae17cc469a05bb7fb8c3a9",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "单机多次有效撞击且计时结束时未返航怎么算架次？",
+        "answer": "一、\n1、算一架次；",
+        "targets": [
+          {
+            "book": "RMUCA",
+            "md5": "6dc349b8509d152d164ba956dfb6b6c9",
+            "block": "p1971755.b31"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "出现有效冲击后如何计算越线分？",
+        "answer": "2、如果项目开始后1分钟内，有任意1次及以上有效冲击的，直接获得越线架次计分方式的满分4分，并在4分的基础上按各参赛队的有效冲击次数排序来判定最终分数，详见219号问题的回复；",
+        "targets": [
+          {
+            "book": "RMUCA",
+            "md5": "6dc349b8509d152d164ba956dfb6b6c9",
+            "block": "p1971755.b31"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "无有效冲击时越线最多得几分？",
+        "answer": "二、\n1、无有效冲击的，按空中机器人越过判定线的架次计分，每架次 1 分，最高 4 分。",
+        "targets": [
+          {
+            "book": "RMUCA",
+            "md5": "6dc349b8509d152d164ba956dfb6b6c9",
+            "block": "p1971755.b31"
+          }
+        ]
+      }
+    ]
+  }
+}

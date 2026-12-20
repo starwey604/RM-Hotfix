@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-806959516",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "806959516",
+    "number": 716,
+    "created_at": "2026-12-10T17:49:08",
+    "question": "RMUL完整形态考核哨兵机器人展示细则里面,需要搭建1:1的比赛场地来展示机器人的移动、定位、避障、路径规划的自动运行效果与可视化程序运行效果吗",
+    "answer": "不强制要求"
+  },
+  "qa_sha256": "1549b6aad46fbc755d907fd89ece5d95db78aed5d238119c6aca692743948cce",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "展示哨兵自动运行效果是否必须搭建等比例场地？",
+      "start": 0,
+      "answer": "不强制要求",
+      "kind": "clarification",
+      "evidence": "不强制要求",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b21",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "0bd7e9b723133aff0e36ac4e75c81b878b2ead94cfd28be20833c247a6fe4e9f"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "id": "qa-802769604",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802769604",
+    "number": 439,
+    "created_at": "2026-11-12T18:57:39",
+    "question": "参赛手册第18页所述的“进度安排”和“团队预算”未提供excel模板，也未在赛季规划页面包含评分指引。https://bbs.robomaster.com/wiki/20204847/1970971?source=7",
+    "answer": "以最新须知为准即可，赛季规划无需提交“进度安排”和“团队预算”Excel文件"
+  },
+  "qa_sha256": "7055ad706e4d2098fd68e829ef08b7095f340e83b321b557a6fc33cb7cb4554c",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "赛季规划是否另交进度安排和团队预算 Excel？",
+      "start": 0,
+      "answer": "以最新须知为准即可，赛季规划无需提交“进度安排”和“团队预算”Excel文件",
+      "kind": "clarification",
+      "evidence": "以最新须知为准即可，赛季规划无需提交“进度安排”和“团队预算”Excel文件",
+      "primary_target": {
+        "book": "RMUCP",
+        "block": "p18.b4",
+        "base_pdf_md5": "c84ebb8c1e330e2a063c43e7be5b7627",
+        "target_sha256": "51428fb023646330eb077e7fcfd7918b18ac3a962bed31e18697ea03bb656f26"
+      },
+      "related_targets": [
+        {
+          "book": "RMUCP",
+          "block": "p18.b6",
+          "base_pdf_md5": "c84ebb8c1e330e2a063c43e7be5b7627",
+          "target_sha256": "067b3493abc4e0c19fe489ea61070051f15866065ccf799e3f83dd47481da60f"
+        },
+        {
+          "book": "RMUCP",
+          "block": "p18.b7",
+          "base_pdf_md5": "c84ebb8c1e330e2a063c43e7be5b7627",
+          "target_sha256": "a01ab028bea1d5ee46192000096a5f4b8cc7dfad004a19a60a616c092e8b1773"
+        }
+      ]
+    }
+  ]
+}

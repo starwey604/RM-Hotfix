@@ -15,6 +15,10 @@ MANUALS = {
     "RMUL": ("rmul", "高校联盟赛"),
     "RMU": ("specs", "机器人制作规范"),
     "RMUP": ("protocol", "通信协议"),
+    "RMUCP": ("rmuc-participant", "RMUC 参赛手册"),
+    "RMULP": ("rmul-participant", "RMUL 参赛手册"),
+    "RMUCA": ("rmuc-assessment", "RMUC 技术评审"),
+    "RMULA": ("rmul-assessment", "RMUL 技术评审"),
 }
 FEEDS = {
     "all": ("全部更新", "/rss.xml"),
@@ -64,7 +68,11 @@ def location(target, books, pages, season):
     if (code, block) not in pages:
         raise ValueError(f"历史事件的位置不存在 {code} {block}")
     page = pages[code, block]
-    if block in book["rules"]:
+    if book["source"].get("kind") == "bbs":
+        article = book["pages"][page - 1]
+        path = f"posts/{article['post_id']}?block={quote(block, safe='')}"
+        title = article["blocks"][0]["text"]
+    elif block in book["rules"]:
         path, title = "rules/" + quote(block, safe=""), block
     else:
         path, title = f"pages/{page}?block={quote(block, safe='')}", f"第 {page} 页"
@@ -94,7 +102,7 @@ def project(event, previous, books, pages):
         version = snap["version"]
         if previous and kind == "manual.released":
             version = previous["snapshot"]["version"] + " → " + version
-        scopes = {code}
+        scopes = {code, code[:4]}
         if code in ("RMU", "RMUP"):
             scopes.update(["RMUC", "RMUL"])
         result.update(title=f"{name} {version}", book=code)

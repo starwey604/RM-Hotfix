@@ -7,6 +7,7 @@ import {
   BookOpen,
   ChevronLeft,
   ChevronRight,
+  ArrowUpRight,
   Download,
   FileText,
   Images,
@@ -67,10 +68,13 @@ export function Reader({ book, page, focus, qaNumber }: LocationProps) {
   const navigate = useNavigate()
   const num = page.pdf_page
   const max = book.pages.length
+  const bbs = book.source.kind === 'bbs'
+  const offset = 1 - (book.pages[0].printed_page ?? 0)
+  const display = num - offset
   const { marks, storageError, bookmarked, toggle } = useBookmarks(pageKey(book, page))
   const active = page.blocks.find((b) => b.id === focus) ?? page.blocks[0]
   const parents = pathFor(book, active.section)
-  const showingRaw = raw || ['cover', 'back', 'contents'].includes(page.blocks[0].type)
+  const showingRaw = (!bbs && raw) || ['cover', 'back', 'contents'].includes(page.blocks[0].type)
   const close = () => setDrawer('')
   const go = useCallback(
     (n: number) => {
@@ -113,7 +117,14 @@ export function Reader({ book, page, focus, qaNumber }: LocationProps) {
         requestAnimationFrame(() => input.current?.focus())
         return
       }
-      if (e.target instanceof HTMLInputElement || e.altKey || e.metaKey || e.ctrlKey || drawer)
+      if (
+        e.target instanceof HTMLSelectElement ||
+        e.target instanceof HTMLInputElement ||
+        e.altKey ||
+        e.metaKey ||
+        e.ctrlKey ||
+        drawer
+      )
         return
       if (e.key === 'ArrowLeft' || e.key === 'ArrowRight')
         go(num + (e.key === 'ArrowLeft' ? -1 : 1))
@@ -168,13 +179,13 @@ export function Reader({ book, page, focus, qaNumber }: LocationProps) {
         </Link>
         <a
           className="pdf"
-          href={book.source.url}
+          href={page.url ?? book.source.url}
           rel="noopener"
           target="_blank"
-          title="打开官方 PDF"
+          title={bbs ? '打开官方原帖' : '打开官方 PDF'}
         >
-          <Download />
-          <span>官方 PDF</span>
+          {bbs ? <ArrowUpRight /> : <Download />}
+          <span>{bbs ? '官方原帖' : '官方 PDF'}</span>
         </a>
         <button
           className="mobile icon"
@@ -222,20 +233,22 @@ export function Reader({ book, page, focus, qaNumber }: LocationProps) {
                 </>
               )}
             </div>
-            <div className="modes">
-              <button
-                className={!raw ? 'on' : ''}
-                aria-pressed={!raw}
-                onClick={() => setRaw(false)}
-              >
-                <BookOpen />
-                阅读版
-              </button>
-              <button className={raw ? 'on' : ''} aria-pressed={raw} onClick={() => setRaw(true)}>
-                <FileText />
-                原页
-              </button>
-            </div>
+            {!bbs && (
+              <div className="modes">
+                <button
+                  className={!raw ? 'on' : ''}
+                  aria-pressed={!raw}
+                  onClick={() => setRaw(false)}
+                >
+                  <BookOpen />
+                  阅读版
+                </button>
+                <button className={raw ? 'on' : ''} aria-pressed={raw} onClick={() => setRaw(true)}>
+                  <FileText />
+                  原页
+                </button>
+              </div>
+            )}
             <div className="scale">
               <Button
                 variant="ghost"
@@ -290,22 +303,23 @@ export function Reader({ book, page, focus, qaNumber }: LocationProps) {
               <ChevronLeft />
             </Button>
             <input
-              key={num}
+              key={display}
               type="number"
-              aria-label="印刷页码，0 为封面"
-              min={0}
-              max={max - 1}
-              defaultValue={num - 1}
+              aria-label={bbs ? '帖子序号' : offset ? '印刷页码，0 为封面' : '印刷页码'}
+              min={1 - offset}
+              max={max - offset}
+              defaultValue={display}
               onBlur={(e) => {
-                if (e.currentTarget.valueAsNumber !== num - 1) go(e.currentTarget.valueAsNumber + 1)
-                e.currentTarget.value = String(num - 1)
+                if (e.currentTarget.valueAsNumber !== display)
+                  go(e.currentTarget.valueAsNumber + offset)
+                e.currentTarget.value = String(display)
               }}
               onKeyDown={(e) => {
                 if (e.key === 'Enter') e.currentTarget.blur()
               }}
               onFocus={(e) => e.currentTarget.select()}
             />
-            <span>/　{max - 1}</span>
+            <span>/　{max - offset}</span>
             <Button
               variant="ghost"
               size="icon"
@@ -326,7 +340,7 @@ export function Reader({ book, page, focus, qaNumber }: LocationProps) {
               style={{ '--progress': ((num - 1) / (max - 1)) * 100 + '%' } as React.CSSProperties}
             />
             <small>
-              PDF 第 {num} / {max} 页
+              {bbs ? '原帖' : 'PDF'} 第 {num} / {max} {bbs ? '篇' : '页'}
             </small>
           </div>
         </main>

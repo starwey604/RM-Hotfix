@@ -10,6 +10,7 @@ from jsonschema import Draft202012Validator, ValidationError
 
 from .compare import anchors, compare, mapping
 from .history import write_json
+from .layout import allowed_books
 from .parse_books import load
 from .pdf_assets import ROOT
 
@@ -61,7 +62,7 @@ def validate_case(row, old, new):
     for refs in (row["old"], row["new"]):
         if len({(t["book"], t["block"]) for t in refs}) != len(refs):
             raise ValueError("重复迁移位置")
-        if any(t["book"] not in ("RMU", "RMUP", row["competition"]) for t in refs):
+        if any(t["book"] not in allowed_books(row["competition"]) for t in refs):
             raise ValueError("迁移位置跨赛项")
     for ref in row["new"]:
         check_target(new, ref)

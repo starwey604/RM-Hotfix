@@ -1,0 +1,27 @@
+{
+  "fingerprint": "2932cfb6a174cecb65079bedaa24bd8e92b2b575f083d0216b6774e414b1b595",
+  "notes": [
+    {
+      "refs": [
+        "682.u1"
+      ],
+      "text": "哨兵机器人展示第 1、2 项均要求全自动。",
+      "tone": "condition"
+    },
+    {
+      "refs": [
+        "682.u2"
+      ],
+      "text": "可用复写纸等材料佐证命中情况，须清晰、准确。",
+      "tone": "condition"
+    },
+    {
+      "refs": [
+        "716.u1"
+      ],
+      "text": "展示哨兵机器人自动运行效果和可视化程序时，不强制搭建 1∶1 比赛场地。",
+      "tone": "condition"
+    }
+  ],
+  "omitted": []
+}

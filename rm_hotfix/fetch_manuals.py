@@ -1,4 +1,4 @@
-"""从 RoboMaster 资料中心查找和下载最新正式中文比赛规则、制作规范及通信协议。"""
+"""从 RoboMaster 资料中心查找和下载最新正式中文比赛规则、参赛手册、制作规范及通信协议。"""
 
 import argparse
 import hashlib
@@ -21,6 +21,7 @@ HOSTS = {
 }
 TITLES = {
     "rules": "比赛规则手册",
+    "participant": "参赛手册",
     "specs": "机器人制作规范手册",
     "protocol": "通信协议",
 }
@@ -65,7 +66,7 @@ def select(files, event, season, kind, *, version_filter=None):
             continue
         if not name.lower().endswith(".pdf") or str(season) not in name:
             continue
-        if kind == "rules" and EVENTS[event] not in name:
+        if kind in ("rules", "participant") and EVENTS[event] not in name:
             raise ValueError(f"请核对赛项 {name}")
         match = re.search(
             r"V(\d+\.\d+\.\d+)\s*[（(](\d{8})[）)]\.pdf$", name, re.IGNORECASE
@@ -125,7 +126,10 @@ def lookup(season, version=None):
             f"{event} {season} "
         ):
             raise ValueError(f"{event} 规则页返回异常")
-        for kind in ("protocol",) if event == "RMU" else ("rules", "specs"):
+        kinds = (
+            ("rules", "specs", "participant") if season >= 2027 else ("rules", "specs")
+        )
+        for kind in ("protocol",) if event == "RMU" else kinds:
             title = TITLES[kind]
             info = select(
                 result["data"]["fileItems"], event, season, kind, version_filter=version
@@ -177,7 +181,7 @@ def sync(index, directory):
     directory.mkdir(parents=True, exist_ok=True)
     for info in index["manuals"]:
         # 两赛项的制作规范和通信协议使用共用文件名。
-        label = info["event"] if info["kind"] == "rules" else "RMU"
+        label = info["event"] if info["kind"] in ("rules", "participant") else "RMU"
         info["file"] = f"{label}-{info['kind']}-{info['version']}-{info['md5']}.pdf"
         download(directory / info["file"], info)
 

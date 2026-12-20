@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986817",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "800986817",
+    "number": 98,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "请问重装机器人的输出方向和装配方向的获奖人数是只能二选一吗，还是可以兼得。请问本次赛事的获奖总人数是重装的12人加步兵的5人加哨兵的6人共23人吗。如果是这样，那么报名的时候普通队员加队长的名额是23吗，因为26赛季是只有普通队员和队长才有奖状拿",
+    "answer": "1、高校联盟赛3V3对抗赛的重装机器人（输出方向）机器人竞技奖和重装机器人（装配方向）机器人竞技奖的获奖人数相互独立\n2、高校联盟赛3V3对抗赛的正式队员人数为：4-18人"
+  },
+  "qa_sha256": "dc684b908e17d843a9db7e85c3a16f34887dcd4fbae131e372154b50cb4f986a",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装输出方向和装配方向的获奖人数是否独立？",
+      "start": 0,
+      "answer": "1、高校联盟赛3V3对抗赛的重装机器人（输出方向）机器人竞技奖和重装机器人（装配方向）机器人竞技奖的获奖人数相互独立",
+      "kind": "clarification",
+      "evidence": "1、高校联盟赛3V3对抗赛的重装机器人（输出方向）机器人竞技奖和重装机器人（装配方向）机器人竞技奖的获奖人数相互独立",
+      "primary_target": {
+        "book": "RMULP",
+        "block": "p20.b4",
+        "base_pdf_md5": "4b954ef55ed6812acb7c9bc1886dca66",
+        "target_sha256": "5d46260bbcad99932da793bccd2053de74d57d9e09c31d918c1c7cf09c2149c0"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "3V3 对抗赛正式队员名额有多少？",
+      "start": 59,
+      "answer": "2、高校联盟赛3V3对抗赛的正式队员人数为：4-18人",
+      "kind": "clarification",
+      "evidence": "2、高校联盟赛3V3对抗赛的正式队员人数为：4-18人",
+      "primary_target": {
+        "book": "RMULP",
+        "block": "p9.b1",
+        "base_pdf_md5": "4b954ef55ed6812acb7c9bc1886dca66",
+        "target_sha256": "5c5a0b45ede96dad3bf82c81bd4e68e0cc1b95dfce1ff070104dc39614845659"
+      },
+      "related_targets": []
+    }
+  ]
+}

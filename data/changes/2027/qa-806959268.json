@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-806959268",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "806959268",
+    "number": 711,
+    "created_at": "2026-12-10T17:45:03",
+    "question": "请问有部分裁判系统缺失，如装甲板模块，测速模块等，在评审时是否可以预留位置先不装，或者用3D打印件替代",
+    "answer": "预留位置即可。"
+  },
+  "qa_sha256": "1f1ef95c64df8afeeea48f44bd2b36ca57ff143918d63493c33effc5cf2711e1",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "评审时缺少装甲板、测速模块等部分裁判系统模块怎么办？",
+      "start": 0,
+      "answer": "预留位置即可。",
+      "kind": "clarification",
+      "evidence": "预留位置即可。",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": []
+    }
+  ]
+}

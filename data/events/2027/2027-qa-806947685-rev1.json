@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-806947685",
+  "revision": 1,
+  "id": "2027-qa-806947685-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:45:19Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 682,
+    "created_on": "2026-12-10",
+    "qa_sha256": "9525047772816bd2395198305e9866d9690b5efb660823586cfe7a39d814d9ed",
+    "answer_sha256": "fdf0710e83e78b5eecab7d01ea8f88ff6e12e981f76e8888872b4b32ec1ac6d3",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "哨兵展示第 1、2 项是否要求全自动？",
+        "answer": "1、是的；",
+        "targets": [
+          {
+            "book": "RMULA",
+            "md5": "2bb6aaef3011f1750ba2196167d78657",
+            "block": "p1970940.b21"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "能否用复写纸证明命中情况？",
+        "answer": "2、只要能够清晰准确展示命中情况即可，包括但不限于复写纸；",
+        "targets": [
+          {
+            "book": "RMULA",
+            "md5": "2bb6aaef3011f1750ba2196167d78657",
+            "block": "p1970940.b21"
+          }
+        ]
+      }
+    ]
+  }
+}

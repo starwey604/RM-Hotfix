@@ -5,6 +5,8 @@ import json
 import re
 from pathlib import Path
 
+from .layout import allowed_books
+
 
 def load(data, name, season):
     path = data / name / f"{season}.json"
@@ -41,7 +43,10 @@ def doubts(data, index, qa_path=None):
                 | item
                 | {
                     "competition": change["event"],
-                    "book": next((x for x in ("RMU", "RMUP") if x in codes), None),
+                    "book": next(
+                        (x for x in allowed_books(change["event"])[1:] if x in codes),
+                        None,
+                    ),
                 }
             )
             continue
@@ -61,7 +66,7 @@ def doubts(data, index, qa_path=None):
             not item["question"].strip()
             or not item["id"]
             or item["competition"] not in {"RMUC", "RMUL"}
-            or item["book"] not in {None, "RMU", "RMUP"}
+            or item["book"] not in {None, *allowed_books(item["competition"])}
             or item["reason"] != ("unclear" if item["answer"].strip() else "empty")
         ):
             raise ValueError(f"疑惑答复分类错误 #{n}")
@@ -118,7 +123,7 @@ def pending_reviews(data, index, qa_path=None):
             set(item) != fields
             or item["id"] in ids
             or item["competition"] not in events
-            or item["book"] not in {None, "RMU", "RMUP"}
+            or item["book"] not in {None, *allowed_books(item["competition"])}
             or type(item["excerpt"]) is not bool
             or any(
                 not isinstance(item[k], str) or not item[k].strip()

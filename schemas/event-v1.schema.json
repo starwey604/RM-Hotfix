@@ -7,15 +7,15 @@
   "properties": {
     "schema_version": {"const": 1},
     "season": {"type": "integer", "minimum": 2020},
-    "id": {"type": "string", "pattern": "^[0-9]{4}-(qa-[0-9]+|manual-(RMU|RMUC|RMUL|RMUP))-rev[1-9][0-9]*$"},
-    "source": {"type": "string", "pattern": "^(qa-[0-9]+|manual-(RMU|RMUC|RMUL|RMUP))$"},
+    "id": {"type": "string", "pattern": "^[0-9]{4}-(qa-[0-9]+|manual-(RMU|RMUC|RMUL|RMUP|RMUCP|RMULP|RMUCA|RMULA))-rev[1-9][0-9]*$"},
+    "source": {"type": "string", "pattern": "^(qa-[0-9]+|manual-(RMU|RMUC|RMUL|RMUP|RMUCP|RMULP|RMUCA|RMULA))$"},
     "revision": {"type": "integer", "minimum": 1},
     "type": {"enum": ["baseline", "qa.backfill", "qa.published", "qa.updated", "qa.withdrawn", "annotation.corrected", "manual.released", "manual.replaced"]},
     "published_at": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"},
     "snapshot": {"oneOf": [{"$ref": "#/$defs/qa"}, {"$ref": "#/$defs/manual"}]}
   },
   "$defs": {
-    "book": {"enum": ["RMUC", "RMUL", "RMU", "RMUP"]},
+    "book": {"enum": ["RMUC", "RMUL", "RMU", "RMUP", "RMUCP", "RMULP", "RMUCA", "RMULA"]},
     "md5": {"type": "string", "pattern": "^[a-f0-9]{32}$"},
     "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
     "manual": {

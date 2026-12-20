@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986759",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986759",
+    "number": 40,
+    "created_at": "2026-10-30T18:45:02",
+    "question": "根据《RoboMaster 2027 机甲大师超级对抗赛参赛手册V1.0.0（20261015）》，2.2报名要求，第2条“在RMUL2026的3V3对抗赛小组赛中成功晋级的队伍;非甲级队伍条件可放宽至主奖项获得二等奖。”中，主奖项的具体定义是否包含3v3,步兵1v1，工程挑战赛在内的正式奖项。",
+    "answer": "该主奖项指3V3对抗赛主奖项，不包含步兵对抗赛与工程挑战赛。"
+  },
+  "qa_sha256": "b7c2d08d47b1c1084f06821b962c6db04cc8f704d9f81b4de8df33a2a403491f",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "放宽报名条件所说的主奖项包括哪些比赛？",
+      "start": 0,
+      "answer": "该主奖项指3V3对抗赛主奖项，不包含步兵对抗赛与工程挑战赛。",
+      "kind": "clarification",
+      "evidence": "该主奖项指3V3对抗赛主奖项，不包含步兵对抗赛与工程挑战赛。",
+      "primary_target": {
+        "book": "RMUCP",
+        "block": "p7.b5",
+        "base_pdf_md5": "c84ebb8c1e330e2a063c43e7be5b7627",
+        "target_sha256": "882654059a3e4eba8961ce8f605c761eae6039ac2247c824ec6ac38c5aecc93f"
+      },
+      "related_targets": []
+    }
+  ]
+}

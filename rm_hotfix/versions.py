@@ -5,6 +5,7 @@ from collections import Counter
 from pathlib import Path
 
 from .compare import compare, fragments
+from .fetch_qa import HOST, VIEWS
 from .history import ARCHIVE, manifests, write_json
 from .migrate import check_target, digest, drafts, plan, validate_report
 from .parse_books import load
@@ -203,8 +204,18 @@ def build_pair(path, check, snapshot=None):
 
 def build_versions(check=False, qa_path=None):
     pairs = []
+    snapshot = load(qa_path) if qa_path else None
+    matched = False
     for path in manifests():
-        pairs.extend(build_pair(path, check, load(qa_path) if qa_path else None))
+        season = load(path)["season"]
+        same_season = False
+        if snapshot and season in VIEWS:
+            app, view, *_ = VIEWS[season]
+            same_season = snapshot["url"] == f"{HOST}/appView/{app}/shareView/{view}"
+        matched |= same_season
+        pairs.extend(build_pair(path, check, snapshot if same_season else None))
+    if snapshot and not matched:
+        raise ValueError("该公示快照没有对应赛季的历史清单")
     if not check:
         write_json(
             ROOT / "data/assets/versions/index.json",

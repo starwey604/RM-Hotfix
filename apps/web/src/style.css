@@ -105,12 +105,14 @@ svg {
   fill: #d6e9ff;
 }
 #app {
+  grid-template-columns: minmax(0, 1fr);
   height: 100vh;
   height: 100dvh;
   display: grid;
   grid-template-rows: 66px minmax(0, 1fr);
 }
 header {
+  min-width: 0;
   display: flex;
   align-items: center;
   padding: 0 28px;
@@ -158,7 +160,7 @@ footer,
 }
 nav {
   align-self: stretch;
-  gap: clamp(20px, 3vw, 52px);
+  gap: clamp(18px, 1.35vw, 30px);
 }
 nav a {
   height: 100%;
@@ -1053,8 +1055,7 @@ details[open] > summary .qa-preview {
   nav {
     grid-column: 1/-1;
     grid-row: 2;
-    gap: 6px;
-    justify-content: space-around;
+    gap: 18px;
   }
   nav a {
     font-size: 13px;
@@ -1265,12 +1266,6 @@ details[open] > summary .qa-preview {
     gap: 0 3px;
     padding: 0 6px;
   }
-  nav {
-    gap: 2px;
-  }
-  nav a {
-    font-size: 12px;
-  }
 }
 .conflict-link {
   display: flex;
@@ -1349,4 +1344,85 @@ details[open] > summary .qa-preview {
 }
 .reading-note > div {
   min-width: 0;
+}
+
+.bbs-diagram,
+.bbs-paper .running a {
+  color: var(--blue);
+}
+.bbs-paper .running a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-style: normal;
+}
+.bbs-paper td {
+  text-align: left;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.bbs-paper .paper-block.item {
+  padding-left: 1.1em;
+  text-indent: 0;
+}
+.bbs-paper .item::before {
+  content: '•';
+  margin-left: -1em;
+  display: inline-block;
+  width: 1em;
+}
+
+header > :not(.manual-rail) {
+  flex-shrink: 0;
+}
+.manual-rail {
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  user-select: none;
+  mask-image: linear-gradient(
+    to right,
+    var(--left-edge, black),
+    black 18px,
+    black calc(100% - 18px),
+    var(--right-edge, black)
+  );
+}
+.manual-rail::-webkit-scrollbar {
+  display: none;
+}
+.manual-rail[data-before] {
+  --left-edge: transparent;
+}
+.manual-rail[data-after] {
+  --right-edge: transparent;
+}
+.manual-rail a {
+  flex: none;
+}
+.manual-rail a:focus-visible {
+  outline-offset: -3px;
+}
+@media (max-width: 1500px) {
+  header .brand {
+    width: auto;
+  }
+}
+@media (max-width: 1250px) {
+  header nav b {
+    display: none;
+  }
+}
+@media (max-width: 690px) {
+  .manual-rail {
+    justify-content: flex-start;
+    gap: 24px;
+  }
+  .manual-rail a {
+    font-size: 14px;
+    padding-inline: 0;
+  }
 }

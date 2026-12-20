@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "manual-RMULA",
+  "revision": 1,
+  "id": "2027-manual-RMULA-rev1",
+  "type": "baseline",
+  "published_at": "2026-12-20T14:45:19Z",
+  "snapshot": {
+    "book": "RMULA",
+    "version": "V2026.12.08",
+    "md5": "2bb6aaef3011f1750ba2196167d78657"
+  }
+}

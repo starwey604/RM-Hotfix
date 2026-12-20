@@ -196,7 +196,7 @@ function RecordItem({ item }: { item: Entry }) {
       {manual && item.current && (
         <div className="news-links">
           <a href={manual.source.url}>
-            官方 PDF <ArrowUpRight />
+            {manual.source.kind ? '官方资料' : '官方 PDF'} <ArrowUpRight />
           </a>
         </div>
       )}
@@ -296,7 +296,8 @@ function Updates() {
     const matches = item.units.filter(
       (u) =>
         (!kinds[filter] || u.kind === kinds[filter]) &&
-        ((scope !== 'RMU' && scope !== 'RMUP') || u.links.some((l) => l.book === scope)) &&
+        (['all', 'important', 'RMUC', 'RMUL'].includes(scope) ||
+          u.links.some((l) => l.book === scope)) &&
         (fullMatch ||
           compact([u.focus, u.answer, ...u.links.map((l) => l.label)].join(' ')).includes(q)),
     )
@@ -441,7 +442,7 @@ function Updates() {
                 <a className="news-book" key={b.id} href={b.source.url}>
                   {manuals[b.code].title}
                   <span>
-                    {b.version}
+                    {b.source.kind ? 'BBS' : b.version}
                     <ArrowUpRight />
                   </span>
                 </a>

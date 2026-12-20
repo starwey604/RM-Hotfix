@@ -1,0 +1,2700 @@
+{
+  "season": 2027,
+  "event": "RMUC",
+  "articles": [
+    {
+      "post": "1970971",
+      "title": "RMUC 2027 赛季规划 Season Planning",
+      "updated_at": "2026-11-04T06:26:08.000+00:00",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "一、参与对象：所有已通过 RMUC 2027 报名审核的参赛队伍"
+        },
+        {
+          "type": "paragraph",
+          "text": "二、参与方式："
+        },
+        {
+          "type": "paragraph",
+          "text": "1、内地及港澳台队伍：以参赛队伍为单位，在 RoboMaster 论坛中按照提交时间内完成材料撰写，通过队长账号“我的战队”-“参赛记录”-“赛事详情”进入报名系统赛季规划环节提交材料"
+        },
+        {
+          "type": "paragraph",
+          "text": "2、海外队伍：以参赛队伍为单位，队伍按模板完成材料撰写，在提交时间内将内容发送至官方邮箱 robomaster@dji.com，邮件主题为：【RMUC 2027+校名+队名+赛季规划】"
+        },
+        {
+          "type": "paragraph",
+          "text": "三、提交时间：2026年11月18日 15:00 - 2026年11月19日 15:00 （北京时间）"
+        },
+        {
+          "type": "paragraph",
+          "text": "四、通过条件：获得“C”及以上的等级"
+        },
+        {
+          "type": "paragraph",
+          "text": "五、考察内容："
+        },
+        {
+          "type": "paragraph",
+          "text": "参考附录一赛季规划文档评级要求，通过队长账号在 RoboMaster 论坛”我的战队“-”创建内容模板“，选择“RMUC 2027 赛季规划模板”进行撰写，名称命名为：【RMUC 2027+校名+队名+赛季规划】"
+        },
+        {
+          "type": "paragraph",
+          "text": "*海外队伍请自行根据模板进行翻译，通过本地PDF格式进行提交。"
+        },
+        {
+          "type": "paragraph",
+          "text": "六、通过权限："
+        },
+        {
+          "type": "paragraph",
+          "text": "1、获得该环节对应的产品折扣，详情可见《RoboMaster 2027 机甲大师高校系列赛物资购买说明》"
+        },
+        {
+          "type": "paragraph",
+          "text": "2、获得规则测评的参与权限"
+        },
+        {
+          "type": "paragraph",
+          "text": "七、最佳赛季规划奖"
+        },
+        {
+          "type": "paragraph",
+          "text": "1、申请资格：若参赛队伍将赛季规划开源，并且在所有开源战队的评分中排名靠前，则有机会评选“最佳赛季规划奖”。"
+        },
+        {
+          "type": "paragraph",
+          "text": "2、奖项细则：“最佳赛季规划奖”获奖队伍可获得人民币 1,000 元至 5,000 元（税前）不等的奖金，总数不超过10名；奖金将在赛季结束后统一发放。"
+        },
+        {
+          "type": "paragraph",
+          "text": "3、申请流程"
+        },
+        {
+          "type": "paragraph",
+          "text": "根据以下要求开源赛季规划："
+        },
+        {
+          "type": "paragraph",
+          "text": "① 队长登录 RoboMaster 论坛，在“我的战队”-“技术报告”中将赛季规划文档权限设置为公开或点击生成开源版本，修改后发布开源贴，命名为：【RMUC 2027 + 校名+ 队名+赛季规划开源】"
+        },
+        {
+          "type": "paragraph",
+          "text": "② 通过 RM奖项申请入口 提交论坛开源帖链接。"
+        },
+        {
+          "type": "paragraph",
+          "text": "4、开源及申请截止时间：2026年11月24日 15：00（北京时间）"
+        },
+        {
+          "type": "paragraph",
+          "text": "附录一：赛季规划文档评级要求"
+        },
+        {
+          "type": "table",
+          "columns": 2,
+          "rows": [
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "内容要求\n最低标准定义：最低标准是指文档各章节的最低内容要求，具体内容详见文档模板。",
+                "header": true
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "对应等级",
+                "header": true
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "赛季规划内容按照内容要求撰写，各章节均达到最低标准。规划内容基于队伍实际情况，目标明确且合理，上赛季遗留问题复盘深入、能够找到问题根因并给出有效解决方案，需求分析与技术方案论证充分，可行性与风险分析完整、测试验证安排合理，人力与进度安排清晰可行，团队资源统筹到位，组织运营规划完整。对于备赛期工作有较高的指导意义。分析方法具有创新性或内容详实程度较高，能够为其他战队的备赛期工作提供有效的参考思路或方法。",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "S",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "赛季规划内容按照内容要求撰写，各章节均达到最低标准。规划内容基于队伍实际情况，目标明确且合理，上赛季遗留问题复盘清晰、原因分析与解决方案对应明确，需求分析与技术方案论证较为充分，可行性与风险分析较为完整、测试验证安排明确，人力与进度安排清晰，团队资源统筹合理，组织运营规划完整。对于备赛期工作有较高的指导意义。",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "A",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "赛季规划内容按照内容要求撰写，各章节均达到最低标准。规划内容基于队伍实际情况，目标较为明确且合理，上赛季遗留问题复盘较为清晰、解决方案基本可行，需求分析与技术方案论证较为充分，可行性与风险分析基本完整、测试验证安排可行，人力与进度安排较为清晰，团队资源统筹与组织运营规划存在一定优化空间。对于备赛期工作具有一定指导意义。",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "B",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "赛季规划内容较为简略或与内容要求存在一定偏离，各章节达到最低标准。规划内容与队伍实际情况基本相符，目标基本明确，上赛季遗留问题复盘较为简略但列明主要问题与措施，需求分析与技术方案论证合格，可行性与风险分析覆盖主要事项，人力与进度安排可执行但存在少量可行性问题，团队资源统筹与组织运营规划存在较大优化空间。对于短期备赛工作有一定参考价值。",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "C",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "任一章节未达到最低标准。",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "D",
+                "header": false
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "post": "1973254",
+      "title": "RMUC 2027 赛季规划文档评审细则 Season Planning Documentation Assessment Criteria",
+      "updated_at": "2026-11-03T06:16:15.000+00:00",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "注意：以下细则仅供参考，具体内容以技术评审环节所采用的最新版模板为准。"
+        },
+        {
+          "type": "heading",
+          "level": 1,
+          "text": "赛季规划文档评审要求"
+        },
+        {
+          "type": "table",
+          "columns": 4,
+          "rows": [
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "文档类型",
+                "header": true
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "板块",
+                "header": true
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示内容",
+                "header": true
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 4,
+                "text": "项目文档",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "目标与复盘",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "1、梳理上赛季遗留问题及解决思路。\n2、给出本赛季目标，目标需要与下方规划内容对应。",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "项目规划",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "1、说明功能需求的来源与分析依据，给出功能清单、优先级与验收标准。\n2、说明方案设计依据及核心硬件的选用等。\n3、判断方案可行性、研判主要风险、输出测试验证方案。\n4、明确任务负责人、关键节点与时间安排。",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "资源可行性分析",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "1、从整个团队视角分析人力与进度安排。\n2、分析团队预算与资源情况。",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "组织运营",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "1、说明组织架构、人员培养、管理层交接及运营相关工作安排。",
+                "header": false
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "post": "1970973",
+      "title": "RMUC 2027 规则测评 Rule Exam",
+      "updated_at": "2026-12-15T07:38:51.000+00:00",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "一、参与对象：已通过 RMUC 2027 赛季规划环节的队伍"
+        },
+        {
+          "type": "paragraph",
+          "text": "二、通过条件：以参赛队伍为单位参与，至少 6 份测评问卷分数达到 96分（含）以上视为问卷通过。"
+        },
+        {
+          "type": "paragraph",
+          "text": "三、参与方式："
+        },
+        {
+          "type": "paragraph",
+          "text": "1、测评时间：2026年12月16日15:00 - 2026年12月17日15:00（北京时间）"
+        },
+        {
+          "type": "paragraph",
+          "text": "2、测评链接："
+        },
+        {
+          "type": "paragraph",
+          "text": "（中文版）测评链接：https://djistore.wjx.cn/vm/wURVttM.aspx"
+        },
+        {
+          "type": "paragraph",
+          "text": "（英文版）测评链接：https://djistore.wjx.cn/vm/YRWSFsQ.aspx"
+        },
+        {
+          "type": "paragraph",
+          "text": "（中文版）已提交问卷查询入口：https://djistore.wjx.cn/resultquery.aspx?activity=404577059"
+        },
+        {
+          "type": "paragraph",
+          "text": "（英文版）已提交问卷查询入口：https://djistore.wjx.cn/resultquery.aspx?activity=404625487"
+        },
+        {
+          "type": "paragraph",
+          "text": "测试说明：内地及港澳台队伍请使用队伍名称与RMUC 2027赛事报名号进入答题，海外队伍使用队伍名称与密码进入答题。"
+        },
+        {
+          "type": "paragraph",
+          "text": "（报名号查询入口： 在 RoboMaster 论坛中通过队长账号进入“我的战队”-“参赛记录”查询，海外队伍请查询邮件）"
+        },
+        {
+          "type": "paragraph",
+          "text": "3、测评范围："
+        },
+        {
+          "type": "paragraph",
+          "text": "《RoboMaster 2027机甲大师超级对抗赛比赛规则手册V1.0.0》"
+        },
+        {
+          "type": "paragraph",
+          "text": "《RoboMaster 2027机甲大师高校系列赛机器人制作规范手册V1.0.0》"
+        },
+        {
+          "type": "paragraph",
+          "text": "《RoboMaster 电池安全规范》"
+        },
+        {
+          "type": "paragraph",
+          "text": "4、测评形式：100 道单选题（随机生成），满分 100 分，每道题 1 分。"
+        },
+        {
+          "type": "paragraph",
+          "text": "5、测评次数：每队最多提交 40 次，第 41 次及以后问卷自动判定为无效问卷。"
+        },
+        {
+          "type": "paragraph",
+          "text": "四、通过权限："
+        },
+        {
+          "type": "paragraph",
+          "text": "1、获得该环节对应的产品折扣，详情见《RoboMaster 2027机甲大师超级对抗赛参赛手册》及《RoboMaster 2027机甲大师高校系列赛物资购买说明》"
+        },
+        {
+          "type": "paragraph",
+          "text": "2、获得中期进度文档的提交权限"
+        },
+        {
+          "type": "paragraph",
+          "text": "温馨提示："
+        },
+        {
+          "type": "paragraph",
+          "text": "作答期间如遇网页故障，请联系 RoboMaster高校赛务 企业微信进行反馈。若由于参赛队自身原因导致无法顺利完成测评，由参赛队自行承担责任。"
+        }
+      ]
+    },
+    {
+      "post": "1973252",
+      "title": "RMUC 2027 中期进度考核文档评审细则 Mid-term Documentation Assessment Criteria",
+      "updated_at": "2026-11-03T06:16:15.000+00:00",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "注意：以下细则仅供参考，具体内容以技术评审环节所采用的最新版模板为准。"
+        },
+        {
+          "type": "heading",
+          "level": 1,
+          "text": "中期进度考核文档评审要求"
+        },
+        {
+          "type": "table",
+          "columns": 4,
+          "rows": [
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "文档类型",
+                "header": true
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "板块",
+                "header": true
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示内容",
+                "header": true
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 4,
+                "text": "项目文档",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "复盘分析",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "1、更新问题跟踪记录，闭环分析赛季规划中预期要解决问题的进展与效果。\n2、梳理规划至中期过程中新出现的问题挑战，分析原因并制定解决方案。",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "项目分析",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "1、更新项目跟踪，对比赛季规划中的项目计划，闭环各项目功能需求的完成情况，分析实际差距及其原因，并给出未来阶段的调整计划。\n2、说明战术定位的调整情况，技术方案的落地情况及调整原因。\n3、更新项目风险清单并说明应对情况，按比赛实际场景开展可靠性测试，说明测试进展与发现的问题。",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "人力与进度",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "1、更新实际进度，闭环验收赛季规划的关键节点完成情况，分析偏差原因并更新后续安排。\n2、回顾各项目实际人力投入与分工调整，说明主要缺口及解决办法。",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "组织运营",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "1、说明团队架构与变动、人员培养进度与管理层交接情况。\n2、说明骨干人才及其承担的工作。",
+                "header": false
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "post": "1971755",
+      "title": "RMUC 2027 完整形态考核细则 Final Robot Assessment Criteria",
+      "updated_at": "2026-10-23T15:26:48.000+00:00",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 1,
+          "text": "前言"
+        },
+        {
+          "type": "item",
+          "text": "技术评审细则分为两部分：机器人制作规范展示细则和机器人功能展示细则。"
+        },
+        {
+          "type": "item",
+          "text": "组委会将优先评审机器人制作规范展示细则对应的内容，如必做项有缺失，则对应机器人的功能展示均不得分。严禁虚报数据或弄虚作假等不诚信行为，违者最高直接取消比赛资格。"
+        },
+        {
+          "type": "item",
+          "text": "关于机器人功能展示内容，如有缺失或者功能欠缺，将酌情扣分，如有要求之外的特色功能，将酌情加分；若兵种必做项在展示内容中缺失，则该兵种所有选做项不得分；允许在同一机器人兵种项目下拍摄多台机器人，每台参与拍摄的机器人均须通过必做项目，否则此机器人不得分，最终此兵种得分将根据多台机器人的综合表现赋分。"
+        },
+        {
+          "type": "item",
+          "text": "正式拍摄开始前仔细阅读展示内容要求和模板中的视频拍摄要求，严谨展示其中要求展示的尺寸和效果依据，如有缺失，将会视情节轻重扣分，最高扣除此项目全部分数。"
+        },
+        {
+          "type": "item",
+          "text": "在RMUC考核环节中，项目完成后应将过程中的关键数据或关键流程以字幕形式展示在视频中，并且填写考核模板要求填写的数据及内容，并且完成数据记录表，参赛队伍需如实填写，若出现数据与视频内容不符的情况，将会视情节轻重给予对应扣分或处罚。"
+        },
+        {
+          "type": "item",
+          "text": "建议各参赛队使机器人状态尽量贴合实战状态，避免电气元件、线材裸露杂乱情况。"
+        },
+        {
+          "type": "item",
+          "text": "对于加速视频，需在对应视频中标明具体倍速。"
+        },
+        {
+          "type": "item",
+          "text": "具体拍摄细则以考核须知更新为准。"
+        },
+        {
+          "type": "heading",
+          "level": 1,
+          "text": "机器人制作规范展示细则"
+        },
+        {
+          "type": "table",
+          "columns": 3,
+          "rows": [
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "兵种",
+                "header": true
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示内容",
+                "header": true
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "类型",
+                "header": true
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 2,
+                "text": "RMUC全阵容",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "各机器人运算平台符合《RMU 2027 机器人制作规范手册》（以下简称“规范手册”）的相关要求",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "各机器人符合《RMU 2027 机器人制作规范手册》（以下简称“规范手册”）开源审查相关要求",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 2,
+                "text": "步兵机器人/哨兵机器人",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "测速模块、荧光充能装置、定位模块、灯条模块及其安装支架的安装区域（按照规范手册要求正确安装）",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "电源管理模块底盘接线拓扑图",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 3,
+                "text": "重装机器人",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "测速模块、定位模块、灯条模块（按照规范手册要求正确安装）及其安装支架的安装区域（按照规范手册要求正确安装）",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "电源管理模块底盘接线拓扑图",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "模块化42mm发射机构电器隔离原理图",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 3,
+                "text": "机库及空中机器人",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "机库裁判系统的安装或预留给裁判系统的安装位置",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示空中机器人电池安装位置及电池相关参数（按照规范手册要求正确安装）",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "航行灯安装区域（按照规范手册要求正确安装）",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 2,
+                "text": "飞镖系统",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "裁判系统的安装或预留给裁判系统的安装位置",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "飞镖发射架与待发射的飞镖在地面正投影不得超出飞镖系统放置平面接触部分的最外沿",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 2,
+                "text": "雷达系统",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "天线和解调电路规范（按照规范手册要求使用正确的频段）",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示雷达电源管理模块接线（按照规范手册要求正确安装）",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 2,
+                "text": "自定义终端",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示电池安装位置及电池相关参数（按照规范手册要求正确安装）",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示数据传输接口（按照规范手册要求正确安装）",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 1,
+          "text": "机器人功能展示细则"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "重装机器人展示细则"
+        },
+        {
+          "type": "paragraph",
+          "text": "说明一："
+        },
+        {
+          "type": "paragraph",
+          "text": "重装机器人发射机构装配流程如下："
+        },
+        {
+          "type": "item",
+          "text": "参赛队伍自行制作工作台，尺寸为长 75cm、宽 45cm、高 40cm，台面须水平、稳固，机器人拾取与安装过程中不得发生移动或翻倒。"
+        },
+        {
+          "type": "item",
+          "text": "将模块化 42mm 发射机构放置于工作台台面上，机器人需在工作台处完成自行拾取并安装发射机构，全程不可人工扶持或其他手段干预。"
+        },
+        {
+          "type": "paragraph",
+          "text": "说明二："
+        },
+        {
+          "type": "paragraph",
+          "text": "项目6~11按两种负载分别计分："
+        },
+        {
+          "type": "item",
+          "text": "携带能量单元通过地形，可得 50% 分数；装配模块化 42mm 发射机构后通过地形，得另外 50%分数。携带能量单元时，须至少携带 1 个能量单元，且只能依靠机器人自身机构夹持或收纳；通过相应地形后，队员需展示取下全部能量单元。"
+        },
+        {
+          "type": "item",
+          "text": "机器人可选择装配发射机构后同时携带能量单元，一次性完成地形通过即得满分；"
+        },
+        {
+          "type": "item",
+          "text": "机器人也可先携带能量单元完成 3 次地形通过，再装配发射机构同样完成 3 次地形通过（装配过程不计入时长），共进行 6 次，亦可得满分。"
+        },
+        {
+          "type": "item",
+          "text": "不论使用哪种方案，全程须一镜到底拍摄，包括发射机构装配过程（要求详见\"说明一\"），视频不得剪辑。且能量单元全程不可干预。"
+        },
+        {
+          "type": "table",
+          "columns": 4,
+          "rows": [
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "序号",
+                "header": true
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示内容",
+                "header": true
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "类型",
+                "header": true
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "分数",
+                "header": true
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "1",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "按照图示划定三个考核场景：\n场景①直角转弯：起始位置、转弯标志物、终点位置呈直角排布，两段距离均为 5 米；\n场景②直线加减速：起始位置与终点位置直线相距 5 米；\n场景③掉头：起始位置与终点位置横向相距 2 米，转弯标志物位于两者连线中点正前方 5 米处。\n机器人完成发射机构装配后（装配要求详见“说明”），按场景①、②、③依次考核，每个场景开始前将机器人放置于起始位置，开始后按照虚线的轨迹到达终点位置并停止。过程中机器人底盘功率不限，不可与转弯标志物接触，必须绕过转弯标志物。每个场景单独计时，机器人须到达终点位置并完全停止后方可停止计时，不得提前停止计时，否则该次成绩无效；每个场景计时结束后需清零，各场景所用时间作为本项目成绩参考依据。\n〔示意图见原帖〕",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "20",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "2",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "机器人在5米距离之外发射10发弹丸射击圆形靶纸中心，记录10发弹丸的命中位置，以每发弹丸在靶纸上留下的痕迹的几何中心作为该弹丸的落点，计算弹丸落点的最小外接圆（即包含所有落点的最小圆）直径与弹丸落点与圆靶中心距离的平均值等数据作为本项目成绩参考依据。\n注意：靶纸须完整平贴在背板上，背板后须有可靠支撑，能够稳定承受弹丸打击，命中时不出现凹陷或晃动。背板需平整且较为坚硬，材质不限，用手指用力按压表面无明显凹陷的材质均可使用。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "10",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "3",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "划定两条距离5米的平行直线A、B，机器人完成发射机构装配（装配要求详见“说明”），随后在A线外侧自由平移，且运动范围不得超出目标的往复运动区间。小装甲模块目标沿B线在5米区间内往复平移，每个往复周期平均平移速度＞1米/秒，同时保持自转速度＞0.4转/秒。A、B线之间固定设置2块不透明遮挡物，尺寸均≥80cm×80cm，须能承受弹丸打击且不破损；遮挡物平行于B线，距B线直线距离40cm，外侧边缘分别与目标往复区间的两端对齐。机器人须在1分钟内最多发射10发弹丸击打目标，统计命中率，并展示目标受击前后的血量差作为证明材料。命中率作为项目成绩参考依据。\n注意：小装甲模块目标须拥有四块小装甲模块，分别朝向四个正交方向。以经过各装甲模块受击面几何中心、且垂直于其对应朝向轴的竖直平面为基准，两组相对装甲模块的基准平面间距均不得小于60cm。\n〔示意图见原帖〕",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "20",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "4",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "模拟抓取能量单元并将其装配进科技核心（参赛队伍自行制作资源站与科技核心，不允许临时手持）。科技核心与资源站相距2米。初始状态下，机器人放置于资源站2米以外的位置，机器人任何部位的投影都不可以越过2米线，机器人移动抓取能量单元，在科技核心处按照规则手册要求模拟装配能量单元。科技核心须基于本细则《附表1：技术评审技术核心位姿点位表》指定的各难度等级对应的科技核心位姿进行调整，项目限时5分钟，以成功装配能量单元的数量、装配难度、每个能量单元装配消耗时间、道具与装配规范性作为成绩依据。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "50",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "5",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "机器人完成发射机构装配（装配要求详见“说明”），随后模拟远距离击打基地：\n1、起始阶段，机器人静止放置\n2、正式阶段，机器人先平移2米以上的距离，然后保持底盘静止发射5发弹丸击打20米以外的基地装甲模块或尺寸相同的目标，注意目标放置角度与相对地面高度需参考规则手册中基地顶部装甲设置。\n3、重复步骤2中的动作，机器人先平移后射击，过程中保持与目标20米以上的距离，一共需要完成以上动作2次，其中每次机器人的底盘静止位置需在不同点位，共发射10发，统计命中率作为本项目成绩参考依据。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "10",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "6",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "模拟通过起伏路段：按照规则手册制作起伏路段场地，机器人按\"说明二\"要求在 20 秒以内模拟通过起伏路段，重复此过程 3 次。\n注意：若以任一负载成功通过“穿越隧道”“跨越隧道”“公路”“高地”四个地形跨越项目中任意一个，则此项目无需拍摄直接得满分",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "4",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "7",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "模拟触发地形跨越增益（穿越隧道）：按照规则手册制作隧道场地，机器人按\"说明二\"要求在 3 秒以内模拟触发此增益，重复此过程 3 次。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "12",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "8",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "模拟触发地形跨越增益（跨越隧道）：按照规则手册制作隧道场地，机器人按\"说明二\"要求在 3 秒以内模拟触发此增益，重复此过程 3 次。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "12",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "9",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "模拟触发地形跨越增益（公路）：按照规则手册制作此增益相关地形，机器人按\"说明二\"要求在 3 秒以内模拟触发此增益，重复此过程 3 次。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "4",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "10",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "模拟触发地形跨越增益（高地）：按照规则手册制作此增益相关地形，机器人按\"说明二\"要求在 5 秒以内模拟触发此增益，重复此过程 3 次。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "8",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "11",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "模拟触发制高点增益：按照规则手册制作此增益相关地形，机器人按\"说明二\"要求模拟触发此增益，重复此过程3次。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "4",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "12",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "机器人翻倒自救，将机器人倒置，机器人能够自行恢复正常状态，重复此过程3次。\n注意：倒置是指机器人机体发生完全翻转，其正常状态下的顶部结构朝向地面，处于约180度颠倒的极端异常状态。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "5",
+                "header": false
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "步兵机器人展示细则"
+        },
+        {
+          "type": "table",
+          "columns": 4,
+          "rows": [
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "序号",
+                "header": true
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示内容",
+                "header": true
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "类型",
+                "header": true
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "分数",
+                "header": true
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "1",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "按照图示划定三个考核场景：\n场景①直角转弯：起始位置、转弯标志物、终点位置呈直角排布，两段距离均为 5 米；\n场景②直线加减速：起始位置与终点位置直线相距 5 米；\n场景③掉头：起始位置与终点位置横向相距 2 米，转弯标志物位于两者连线中点正前方 5 米处。\n机器人按场景①、②、③依次考核，每个场景开始前将机器人放置于起始位置，开始后按照虚线的轨迹到达终点位置并停止。过程中机器人底盘功率不限，不可与转弯标志物接触，必须绕过转弯标志物。每个场景单独计时，机器人须到达终点位置并完全停止后方可停止计时，不得提前停止计时，否则该次成绩无效；每个场景计时结束后需清零，各场景所用时间作为本项目成绩参考依据。〔示意图见原帖〕",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "20",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "2",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "机器人在5米距离之外发射10发弹丸射击圆形靶纸中心，记录10发弹丸的命中位置，以每发弹丸在靶纸上留下的痕迹的几何中心作为该弹丸的落点，计算弹丸落点的最小外接圆（即包含所有落点的最小圆）直径与弹丸落点与圆靶中心距离的平均值等数据作为本项目成绩参考依据。\n注意：靶纸须完整平贴在背板上，背板后须有可靠支撑，能够稳定承受弹丸打击，命中时不出现凹陷或晃动。背板需平整且较为坚硬，材质不限，用手指用力按压表面无明显凹陷的材质均可使用。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "10",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "3",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "划定间距5米的平行直线A、B，机器人在A线外侧自由平移，且运动范围不得超出目标的往复运动区间。小装甲模块目标沿B线在5米区间内往复平移，每个往复周期平均平移速度＞1米/秒，同时保持自转速度＞0.4转/秒。A、B线之间固定设置2块不透明遮挡物，尺寸均≥80cm×80cm，须能承受弹丸打击且不破损；遮挡物平行于B线，距B线直线距离40cm，外侧边缘分别与目标往复区间的两端对齐。机器人须在1分钟内最多发射30发弹丸击打目标，统计命中率，并展示目标受击前后的血量差作为证明材料。命中率作为项目成绩参考依据。注意：小装甲模块目标须拥有四块小装甲模块，分别朝向四个正交方向。以经过各装甲模块受击面几何中心、且垂直于其对应朝向轴的竖直平面为基准，两组相对装甲模块的基准平面间距均不得小于50cm。〔示意图见原帖〕",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "20",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "4",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "模拟通过起伏路段：按照规则手册制作起伏路段场地，机器人在20秒之内模拟通过起伏路段，重复此过程3次。\n备注：若成功通过“穿越隧道”“跨越隧道”“公路”“高地”四个地形跨越项目中任意一个，则此项目无需拍摄直接得满分",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "4",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "5",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "模拟触发地形跨越增益（穿越隧道）：按照规则手册制作隧道场地，机器人在3秒以内模拟触发此增益，重复此过程3次。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "12",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "6",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "模拟触发地形跨越增益（跨越隧道）：按照规则手册制作隧道场地，机器人在3秒以内模拟触发此增益，重复此过程3次。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "12",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "7",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "模拟触发地形跨越增益（公路）：按照规则手册制作此增益相关地形，机器人在3秒以内模拟触发此增益，重复此过程3次。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "4",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "8",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "模拟触发地形跨越增益（高地）：按照规则手册制作此增益相关地形，机器人在5秒以内模拟触发此增益，重复此过程3次。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "8",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "9",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "模拟触发制高点增益：按照规则手册制作此增益相关地形，机器人在7秒以内模拟触发此增益，重复此过程3次。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "4",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "10",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "机器人翻倒自救，将机器人倒置，机器人能够自行恢复正常状态，重复此过程3次。\n注：倒置是指机器人机体发生完全翻转，其正常状态下的顶部结构朝向地面，处于约180度颠倒的极端异常状态。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "5",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "11",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "模拟击打大、小能量机关，展示机器人激活能量机关的能力。\n注意：本项目（模拟激活能量机关）仅需完成一次，队伍可自行选择由步兵机器人或哨兵机器人进行展示，不重复得分。若同时提交两台机器人的展示内容，则仅以步兵机器人的展示计算成绩，哨兵机器人的展示不计分。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "10",
+                "header": false
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "哨兵机器人展示细则"
+        },
+        {
+          "type": "table",
+          "columns": 4,
+          "rows": [
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "序号",
+                "header": true
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示内容",
+                "header": true
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "类型",
+                "header": true
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "分数",
+                "header": true
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "1",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "按照图示划定三个考核场景：\n场景①直角转弯：起始位置、转弯标志物、终点位置呈直角排布，两段距离均为 5 米；\n场景②直线加减速：起始位置与终点位置直线相距 5 米；\n场景③掉头：起始位置与终点位置横向相距 2 米，转弯标志物位于两者连线中点正前方 5 米处。\n机器人按场景①、②、③依次考核，每个场景开始前将机器人放置于起始位置，开始后按照虚线的轨迹到达终点位置并停止。过程中机器人底盘功率不限，不可与转弯标志物接触，必须绕过转弯标志物，且需展示机器人定位导航可视化程序运行效果（可参考文末图2）。每个场景单独计时，机器人须到达终点位置并完全停止后方可停止计时，不得提前停止计时，否则该次成绩无效；每个场景计时结束后需清零，各场景所用时间作为本项目成绩参考依据。〔示意图见原帖〕〔示意图见原帖〕",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "10",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "2",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "划定间距5米的平行直线A、B，机器人在A线外侧自由平移，且运动范围不得超出目标的往复运动区间。小装甲模块目标沿B线在5米区间内往复平移，每个往复周期平均平移速度＞1米/秒，同时保持自转速度＞0.4转/秒。A、B线之间固定设置2块不透明遮挡物，尺寸均≥80cm×80cm，须能承受弹丸打击且不破损；遮挡物平行于B线，距B线直线距离40cm，外侧边缘分别与目标往复区间的两端对齐。在限时1分钟内，机器人射击最多30发弹丸击打小装甲模块目标。过程中展示小装甲模块识别的可视化程序运行效果（可参考文末图2）。统计命中率并展示小装甲模块目标前后的血量差，作为命中率证明材料。命中率将作为项目成绩参考依据。注意：小装甲模块目标须拥有四块小装甲模块，分别朝向四个正交方向。以经过各装甲模块受击面几何中心、且垂直于其对应朝向轴的竖直平面为基准，两组相对装甲模块的基准平面间距均不得小于50cm。〔示意图见原帖〕〔示意图见原帖〕",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "15",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "3",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示哨兵机器人的“姿态”切换系统：展示机器人各类姿态的切换逻辑，并搭建场地模拟对应场景展示姿态切换逻辑的落地效果。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "10",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "4",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "参赛队自行设计地形跨越场地，哨兵机器人自动导航并自行选择完成以下部分或全部地形跨越项目，每个项目需累计完成三次视作完成，过程中严禁队员介入触碰机器人和场地。机器人完成的项目数量与难度作为项目成绩参考依据。\n1.模拟通过起伏路段\n2.模拟触发地形跨越增益（跨越隧道）\n3.模拟触发地形跨越增益（穿越隧道）\n4.模拟触发地形跨越增益（公路）\n5.模拟触发地形跨越增益（高地）",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "10",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "5",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "机器人翻倒自救：将机器人倒置，机器人能够自行恢复正常状态，重复此过程3次。\n注意：倒置是指机器人机体发生完全翻转，其正常状态下的顶部结构朝向地面，处于约180度颠倒的极端异常状态。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "5",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "6",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "模拟击打大、小能量机关，展示机器人激活能量机关的能力。\n注意：本项目（模拟激活能量机关）仅需完成一次，队伍可自行选择由步兵机器人或哨兵机器人进行展示，不重复得分。若同时提交两台机器人的展示内容，，则仅以步兵机器人的展示计算成绩，哨兵机器人的展示不计分。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "10",
+                "header": false
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "空中系统展示细则"
+        },
+        {
+          "type": "table",
+          "columns": 4,
+          "rows": [
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "序号",
+                "header": true
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示内容",
+                "header": true
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "类型",
+                "header": true
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "分数",
+                "header": true
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "1",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "空中机器人模拟打击 1.2m 高、5m远的小装甲模块目标（装甲模块的角度参考规则手册前哨站中部装甲进行设置）。目标前方 1m 处设置一条长 3m 的判定线，判定线垂直于机库与目标的连线，其中点位于该连线上。测试开始前，至多 4 架空中机器人放置在机库内，须展示用遥控器逐一控制每架空中机器人，随后将遥控器放在视频画面内不再使用。\n项目开始后计时 1 分钟，期间不得任何人为干预。1 分钟内有任意一次有效空中机器人冲击的，以有效冲击次数作为项目成绩；无有效冲击的，按空中机器人越过判定线的架次计分，每架次 1 分，最高 4 分。同一架空中机器人越过判定线后返航降落在机库并再次起飞越线，计为新的 1 架次。结束后参赛队须提交飞行过程中实时自动控制产生的证明材料，且材料须与视频中的飞行过程一致。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "20",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "2",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "空中机器人模拟打击 0.9m 高、10m 远的小装甲模块目标（装甲模块的角度参考规则手册中基地顶部装甲进行设置）。目标前方1m处设置一条长 3m 的判定线，判定线垂直于机库与目标的连线，其中点位于该连线上。测试开始前，至多 4 架空中机器人放置在机库内，须展示用遥控器逐一控制每架空中机器人，随后将遥控器放在视频画面内不再使用。\n项目开始后计时 1 分钟，期间不得任何人为干预。1 分钟内有任意一次有效空中机器人冲击的，以有效冲击次数作为项目成绩；无有效冲击的，按空中机器人越过判定线的架次计分，每架次 1 分，最高 4 分。同一架空中机器人越过判定线后返航降落在机库并再次起飞越线，计为新的 1架次。结束后参赛队须提交飞行过程中实时自动控制产生的证明材料，且材料须与视频中的飞行过程一致。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "20",
+                "header": false
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "飞镖系统展示细则"
+        },
+        {
+          "type": "table",
+          "columns": 4,
+          "rows": [
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "序号",
+                "header": true
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示内容",
+                "header": true
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "类型",
+                "header": true
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "分数",
+                "header": true
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "1",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "测算飞镖命中散布：在飞镖系统16米或25米外地面放置圆靶，项目正式开始前试打一发，将此发的落点作为圆靶靶心，连续发射8发飞镖，记录每发飞镖的落点位置，计算落点的最大外接圆直径与各落点与圆靶中心距离的平均值等数据与目标距离难度作为成绩参考依据。 安全要求：飞镖系统发射时目标附近不可有队员活动，否则此项目得0分，并且在总分倒扣20分。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "10",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "2",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "模拟击打前哨站或基地固定目标：项目开始后共可发射8发飞镖击打目标，统计命中率并展示相关证明材料，命中目标难度和次数作为成绩依据。\n1.模拟击打前哨站：发射飞镖攻击距离16米以外小装甲模块或尺寸相同的目标，统计命中率并展示相关证明材料。注意目标放置角度与相对地面高度需参考规则手册中前哨站飞镖检测靶设置。\n2.模拟击打基地：发射飞镖攻击距离25米以外小装甲模块或尺寸相同的目标，统计命中率并展示相关证明材料。注意目标放置角度与相对地面高度需参考规则手册中基地飞镖检测靶设置。 安全要求：飞镖系统发射时目标附近不可有队员活动，否则此项目得0分，并且在总分倒扣20分。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "必做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "10",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "3",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "在以下项目中完成一个或多个项目，展示飞镖系统击打高阶目标的能力\n（1）模拟击打基地随机固定靶：连续发射8枚飞镖攻击距离25米以外小装甲模块或尺寸相同的目标，统计命中率并展示相关证明材料。注意目标放置角度、相对地面高度、移动方式需参考规则手册中基地随机固定目标设置。\n（2）模拟击打基地随机移动靶：连续发射8枚飞镖攻击距离25米以外小装甲模块或尺寸相同的目标，统计命中率并展示相关证明材料。注意目标放置角度、相对地面高度、移动方式需参考规则手册中基地随机移动目标设置。\n（3）模拟击打基地末端移动靶：连续发射8枚飞镖攻击距离25米以外小装甲模块或尺寸相同的目标，统计命中率并展示相关证明材料。注意目标放置角度、相对地面高度、移动方式需参考规则手册中基地末端移动目标设置。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "5",
+                "header": false
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "雷达系统展示细则"
+        },
+        {
+          "type": "table",
+          "columns": 4,
+          "rows": [
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "序号",
+                "header": true
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示内容",
+                "header": true
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "类型",
+                "header": true
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "分数",
+                "header": true
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "1",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "模拟雷达识别功能：参赛队自行划定备赛场地部分区域为区域地图，区域地图中放置旋转且移动的步兵机器人、重装机器人、哨兵机器人，展示雷达可以精确识别机器人，并将其位置准确标识在区域地图上的功能。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "6",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "2",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "解析信息波功能：展示信息波波源发出波的波形，并展示经滤波电路处理后的波形及处理结果。",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "4",
+                "header": false
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "自定义终端展示细则"
+        },
+        {
+          "type": "table",
+          "columns": 4,
+          "rows": [
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "序号",
+                "header": true
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示内容",
+                "header": true
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "类型",
+                "header": true
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "分数",
+                "header": true
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "1",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示自定义终端交互功能",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "选做",
+                "header": false
+              },
+              {
+                "col": 3,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "10",
+                "header": false
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "（附表1：科技核心点位表）后续更新"
+        }
+      ]
+    },
+    {
+      "post": "1973251",
+      "title": "RMUC 2027 完整形态考核文档评审细则 Final Documentation Assessment Criteria",
+      "updated_at": "2026-11-03T06:16:15.000+00:00",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "注意：以下细则仅供参考，具体内容以技术评审环节所采用的最新版模板为准。"
+        },
+        {
+          "type": "heading",
+          "level": 1,
+          "text": "完整形态考核文档评审要求"
+        },
+        {
+          "type": "table",
+          "columns": 3,
+          "rows": [
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "文档类型",
+                "header": true
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "板块",
+                "header": true
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示内容",
+                "header": true
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 4,
+                "text": "技术方案",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "概述",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "详细描述项目背景与目标、机器人功能定义与核心参数，可结合其他学校机器人分析说明方案取舍。",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "设计方案",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "详细描述机器人设计制作的主要思路与技术实现，覆盖实际涉及的机械、硬件、软件、算法等。",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "研发迭代过程",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "记录研发过程中，不同阶段或者版本所完成的功能、发现的问题、问题定位分析以及改进解决方案说明。",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "团队成员贡献",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "说明主要成员的基本信息，主要负责的工作以及贡献度。",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 4,
+                "text": "项目文档",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "复盘分析",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "1、更新问题跟踪记录，闭环分析此前环节预期要解决问题的最终解决情况。\n2、梳理中期至完整形态过程中新出现的问题挑战，分析原因并说明解决结果。",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "项目分析",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "1、更新项目跟踪，对比此前环节的项目计划，闭环各项目功能需求的最终完成情况，分析实际差距及其原因。\n2、说明最终战术定位与最终技术方案的确定依据。\n3、按比赛实际场景说明可靠性测试结果，列明未关闭风险及赛场应对措施，确保机器人在正式比赛中不出稳定性问题。",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "资源与进度",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "1、说明团队实际进度安排与关键节点完成情况，以及实际人力投入与分工。\n2、说明资源支出情况，记录已发生花费的类别、金额等情况，可追溯实际花费。\n3、记录当前使用的零件清单并进行清晰的模块划分。",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "组织运营",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "1、说明团队架构、人员培养结果与管理层交接准备情况。\n2、说明骨干人才的实际贡献。",
+                "header": false
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "post": "1973253",
+      "title": "RMUC 2027 赛季总结文档评审细则 Season Summary Documentation Assessment Criteria",
+      "updated_at": "2026-11-03T06:16:15.000+00:00",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "注意：以下细则仅供参考，具体内容以技术评审环节所采用的最新版模板为准。"
+        },
+        {
+          "type": "heading",
+          "level": 1,
+          "text": "赛季总结文档评审要求"
+        },
+        {
+          "type": "table",
+          "columns": 3,
+          "rows": [
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "文档类型",
+                "header": true
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "板块",
+                "header": true
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "展示内容",
+                "header": true
+              }
+            ],
+            [
+              {
+                "col": 0,
+                "colspan": 1,
+                "rowspan": 4,
+                "text": "总结文档",
+                "header": false
+              },
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "目标达成",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "对比年度目标说明实际结果、差距原因与经验总结。",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "项目复盘",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "按项目复盘定位、功能实战效果、技术方案得失、人力与进度，以及赛场故障与遗留问题。",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "组织运营",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "复盘传承、文化、宣传及商业工作的执行情况与效果。",
+                "header": false
+              }
+            ],
+            [
+              {
+                "col": 1,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "赛季复盘",
+                "header": false
+              },
+              {
+                "col": 2,
+                "colspan": 1,
+                "rowspan": 1,
+                "text": "形成赛季整体结论，明确遗留问题与下赛季待办事项。",
+                "header": false
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

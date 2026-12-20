@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-806946126",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "806946126",
+    "number": 678,
+    "created_at": "2026-12-10T17:00:20",
+    "question": "1.如果队伍无自定义终端需求，在未做自定义终端的情况下，是否可以无视自定义终端的展示内容\n2.如果自定义终端强制要求制作，我们在选择自己的笔记本电脑作为自定义终端的情况下，是否可以使用电脑的网口接口作为展示内容中的“数据传输接口”\n3.在2情况下，展示内容中的““电池安装位置及电池相关参数”是否定义为笔记本电脑的电池安装位置，或者电源适配器，若不是，应该怎么规范展示",
+    "answer": "1、是的\n2、非强制要求、可以使用电脑的网口接口作为展示内容中的“数据传输接口”\n3、如为笔记本电脑，可以提供电池相关参数，不用特殊展示"
+  },
+  "qa_sha256": "a314f8c40d349105b1a7353d0b5fb052d8df566eabd175232c905f6784f69086",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "未制作自定义终端时能否跳过展示？",
+      "start": 0,
+      "answer": "1、是的",
+      "kind": "clarification",
+      "evidence": "1、是的",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "可否用电脑网口展示数据传输接口？",
+      "start": 5,
+      "answer": "2、非强制要求、可以使用电脑的网口接口作为展示内容中的“数据传输接口”",
+      "kind": "clarification",
+      "evidence": "2、非强制要求、可以使用电脑的网口接口作为展示内容中的“数据传输接口”",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "笔记本电池要如何展示？",
+      "start": 41,
+      "answer": "3、如为笔记本电脑，可以提供电池相关参数，不用特殊展示",
+      "kind": "clarification",
+      "evidence": "3、如为笔记本电脑，可以提供电池相关参数，不用特殊展示",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-805785420",
+  "revision": 1,
+  "id": "2027-qa-805785420-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:45:19Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 637,
+    "created_on": "2026-12-03",
+    "qa_sha256": "083c8d7339805dd673054cae695c014219e5a5bf6fe08edcd1f239fa308f6807",
+    "answer_sha256": "25b41e9ef4d3a324e7f557041c672932a44c7d717b9c1f8fe1911bf131abf2fb",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "自定义终端要展示哪个数据传输接口？",
+        "answer": "需展示RJ45物理接口即可。",
+        "targets": [
+          {
+            "book": "RMULA",
+            "md5": "2bb6aaef3011f1750ba2196167d78657",
+            "block": "p1970940.b12"
+          }
+        ]
+      }
+    ]
+  }
+}

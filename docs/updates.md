@@ -39,8 +39,10 @@ python -m rm_hotfix.publish
 | 路径 | 内容 |
 | --- | --- |
 | `/rss.xml` | 全部通知 |
-| `/rss/rmuc.xml`、`/rss/rmul.xml` | 对应赛项的答疑、规则手册及两本共用手册的更新 |
+| `/rss/rmuc.xml`、`/rss/rmul.xml` | 对应赛项的答疑、规则、参赛手册、技术评审及两本共用手册的更新 |
 | `/rss/specs.xml`、`/rss/protocol.xml` | 主位置涉及该手册的答疑及该手册的更新 |
+| `/rss/rmuc-participant.xml`、`/rss/rmul-participant.xml` | 分赛项的参赛手册及其答疑 |
+| `/rss/rmuc-assessment.xml`、`/rss/rmul-assessment.xml` | 分赛项的技术评审及其答疑 |
 | `/rss/important.xml` | 手册更新、含正式修订单元的答疑及相应修订或撤回 |
 
 只有已经审核的发布输入会进入构建。当前仍需按[换版流程](collection.md#从最新手册切换解析版本)核对 PDF 和重定位注释。
@@ -120,6 +122,10 @@ python -m rm_hotfix.versions --qa .cache/qa/2026/latest.json --check
 
 可选回放使用[已核对的样本](../data/migrations/2026/review.json)重建输入，校验迁移后有 5 个补充草稿单元。官方后来修改或撤下样本会导致在线核验失败。CI 从固定原件和复核记录重建，验证答复片段、原文块、引文和版本，不访问轻流，也不上传原始快照。
 
+### 2027 参赛手册回放
+
+两赛项参赛手册从 V1.0.0 升至 V1.1.0。[复核样本](../data/migrations/2027/review.json)选取 6 条无附件答疑的 7 个问点。#38 的资格条件由新版吸收，#98 的正式队员人数两版均有规定，另有 4 个问点仍需补充，#439 的附件要求待核。可运行 `python -m rm_hotfix.versions --qa data/qa/latest.json --check`。快照 URL 决定回放赛季，其他赛季仍校验固定的对照资料。
+
 ### 新手册到达时
 
 先按[采集说明](collection.md#从最新手册切换解析版本)在独立目录准备两套同赛季的 book-v1 JSON。未变的手册也要放入新版目录。保留旧版 PDF 和全部已发布记录。以下假定旧版在 `data/books`，已复核版面的新书在 `.cache/candidate/books`，每套均使用 `RMUC.json` 等文件名。
@@ -147,7 +153,7 @@ python -m rm_hotfix.migrate --old data/books --new .cache/candidate/books \
 
 发布校验检查分类互斥、部分收录归属和公示总数。加 `--qa data/qa/latest.json` 会核对整份编号集合，防止总数碰巧相同却漏掉新增或撤回。清单变化不触发 RSS。
 
-对 `pending` 中的每个编号，在[待核实清单](../data/pending/2027.json)同步维护公开标题、核实类型、待核问题和原答。用 `book` 标记相关共用手册，未确定时填 `null`。对含外链等不适合公开内容的原问只取连续摘录并设 `excerpt: true`。摘要仍按完整问题、换行、完整答复计算。结案时同步移除待核记录。来自 [PR 的核实建议](../CONTRIBUTING.md)不自动发布。
+对 `pending` 中的每个编号，在[待核实清单](../data/pending/2027.json)同步维护公开标题、核实类型、待核问题和原答。用 `book` 标记相关手册或技术评审资料，未确定时填 `null`。对含外链等不适合公开内容的原问只取连续摘录并设 `excerpt: true`。摘要仍按完整问题、换行、完整答复计算。结案时同步移除待核记录。来自 [PR 的核实建议](../CONTRIBUTING.md)不自动发布。
 
 ## 疑惑答复
 
