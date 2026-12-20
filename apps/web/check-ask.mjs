@@ -11,7 +11,7 @@ export async function checkAsk(browser, url) {
   async function checkDisclaimer() {
     assert.equal(
       await disclaimer.innerText(),
-      'AI 生成内容仅供参考，可能存在错误或遗漏。具体规则及判罚以 RoboMaster 赛事组委会官方发布及解释为准。',
+      'AI 生成内容可能有误，规则与判罚以 RoboMaster 组委会官方发布为准',
     )
     assert(
       await disclaimer.evaluate((el) => {

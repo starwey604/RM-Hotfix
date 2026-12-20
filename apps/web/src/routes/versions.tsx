@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
 import { ArrowUpRight, History, Search } from 'lucide-react'
+import { Hint } from '@/components/hint'
 import { ManualNav } from '@/components/manual-nav'
 import { manuals, type Code } from '@/lib/catalog'
 import raw from '../../../../data/assets/versions/index.json?raw'
@@ -90,7 +91,7 @@ function Passage({
         </a>
       </div>
       {!side ? (
-        <p>未找到唯一对应位置，请核对原件。</p>
+        <p>无唯一对应位置</p>
       ) : (
         <>
           <h3>{side.label}</h3>
@@ -216,15 +217,28 @@ function Review({ data, pair, selected }: { data: Archive; pair: Pair; selected:
         ))}
       </div>
       <p className="compare-note">
-        {qa
-          ? '本册抽查 ' + pair.questions + ' 条答疑。结论仅用于历史回放，不作为现行指导。'
-          : '按正文相似度匹配，单侧未匹配不代表条款增删。图表、公式与引用请核对原页。'}
+        {qa ? (
+          <>
+            抽查 {pair.questions} 条答疑
+            <Hint label="抽查说明">结论只用于历史回放，不作为现行规则</Hint>
+          </>
+        ) : (
+          <>
+            按正文相似度配对
+            <Hint label="配对说明">
+              <ul>
+                <li>只出现在一侧不等于条款被增删</li>
+                <li>图表、公式和引用以原页为准</li>
+              </ul>
+            </Hint>
+          </>
+        )}
       </p>
       {selected && !data.cases.concat(data.rows).some((r) => r.id === selected) ? (
-        <p>该版本没有这条记录，请检查链接。</p>
+        <p>此版本无该记录</p>
       ) : !row ? (
         <p>
-          没有匹配记录。<button onClick={reset}>清空筛选</button>
+          无匹配记录 <button onClick={reset}>清空筛选</button>
         </p>
       ) : (
         <div className="compare-grid">
@@ -325,7 +339,7 @@ function Versions() {
     function read() {
       const [id, key] = location.hash.slice(1).split('/')
       const found = id ? pairs.find((p) => p.id === id) : initial
-      setError(found ? '' : '未找到链接指定的版本。')
+      setError(found ? '' : '未找到该版本')
       if (found) setPair(found)
       setSelected(key || '')
     }
@@ -342,7 +356,7 @@ function Versions() {
         if (!controller.signal.aborted) setData(value)
       })
       .catch(() => {
-        if (!controller.signal.aborted) setError('版本数据读取失败，请刷新重试。')
+        if (!controller.signal.aborted) setError('版本数据读取失败')
       })
     return () => controller.abort()
   }, [pair])
@@ -380,7 +394,10 @@ function Versions() {
             {totals.reduce((n, t) => n + t.n, 0)} 个单元
           </summary>
           <p>{totals.map((t) => t.title + ' ' + t.n).join('　')}</p>
-          <p>按各册文件日期筛选公开答疑。样本来自事后抓取，不代表当时全部答疑或正式修改次数。</p>
+          <p>
+            按各册文件日期筛选
+            <Hint label="样本说明">样本来自事后抓取，不代表当时的全部答疑或正式修改次数</Hint>
+          </p>
         </details>
         {error ? (
           <p role="alert">

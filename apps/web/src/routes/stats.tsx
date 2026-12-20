@@ -14,6 +14,7 @@ import {
   ScrollText,
 } from 'lucide-react'
 import { Coverage } from '@/components/coverage'
+import { Hint } from '@/components/hint'
 import { ManualNav } from '@/components/manual-nav'
 import { manuals, codes, type Code } from '@/lib/catalog'
 import { books } from '@/lib/library'
@@ -77,7 +78,7 @@ export const Route = createFileRoute('/stats')({
       { title: '统计分析 · RM Hotfix' },
       {
         name: 'description',
-        content: '按赛项查看 RoboMaster 规则变动、答疑趋势、热门条款和正式生效依据。',
+        content: 'RoboMaster 规则变动、答疑趋势、热门条款与正式生效依据',
       },
     ],
     links: [
@@ -342,8 +343,14 @@ function Trend({ view }: { view: View }) {
         </div>
       )}
       <p>
-        {calendar ? '点击日期查看明细。' : '每周一开始，点击柱形查看明细。'}
-        答疑按创建日，正式变动按生效日，其余按本站登记日。
+        {calendar ? '点击日期查看明细' : '周一起算 · 点击柱形查看明细'}
+        <Hint label="日期口径">
+          <ul>
+            <li>答疑：提问创建日</li>
+            <li>正式变动：生效日</li>
+            <li>其他：本站登记日</li>
+          </ul>
+        </Hint>
       </p>
     </section>
   )
@@ -409,7 +416,7 @@ function Dashboard({ scope }: { scope: Scope }) {
             {series[selected].title}
             <button onClick={() => setSelected(undefined)}>收起</button>
           </h2>
-          {!view.totals[selected] && <p>当前范围尚无可核实记录。</p>}
+          {!view.totals[selected] && <p>暂无记录</p>}
           <Records ids={rows.filter((r) => r.kind === selected).map((r) => r.id)} />
         </section>
       )}
@@ -432,7 +439,13 @@ function Dashboard({ scope }: { scope: Scope }) {
         <Ranking title="最常被改" entries={other ? rank.effect_other : rank.effect} />
       </div>
       <p className="stat-note">
-        仅计主要位置。同一题多次提到同一条款只计一次，多份公告涉及同一项生效变动也只计一次。
+        仅计主要位置
+        <Hint label="排行口径">
+          <ul>
+            <li>同一题多次提到同一条款，计 1 次</li>
+            <li>多份公告指向同一项生效变动，计 1 次</li>
+          </ul>
+        </Hint>
       </p>
       {effects.length > 0 && selected !== 'effect' && (
         <section className="news-box stat-selected">
@@ -440,7 +453,7 @@ function Dashboard({ scope }: { scope: Scope }) {
             <ScrollText />
             正式变动与依据
           </h2>
-          {undated.length > 0 && <p>其中 {undated.length} 项生效日期不详，未计入周趋势。</p>}
+          {undated.length > 0 && <p>{undated.length} 项生效日期不详，不计入周趋势</p>}
           <Records ids={effects.map((r) => r.id)} />
         </section>
       )}
@@ -471,7 +484,7 @@ function Dashboard({ scope }: { scope: Scope }) {
             ))}
         </div>
         <Records ids={editions.map((r) => r.id)} />
-        {!editions.length && <p>当前仅有建档版本，首次收录不计作换版。</p>}
+        {!editions.length && <p>本季暂无换版</p>}
       </section>
     </>
   )
@@ -507,9 +520,9 @@ function Stats() {
           </select>
         </div>
         <p className="stat-note">
-          从 {data.tracking_since} 起跟踪，最近登记于 {data.latest_event}
-          。答疑包含历史收录，「—」表示暂无可核实记录。
-          {data.pending > 0 && '全站另有 ' + data.pending + ' 个来源待核对。'}
+          跟踪自 {data.tracking_since} · 最近登记 {data.latest_event}
+          {data.pending > 0 && ' · ' + data.pending + ' 个来源待核对'}
+          <Hint label="统计说明">「—」表示暂无可核实记录</Hint>
         </p>
         <Dashboard key={scope} scope={scope} />
       </main>

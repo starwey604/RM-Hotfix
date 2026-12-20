@@ -18,6 +18,7 @@ import {
 } from 'lucide-react'
 import { Coverage, CoverageHint } from '@/components/coverage'
 import { ManualNav } from '@/components/manual-nav'
+import { Hint } from '@/components/hint'
 import { Button } from '@/components/ui/button'
 import { books, compact, sourceQA } from '@/lib/library'
 import { manuals, type Code } from '@/lib/catalog'
@@ -58,12 +59,23 @@ export const Route = createFileRoute('/updates')({
       { title: '更新动态 · RM Hotfix' },
       {
         name: 'description',
-        content: '追踪 RoboMaster 手册与官方答疑更新，按赛项和手册订阅 RSS。',
+        content: 'RoboMaster 规则手册与官方答疑更新动态，按赛项和手册订阅 RSS',
       },
     ],
   }),
   component: Updates,
 })
+
+const feedGroups = [
+  { name: '', ids: ['all', 'important'] },
+  { name: '赛项', ids: ['RMUC', 'RMUL'] },
+  { name: '手册与评审', ids: ['RMU', 'RMUP', 'RMUCP', 'RMULP', 'RMUCA', 'RMULA'] },
+]
+const feedTags: Record<string, string> = {
+  important: '修订 · 换版',
+  RMUC: '含共用手册',
+  RMUL: '含共用手册',
+}
 
 function Subscriptions() {
   const [copied, setCopied] = useState('')
@@ -83,23 +95,31 @@ function Subscriptions() {
     <section id="subscriptions" className="news-box">
       <h2>
         <Rss /> RSS 订阅
+        <Hint label="订阅说明">复制地址，粘贴到任意 RSS 阅读器</Hint>
       </h2>
-      <p>复制地址到阅读器，接收新答疑和手册更新。</p>
-      {updates.feeds.map((feed) => (
-        <div key={feed.id} className="feed-row">
-          <a href={feed.path}>
-            {feed.name}
-            <ArrowUpRight />
-          </a>
-          <Button
-            variant="ghost"
-            size="icon"
-            aria-label={'复制' + feed.name + '订阅地址'}
-            title="复制订阅地址"
-            onClick={() => copy(feed)}
-          >
-            {copied === feed.id ? <Check /> : <Copy />}
-          </Button>
+      {feedGroups.map(({ name, ids }) => (
+        <div key={name || 'main'}>
+          {name && <div className="feed-group">{name}</div>}
+          {updates.feeds
+            .filter((feed) => ids.includes(feed.id))
+            .map((feed) => (
+              <div key={feed.id} className="feed-row">
+                <a href={feed.path}>
+                  {feed.name}
+                  {feedTags[feed.id] && <small className="feed-tag">{feedTags[feed.id]}</small>}
+                  <ArrowUpRight />
+                </a>
+                <Button
+                  variant="ghost"
+                  size="icon"
+                  aria-label={'复制' + feed.name + '订阅地址'}
+                  title="复制订阅地址"
+                  onClick={() => copy(feed)}
+                >
+                  {copied === feed.id ? <Check /> : <Copy />}
+                </Button>
+              </div>
+            ))}
         </div>
       ))}
       <div role="status">
@@ -116,7 +136,6 @@ function Subscriptions() {
           </>
         )}
       </div>
-      <p>重要更新包含正式修订和手册更新。赛项订阅含共用手册换版。</p>
     </section>
   )
 }
@@ -248,11 +267,7 @@ function Updates() {
         scope === 'RMUL' ||
         u.links.some((l) => l.book === scope),
     )
-  const newQuestions = new Set(
-    scoped
-      .filter((i) => i.type === 'qa.published')
-      .map((i) => i.source),
-  )
+  const newQuestions = new Set(scoped.filter((i) => i.type === 'qa.published').map((i) => i.source))
   const count = (type: string) => scoped.filter((i) => i.type === type).length
   const metrics = [
     { label: '已收录答疑', value: current.length, icon: MessageSquareText, suffix: '条' },
@@ -409,18 +424,21 @@ function Updates() {
             <section className="news-box">
               <h2>
                 <History /> 跟踪记录
+                <small>自 {start}</small>
               </h2>
-              <p>从 {start} 起统计。答疑按题计，解释与评估按回答单元计。</p>
               <dl>
                 {[
-                  ['新增答疑', newQuestions.size],
-                  ['答复修改', count('qa.updated')],
-                  ['答疑撤回', count('qa.withdrawn')],
-                  ['同版文件替换', count('manual.replaced')],
-                ].map(([label, value]) => (
+                  ['新增答疑', newQuestions.size, '题'],
+                  ['答复修改', count('qa.updated'), '次'],
+                  ['答疑撤回', count('qa.withdrawn'), '题'],
+                  ['同版文件替换', count('manual.replaced'), '次'],
+                ].map(([label, value, unit]) => (
                   <div key={label}>
                     <dt>{label}</dt>
-                    <dd>{value}</dd>
+                    <dd>
+                      {value}
+                      <small>{unit}</small>
+                    </dd>
                   </div>
                 ))}
               </dl>

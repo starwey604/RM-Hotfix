@@ -110,10 +110,10 @@ function Answer({ message, live, close }: { message: AskMessage; live: boolean; 
         })}
       </div>
       {text && <p className="ask-attribution">AI 生成，仅供参考</p>}
-      {!live && !data?.done && <div className="ask-warn">回答已中断，内容可能不完整。</div>}
+      {!live && !data?.done && <div className="ask-warn">回答已中断，内容可能不完整</div>}
       {data?.done && (!valid.length || nums.length !== valid.length) && (
         <div className="ask-warn">
-          {!valid.length ? '没有可核对的引用。' : '部分引用无法核对。'}请勿据此判断合规性。
+          {!valid.length ? '无可核对的引用' : '部分引用无法核对'} · 勿据此判断合规
         </div>
       )}
       {[...disputes].map((c) => (
@@ -280,7 +280,7 @@ export default function Ask({ request, close }: { request: Request | null; close
             </Dialog.Close>
           </div>
           <Dialog.Description className="sr-only">
-            检索全部已收录的赛季资料，使用自己的 DeepSeek 密钥提问。
+            检索本赛季已收录资料，使用自己的 DeepSeek 密钥提问
           </Dialog.Description>
           <div
             className="ask-body"
@@ -296,7 +296,7 @@ export default function Ask({ request, close }: { request: Request | null; close
                 <p>
                   {season} 赛季 · {pdf} 本手册、{posts} 篇技术评审、{coverage.published} 条官方答疑
                 </p>
-                {!key && <p>查资料无需密钥，使用 AI 回答需配置自己的 DeepSeek 密钥。</p>}
+                {!key && <p>检索无需密钥 · AI 回答需填写自己的 DeepSeek 密钥</p>}
               </div>
             ) : (
               messages.map((m, i) =>
@@ -326,7 +326,7 @@ export default function Ask({ request, close }: { request: Request | null; close
                 {results.map((doc) => (
                   <Citation key={doc.id} doc={doc} close={dismiss} />
                 ))}
-                {!results.length && <span>没有匹配的资料。试试换个说法或输入条款编号。</span>}
+                {!results.length && <span>无匹配资料 · 试试条款编号或换个说法</span>}
               </div>
             )}
             {first && !query && (
@@ -351,10 +351,11 @@ export default function Ask({ request, close }: { request: Request | null; close
             {config && (
               <div className="ask-config">
                 <label htmlFor="ask-secret">DeepSeek API Key</label>
-                <p>
-                  密钥只保留在当前页面内存，刷新即清除。发送时，问题、近期对话和相关资料会直发
-                  DeepSeek，费用由你的账户承担。
-                </p>
+                <ul>
+                  <li>仅保存在当前页面内存，刷新即清除</li>
+                  <li>问题、近期对话和相关资料直接发往 DeepSeek</li>
+                  <li>按你的 DeepSeek 账户计费</li>
+                </ul>
                 <input
                   id="ask-secret"
                   type="password"
@@ -441,8 +442,7 @@ export default function Ask({ request, close }: { request: Request | null; close
               </div>
             </div>
             <p className="ask-disclaimer">
-              AI 生成内容仅供参考，可能存在错误或遗漏。具体规则及判罚以 RoboMaster
-              赛事组委会官方发布及解释为准。
+              AI 生成内容可能有误，规则与判罚以 RoboMaster 组委会官方发布为准
             </p>
           </div>
         </Dialog.Popup>

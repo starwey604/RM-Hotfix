@@ -118,7 +118,7 @@ export function References({
                 </small>
                 <details className="question">
                   <summary>查看完整问答</summary>
-                  <small>以下为公示原文，仅上方摘录的答复作为本页批注。</small>
+                  <small>公示原文 · 本页批注仅取上方摘录</small>
                   <p>{qa.question}</p>
                   <p>{qa.answer}</p>
                 </details>

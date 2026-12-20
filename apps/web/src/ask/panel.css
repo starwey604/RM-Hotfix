@@ -256,10 +256,15 @@
 .ask-config label {
   font-weight: 600;
 }
-.ask-config p {
+.ask-config p,
+.ask-config ul {
   font-size: 13px;
   margin-top: 5px;
   color: #455a78;
+}
+.ask-config ul {
+  padding-left: 1.1em;
+  list-style: disc;
 }
 .ask-config input {
   background: white;

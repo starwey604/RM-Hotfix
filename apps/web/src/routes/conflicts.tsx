@@ -3,6 +3,7 @@ import { contributionGuide, reviewProposal } from '@/lib/repository'
 import { QAImages } from '@/components/qa-images'
 import { createFileRoute, useHydrated } from '@tanstack/react-router'
 import { ArrowUpRight, ChartColumn, GitPullRequest, BookOpen } from 'lucide-react'
+import { Hint } from '@/components/hint'
 import { ManualNav } from '@/components/manual-nav'
 import { codes, manuals, type Code } from '@/lib/catalog'
 import { conflictLabels, questionByNumber, sourceQA } from '@/lib/library'
@@ -83,7 +84,7 @@ export const Route = createFileRoute('/conflicts')({
       { title: '异常答疑 · RM Hotfix' },
       {
         name: 'description',
-        content: '查看本站待核实的问题、疑惑答复和冲突答复，向 GitHub 提交核实依据。',
+        content: 'RoboMaster 答疑中的待核实条目、疑惑答复与冲突答复',
       },
     ],
   }),
@@ -125,10 +126,7 @@ function PendingReviews({ items }: { items: Pending[] }) {
         <GitPullRequest aria-hidden="true" />
         <div>
           <strong>帮忙核实一条答疑</strong>
-          <p>
-            这些答疑已有官方回复，本站仍需核对依据。选一条，附上手册版本、条款或图号，在 GitHub 提交
-            PR。
-          </p>
+          <p>附上手册版本、条款或图号，在 GitHub 提交 PR</p>
         </div>
         <a href={contributionGuide} target="_blank" rel="noreferrer">
           <BookOpen />
@@ -174,7 +172,7 @@ function PendingReviews({ items }: { items: Pending[] }) {
             </div>
           </article>
         ))}
-        {!items.length && <p className="review-empty">当前范围暂无待核实答疑。</p>}
+        {!items.length && <p className="review-empty">暂无待核实答疑</p>}
       </div>
     </>
   )
@@ -265,8 +263,14 @@ function Conflicts() {
           hidden={hydrated && group !== 'conflicts'}
         >
           <p className="comparison-intro">
-            同一争议点只计一组。已澄清的保留历史，待辨析的单独列出。问点由本站整理，引文来自
-            <a href={sourceQA}>官方答疑</a>。日期为提问创建日。
+            问点由本站整理 · 引文来自<a href={sourceQA}>官方答疑</a> · 日期为提问创建日
+            <Hint label="分组说明">
+              <ul>
+                <li>同一争议点计 1 组</li>
+                <li>已澄清的保留历史对照</li>
+                <li>待辨析的单独列出，不计入总数</li>
+              </ul>
+            </Hint>
           </p>
           <div className="comparison-summary">
             <b>共 {count('open') + count('resolved')} 组</b>
@@ -289,7 +293,7 @@ function Conflicts() {
               {c.resolution && <Answer item={c.resolution} resolution />}
             </section>
           ))}
-          {!cases.length && <p>当前范围暂无登记记录。</p>}
+          {!cases.length && <p>暂无记录</p>}
         </section>
         <section
           className="answer-group"
@@ -297,9 +301,7 @@ function Conflicts() {
           aria-labelledby="tab-doubts"
           hidden={hydrated && group !== 'doubts'}
         >
-          <p className="comparison-intro">
-            按官方答复原文区分整题和部分问点，可展开查看完整上下文。
-          </p>
+          <p className="comparison-intro">按官方答复原文区分整题和部分问点</p>
           <div className="comparison-summary">
             <b>共 {uncertain.length} 条</b>
             <span>整题需补充 {uncertain.length - empty - mixed}</span>
@@ -345,15 +347,13 @@ function Conflicts() {
                       )}
                       <QAImages number={d.number} />
                       {partial ? null : d.reason === 'empty' ? (
-                        <p className="empty-reply">本次公示快照中未见答复正文。</p>
+                        <p className="empty-reply">快照中无答复</p>
                       ) : (
                         <blockquote>{d.answer}</blockquote>
                       )}
                     </article>
                   ))}
-                {!(partial ? mixed : uncertain.length - mixed) && (
-                  <article>当前范围暂无登记记录。</article>
-                )}
+                {!(partial ? mixed : uncertain.length - mixed) && <article>暂无记录</article>}
               </div>
             </section>
           ))}

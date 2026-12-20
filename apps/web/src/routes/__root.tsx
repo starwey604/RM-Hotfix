@@ -28,7 +28,7 @@ export const Route = createRootRoute({
   ),
   notFoundComponent: () => (
     <main className="m-auto p-12">
-      找不到对应的手册或条款。
+      未找到对应的手册或条款
       <a className="text-blue-700 underline" href="/">
         返回阅读器
       </a>

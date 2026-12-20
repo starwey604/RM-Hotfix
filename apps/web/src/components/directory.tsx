@@ -156,9 +156,7 @@ export function Directory({
         </div>
       )}
       <div className="tree" ref={tree}>
-        {query && !hits.length && (
-          <p className="empty">未找到相关内容，请尝试条款编号或更短的关键词。</p>
-        )}
+        {query && !hits.length && <p className="empty">无结果 · 试试条款编号或更短的关键词</p>}
         {hits.map(({ book: b, block, page: p }) => (
           <Link
             key={b.code + block.id}
@@ -246,9 +244,7 @@ export function Directory({
         )}
         {!query && panel === '书签' && (
           <>
-            {!favorites.length && (
-              <p className="empty">还没有书签。点击阅读区上方的书签图标，保存当前页。</p>
-            )}
+            {!favorites.length && <p className="empty">暂无书签 · 点击阅读区上方的书签图标添加</p>}
             {favorites.map(({ b, p }) => (
               <Link
                 className="hit"

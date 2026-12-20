@@ -21,23 +21,24 @@ export function CoverageHint({ number }: { number: number }) {
     return (
       <p className="qa-coverage-hint" role="status">
         <b>#{number}</b>　
-        {pending.includes(number) ? '本站待核实，暂未收录到手册。' : '疑惑答复，整题尚无判定。'}{' '}
+        <span className="qa-status">{pending.includes(number) ? '本站待核实' : '疑惑答复'}</span>{' '}
         <a href={'/conflicts#qa-' + number}>查看异常答疑 ↗</a>
       </p>
     )
   const message = awaiting.includes(number)
-    ? '待官方明确，暂未收录到手册。'
+    ? '待官方明确'
     : skipped.includes(number)
-      ? '复核后已跳过，未纳入手册或评审细则。'
+      ? '已跳过'
       : partial.includes(number)
-        ? '已收录部分问点，其他问点仍待补证。'
+        ? '已收录部分问点'
         : unreviewed.includes(number)
-          ? '已采集，等待复核。'
+          ? '待复核'
           : null
   return (
     message && (
       <p className="qa-coverage-hint" role="status">
-        <b>#{number}</b>　{message} <a href={sourceQA}>查看官方公示</a>
+        <b>#{number}</b>　<span className="qa-status">{message}</span>{' '}
+        <a href={sourceQA}>查看官方公示</a>
       </p>
     )
   )

@@ -1488,3 +1488,79 @@ header .ask-entry + .updates-link {
     font-size: 16px;
   }
 }
+.hint {
+  display: inline-flex;
+  vertical-align: -2px;
+  margin-left: 4px;
+  color: #9aa8bb;
+  border-radius: 50%;
+}
+.hint:hover,
+.hint[data-popup-open] {
+  color: var(--blue);
+}
+.hint svg {
+  width: 14px;
+  height: 14px;
+}
+.hint-positioner {
+  z-index: 60;
+}
+.hint-popup {
+  max-width: min(300px, calc(100vw - 24px));
+  padding: 9px 12px;
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  background: white;
+  box-shadow: 0 8px 24px rgb(24 37 58 / 12%);
+  color: #445570;
+  font-size: 12.5px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+.hint-popup ul {
+  display: grid;
+  gap: 2px;
+  padding-left: 1.1em;
+  list-style: disc;
+}
+.news-box h2 small,
+.hint-label small {
+  margin-left: 6px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 400;
+}
+.feed-group {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.feed-row .feed-tag {
+  padding: 0 6px;
+  border-radius: 4px;
+  background: var(--desk);
+  color: var(--muted);
+  font-size: 11.5px;
+  line-height: 1.7;
+}
+.news-box dd small {
+  margin-left: 3px;
+  color: var(--muted);
+  font:
+    400 12px MiSans,
+    'PingFang SC',
+    sans-serif;
+}
+.qa-status {
+  padding: 1px 7px;
+  border-radius: 4px;
+  background: #fff4e5;
+  color: #a15c07;
+  font-size: 12.5px;
+}
+.news-box h2 .hint svg,
+#subscriptions h2 .hint svg {
+  color: inherit;
+  stroke-width: 2;
+}
