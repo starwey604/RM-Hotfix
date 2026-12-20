@@ -817,6 +817,7 @@ def simple_qa(
     index_prompt=None,
     history=None,
     whole_only=False,
+    images=None,
 ):
     """One whole-question call. Derive quotes and offsets locally, never from generated text."""
     if log is None:
@@ -850,11 +851,20 @@ def simple_qa(
     body["messages"][1]["content"] = json.dumps(
         data, ensure_ascii=False, separators=(",", ":")
     )
+    if images:
+        from .vision import PROMPT as VISION_PROMPT
+
+        body["messages"][0]["content"] += VISION_PROMPT
+        message = body["messages"][1]
+        message["content"] = [{"type": "text", "text": message["content"]}, *images]
     choice = metered(body, log)
     if choice["finish_reason"] != "stop":
         raise ValueError("单次索引输出不完整")
     try:
         response = json.loads(choice["message"]["content"] or "")
+        if images:
+            log["visual"] = str(response.get("visual", ""))[:1500]
+            log["regions"] = response.get("regions", [])
         if whole_only:
             rows = [dict(response, start=1, end=len(parts), related_targets=[])]
         else:
@@ -957,6 +967,18 @@ def run(
     for opt in options:
         print(opt["key"], opt["page"], opt["section"], opt["text"][:55])
     if not live:
+        return
+    if mode == "simple" and (record["question_files"] or record["answer_files"]):
+        from . import review
+
+        directory = ROOT / ".cache" / "agent" / ("visual-" + record["id"])
+        packet = review.review_one(record, library, books, blocks, directory)
+        review.write_queue(directory, [packet])
+        print(
+            "附图答疑，需重点复核",
+            directory / "review.md",
+            "、".join(packet["reasons"]),
+        )
         return
     if (
         (not options and mode in {"baseline", "control", "direct"})

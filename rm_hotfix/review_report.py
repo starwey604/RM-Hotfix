@@ -36,6 +36,21 @@ def render_case(item):
     for title, notes in (("需核实", item["reasons"]), ("分流依据", item["signals"])):
         if notes:
             yield f"**{title}**\n\n" + quote("\n".join(notes))
+    if item.get("files"):
+        yield "**附图解读（模型建议）**\n\n" + quote(item.get("visual"))
+        for i, f in enumerate(item["files"], 1):
+            source = "提问者" if f["side"] == "question" else "官方答复"
+            label = f"附件 {i} · {source}第 {f['index']} 张"
+            if not f["sha256"]:
+                label += " · 缺图、视频或格式不支持"
+            else:
+                label += f" · 私有文件 `{f['file']}`"
+            yield label
+        crop = item.get("crop", {})
+        if crop.get("crops"):
+            yield "**局部识别，须与原图比对**\n\n" + quote(
+                str(crop["crops"]) + "\n" + str(crop["observations"])
+            )
     if not change:
         yield "本题没有草稿。请按轻流 ID 回查本批快照、附件和官方原文。"
         return

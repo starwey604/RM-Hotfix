@@ -131,7 +131,20 @@ def save_answer_image(url, directory):
     atomic_write(dest, content)
 
 
-def fetch(image_directory=None, *, season=2027):
+def cache_images(records, urls, directory):
+    """Resolve transient URLs in memory. Missing images must not drop the question."""
+    for row in records:
+        for file in row["question_files"] + row["answer_files"]:
+            url = urls.get(file["path"])
+            if not url:
+                continue
+            try:
+                save_answer_image(url, directory)
+            except (OSError, IncompleteRead, ValueError):
+                print(f"#{row['number']} 附图获取失败，保留复核", file=sys.stderr)
+
+
+def fetch(image_directory=None, *, season=2027, image_urls=None):
     app, view_id, text_fields, attachments, pinned = VIEWS[season]
     ws = request(f"ws/workspaceAndMemberInfo?type=FORM&key={app}")
     # 与分享页一致的公开路由配置。缺少 qfVersion 时可能返回成功但总数为零。
@@ -183,6 +196,13 @@ def fetch(image_directory=None, *, season=2027):
                 raise ValueError(f"第 {page} 页记录 ID 重复或为空")
             seen.add(item["id"])
             records.append(item)
+            if image_urls is not None:
+                for field in row["answers"]:
+                    if field["queId"] in attachments.values():
+                        for value in field["values"]:
+                            url = value.get("value")
+                            if url:
+                                image_urls[urlsplit(url).path] = url
             if image_directory is not None:
                 for field in row["answers"]:
                     if field["queId"] == attachments["answer_files"]:
@@ -254,11 +274,20 @@ if __name__ == "__main__":
     parser.add_argument(
         "--answer-images", action="store_true", help="另存组委会反馈图片"
     )
+    parser.add_argument(
+        "--images", action="store_true", help="缓存提问和答复的静态图供本地复核"
+    )
     args = parser.parse_args()
     output = args.output or (
         Path("data/qa") if args.season == 2027 else Path(".cache/qa") / str(args.season)
     )
     try:
-        save(fetch(output if args.answer_images else None, season=args.season), output)
+        urls = {} if args.images else None
+        snapshot = fetch(
+            output if args.answer_images else None, season=args.season, image_urls=urls
+        )
+        if urls:
+            cache_images(snapshot["records"], urls, output)
+        save(snapshot, output)
     except (OSError, IncompleteRead, ValueError, KeyError, TypeError) as exc:
         sys.exit(f"抓取失败，未替换最新快照。{exc}")

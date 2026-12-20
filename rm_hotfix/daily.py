@@ -164,13 +164,28 @@ def draft(snapshot, selected, directory, bucket):
     digests = fingerprints(selected)
     for row in selected:
         key = hashlib.sha256(
-            encode([BASE, row["id"], row["number"], digests[row["id"]]])
+            encode(
+                [
+                    BASE,
+                    row["id"],
+                    row["number"],
+                    digests[row["id"]],
+                    review.vision.sources(row, directory / "answer_images"),
+                ]
+            )
         ).hexdigest()
         cached = bucket.blob("2027/drafts/" + key + ".json")
         if cached.exists():
             packet = json.loads(cached.download_as_bytes())
         else:
-            packet = review.review_one(row, library, books, blocks, directory)
+            packet = review.review_one(
+                row,
+                library,
+                books,
+                blocks,
+                directory,
+                image_dir=directory / "answer_images",
+            )
             cached.upload_from_string(encode(packet), content_type="application/json")
         packets.append(packet)
         print("draft ready", row["number"])
@@ -187,7 +202,8 @@ def run(bucket, get_secret, save_session, today):
     prefix = f"2027/runs/{today}/"
     summary = bucket.blob(prefix + "summary.txt")
     if progress.get("day") != today:
-        snapshot = fetch_qa.fetch()
+        urls = {}
+        snapshot = fetch_qa.fetch(image_urls=urls)
         rows = snapshot["records"]
         selected, info = plan(rows, progress["seen"])
         info.update(day=today, total=len(rows), focus=[], quick=[], drafts=0)
@@ -196,6 +212,7 @@ def run(bucket, get_secret, save_session, today):
             bucket.blob(prefix + "snapshot.json").upload_from_string(encode(snapshot))
             with tempfile.TemporaryDirectory() as tmp:
                 directory = Path(tmp)
+                fetch_qa.cache_images(selected, urls, directory)
                 os.environ["DEEPSEEK_API_KEY"] = (
                     get_secret("rmh-deepseek").decode().strip()
                 )
@@ -209,6 +226,7 @@ def run(bucket, get_secret, save_session, today):
                         info["drafts"] += 1
                 for file in [
                     *directory.glob("cases/*.json"),
+                    *directory.glob("answer_images/*"),
                     directory / "queue.json",
                     directory / "review.md",
                 ]:

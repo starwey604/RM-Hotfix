@@ -82,13 +82,17 @@ def prepare(rows, directory, reuse, blocks):
     packets, pending = {}, []
     for row in rows:
         n = row["number"]
+        files = review.vision.sources(row, review.DATA / "qa/answer_images")
         if (
-            row["question_files"]
-            or row["answer_files"]
+            (files and not any(f["sha256"] for f in files))
             or not row["question"].strip()
             or not row["answer"].strip()
         ):
             packets[n] = review.review_one(row, None, None, None, None)
+            continue
+        if files:
+            # Visual checkpoints include image hashes, older text-only packets do not.
+            pending.append(row)
             continue
         local = directory / "cases" / f"{n}.json"
         source = reuse / "cases" / f"{n}.json" if reuse else local

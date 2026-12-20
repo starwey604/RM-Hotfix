@@ -7,7 +7,7 @@ import re
 from collections import Counter
 from pathlib import Path
 
-from . import agent, triage
+from . import agent, triage, vision
 from .fetch_qa import SOURCE, atomic_write
 from .publish import DATA, ROOT, load_books, read, validate_change
 from .review_report import render_report
@@ -35,7 +35,11 @@ def checkpoint(path, identity, call):
 
 def packet(first, second, vote=None):
     """Keep the proposed v3 change separate from comparison evidence."""
-    result = triage.prioritize(first, second, vote)
+    if "visual" in first:
+        # All image proposals go directly to human review. A text-only vote cannot see the evidence.
+        result = dict(first, priority="focus", signals=[], reasons=[])
+    else:
+        result = triage.prioritize(first, second, vote)
     alternatives = {}
     keys = triage.quoted_keys(first)
     options = {}
@@ -70,19 +74,17 @@ def packet(first, second, vote=None):
     }
 
 
-def review_one(record, library, books, blocks, directory):
+def review_one(record, library, books, blocks, directory, *, image_dir=None):
     n = record["number"]
-    if (
-        record["question_files"]
-        or record["answer_files"]
-        or not record["question"].strip()
-        or not record["answer"].strip()
-    ):
+    image_dir = image_dir or DATA / "qa/answer_images"
+    files = vision.sources(record, image_dir)
+    missing = not record["question"].strip() or not record["answer"].strip()
+    if missing or (files and not any(f["sha256"] for f in files)):
         return {
             "number": n,
             "priority": "focus",
             "signals": [],
-            "reasons": ["含附件或缺少正文，未请求模型"],
+            "reasons": [("缺少正文" if missing else "无可用静态图片") + "，未请求模型"],
             "usage": {},
             "change": None,
             "qa": agent.change_header(record, 3)["qa"],
@@ -97,6 +99,52 @@ def review_one(record, library, books, blocks, directory):
         "books": {k: b["source"]["md5"] for k, b in books.items()},
         "prompt": agent.SIMPLE_PROMPT,
     }
+    if files:
+        history = triage.history_for(record, library)
+        identity.update(files=files, history=history, vision=vision.PROMPT)
+        first = checkpoint(
+            directory / "first" / f"{n}.json",
+            identity,
+            lambda: agent.simple_qa(
+                record,
+                options,
+                library,
+                books,
+                blocks,
+                {"options": options},
+                images=vision.parts(files, image_dir),
+                history=history,
+            ),
+        )
+        crop = checkpoint(
+            directory / "crops" / f"{n}.json",
+            {
+                "input": first["input_sha256"],
+                "regions": first.get("regions"),
+                "prompt": vision.CROP_PROMPT,
+            },
+            lambda: vision.verify(files, image_dir, first.get("regions")),
+        )
+        first.setdefault("visual", "")
+        change = first["change"]
+        validate_change(change, change["id"], blocks, {record["id"]: record})
+        if change["status"] != "draft" or any(
+            u["status"] != "draft" for u in change["units"]
+        ):
+            raise ValueError("图文复核只接收草稿")
+        item = packet(first, None)
+        item.update(
+            priority="focus",
+            history=history,
+            visual=first.get("visual", ""),
+            files=files,
+            crop=crop,
+        )
+        item["usage"] = Counter(first["usage"]) + Counter(crop.get("usage", {}))
+        item["reasons"].append("图示个案，核对来源、标注、适用范围及局部识别结果")
+        if any(not f["sha256"] for f in files):
+            item["reasons"].append("部分附件缺失或为视频，不能按静态图判定")
+        return item
     first = checkpoint(
         directory / "first" / f"{n}.json",
         identity,

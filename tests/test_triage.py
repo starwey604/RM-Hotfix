@@ -79,6 +79,59 @@ class TriageTests(unittest.TestCase):
                 index_prompt=triage.LINK_PROMPT if links else None,
             )
 
+    @patch.object(agent, "complete")
+    def test_visual_sources_crops_and_checkpoint(self, complete):
+        try:
+            from PIL import Image
+        except ImportError:
+            self.skipTest("optional image dependency")
+        from rm_hotfix import vision
+
+        complete.side_effect = [
+            self.response(
+                {
+                    "units": [self.row()],
+                    "visual": "附图",
+                    "regions": [
+                        {"image": 2, "box": [50, 50, 500, 500]},
+                        {"image": 1, "box": [0, 0, 1000, 1000]},
+                    ],
+                }
+            ),
+            self.response({"observations": "端子 1"}),
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            d = Path(tmp)
+            row = self.record | {
+                "question_files": [{"path": "/missing.mp4"}],
+                "answer_files": [{"path": "/a.jpg"}],
+            }
+            f = d / vision.filename("/a.jpg")
+            Image.new("RGB", (80, 50), "red").save(f)
+
+            def run():
+                return review.review_one(
+                    row, self.lib, self.books, self.blocks, d, image_dir=d
+                )
+
+            packet = run()
+            self.assertEqual(packet["priority"], "focus")
+            self.assertEqual(packet["crop"]["observations"], "端子 1")
+            self.assertEqual(packet["usage"]["total_tokens"], 200)
+            self.assertEqual(packet["files"][1]["side"], "answer")
+            self.assertNotIn("data:image", json.dumps(packet))
+            content = complete.call_args_list[0].args[0]["messages"][1]["content"]
+            self.assertIn("官方答复附件", content[-2]["text"])
+            self.assertEqual(content[-1]["type"], "image_url")
+            run()
+            self.assertEqual(complete.call_count, 2)
+            Image.new("RGB", (80, 50), "blue").save(f)
+            with self.assertRaises(ValueError):
+                run()
+            f.write_bytes(b"invalid")
+            self.assertIsNone(run()["change"])
+            self.assertEqual(complete.call_count, 2)
+
     def test_same_evidence_different_segmentation(self):
         first = self.report(self.row(end=1), self.row(start=2))
         second = self.report(self.row(), links=True)
