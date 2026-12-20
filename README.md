@@ -4,6 +4,10 @@
 
 [服务器到前端的发布流程](docs/workflow.md) · [批量复核](docs/workflow.md#批量生成-gpt-复核队列) · [实测结果](eval/2027/README.md) · [手册数据格式](docs/book-format.md) · [采集和更新](docs/collection.md) · [手册 Schema](schemas/book-v1.schema.json) · [答疑快照](schemas/qa-v1.schema.json) · [单元级注释](schemas/change-v3.schema.json)
 
+## 在 Dot 云电脑上试跑
+
+从[云端试跑与 GPT 复核指南](docs/dot.md)开始。它包含干净检出的安装步骤、无需密钥的检索验证、三题付费试跑和可以直接交给 Dot 的复核说明。脚本生成本地草稿，发布与推送由后续工作流控制。
+
 ## 本地重建
 
 需要 Git LFS、Python 3.12 和 Poppler 提供的 `pdftohtml`。在仓库根目录执行以下命令。已下载 LFS 原件并安装依赖后，重建和测试可离线运行，无需 Node.js 或模型服务。
@@ -64,6 +68,8 @@ pnpm --dir apps/web preview
 | `rm_hotfix/` | 轻流答疑、手册下载、PDF 版面提取、结构解析与构建入口 | 是 |
 | `schemas/` | 版本化 JSON Schema，供数据生产者和前端共用 | 是 |
 | `data/manuals/2027/` | [固定清单](data/manuals/2027/manifest.json)与四份来源 PDF | 清单用 Git，PDF 用 LFS |
+| `eval/2027/` | 参考标注、逐题评分和实验报告 | 是 |
+| `.cache/review/` | 分阶段响应、复核队列和本地审阅意见 | 本地 |
 | `tests/` | 采集与全书完整性测试，含人工确认的答疑定位摘要 | 是 |
 | `docs/` | 数据格式、采集、版本迁移说明 | 是 |
 | `data/changes/2027/` | 经过校验的答疑关联，每条答疑一个 JSON | 是 |
