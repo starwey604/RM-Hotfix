@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RM Hotfix public event v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "season", "id", "source", "revision", "type", "published_at", "snapshot"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "season": {"type": "integer", "minimum": 2020},
+    "id": {"type": "string", "pattern": "^[0-9]{4}-(qa-[0-9]+|manual-(RMU|RMUC|RMUL|RMUP))-rev[1-9][0-9]*$"},
+    "source": {"type": "string", "pattern": "^(qa-[0-9]+|manual-(RMU|RMUC|RMUL|RMUP))$"},
+    "revision": {"type": "integer", "minimum": 1},
+    "type": {"enum": ["baseline", "qa.backfill", "qa.published", "qa.updated", "qa.withdrawn", "annotation.corrected", "manual.released", "manual.replaced"]},
+    "published_at": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"},
+    "snapshot": {"oneOf": [{"$ref": "#/$defs/qa"}, {"$ref": "#/$defs/manual"}]}
+  },
+  "$defs": {
+    "book": {"enum": ["RMUC", "RMUL", "RMU", "RMUP"]},
+    "md5": {"type": "string", "pattern": "^[a-f0-9]{32}$"},
+    "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "manual": {
+      "type": "object", "additionalProperties": false,
+      "required": ["book", "version", "md5"],
+      "properties": {
+        "book": {"$ref": "#/$defs/book"},
+        "version": {"type": "string", "pattern": "^V[0-9]+\\.[0-9]+\\.[0-9]+$"},
+        "md5": {"$ref": "#/$defs/md5"}
+      }
+    },
+    "qa": {
+      "type": "object", "additionalProperties": false,
+      "required": ["competition", "number", "created_on", "qa_sha256", "answer_sha256", "units"],
+      "properties": {
+        "competition": {"enum": ["RMUC", "RMUL"]},
+        "number": {"type": "integer", "minimum": 1},
+        "created_on": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+        "qa_sha256": {"$ref": "#/$defs/sha256"},
+        "answer_sha256": {"$ref": "#/$defs/sha256"},
+        "units": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/unit"}}
+      }
+    },
+    "unit": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "kind", "focus", "answer", "targets"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^u[1-9][0-9]*$"},
+        "kind": {"enum": ["clarification", "under_review", "amendment"]},
+        "focus": {"type": "string", "pattern": "\\S"},
+        "answer": {"type": "string", "pattern": "\\S"},
+        "targets": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/target"}}
+      }
+    },
+    "target": {
+      "type": "object", "additionalProperties": false,
+      "required": ["book", "md5", "block"],
+      "properties": {
+        "book": {"$ref": "#/$defs/book"},
+        "md5": {"$ref": "#/$defs/md5"},
+        "block": {"type": "string", "pattern": "\\S"}
+      }
+    }
+  }
+}

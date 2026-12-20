@@ -9,8 +9,14 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as UpdatesRouteImport } from './routes/updates'
 import { Route as Char123SeasonChar125Char123ManualChar125Char123KindChar125Char123IdChar125RouteImport } from './routes/{-$season}.{-$manual}.{-$kind}.{-$id}'
 
+const UpdatesRoute = UpdatesRouteImport.update({
+  id: '/updates',
+  path: '/updates',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const Char123SeasonChar125Char123ManualChar125Char123KindChar125Char123IdChar125Route =
   Char123SeasonChar125Char123ManualChar125Char123KindChar125Char123IdChar125RouteImport.update(
     {
@@ -21,29 +27,40 @@ const Char123SeasonChar125Char123ManualChar125Char123KindChar125Char123IdChar125
   )
 
 export interface FileRoutesByFullPath {
+  '/updates': typeof UpdatesRoute
   '/{-$season}/{-$manual}/{-$kind}/{-$id}': typeof Char123SeasonChar125Char123ManualChar125Char123KindChar125Char123IdChar125Route
 }
 export interface FileRoutesByTo {
+  '/updates': typeof UpdatesRoute
   '/{-$season}/{-$manual}/{-$kind}/{-$id}': typeof Char123SeasonChar125Char123ManualChar125Char123KindChar125Char123IdChar125Route
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
+  '/updates': typeof UpdatesRoute
   '/{-$season}/{-$manual}/{-$kind}/{-$id}': typeof Char123SeasonChar125Char123ManualChar125Char123KindChar125Char123IdChar125Route
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/{-$season}/{-$manual}/{-$kind}/{-$id}'
+  fullPaths: '/updates' | '/{-$season}/{-$manual}/{-$kind}/{-$id}'
   fileRoutesByTo: FileRoutesByTo
-  to: '/{-$season}/{-$manual}/{-$kind}/{-$id}'
-  id: '__root__' | '/{-$season}/{-$manual}/{-$kind}/{-$id}'
+  to: '/updates' | '/{-$season}/{-$manual}/{-$kind}/{-$id}'
+  id: '__root__' | '/updates' | '/{-$season}/{-$manual}/{-$kind}/{-$id}'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
+  UpdatesRoute: typeof UpdatesRoute
   Char123SeasonChar125Char123ManualChar125Char123KindChar125Char123IdChar125Route: typeof Char123SeasonChar125Char123ManualChar125Char123KindChar125Char123IdChar125Route
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/updates': {
+      id: '/updates'
+      path: '/updates'
+      fullPath: '/updates'
+      preLoaderRoute: typeof UpdatesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/{-$season}/{-$manual}/{-$kind}/{-$id}': {
       id: '/{-$season}/{-$manual}/{-$kind}/{-$id}'
       path: '/{-$season}/{-$manual}/{-$kind}/{-$id}'
@@ -55,6 +72,7 @@ declare module '@tanstack/react-router' {
 }
 
 const rootRouteChildren: RootRouteChildren = {
+  UpdatesRoute: UpdatesRoute,
   Char123SeasonChar125Char123ManualChar125Char123KindChar125Char123IdChar125Route:
     Char123SeasonChar125Char123ManualChar125Char123KindChar125Char123IdChar125Route,
 }

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "manual-RMUC",
+  "revision": 1,
+  "id": "2027-manual-RMUC-rev1",
+  "type": "baseline",
+  "published_at": "2026-12-20T11:50:20Z",
+  "snapshot": {
+    "book": "RMUC",
+    "version": "V1.0.0",
+    "md5": "4ff71c2945d578c444ae5b9620e43dfb"
+  }
+}

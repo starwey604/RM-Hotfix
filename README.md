@@ -2,7 +2,7 @@
 
 将 RoboMaster 中文规则手册解析为可检索、可追溯的 JSON，并将公开规则答疑作为独立注释关联到原文。当前固定版本为 RMUC、RMUL 2027 比赛规则手册、共用的机器人制作规范手册和通信协议 V1.0.0，共 388 页、348 个目录节点、271 个编号条款。
 
-[服务器到前端的发布流程](docs/workflow.md) · [批量复核](docs/workflow.md#批量生成-gpt-复核队列) · [实测结果](eval/2027/README.md) · [手册数据格式](docs/book-format.md) · [采集和更新](docs/collection.md) · [手册 Schema](schemas/book-v1.schema.json) · [答疑快照](schemas/qa-v1.schema.json) · [单元级注释](schemas/change-v3.schema.json)
+[服务器到前端的发布流程](docs/workflow.md) · [批量复核](docs/workflow.md#批量生成-gpt-复核队列) · [实测结果](eval/2027/README.md) · [手册数据格式](docs/book-format.md) · [采集和更新](docs/collection.md) · [更新统计与换版设计](docs/updates.md) · [手册 Schema](schemas/book-v1.schema.json) · [答疑快照](schemas/qa-v1.schema.json) · [单元级注释](schemas/change-v3.schema.json)
 
 ## 在 Dot 云电脑上试跑
 
@@ -46,6 +46,8 @@ pnpm --dir apps/web dev
 
 | 示例路径 | 展示内容 |
 | --- | --- |
+| `/updates` | 更新动态、基础统计、历史答疑和 RSS 订阅 |
+| `/rss.xml` | 全部新发布的更新，首次导入的历史问答不推送 |
 | `/2027/rmuc/rules/R31` | 超级对抗赛操作间规范和答疑 #580 |
 | `/2027/rmul/rules/R31` | 高校联盟赛同编号条款及跨页判罚 |
 | `/2027/specs/rules/S153` | 机器人制作规范及两条关联答疑 |
@@ -73,6 +75,7 @@ pnpm --dir apps/web preview
 | `tests/` | 采集与全书完整性测试，含人工确认的答疑定位摘要 | 是 |
 | `docs/` | 数据格式、采集、版本迁移说明 | 是 |
 | `data/changes/2027/` | 经过校验的答疑关联，每条答疑一个 JSON | 是 |
+| `data/events/2027/` | 只追加的公开事件，每次发布一个[版本化快照](schemas/event-v1.schema.json) | 是 |
 | `data/qa/` | 答疑快照、历史版本和反馈图片 | 本地 |
 | `data/books/` | 按手册输出的 JSON 和 `layout/` 原始文字片段 | 本地重建 |
 | `data/assets/` | 前端静态数据、发布索引与原页 JPEG | 本地重建 |
@@ -80,7 +83,7 @@ pnpm --dir apps/web preview
 
 每条答疑可以拆成多个单元，每个发布单元有一个主要位置和最多两个参考位置。主要位置显示注释，参考位置仅提供跳转。阅读器按公示编号分组展示已发布单元及完整问答。
 
-前端只依赖已发布的 `data/assets/`，日常答疑更新只需提交 `data/changes/2027/` 下的变更记录。CI 重新生成数据和网页，部署目录为 `apps/web/dist/client/`。
+前端只依赖已发布的 `data/assets/`，日常审核通过后，用 `python -m rm_hotfix.events` 预览，核对后加 `--write` 追加事件。将 `data/changes/2027/` 和 `data/events/2027/` 中对应记录一起提交。CI 只读构建网页与六个 RSS 源，部署目录为 `apps/web/dist/client/`。在 Python 构建前设置 `RM_HOTFIX_SITE_URL` 为正式站点根地址。参见[事件发布与订阅](docs/updates.md#第一阶段使用指南)。
 
 ## 当前边界
 

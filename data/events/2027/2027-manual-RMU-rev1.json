@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "manual-RMU",
+  "revision": 1,
+  "id": "2027-manual-RMU-rev1",
+  "type": "baseline",
+  "published_at": "2026-12-20T11:50:20Z",
+  "snapshot": {
+    "book": "RMU",
+    "version": "V1.0.0",
+    "md5": "39175fdc1c263b10ec44727c5689c329"
+  }
+}

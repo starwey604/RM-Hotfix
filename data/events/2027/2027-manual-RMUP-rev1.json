@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "manual-RMUP",
+  "revision": 1,
+  "id": "2027-manual-RMUP-rev1",
+  "type": "baseline",
+  "published_at": "2026-12-20T11:50:20Z",
+  "snapshot": {
+    "book": "RMUP",
+    "version": "V1.0.0",
+    "md5": "1ce2ec4322d6eb989122f6b651ef96a1"
+  }
+}

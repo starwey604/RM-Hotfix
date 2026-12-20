@@ -6,6 +6,10 @@ import { manuals } from './src/lib/catalog.ts'
 
 const read = (path) => readFileSync('dist/client/' + path, 'utf8')
 const index = JSON.parse(read('data/index.json'))
+const updates = JSON.parse(read('data/updates.json'))
+assert(read('updates.html').includes('更新动态'))
+assert.equal(updates.feeds.length, 6)
+for (const feed of updates.feeds) assert(read(feed.path.slice(1)).includes('<rss version="2.0">'))
 const images = []
 const pagePaths = []
 let ruleCount = 0
@@ -68,6 +72,53 @@ try {
   }
   await open('/')
   await shot('home')
+  assert.equal(
+    await p.locator('link[rel="alternate"][type="application/rss+xml"]').getAttribute('href'),
+    '/rss.xml',
+  )
+  await p.getByRole('link', { name: '更新动态' }).click()
+  await p.waitForURL('**/updates')
+  await p.locator('.news-metrics').waitFor()
+  assert.equal(await p.locator('.news-entry').count(), updates.items.length)
+  assert.equal(await p.locator('.news-metrics dd').first().innerText(), index.changes.length + '条')
+  await shot('updates')
+  await p.context().grantPermissions(['clipboard-read', 'clipboard-write'])
+  await p.getByRole('button', { name: '复制全部更新订阅地址' }).click()
+  await p.getByText('已复制全部更新订阅地址').waitFor()
+  assert.equal(await p.evaluate(() => navigator.clipboard.readText()), url + '/rss.xml')
+  await p.getByRole('button', { name: '评估中', exact: true }).click()
+  assert.equal(
+    await p.locator('.news-entry').count(),
+    updates.items.filter((i) => i.units.some((u) => u.kind === 'under_review')).length,
+  )
+  await p.getByRole('button', { name: '全部', exact: true }).click()
+  const scope = p.getByRole('combobox', { name: '筛选赛项与手册' })
+  await scope.selectOption('RMU')
+  assert.equal(
+    await p.locator('.news-entry').count(),
+    updates.items.filter((i) => i.scopes.includes('RMU')).length,
+  )
+  await scope.selectOption('all')
+  const newsSearch = p.getByRole('searchbox')
+  await newsSearch.fill('#580')
+  await p.locator('.news-entry details summary').first().click()
+  await p
+    .getByText(/相关限制是否适用于联盟赛/)
+    .first()
+    .waitFor()
+  await newsSearch.fill('外放音频')
+  await p.locator('.news-entry h2').filter({ hasText: '外放音频' }).first().waitFor()
+  await newsSearch.fill('#760')
+  await p.locator('.news-links a').first().click()
+  await p.waitForURL('**/rmuc/pages/28?block=p29.b10')
+  await open('/updates')
+  await p.setViewportSize({ width: 390, height: 844 })
+  await shot('updates-mobile')
+  assert(await p.evaluate(() => document.documentElement.scrollWidth <= 390))
+  await p.getByRole('link', { name: '订阅 RSS' }).click()
+  await p.waitForURL('**/updates#subscriptions')
+  await p.setViewportSize({ width: 1440, height: 930 })
+  await open('/')
   await p.locator('button.picture').first().click()
   await p.getByRole('dialog').waitFor()
   await p.keyboard.press('Escape')

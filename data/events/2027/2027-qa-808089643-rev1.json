@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-808089643",
+  "revision": 1,
+  "id": "2027-qa-808089643-rev1",
+  "type": "baseline",
+  "published_at": "2026-12-20T11:50:20Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 760,
+    "created_on": "2026-12-17",
+    "qa_sha256": "2e2963086a4ab5a3446296982b7cde6a4cdea52685bfcd1950da6ec766f88ac8",
+    "answer_sha256": "97431e9119f64870a08b49e1ca47dee8cafab5387df4a91f01bbff89244eeaae",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "自定义终端间能否通过交换机通信？",
+        "answer": "自定义终端之间的相互通信没有要求和限制，可以使用任意满足规范的硬件或中转设备，只要和官方RJ45接口的通信满足通信协议即可。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p29.b10"
+          }
+        ]
+      }
+    ]
+  }
+}

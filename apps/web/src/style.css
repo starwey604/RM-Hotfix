@@ -182,7 +182,6 @@ nav .current {
   font-weight: 700;
 }
 .pdf {
-  margin-left: auto;
   padding: 7px 13px;
   border: 1px solid #d5deea;
   border-radius: 7px;
@@ -932,7 +931,7 @@ h3 small {
   }
   header {
     display: grid;
-    grid-template-columns: auto 1fr auto auto;
+    grid-template-columns: auto 1fr auto auto auto;
     grid-template-rows: 50px 40px;
     gap: 0 8px;
     padding: 0 11px;
@@ -1107,4 +1106,55 @@ h3 small {
 .paper + .paper {
   border-top: 12px solid var(--desk);
   min-height: 0;
+}
+
+.updates-link {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  color: var(--blue);
+  gap: 7px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.updates-link:hover {
+  color: var(--deep);
+}
+.updates-link svg {
+  width: 17px;
+  stroke-width: 2.2;
+}
+@media (min-width: 951px) and (max-width: 1150px) {
+  header {
+    gap: 14px;
+  }
+  nav {
+    gap: 17px;
+  }
+  .brand {
+    width: auto;
+  }
+}
+@media (max-width: 379px), (min-width: 691px) and (max-width: 950px) {
+  #app .updates-link span {
+    display: none;
+  }
+  .updates-link {
+    padding: 7px;
+  }
+}
+@media (max-width: 360px) {
+  #app .brand {
+    font-size: 16px;
+  }
+  header {
+    gap: 0 3px;
+    padding: 0 6px;
+  }
+  nav {
+    gap: 2px;
+  }
+  nav a {
+    font-size: 12px;
+  }
 }

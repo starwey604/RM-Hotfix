@@ -1,0 +1,411 @@
+import { useState } from 'react'
+import css from '@/updates.css?url'
+import { createFileRoute } from '@tanstack/react-router'
+import {
+  ArrowUpRight,
+  BookOpen,
+  Check,
+  ChevronDown,
+  Copy,
+  History,
+  MessageSquareText,
+  Rss,
+  Search,
+  Timer,
+  X,
+} from 'lucide-react'
+import { ManualNav } from '@/components/manual-nav'
+import { Button } from '@/components/ui/button'
+import { books, compact, sourceQA } from '@/lib/library'
+import { manuals, type Code } from '@/lib/catalog'
+import raw from '../../../../data/assets/data/updates.json?raw'
+
+type Unit = {
+  focus: string
+  answer: string
+  kind: string
+  label: string
+  links: { book: Code; label: string; href?: string }[]
+}
+type Entry = {
+  id: string
+  source: string
+  day: string
+  type: string
+  label: string
+  title: string
+  number?: number
+  competition?: string
+  current: boolean
+  scopes: string[]
+  book?: Code
+  units: Unit[]
+}
+type Feed = { id: string; name: string; path: string }
+const updates: { season: number; tracking_since: string; items: Entry[]; feeds: Feed[] } =
+  JSON.parse(raw)
+const start = new Date(Date.parse(updates.tracking_since) + 8 * 3600000).toISOString().slice(0, 10)
+const archive = (item: Entry) => item.type === 'baseline' || item.type === 'qa.backfill'
+const historical = new Set(updates.items.filter(archive).map((i) => i.source))
+
+export const Route = createFileRoute('/updates')({
+  head: () => ({
+    links: [{ rel: 'stylesheet', href: css }],
+    meta: [
+      { title: '更新动态 · RM Hotfix' },
+      {
+        name: 'description',
+        content: '追踪 RoboMaster 手册与官方答疑更新，按赛项和手册订阅 RSS。',
+      },
+    ],
+  }),
+  component: Updates,
+})
+
+function Subscriptions() {
+  const [copied, setCopied] = useState('')
+  const [fallback, setFallback] = useState('')
+  async function copy(feed: Feed) {
+    const address = new URL(feed.path, window.location.origin).href
+    setFallback('')
+    setCopied('')
+    try {
+      await navigator.clipboard.writeText(address)
+      setCopied(feed.id)
+    } catch {
+      setFallback(address)
+    }
+  }
+  return (
+    <section id="subscriptions" className="news-box">
+      <h2>
+        <Rss /> RSS 订阅
+      </h2>
+      <p>复制地址到阅读器，接收新答疑和手册更新。历史补录不推送。</p>
+      {updates.feeds.map((feed) => (
+        <div key={feed.id} className="feed-row">
+          <a href={feed.path}>
+            {feed.name}
+            <ArrowUpRight />
+          </a>
+          <Button
+            variant="ghost"
+            size="icon"
+            aria-label={'复制' + feed.name + '订阅地址'}
+            title="复制订阅地址"
+            onClick={() => copy(feed)}
+          >
+            {copied === feed.id ? <Check /> : <Copy />}
+          </Button>
+        </div>
+      ))}
+      <div role="status">
+        {copied && '已复制' + updates.feeds.find((f) => f.id === copied)?.name + '订阅地址'}
+        {fallback && (
+          <>
+            请手动复制地址
+            <input
+              aria-label="订阅地址"
+              readOnly
+              onFocus={(e) => e.target.select()}
+              value={fallback}
+            />
+          </>
+        )}
+      </div>
+      <p>重要更新包含正式修订和手册更新。赛项订阅含共用手册换版。</p>
+    </section>
+  )
+}
+
+function Evidence({ unit }: { unit: Unit }) {
+  return (
+    <>
+      <p>{unit.answer}</p>
+      <div className="news-links">
+        {unit.links.map((link) =>
+          link.href ? (
+            <a key={link.href} href={link.href}>
+              {link.label}
+              <ArrowUpRight />
+            </a>
+          ) : (
+            <span key={link.label}>{link.label}</span>
+          ),
+        )}
+      </div>
+    </>
+  )
+}
+
+function RecordItem({ item }: { item: Entry }) {
+  const [first, ...rest] = item.units
+  const manual = books.find((b) => b.code === item.book)
+  return (
+    <li id={item.id} className="news-entry">
+      <div className="news-meta">
+        {first && <span data-kind={first.kind}>{first.label}</span>}
+        {(!archive(item) || !first) && <span>{item.label}</span>}
+        {item.number && (
+          <a href={'#' + item.id}>
+            {item.competition} · #{item.number}
+          </a>
+        )}
+        {!item.current && item.type !== 'qa.withdrawn' && <small>历史版本</small>}
+      </div>
+      <h2>{item.title}</h2>
+      {first && <Evidence unit={first} />}
+      {rest.length > 0 && (
+        <details>
+          <summary>
+            其余 {rest.length} 项答疑 <ChevronDown />
+          </summary>
+          {rest.map((unit, i) => (
+            <div className="news-extra" key={i}>
+              <strong>
+                {unit.label} · {unit.focus}
+              </strong>
+              <Evidence unit={unit} />
+            </div>
+          ))}
+        </details>
+      )}
+      {manual && item.current && (
+        <div className="news-links">
+          <a href={manual.source.url}>
+            官方 PDF <ArrowUpRight />
+          </a>
+        </div>
+      )}
+    </li>
+  )
+}
+
+function Timeline({ items, history }: { items: Entry[]; history: boolean }) {
+  const groups = new Map<string, Entry[]>()
+  for (const item of items) {
+    const day = groups.get(item.day) ?? []
+    day.push(item)
+    groups.set(item.day, day)
+  }
+  if (!items.length) return null
+  return (
+    <section className="news-timeline">
+      <div className="news-caption">
+        {history ? '历史收录' : '发布记录'}
+        <span>{history ? '按答疑创建日期' : '按本站发布时间 · 北京时间'}</span>
+      </div>
+      {[...groups].map(([day, rows]) => (
+        <div className="news-day" key={day}>
+          <time dateTime={day}>
+            {day.slice(5).replace('-', '/')}
+            <small>{day.slice(0, 4)}</small>
+          </time>
+          <ul>
+            {rows.map((item) => (
+              <RecordItem key={item.id} item={item} />
+            ))}
+          </ul>
+        </div>
+      ))}
+    </section>
+  )
+}
+
+function Updates() {
+  const [scope, setScope] = useState('all')
+  const [query, setQuery] = useState('')
+  const [filter, setFilter] = useState('全部')
+  const scoped = updates.items.filter((i) => scope === 'all' || i.scopes.includes(scope))
+  const current = scoped.filter((i) => i.current && i.number)
+  const units = current
+    .flatMap((i) => i.units)
+    .filter(
+      (u) =>
+        scope === 'all' ||
+        scope === 'RMUC' ||
+        scope === 'RMUL' ||
+        u.links.some((l) => l.book === scope),
+    )
+  const newQuestions = new Set(
+    scoped
+      .filter((i) => i.type === 'qa.published' && !historical.has(i.source))
+      .map((i) => i.source),
+  )
+  const count = (type: string) => scoped.filter((i) => i.type === type).length
+  const metrics = [
+    { label: '已收录答疑', value: current.length, icon: MessageSquareText, suffix: '条' },
+    {
+      label: '规则解释',
+      value: units.filter((u) => u.kind === 'clarification').length,
+      icon: BookOpen,
+      suffix: '项',
+    },
+    {
+      label: '官方评估中',
+      value: units.filter((u) => u.kind === 'under_review').length,
+      icon: Timer,
+      suffix: '项',
+    },
+    {
+      label: '手册更新',
+      value: count('manual.released') + count('manual.replaced'),
+      icon: History,
+      suffix: '次',
+    },
+  ]
+  const q = compact(query)
+  const kinds: Record<string, string> = {
+    规则解释: 'clarification',
+    评估中: 'under_review',
+    正式修订: 'amendment',
+  }
+  const tabs = ['全部', ...Object.keys(kinds), '手册更新', '修改与撤回']
+  const visible = scoped.flatMap((item) => {
+    if (filter === '手册更新' && !item.book) return []
+    if (filter === '修改与撤回' && !['qa.updated', 'qa.withdrawn'].includes(item.type)) return []
+    const fullMatch =
+      !q || (item.number ? ('#' + item.number).includes(q) : compact(item.title).includes(q))
+    const matches = item.units.filter(
+      (u) =>
+        (!kinds[filter] || u.kind === kinds[filter]) &&
+        ((scope !== 'RMU' && scope !== 'RMUP') || u.links.some((l) => l.book === scope)) &&
+        (fullMatch ||
+          compact([u.focus, u.answer, ...u.links.map((l) => l.label)].join(' ')).includes(q)),
+    )
+    if (matches.length) return [{ ...item, title: matches[0].focus, units: matches }]
+    return !item.units.length && !kinds[filter] && (fullMatch || compact(item.title).includes(q))
+      ? [item]
+      : []
+  })
+  return (
+    <div className="news">
+      <header>
+        <ManualNav />
+        <a className="updates-link" href="#subscriptions">
+          <Rss />
+          订阅 RSS
+        </a>
+      </header>
+      <main>
+        <div className="news-heading">
+          <h1>
+            更新动态 <span>{updates.season} 赛季</span>
+          </h1>
+          <select
+            aria-label="筛选赛项与手册"
+            value={scope}
+            onChange={(e) => setScope(e.target.value)}
+          >
+            {updates.feeds
+              .filter((f) => f.id !== 'important')
+              .map((f) => (
+                <option key={f.id} value={f.id}>
+                  {f.id === 'all' ? '全部赛项与手册' : f.name}
+                </option>
+              ))}
+          </select>
+        </div>
+        <dl className="news-metrics">
+          {metrics.map(({ label, value, icon: Icon, suffix }) => (
+            <div key={label}>
+              <dt>
+                <Icon />
+                {label}
+              </dt>
+              <dd>
+                {value}
+                <small>{suffix}</small>
+              </dd>
+            </div>
+          ))}
+        </dl>
+        <div className="news-grid">
+          <div className="news-log">
+            <div className="news-controls">
+              <div className="news-search">
+                <Search />
+                <input
+                  type="search"
+                  aria-label="搜索更新"
+                  placeholder="搜索答疑编号、条款或关键词"
+                  value={query}
+                  onChange={(e) => setQuery(e.target.value)}
+                />
+                {query && (
+                  <button aria-label="清空搜索" onClick={() => setQuery('')}>
+                    <X />
+                  </button>
+                )}
+              </div>
+              <div className="news-tabs">
+                {tabs.map((f) => (
+                  <button key={f} aria-pressed={filter === f} onClick={() => setFilter(f)}>
+                    {f}
+                  </button>
+                ))}
+              </div>
+            </div>
+            <Timeline history={false} items={visible.filter((i) => !archive(i))} />
+            <Timeline history items={visible.filter(archive)} />
+            {!visible.length && (
+              <div className="news-empty">
+                暂无符合条件的更新
+                <Button
+                  variant="outline"
+                  onClick={() => {
+                    setScope('all')
+                    setQuery('')
+                    setFilter('全部')
+                  }}
+                >
+                  清除筛选
+                </Button>
+              </div>
+            )}
+          </div>
+          <div className="news-side">
+            <section className="news-box">
+              <h2>
+                <History /> 跟踪记录
+              </h2>
+              <p>从 {start} 起统计，不含历史补录。答疑按题计，解释与评估按回答单元计。</p>
+              <dl>
+                {[
+                  ['新增答疑', newQuestions.size],
+                  ['答复修改', count('qa.updated')],
+                  ['答疑撤回', count('qa.withdrawn')],
+                  ['同版文件替换', count('manual.replaced')],
+                ].map(([label, value]) => (
+                  <div key={label}>
+                    <dt>{label}</dt>
+                    <dd>{value}</dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+            <Subscriptions />
+            <section className="news-box">
+              <h2>
+                <BookOpen /> 当前手册
+              </h2>
+              {books.map((b) => (
+                <a className="news-book" key={b.id} href={b.source.url}>
+                  {manuals[b.code].title}
+                  <span>
+                    {b.version}
+                    <ArrowUpRight />
+                  </span>
+                </a>
+              ))}
+              <a className="news-book" href={sourceQA}>
+                官方答疑面板
+                <ArrowUpRight />
+              </a>
+            </section>
+          </div>
+        </div>
+      </main>
+    </div>
+  )
+}

@@ -74,11 +74,14 @@ export interface Hit {
   page: Page
   block: Block
 }
-const files = import.meta.glob<string>('../../../../data/assets/data/*.json', {
-  eager: true,
-  query: '?raw',
-  import: 'default',
-})
+const files = import.meta.glob<string>(
+  ['../../../../data/assets/data/*.json', '!../../../../data/assets/data/updates.json'],
+  {
+    eager: true,
+    query: '?raw',
+    import: 'default',
+  },
+)
 const read = (path: string) => JSON.parse(files['../../../../data/assets/' + path])
 const feed: Index = read('data/index.json')
 export const season = String(feed.season)

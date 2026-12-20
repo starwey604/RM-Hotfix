@@ -10,6 +10,12 @@ export const Route = createRootRoute({
     ],
     links: [
       { rel: 'icon', href: icon },
+      {
+        rel: 'alternate',
+        type: 'application/rss+xml',
+        title: 'RM Hotfix · 全部更新',
+        href: '/rss.xml',
+      },
       { rel: 'stylesheet', href: css },
     ],
   }),

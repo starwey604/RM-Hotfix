@@ -9,7 +9,7 @@ import { codes, manuals } from './src/lib/catalog.ts'
 const assets = resolve(import.meta.dirname, '../../data/assets')
 const read = (path: string) => JSON.parse(readFileSync(resolve(assets, path), 'utf8'))
 const index = read('data/index.json')
-const pages = [{ path: '/' }]
+const pages = [{ path: '/' }, { path: '/updates' }]
 for (const code of codes) {
   const book = read(index.books[code].path)
   if (book.id !== index.books[code].id || book.code !== code)
@@ -21,7 +21,7 @@ for (const code of codes) {
 
 export default defineConfig({
   publicDir: assets,
-  // 答疑更新时可复用三个按内容散列的手册文件。
+  // 答疑更新时可复用四个按内容散列的手册文件。
   build: {
     rolldownOptions: {
       output: {

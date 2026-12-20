@@ -1,4 +1,4 @@
-import icon from '@/logo.svg?inline'
+import { ManualNav } from './manual-nav'
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Link, useNavigate } from '@tanstack/react-router'
 import {
@@ -14,18 +14,9 @@ import {
   Minus,
   PanelLeft,
   Plus,
+  Rss,
 } from 'lucide-react'
-import {
-  books,
-  destination,
-  pageKey,
-  pageTitle,
-  pathFor,
-  sectionBlock,
-  type Book,
-  type Page,
-} from '@/lib/library'
-import { manuals } from '@/lib/catalog'
+import { destination, pageKey, pageTitle, pathFor, type Book, type Page } from '@/lib/library'
 import { Button } from './ui/button'
 import { Directory } from './directory'
 import { Paper } from './paper'
@@ -148,34 +139,23 @@ export function Reader({ book, page, focus }: LocationProps) {
         >
           <Menu />
         </button>
-        <div className="brand">
-          <img src={icon} alt="" />
-          RM Hotfix
-        </div>
-        <nav aria-label="手册">
-          {books.map((b) => {
-            const start = b.sections.find((s) => s.title.startsWith('1 ')) ?? b.sections[0]
-            return (
-              <Link
-                key={b.code}
-                {...destination(b, start.page, sectionBlock(b, start))}
-                className={book === b ? 'current' : ''}
-                onClick={(e) => {
-                  if (book === b) {
-                    e.preventDefault()
-                    return
-                  }
-                  setQuery('')
-                  setPanel('章节')
-                  close()
-                }}
-              >
-                {(b.code === 'RMUC' || b.code === 'RMUL') && <b>{b.code}</b>}
-                {manuals[b.code].title}
-              </Link>
-            )
-          })}
-        </nav>
+        <ManualNav
+          book={book}
+          onSelect={() => {
+            setQuery('')
+            setPanel('章节')
+            close()
+          }}
+        />
+        <Link
+          to="/updates"
+          className="updates-link"
+          aria-label="更新动态"
+          title="更新动态与 RSS 订阅"
+        >
+          <Rss />
+          <span>更新动态</span>
+        </Link>
         <a
           className="pdf"
           href={book.source.url}
