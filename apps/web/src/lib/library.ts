@@ -243,9 +243,7 @@ export function resolveAddress(params: {
 }) {
   const { manual, kind, id } = params
   if (!params.season && !manual && !kind && !id) {
-    const home = books.find((b) => b.code === 'RMUC')!
-    const battlefield = home.pages.find((p) => p.blocks.some((b) => b.label === '图4-2'))
-    return { code: home.code, num: battlefield?.pdf_page ?? 1, rule: undefined }
+    return { code: 'RMUC' as const, num: 1, rule: undefined }
   }
   const book = books.find((b) => manuals[b.code].slug === manual)
   if (!book || params.season !== season || !id) return

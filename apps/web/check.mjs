@@ -46,6 +46,8 @@ for (const pair of history) {
       assert(readFileSync('dist/client/pages/' + edition.md5 + '/' + n + '.jpg').length > 500)
   }
 }
+const cover = '/' + JSON.parse(read(index.books.RMUC.path)).pages[0].image
+assert(read('index.html').includes('src="' + cover + '"'))
 const images = []
 const pagePaths = []
 let ruleCount = 0
@@ -113,6 +115,10 @@ try {
     await p.waitForURL('**/pages/' + n)
   }
   await open('/')
+  assert.equal(new URL(p.url()).pathname, '/')
+  assert.equal(await p.getByRole('spinbutton').inputValue(), '0')
+  assert.equal(await p.locator('article .original img').getAttribute('src'), cover)
+  assert(await p.getByTitle('上一页').isDisabled())
   await shot('home')
   assert.equal(
     await p.locator('link[rel="alternate"][type="application/rss+xml"]').getAttribute('href'),
@@ -302,7 +308,7 @@ try {
   await p.getByRole('link', { name: '订阅 RSS' }).click()
   await p.waitForURL('**/updates#subscriptions')
   await p.setViewportSize({ width: 1440, height: 930 })
-  await open('/')
+  await open('/2027/rmuc/pages/30')
   await p.locator('button.picture').first().click()
   await p.getByRole('dialog').waitFor()
   await p.keyboard.press('Escape')
