@@ -45,6 +45,20 @@ git diff --check
 git status --short
 ```
 
+## 首次回填历史答疑
+
+每日任务只对比监测基线，历史回填另用 [backfill](../rm_hotfix/backfill.py) 在本机运行。按公示编号升序选题，以轻流 ID 排除 `data/changes/2027/` 内已登记的记录。以下示例回填到 #746。已生成的历史记录必须按[历史补录](updates.md#第一阶段使用指南)处理，避免发出几百条新消息。
+
+```sh
+python -m rm_hotfix.backfill --batch history --through 746
+# 检查题数和请求上限后才执行付费分析
+python -m rm_hotfix.backfill --batch history --through 746 --workers 4 --live
+```
+
+有可信的同一快照旧批次时，可在预览与执行时都加 `--reuse experiment`。仅复用原文、手册版本、位置、引文和状态通过校验的草稿。复用前核实上下文和提示词版本，评测参考标注不参与判断。附件或缺正文的题直接进入重点组。并发数只控制同时运行的题数。失败后检查 `progress.json`，用相同参数显式续跑，已完成的题和已落盘的阶段可复用。输入变更时新建批次。
+
+以命令成功结束为准。最终检查 `summary.json`、`queue.json` 和 `review.md`。总 token 含复用部分。AI 代审意见和待补材料保持私有，不能直接用作发布批准。
+
 ## 首次安装与试跑
 
 在有仓库读取权限的工作区打开项目根目录。Linux 环境需要 Git LFS、Python 3.12（含 venv）以及 Poppler 的 `pdftohtml`。仅处理答疑时不需要 Node、浏览器和 Cloudflare 凭据。

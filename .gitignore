@@ -8,6 +8,8 @@ __pycache__/
 .env
 .env.*
 !.env.example
+/auth.json
+/.codex/auth.json
 .DS_Store
 
 # Reproducible outputs and changing snapshots
