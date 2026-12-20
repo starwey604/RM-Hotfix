@@ -1,0 +1,141 @@
+.comparison-intro,
+.comparison > p {
+  font-size: 14px;
+  color: #52647d;
+  line-height: 1.8;
+  margin: 10px 0 18px;
+}
+.comparison-intro a,
+.comparison-answer a,
+.comparison-answer summary {
+  color: var(--blue);
+  cursor: pointer;
+}
+.comparison-summary,
+.source-line {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+.comparison-summary {
+  font-size: 14px;
+  margin-bottom: 18px;
+  color: #455672;
+}
+.comparison-summary b {
+  font-size: 17px;
+  color: var(--ink);
+}
+.comparison {
+  padding: 24px;
+  margin-bottom: 20px;
+  scroll-margin-top: 20px;
+}
+.comparison:target {
+  border-color: #ac99d2;
+}
+.comparison h2 {
+  font-size: 18px;
+  align-items: baseline;
+}
+.comparison h2 a:hover {
+  text-decoration: underline;
+}
+.comparison h2 span {
+  flex: none;
+  padding: 3px 7px;
+  font-size: 12px;
+  color: #6b4095;
+  background: #f2ebff;
+  border-radius: 4px;
+}
+.comparison [data-status='resolved'] {
+  color: #116b59;
+  background: #e3f7f1;
+}
+.comparison [data-status='possible'] {
+  color: #53647b;
+  background: #eef2f6;
+}
+.comparison-grid {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+.comparison-answer {
+  padding: 17px 19px;
+  background: #f5f8fc;
+  border-radius: 7px;
+  overflow-wrap: anywhere;
+  font-size: 14px;
+  line-height: 1.75;
+}
+.source-line {
+  justify-content: space-between;
+}
+.source-line b {
+  font-size: 16px;
+}
+.source-line span {
+  font-size: 12px;
+  color: #53647b;
+}
+.comparison-answer p {
+  color: #52647d;
+  margin: 9px 0;
+  white-space: pre-line;
+}
+.comparison-answer blockquote {
+  font:
+    500 16px/1.8 'Noto Serif CJK SC',
+    'Songti SC',
+    serif;
+  border-left: 3px solid #8da5c6;
+  margin: 12px 0;
+  padding-left: 12px;
+  white-space: pre-line;
+}
+.comparison-answer details {
+  font-size: 13px;
+}
+.comparison-answer details blockquote {
+  font-size: 14px;
+}
+.comparison-answer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 10px;
+  font-size: 13px;
+}
+.comparison-answer svg {
+  width: 14px;
+  height: 14px;
+}
+.resolved-answer {
+  margin-top: 14px;
+  background: #edf9f6;
+}
+.resolved-answer blockquote {
+  border-color: #38977f;
+}
+@media (max-width: 760px) {
+  .comparison-grid {
+    grid-auto-flow: row;
+  }
+  .comparison {
+    padding: 16px;
+  }
+  .comparison h2 {
+    font-size: 16px;
+  }
+  .comparison-answer {
+    padding: 12px;
+  }
+  .comparison-summary {
+    font-size: 13px;
+    gap: 6px 12px;
+  }
+}

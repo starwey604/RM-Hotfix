@@ -9,6 +9,7 @@ import {
   FilePenLine,
   History,
   LibraryBig,
+  MessagesSquare,
   MessageSquareText,
   ScrollText,
 } from 'lucide-react'
@@ -42,6 +43,7 @@ type Row = {
 }
 type Rank = { name: string; book: Code; heading: string; href: string; ids: string[] }
 type View = {
+  conflicts: { total: number; open: number; resolved: number; possible: number }
   totals: Partial<Record<Kind, number>>
   weeks: { day: string; ids: string[] }[]
   rankings: Partial<
@@ -375,6 +377,22 @@ function Dashboard({ scope }: { scope: Scope }) {
             </button>
           )
         })}
+        <a
+          href={scope === 'all' ? '/conflicts' : '/conflicts?scope=' + scope}
+          className="conflict-metric"
+        >
+          <span>
+            <MessagesSquare />
+            答复冲突 <ArrowUpRight />
+          </span>
+          <strong>
+            {view.conflicts.total}
+            <small>组</small>
+          </strong>
+          <small>
+            {view.conflicts.open} 待澄清 · {view.conflicts.resolved} 已澄清
+          </small>
+        </a>
       </div>
       {selected && (
         <section className="news-box stat-selected">

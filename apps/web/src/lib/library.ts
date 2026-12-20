@@ -25,7 +25,9 @@ export interface Supplement {
   text: string
   refs: string[]
 }
+export const conflictLabels = { open: '待澄清', resolved: '已澄清', possible: '待辨析' }
 interface Index {
+  conflicts: { id: string; title: string; status: keyof typeof conflictLabels; refs: string[] }[]
   supplements?: Record<string, Supplement[]>
   season: number
   qa_url: string
@@ -132,6 +134,9 @@ export const annotations = feed.changes.flatMap((change) =>
     related: unit.related_targets.map(relatedHit).filter((hit): hit is Hit => !!hit),
   })),
 )
+export const conflicts = feed.conflicts
+export const questionByNumber = (number: number) =>
+  feed.changes.find((c) => c.qa.number === number)?.qa
 export const sourceQA = feed.qa_url
 export function lookup(q: string) {
   const query = compact(q)

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RM Hotfix reviewed Q&A conflicts v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "season", "cases"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "season": {"type": "integer"},
+    "cases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "title", "status", "note", "sources"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+          "title": {"type": "string", "pattern": "\\S"},
+          "note": {"type": "string", "pattern": "\\S"},
+          "status": {"enum": ["open", "resolved", "possible"]},
+          "sources": {
+            "type": "array",
+            "minItems": 2,
+            "uniqueItems": true,
+            "items": {"$ref": "#/$defs/source"}
+          },
+          "resolution": {"$ref": "#/$defs/source"}
+        },
+        "if": {"properties": {"status": {"const": "resolved"}}},
+        "then": {"required": ["resolution"]},
+        "else": {"not": {"required": ["resolution"]}}
+      }
+    }
+  },
+  "$defs": {
+    "source": {"type": "string", "pattern": "^[0-9]+-qa-[0-9]+-rev[1-9][0-9]*#u[1-9][0-9]*$"}
+  }
+}

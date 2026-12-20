@@ -9,11 +9,17 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as ConflictsRouteImport } from './routes/conflicts'
 import { Route as StatsRouteImport } from './routes/stats'
 import { Route as UpdatesRouteImport } from './routes/updates'
 import { Route as VersionsRouteImport } from './routes/versions'
 import { Route as Char123SeasonChar125Char123ManualChar125Char123KindChar125Char123IdChar125RouteImport } from './routes/{-$season}.{-$manual}.{-$kind}.{-$id}'
 
+const ConflictsRoute = ConflictsRouteImport.update({
+  id: '/conflicts',
+  path: '/conflicts',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const StatsRoute = StatsRouteImport.update({
   id: '/stats',
   path: '/stats',
@@ -39,12 +45,14 @@ const Char123SeasonChar125Char123ManualChar125Char123KindChar125Char123IdChar125
   )
 
 export interface FileRoutesByFullPath {
+  '/conflicts': typeof ConflictsRoute
   '/stats': typeof StatsRoute
   '/updates': typeof UpdatesRoute
   '/versions': typeof VersionsRoute
   '/{-$season}/{-$manual}/{-$kind}/{-$id}': typeof Char123SeasonChar125Char123ManualChar125Char123KindChar125Char123IdChar125Route
 }
 export interface FileRoutesByTo {
+  '/conflicts': typeof ConflictsRoute
   '/stats': typeof StatsRoute
   '/updates': typeof UpdatesRoute
   '/versions': typeof VersionsRoute
@@ -52,6 +60,7 @@ export interface FileRoutesByTo {
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
+  '/conflicts': typeof ConflictsRoute
   '/stats': typeof StatsRoute
   '/updates': typeof UpdatesRoute
   '/versions': typeof VersionsRoute
@@ -60,18 +69,21 @@ export interface FileRoutesById {
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
+    | '/conflicts'
     | '/stats'
     | '/updates'
     | '/versions'
     | '/{-$season}/{-$manual}/{-$kind}/{-$id}'
   fileRoutesByTo: FileRoutesByTo
   to:
+    | '/conflicts'
     | '/stats'
     | '/updates'
     | '/versions'
     | '/{-$season}/{-$manual}/{-$kind}/{-$id}'
   id:
     | '__root__'
+    | '/conflicts'
     | '/stats'
     | '/updates'
     | '/versions'
@@ -79,6 +91,7 @@ export interface FileRouteTypes {
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
+  ConflictsRoute: typeof ConflictsRoute
   StatsRoute: typeof StatsRoute
   UpdatesRoute: typeof UpdatesRoute
   VersionsRoute: typeof VersionsRoute
@@ -87,6 +100,13 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/conflicts': {
+      id: '/conflicts'
+      path: '/conflicts'
+      fullPath: '/conflicts'
+      preLoaderRoute: typeof ConflictsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/stats': {
       id: '/stats'
       path: '/stats'
@@ -119,6 +139,7 @@ declare module '@tanstack/react-router' {
 }
 
 const rootRouteChildren: RootRouteChildren = {
+  ConflictsRoute: ConflictsRoute,
   StatsRoute: StatsRoute,
   UpdatesRoute: UpdatesRoute,
   VersionsRoute: VersionsRoute,

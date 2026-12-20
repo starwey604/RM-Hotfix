@@ -7,6 +7,7 @@ from pathlib import Path
 
 from jsonschema import Draft202012Validator, ValidationError
 
+from .conflicts import conflict_links
 from .fetch_qa import SOURCE, atomic_write
 from .layout import BASE, SHARED_BOOKS
 from .statistics import statistics
@@ -141,6 +142,7 @@ def publish(check=False, qa_path=None):
     pairs = build_versions(check=check)
     updates, feeds = artifacts(DATA, books, index, pairs)
     stats = statistics(DATA, books, updates)
+    index["conflicts"] = conflict_links(stats["conflicts"], index["supplements"])
     if not check:
         dest = DATA / "assets/data"
         dest.mkdir(parents=True, exist_ok=True)

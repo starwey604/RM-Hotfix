@@ -1272,3 +1272,25 @@ details[open] > summary .qa-preview {
     font-size: 12px;
   }
 }
+.conflict-link {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15em 1em;
+  align-items: baseline;
+  padding: 0.55em 0.9em;
+  background: #f6f1ff;
+  border-left: 3px solid #956bcb;
+  color: #563d86;
+  font-size: 0.87em;
+  line-height: 1.65;
+  margin-bottom: 5px;
+}
+.conflict-link:hover span {
+  text-decoration: underline;
+}
+.conflict-link svg {
+  display: inline;
+  vertical-align: middle;
+  width: 1em;
+  height: 1em;
+}

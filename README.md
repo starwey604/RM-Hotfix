@@ -48,7 +48,8 @@ pnpm --dir apps/web dev
 | --- | --- |
 | `/updates` | 更新动态、基础统计、历史答疑和 RSS 订阅 |
 | `/versions` | [2026 历史版本对比](docs/updates.md#第三阶段使用指南)、原页核对与答疑迁移样本 |
-| `/stats` | 每周动态、活动日历、答疑分布、变动排行和生效依据 |
+| `/stats` | 每周动态、活动日历、答疑分布、变动排行、生效依据和答复冲突 |
+| `/conflicts` | 并排对照答复、后续官方澄清和对应条款，支持按赛项和手册筛选 |
 | `/rss.xml` | 全部新发布的更新，首次导入的历史问答不推送 |
 | `/2027/rmuc/pages/27?block=p28.b5&qa=142` | 表 3-7 下的起飞与通信补充，定位到答疑 #142 |
 | `/2027/rmuc/rules/R31` | 超级对抗赛操作间规范和答疑 #580 |
@@ -80,6 +81,7 @@ pnpm --dir apps/web preview
 | `tests/` | 采集与全书完整性测试，含人工确认的答疑定位摘要 | 是 |
 | `docs/` | 数据格式、采集、版本迁移说明 | 是 |
 | `data/changes/2027/` | 经过校验的答疑关联，每条答疑一个 JSON | 是 |
+| `data/conflicts/2027.json` | [答复冲突登记](docs/updates.md#答复冲突)，按争议点关联答疑版本和单元 | 是 |
 | `data/supplements/2027/` | [阅读版答疑整理](docs/supplements.md)，按主要位置合并并关联问答单元 | 是 |
 | `data/events/2027/` | 只追加的公开事件，每次发布一个[版本化快照](schemas/event-v1.schema.json) | 是 |
 | `data/effects/2027.json` | [生效变动与排除记录](schemas/effects-v1.schema.json)，按独立要求去重 | 是 |

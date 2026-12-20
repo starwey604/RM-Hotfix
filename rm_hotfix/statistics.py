@@ -3,6 +3,7 @@
 from collections import defaultdict
 from datetime import date, datetime, timedelta
 
+from .conflicts import counts, project_conflicts
 from .effects import load_review, position_key
 from .events import load_events
 from .updates import CST, MANUALS, location
@@ -92,6 +93,7 @@ def aggregate(rows, scope):
 def statistics(data, books, updates):
     season = updates["season"]
     events = load_events(data, season)
+    conflicts = project_conflicts(data, books, updates, events)
     confirmed, missing = load_review(data, books, season, events)
     pages, blocks, sections = {}, {}, {}
     for code, book in books.items():
@@ -180,5 +182,9 @@ def statistics(data, books, updates):
         ),
         "pending": len(missing),
         "rows": {r["id"]: r for r in rows},
-        "views": {scope: aggregate(rows, scope) for scope in ["all", *MANUALS]},
+        "conflicts": conflicts,
+        "views": {
+            scope: aggregate(rows, scope) | {"conflicts": counts(conflicts, scope)}
+            for scope in ["all", *MANUALS]
+        },
     }

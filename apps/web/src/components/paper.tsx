@@ -3,6 +3,8 @@ import { Dialog } from '@base-ui/react/dialog'
 import { Link } from '@tanstack/react-router'
 import { ArrowUpRight, ChevronDown, Maximize2, X } from 'lucide-react'
 import {
+  conflicts,
+  conflictLabels,
   destination,
   notesFor,
   pathFor,
@@ -99,9 +101,12 @@ function BlockNotes({
   id,
   showNotes,
 }: Pick<PaperProps, 'book' | 'showNotes'> & { id: string }) {
-  const numbers = new Set(notesFor(book, id).map((n) => n.qa.number))
+  const entries = notesFor(book, id)
+  const numbers = new Set(entries.map((n) => n.qa.number))
+  const refs = new Set(entries.map((n) => n.qa.number + '.' + n.unit.id))
   if (!numbers.size) return null
   const notes = supplementsFor(book, id)
+  const cases = conflicts.filter((c) => c.refs.some((ref) => refs.has(ref)))
   return (
     <div className="block-notes" data-block={id}>
       <div className="note-tools">
@@ -111,6 +116,16 @@ function BlockNotes({
           <ArrowUpRight />
         </button>
       </div>
+      {cases.map((c) => (
+        <a key={c.id} className="conflict-link" href={'/conflicts#' + c.id}>
+          <strong>
+            {c.status === 'possible' ? '答复待辨析' : '答复冲突 · ' + conflictLabels[c.status]}
+          </strong>
+          <span>
+            {c.title} <ArrowUpRight />
+          </span>
+        </a>
+      ))}
       {notes.length > 0 && (
         <ReadingNotes notes={notes} select={(number) => showNotes(id, number)} />
       )}
