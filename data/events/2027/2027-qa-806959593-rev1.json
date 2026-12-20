@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-806959593",
+  "revision": 1,
+  "id": "2027-qa-806959593-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:10:01Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 724,
+    "created_on": "2026-12-10",
+    "qa_sha256": "a98f06571648602ac6de0e84726e9f2d1e231e91f96177af1ea7e439e31f2220",
+    "answer_sha256": "78df9ae18badcdde58e41d8d8413ee865a4837cc2865341a951bbb956add7fb6",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "麦轮底盘最大功率方向为侧向时，图示方向及机械臂活动范围是否合规？",
+        "answer": "方向符合要求，图示无法评估，无法确定在X轴上的运动范围。",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p28.b1"
+          }
+        ]
+      }
+    ]
+  }
+}

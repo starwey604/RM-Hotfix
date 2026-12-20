@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-801857145",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801857145",
+    "number": 342,
+    "created_at": "2026-11-05T17:37:32",
+    "question": "战队尝试使用市售安卓手机作为雷达系统的运算平台，运行自主开发的视觉识别程序。手机使用厂商基于 Android 开发的原厂系统，比赛时计划在操作系统中禁用蜂窝通信、Wi-Fi、蓝牙等无线功能，并通过有线方式连接其他设备。\n想问的问题是：\n1. 普通手机系统（如MIUI，基于AOSP开发）是否满足制作规范 S60 对开源操作系统的要求？还是说必须切换到完全开源的安卓（如LineageOS）\n2. 在操作系统中禁用上述无线功能，是否满足 S22、S99 的要求？检录时需要如何证明无线功能已禁用？\n3. 如果使用手机自带摄像头采集图像，同时由手机进行运算，是否满足 S96 中雷达运算平台端与传感器端通过电缆连接的要求？",
+    "answer": "1.前者不允许，后者允许\n2.满足，以具体检录时为准\n3.允许传感器端具备运算能力，需注意雷达系统需有传感器端、运算平台端两部分组成。同时需注意满足相关制作规范要求，如：裁判系统需安装于运算平台端。"
+  },
+  "qa_sha256": "8136cb2c7c562f899e3eae67382b2e8e1e6a93590435ac5b2927602beffbc91c",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "手机作为雷达运算平台时，厂商基于 AOSP 定制的系统与完全开源的安卓系统是否允许？",
+      "start": 0,
+      "answer": "1.前者不允许，后者允许",
+      "kind": "clarification",
+      "evidence": "1.前者不允许，后者允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S60",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "34e37b2f3a647fe38a3f921d66a963118d2c3f68bd1ebd322573a8b75e7a5271"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "可否在操作系统中禁用手机的蜂窝通信、Wi-Fi 和蓝牙？",
+      "start": 13,
+      "answer": "2.满足，以具体检录时为准",
+      "kind": "clarification",
+      "evidence": "2.满足，以具体检录时为准",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S99",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "6201b21e1d165e59f6d12ed5b00734ee8252aa705348f5a8507c562fe29dce59"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "雷达传感器端能否具备运算能力？",
+      "start": 27,
+      "answer": "3.允许传感器端具备运算能力，需注意雷达系统需有传感器端、运算平台端两部分组成。同时需注意满足相关制作规范要求，如：裁判系统需安装于运算平台端。",
+      "kind": "clarification",
+      "evidence": "3.允许传感器端具备运算能力，需注意雷达系统需有传感器端、运算平台端两部分组成。同时需注意满足相关制作规范要求，如：裁判系统需安装于运算平台端。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S96",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "9e16210c0367188d5150738573304d5a2fb047bdab51bb7980895271154fb904"
+      },
+      "related_targets": []
+    }
+  ]
+}

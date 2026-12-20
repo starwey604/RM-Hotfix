@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986894",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986894",
+    "number": 175,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "根据《机器人制作规范手册》V1.0.0（20261015）第32页表2-9，空中机器人最大供电总容量为4Wh。\n我们计划在空中机器人和机库之间设置金属触点：空中机器人停放在机库内时，由机库通过触点为其机载电池充电，起飞前断开触点，飞行时使用自身电池供电。\n请问：\n1. 比赛期间是否允许采用上述触点充电方案？\n2. 若允许，4Wh是否仅限制空中机器人搭载的供电总容量？单局比赛内累计充入的电量是否另有限制？",
+    "answer": "1.允许上述触点方案\n2.是，累计充入电量不能超过机库的最大供电总容量"
+  },
+  "qa_sha256": "00cf4858088ecd08b282bc3c1a105277382fc60eb696f26fbd7e0a5c929f191d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人停在机库内时，能否通过金属触点充电？",
+      "start": 0,
+      "answer": "1.允许上述触点方案",
+      "kind": "clarification",
+      "evidence": "1.允许上述触点方案",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p35.b12",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "277743ef28430bbba0f05e83c55c8bda600d54b8424a785d4c05ae062d75ab49"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "4 Wh 限制的是搭载容量还是单局累计充电量？",
+      "start": 11,
+      "answer": "2.是，累计充入电量不能超过机库的最大供电总容量",
+      "kind": "clarification",
+      "evidence": "2.是，累计充入电量不能超过机库的最大供电总容量",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p33.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8a885348935ceb0ca1d71fdae817f021851e8c3a0a27231ef97df81539cd5b63"
+      },
+      "related_targets": []
+    }
+  ]
+}

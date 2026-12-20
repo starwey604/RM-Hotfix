@@ -1,6 +1,13 @@
 {
-  "fingerprint": "a63c5d75ec4a028f3d7395ddb7cd97a96d46de1eebf37820b729323640af6bfc",
+  "fingerprint": "d76595a4c8da7f2c87059234347172cf9e5f033eafebeeb6fc7e3a2f1afbc513",
   "notes": [
+    {
+      "tone": "condition",
+      "text": "4 Wh 限制空中机器人搭载的供电总容量。单局累计充入的电量不得超过机库的最大供电总容量。",
+      "refs": [
+        "175.u2"
+      ]
+    },
     {
       "tone": "condition",
       "text": "空中机器人按标称电压计算供电容量，单机所装全部电池合计不得超过 4 Wh。使用 4 Wh 动力电池时，不得另装 0.2 Wh 电池在换电时维持电脑和飞控供电。",

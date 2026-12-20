@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-804149032",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "804149032",
+    "number": 573,
+    "created_at": "2026-11-23T18:01:30",
+    "question": "1.这两个答疑问题在机库伸展尺寸检录问题上给出了不同的答案，那在检录机库伸展尺寸的时候要不要把无人机包含在内；\n2.无人机在检录时，天线以及任意硅胶线可以塞入机体内符合检录尺寸，但是在实际飞行的过程中线可能会伸展出限定尺寸，这样符合制作规范吗",
+    "answer": "1、单独的机库检录不用把空中机器人放入同时进行检录最大伸展尺寸\n2、空中机器人与机库连接的线属于机库或空中机器人，如两者均符合各自的伸展尺寸，则允许"
+  },
+  "qa_sha256": "4e82d21c89784d4ba4f5e96998ace1cb188614d35cf85847006098248a402ffa",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "单独检录机库最大伸展尺寸时需要放入空中机器人吗？",
+      "start": 0,
+      "answer": "1、单独的机库检录不用把空中机器人放入同时进行检录最大伸展尺寸",
+      "kind": "clarification",
+      "evidence": "1、单独的机库检录不用把空中机器人放入同时进行检录最大伸展尺寸",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p36.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "74e53010fb2a548cce8f3b8a870b697ae1f5a0c07f82a52b1fe1126dc41236e2"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "空中机器人与机库之间的连接线如何计算伸展尺寸？",
+      "start": 32,
+      "answer": "2、空中机器人与机库连接的线属于机库或空中机器人，如两者均符合各自的伸展尺寸，则允许",
+      "kind": "clarification",
+      "evidence": "2、空中机器人与机库连接的线属于机库或空中机器人，如两者均符合各自的伸展尺寸，则允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p36.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "74e53010fb2a548cce8f3b8a870b697ae1f5a0c07f82a52b1fe1126dc41236e2"
+      },
+      "related_targets": []
+    }
+  ]
+}

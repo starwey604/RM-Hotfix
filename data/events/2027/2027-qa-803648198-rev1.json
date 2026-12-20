@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-803648198",
+  "revision": 1,
+  "id": "2027-qa-803648198-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:10:01Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 542,
+    "created_on": "2026-11-19",
+    "qa_sha256": "4077041f61570512a82608e1c5ae60ac80e36c235f3002e643c668bce6d363ce",
+    "answer_sha256": "905727a7c2e3e533a20a91ac5ed5e527dd28f82e80954c6f46bbd38096aa34ee",
+    "units": [
+      {
+        "id": "u2",
+        "kind": "under_review",
+        "focus": "后续检录是否继续使用外部电源？",
+        "answer": "2、后续不再使用外部电源，重装机器人和发射机构连接后，将用于裁判系统通信、供电的端子进行两两短接，并与其他自定义端子任意连接。具体后续将更新规则手册及操作流程。",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      }
+    ]
+  }
+}

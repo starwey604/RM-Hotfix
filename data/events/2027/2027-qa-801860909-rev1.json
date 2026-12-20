@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-801860909",
+  "revision": 1,
+  "id": "2027-qa-801860909-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:10:01Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 367,
+    "created_on": "2026-11-05",
+    "qa_sha256": "f85a61721a5076ccac72c40673c768a8ed96dc79b68010bac5269bb06860a3e2",
+    "answer_sha256": "53a70fa4f5fe8288d423ae967dfbb011bdf0879c9c63357d31ec6c4c4b025c0f",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "通过隧道时，定位模块可否短暂受到电机磁场影响？",
+        "answer": "1.不允许",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S153"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "通过隧道时，定位模块的短暂遮挡具体指什么？",
+        "answer": "2.定位模块为“定位模块上方 145°内不得被导体遮挡”，其他模块，后续将优化手册内描述",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S151"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "仅在过隧道时定位模块距电机不足 100 mm 且持续不超过 2 秒，检录和赛中如何处理？",
+        "answer": "3&4.允许过检录，赛中依据R36条例进行判罚",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "R36"
+          }
+        ]
+      }
+    ]
+  }
+}

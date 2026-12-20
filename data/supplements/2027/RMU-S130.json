@@ -1,6 +1,13 @@
 {
-  "fingerprint": "d9f2ce495cd08c4519947c4c35bbbfb53a14680633dd15d8c7df7e99e49bb9fa",
+  "fingerprint": "7ebd7d5fcbc25ff1492662681e1e98a6d15e4280995edc376ee2aac75f5811f7",
   "notes": [
+    {
+      "tone": "condition",
+      "text": "RMUL 装配过程中，面向工作台的装甲模块已被台体实际遮挡时，车体的夹爪或导轨进入该块禁遮区域适用已遮挡的例外。",
+      "refs": [
+        "559.u1"
+      ]
+    },
     {
       "tone": "info",
       "text": "重装机器人自身造成的遮挡适用有条件遮挡规定，安装发射机构前后均有效。",

@@ -10,6 +10,7 @@ import {
   History,
   LibraryBig,
   MessagesSquare,
+  MessageCircleQuestion,
   MessageSquareText,
   ScrollText,
 } from 'lucide-react'
@@ -44,6 +45,8 @@ type Row = {
 }
 type Rank = { name: string; book: Code; heading: string; href: string; ids: string[] }
 type View = {
+  doubts: number
+  mixed: number
   conflicts: { total: number; open: number; resolved: number; possible: number }
   totals: Partial<Record<Kind, number>>
   weeks: { day: string; ids: string[] }[]
@@ -384,7 +387,7 @@ function Dashboard({ scope }: { scope: Scope }) {
         >
           <span>
             <MessagesSquare />
-            答复冲突 <ArrowUpRight />
+            冲突答复 <ArrowUpRight />
           </span>
           <strong>
             {view.conflicts.total}
@@ -392,6 +395,22 @@ function Dashboard({ scope }: { scope: Scope }) {
           </strong>
           <small>
             {view.conflicts.open} 待澄清 · {view.conflicts.resolved} 已澄清
+          </small>
+        </a>
+        <a
+          className="conflict-metric doubt-metric"
+          href={(scope === 'all' ? '/conflicts' : '/conflicts?scope=' + scope) + '#doubts'}
+        >
+          <span>
+            <MessageCircleQuestion />
+            疑惑答复 <ArrowUpRight />
+          </span>
+          <strong>
+            {view.doubts}
+            <small>条</small>
+          </strong>
+          <small>
+            {view.doubts - view.mixed} 整题 · {view.mixed} 部分问点
           </small>
         </a>
       </div>

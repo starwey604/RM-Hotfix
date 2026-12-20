@@ -11,7 +11,7 @@
 }
 .stat-metrics button {
   text-align: left;
-  padding: 0 28px;
+  padding: 0 clamp(8px, 1.3vw, 16px);
   border-right: 1px solid var(--edge);
 }
 .stat-metrics button:last-child {
@@ -458,11 +458,11 @@
   }
 }
 .stat-metrics {
-  grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.1fr);
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   align-items: center;
 }
 .conflict-metric {
-  padding: 0 22px;
+  padding: 0 12px;
   color: #644395;
 }
 .conflict-metric span {
@@ -510,5 +510,23 @@
   }
   .conflict-metric > small {
     margin-left: auto;
+  }
+}
+
+.doubt-metric {
+  color: #885614;
+}
+@media (min-width: 691px) {
+  .doubt-metric {
+    border-left: 1px solid var(--edge);
+  }
+}
+@media (min-width: 691px) and (max-width: 940px) {
+  .stat-metrics {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    row-gap: 18px;
+  }
+  .stat-metrics button:nth-child(3) {
+    border: 0;
   }
 }

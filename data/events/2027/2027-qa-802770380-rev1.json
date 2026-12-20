@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802770380",
+  "revision": 1,
+  "id": "2027-qa-802770380-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:10:01Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 471,
+    "created_on": "2026-11-12",
+    "qa_sha256": "d69d471fd4fca3674dded97737b7bcc0e5a395345c4706284981375682cd2a02",
+    "answer_sha256": "8e4b6f98241f336457d8e38a9e637ff3cadc387a529385285a766598a23431f0",
+    "units": [
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "第二步检录时端子应处于何种连接状态，连接器锁死时如何检查？",
+        "answer": "2、需要连接所有端子，在连接的情况下，短接任意两个端子\n3、需要引出用于检录短接的线",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      }
+    ]
+  }
+}

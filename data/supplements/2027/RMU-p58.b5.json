@@ -1,6 +1,20 @@
 {
-  "fingerprint": "180d32c56e9fd66481ef57caed3b07fac83e475a88b297b1f79b00d36e06570e",
+  "fingerprint": "539c287871eced832c5de49837b6bba202674e81d4b9f6b37d2f7e7755f960cc",
   "notes": [
+    {
+      "tone": "condition",
+      "text": "调整模块化 42 mm 发射机构指向的俯仰和偏航电机，无论位于发射机构还是重装机器人上，均可选用 Gimbal 或 Ammo-Booster 接口。",
+      "refs": [
+        "167.u2"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "机库为停放中的空中机器人供电或充电时，使用 Gimbal 接口。",
+      "refs": [
+        "176.u1"
+      ]
+    },
     {
       "tone": "condition",
       "text": "重装机器人的机械臂须接入 Gimbal 接口，机器人战亡后由电源管理模块切断机械臂供电。",

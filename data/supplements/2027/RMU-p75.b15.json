@@ -1,6 +1,13 @@
 {
-  "fingerprint": "29689b49966c695bbdf04f4fcebfbd70f26c51e2e225650281aea598af853888",
+  "fingerprint": "4cad7e4289c234db53bf22660ba9264d5896eb241248eb9482749666e8978a3e",
   "notes": [
+    {
+      "tone": "condition",
+      "text": "装配发射机构时，不建议以可能遮挡灯条的方式抓握未上电或未完全上电的测速模块。",
+      "refs": [
+        "216.u2"
+      ]
+    },
     {
       "tone": "info",
       "text": "测速模块灯条可见面积达到 80% 是建议值。",

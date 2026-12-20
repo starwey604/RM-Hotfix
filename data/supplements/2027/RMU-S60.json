@@ -1,6 +1,13 @@
 {
-  "fingerprint": "5aea37ecfff4378567fac78803ace7f10affb7a3192906e9be538553e085a8d8",
+  "fingerprint": "d478dcc52b987887a0992e1490aa0ce8f775459580230dc25ea6275b2868a0dc",
   "notes": [
+    {
+      "tone": "condition",
+      "text": "以手机作为雷达运算平台时，题述 MIUI 等厂商定制系统不允许使用，完全开源的安卓系统可以使用。",
+      "refs": [
+        "342.u1"
+      ]
+    },
     {
       "tone": "condition",
       "text": "采用安卓系统时，只允许使用原生安卓。",

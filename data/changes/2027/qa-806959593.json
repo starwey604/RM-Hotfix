@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-806959593",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "806959593",
+    "number": 724,
+    "created_at": "2026-12-10T17:50:49",
+    "question": "由于麦轮底盘最大功率运动方向为侧向移动时，将机械臂活动范围限制到如图中紫色区域，是否视为违反规则",
+    "answer": "方向符合要求，图示无法评估，无法确定在X轴上的运动范围。"
+  },
+  "qa_sha256": "a98f06571648602ac6de0e84726e9f2d1e231e91f96177af1ea7e439e31f2220",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "麦轮底盘最大功率方向为侧向时，图示方向及机械臂活动范围是否合规？",
+      "start": 0,
+      "answer": "方向符合要求，图示无法评估，无法确定在X轴上的运动范围。",
+      "kind": "clarification",
+      "evidence": "方向符合要求，图示无法评估，无法确定在X轴上的运动范围。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p28.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "40e98a542e599672100fb9028991414cfac757781208e961f879f956db5aec63"
+      },
+      "related_targets": []
+    }
+  ]
+}

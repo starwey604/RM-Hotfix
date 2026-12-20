@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986944",
+  "revision": 1,
+  "id": "2027-qa-800986944-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:10:01Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 225,
+    "created_on": "2026-10-30",
+    "qa_sha256": "64369f8abbe4765c00a9631d732835b9b4811dc30fb29e726bfc0b2a72b13402",
+    "answer_sha256": "4e8156e47e98f1c74c2b638ac3cd100794e0ba5554e86c4aad48d6b7f822bf89",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "重装机器人不交互时未超限，仅在与外部交互时超出，图示情形如何判断？",
+        "answer": "满足",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p29.b1"
+          }
+        ]
+      }
+    ]
+  }
+}

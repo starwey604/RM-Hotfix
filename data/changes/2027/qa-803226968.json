@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803226968",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803226968",
+    "number": 519,
+    "created_at": "2026-11-16T18:20:32",
+    "question": "1.关于最大收纳尺寸和最大伸展尺寸，能否自行定义机库的摆放与伸展朝向使得在其他面接触底面时满足机库的尺寸限制/最大伸展尺寸限制。\n2.是否允许机库具备相关机构使得机库在任意时刻都满足尺寸限制及最大伸展尺寸限制但是使机库出现旋转等位置调整现象（如图）",
+    "answer": "1.可以\n2.允许"
+  },
+  "qa_sha256": "d397abab064699e24bbd71314ed0f1c6825e783be4bac4041a1ab3cd88100625",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机库能否自行选择摆放、伸展朝向，并通过旋转调整位置？",
+      "start": 0,
+      "answer": "1.可以\n2.允许",
+      "kind": "clarification",
+      "evidence": "1.可以\n2.允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p36.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "74e53010fb2a548cce8f3b8a870b697ae1f5a0c07f82a52b1fe1126dc41236e2"
+      },
+      "related_targets": []
+    }
+  ]
+}

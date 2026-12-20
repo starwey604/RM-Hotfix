@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-806959592",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "806959592",
+    "number": 723,
+    "created_at": "2026-12-10T17:50:43",
+    "question": "1.机库的图传模块的图像是否可以通过自定义终端显示给指挥手",
+    "answer": "无法显示。"
+  },
+  "qa_sha256": "b06a8d8a16420bc1c41447d922ab29143862ca71b7f1cbc5c2f626ba2029d1a1",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机库图传画面能否通过自定义终端显示给指挥手？",
+      "start": 0,
+      "answer": "无法显示。",
+      "kind": "clarification",
+      "evidence": "无法显示。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R29",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "1b5ca533fd60cefd73473ffff63752aa8cfac1cdb3003cad82b2ccc8959e4454"
+      },
+      "related_targets": []
+    }
+  ]
+}

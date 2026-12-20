@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-807577004",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "807577004",
+    "number": 738,
+    "created_at": "2026-12-14T17:36:35",
+    "question": "问题一:如比赛规则手册上机场平台的图所示，机场平台周围有40mm高檐，是否允许该檐处于图传前禁止遮挡锥形区域对图传接收图像造成遮挡，若不可以，那么图传的安装位置对图传能接受到图像有要求吗\n问题二:如制作规范中对机场裁判系统主控模块的安装所示，是否允许机场在未安装主控模块情况下尺寸处在最大收缩尺寸，安装主控模块后仅主控模块超出最大收缩尺寸",
+    "answer": "1、无图像要求\n2、裁判系统及其相关支架都需要符合最大伸展尺寸和最大收纳尺寸要求"
+  },
+  "qa_sha256": "5d85c96d1c0580cbb1f157a20cb6e290ed242141184893ca71a5812758707bc9",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机库平台边檐影响图传画面时，是否对接收到的图像有要求？",
+      "start": 0,
+      "answer": "1、无图像要求",
+      "kind": "clarification",
+      "evidence": "1、无图像要求",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p82.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "88b9c7eef3f96ee73bf956094703b0263a3024440426e9d017464d801abc8cfa"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "机库安装主控模块后，裁判系统及支架是否计入尺寸限制？",
+      "start": 8,
+      "answer": "2、裁判系统及其相关支架都需要符合最大伸展尺寸和最大收纳尺寸要求",
+      "kind": "clarification",
+      "evidence": "2、裁判系统及其相关支架都需要符合最大伸展尺寸和最大收纳尺寸要求",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p36.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "74e53010fb2a548cce8f3b8a870b697ae1f5a0c07f82a52b1fe1126dc41236e2"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-802369387",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "802369387",
+    "number": 431,
+    "created_at": "2026-11-09T18:52:09",
+    "question": "1、关于裁判系统供电隔离\n(1)、是否允许 模块端裁判系统 由模块侧供电电路单独供电、以减少 裁判系统12V供电对暴露在连接端子处，和减少对 裁判系统12V供电 的隔离需求\n(2)、如果允许，在检录时是否需要对 模块侧的12V供电电路 进行短接测试？\n(3)、如果不允许，可以告知模块端测速模块的额定功率吗？\n2、关于检录\n由于我们采用触点连接方式，在模块与机体连接时可能没有多余空间用于短接测试，\n在进行检录步骤2时，能否不连接机体与模块，而是通过外部电源给模块供电，再对模块进行短接测试？",
+    "answer": "1.模块化42mm发射机构须由重装机器人本体进行供电，模块化发射机构不允许安装电源，测速模块额定功率请查阅说明书\n2.不能，可以延伸导线辅助检录"
+  },
+  "qa_sha256": "c44f1935776eb73b853f397d5eb851f72be1d692becac1c195b5e564502472bf",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "模块化 42 mm 发射机构能否在模块侧安装独立电源？",
+      "start": 0,
+      "answer": "1.模块化42mm发射机构须由重装机器人本体进行供电，模块化发射机构不允许安装电源，",
+      "kind": "clarification",
+      "evidence": "1.模块化42mm发射机构须由重装机器人本体进行供电，模块化发射机构不允许安装电源，",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p30.b3",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "5b799e58422223f9bacdc0830789b9efa923a073871caf9d48e1f1a56e87634d"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "第二步检录时能否不连接发射机构与车体，改为外部电源供电？",
+      "start": 57,
+      "answer": "2.不能，可以延伸导线辅助检录",
+      "kind": "clarification",
+      "evidence": "2.不能，可以延伸导线辅助检录",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

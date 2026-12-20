@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800987008",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800987008",
+    "number": 289,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "1.对于检录步骤2:中成机器人与发射机构连接在一起自制连接器两端已经闭合，那么此时怎么给导线进行短接\n2.对于制作规范第76页在接入外部电源不超过30伏的前提下，这个电源是在检录时给测速模块供电吗？还是在哪里发挥作用",
+    "answer": "1、可以额外引出导线\n2、步骤二已涵，可以参考规则答疑编号285"
+  },
+  "qa_sha256": "f92283a18970439bce670c6e5cc2c81aba35e6aa946a3df7a5d3caef8bdf885f",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "连接器闭合后能否额外引出检录导线？",
+      "start": 0,
+      "answer": "1、可以额外引出导线",
+      "kind": "clarification",
+      "evidence": "1、可以额外引出导线",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

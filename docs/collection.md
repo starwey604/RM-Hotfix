@@ -10,13 +10,13 @@
 python -m rm_hotfix.fetch_qa --answer-images
 ```
 
-默认写入 `data/qa/latest.json`。可通过 `--output 目录` 指定其他目录。省略 `--answer-images` 时只抓取文本和附件元数据。运行离线测试用 `python -m unittest tests.test_fetch_qa`。
+默认写入 `data/qa/latest.json`。可通过 `--output 目录` 指定其他目录。默认只抓取文本和附件元数据。`--answer-images` 仅下载答复图片，`--images` 下载提问和答复两侧图片用于私有复核。运行离线测试用 `python -m unittest tests.test_fetch_qa`。
 
 ## 数据和更新
 
 - 顶层包含公示面板标题、原始链接、UTC 抓取时间、总数和 `records` 数组。按公示编号降序排列。用 `id` 跨快照关联，用 `number` 回查原页面。
 - 每条记录保留学校、战队、赛事、问题来源、问题、反馈、置顶状态和两侧附件。空反馈保存为空字符串，置顶未填写时为 null。创建和更新时间采用轻流原始值，未附时区，不能据此推算修改次数。
-- 附件保留文件名和去掉临时签名的路径，路径仅用于标识文件。启用图片下载时，组委会反馈图片另存为 `answer_images/<路径的 SHA-256 十六进制摘要>.<小写扩展名>`，摘要输入是 `answer_files[].path` 的 UTF-8 字节。支持 PNG、JPEG、WebP、GIF，单张上限 16 MiB。提问方附件只保存元数据。
+- 附件保留文件名和去掉临时签名的路径，路径仅用于标识文件。启用图片下载时，图片另存为 `answer_images/<路径的 SHA-256 十六进制摘要>.<小写扩展名>`，摘要输入是对应的 `question_files[].path` 或 `answer_files[].path` 的 UTF-8 字节。支持 PNG、JPEG、WebP、GIF，单张上限 16 MiB。仅将核对后的图示加入[附图登记](workflow.md#轻流附图)。下载文件和临时链接都留在公开仓库之外。
 - 每次重新抓取所有页面，以便发现旧答疑的修改。检测到新增、变化或本次未见的记录时，旧快照保留在 `history/`，按 UTC 抓取时间命名。本次未见可能源于视图筛选变化。两次抓取间发生又撤回的编辑无法还原。
 - 抓取使用分享页的公开请求。先从 `ws/workspaceAndMemberInfo` 读取工作区及版本，核对 `apply/baseInfo` 的展示字段，再逐页请求 `apply/filter`。每页 50 条，页间等待 0.5 秒。轻流调整页面或字段后可能需要更新脚本。空列表、分页数量不符、重复 ID 等情况会中止，保留上次成功的快照。
 

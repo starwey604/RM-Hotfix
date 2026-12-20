@@ -1,6 +1,20 @@
 {
-  "fingerprint": "7e826200bb3da51c5d7584efadb50bf8b5033154fb5dd4015bd6a1c0da0f4839",
+  "fingerprint": "e3873634e54dab16cf422cdfb92794c3ce986224c9a66a5df9ddf2eb55658f8b",
   "notes": [
+    {
+      "tone": "condition",
+      "text": "功率限制获豁免的底盘电机可由电池供电，须使用继电器并通过 Chassis 接口控制。",
+      "refs": [
+        "105.u1"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "机库可由电池供电并用对应接口控制继电器或其他开关。接口断电时须立即停止对空中机器人的充电和供电，空中机器人可继续用自身电池。",
+      "refs": [
+        "176.u2"
+      ]
+    },
     {
       "tone": "condition",
       "text": "裁判系统 12 V 供电经过滑环时，不得与其他电源共用地线或接地用的滑环通道。",

@@ -1,6 +1,34 @@
 {
-  "fingerprint": "92526eee678dcf18daf39da72ddde11a8bb46882af488771606bffa2a133a125",
+  "fingerprint": "860f78a572f2dd141b41361a3d09ef834726de63da7592113380addf4ac1dacf",
   "notes": [
+    {
+      "tone": "condition",
+      "text": "模块化 42 mm 发射机构不可额外添加电源。",
+      "refs": [
+        "291.u1"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "模块化 42 mm 发射机构须由重装机器人本体供电，机构本身不能安装电源。",
+      "refs": [
+        "431.u1"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "测量最大收纳尺寸时，允许把辅助装配模块置于 42 mm 发射模块上方，即使两者在该收纳姿态下不能配合工作。",
+      "refs": [
+        "544.u1"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "RMUL 题述弹匣及弹簧计入收纳尺寸和重量，弹丸不计入。弹匣可拆下，但所有结构须一起收纳在 400 × 400 × 400 mm 内。",
+      "refs": [
+        "731.u2"
+      ]
+    },
     {
       "tone": "condition",
       "text": "模块化 42 mm 发射机构单独测量最大收纳尺寸，无需和装配后的云台一起测量。",

@@ -1,6 +1,13 @@
 {
-  "fingerprint": "a5aa86f100e2fb69d48d7682dcf2f4a943b692f1b87f81a0a545d1cb40155d1f",
+  "fingerprint": "e83e17a77795d48848544889a1519e24411b228d866a90de9feb79907c6cee55",
   "notes": [
+    {
+      "tone": "condition",
+      "text": "三分钟准备阶段，即使发射机构本体未超出装配台投影，重装辅助安装机构也不得超出。",
+      "refs": [
+        "470.u4"
+      ]
+    },
     {
       "tone": "condition",
       "text": "同一场比赛的两局之间，可以给机库补充空中机器人的新电池并回收旧电池。",

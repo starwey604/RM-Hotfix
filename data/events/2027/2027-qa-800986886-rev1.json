@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-800986886",
+  "revision": 1,
+  "id": "2027-qa-800986886-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:10:01Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 167,
+    "created_on": "2026-10-30",
+    "qa_sha256": "7170fbbfbcf0bfebd75697baf3938e63c72872ffbbdf853d9431dfd0e49fd8d2",
+    "answer_sha256": "1075ad746c22ee89c65e380f4ad496c8ff0e9c58ef266669ba2c64e099944d98",
+    "units": [
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "控制发射机构指向的俯仰、偏航电机应接哪个接口？",
+        "answer": "2、无限制可自行选择上述两个接口",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p58.b5"
+          }
+        ]
+      }
+    ]
+  }
+}

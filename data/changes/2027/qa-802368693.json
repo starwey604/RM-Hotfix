@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802368693",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802368693",
+    "number": 403,
+    "created_at": "2026-11-09T18:31:11",
+    "question": "如图，机器人在不与外部交互时的伸展尺寸，黄色的线是四个轮子与地面接触的平面，能否像右边画的一样，伸展空间的底面平移到地面以下（牺牲顶部的伸展空间来扩展底部）\n也可以说在进行该项检录时能否把车放在一个垫起来的台子上",
+    "answer": "不可以"
+  },
+  "qa_sha256": "118981f7d947dd2e7b27248d3e7e4f8459aff1bf478b81a1967e46156577c9b2",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "能否垫高重装机器人，将伸展空间的底面下移到轮地接触平面以下？",
+      "start": 0,
+      "answer": "不可以",
+      "kind": "clarification",
+      "evidence": "不可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p28.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "40e98a542e599672100fb9028991414cfac757781208e961f879f956db5aec63"
+      },
+      "related_targets": []
+    }
+  ]
+}

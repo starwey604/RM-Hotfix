@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802770189",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802770189",
+    "number": 456,
+    "created_at": "2026-11-12T19:10:44",
+    "question": "在测量重装机器人伸展尺寸时，假设一种双臂机器人，臂在机体两侧对称分布，设有联动限位使左臂向左转动时，右臂无法向右转动，这一姿态满足规则要求，当左臂右转，右臂左转的时候，这时可以移动坐标原点使重装机器人满足伸展尺寸吗？\n图示为两种姿态，即在任意时刻都存在一个“原点位置在该轴上的伸展范围”能容纳重装机器人",
+    "answer": "不可以"
+  },
+  "qa_sha256": "a14f3732da72c68f27fcf0f2d433ec94f81d3a486420fd578f356fef5c0f2aad",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "双臂采用联动限位后，能否随双臂姿态移动坐标原点来满足最大伸展尺寸？",
+      "start": 0,
+      "answer": "不可以",
+      "kind": "clarification",
+      "evidence": "不可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p28.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "40e98a542e599672100fb9028991414cfac757781208e961f879f956db5aec63"
+      },
+      "related_targets": []
+    }
+  ]
+}

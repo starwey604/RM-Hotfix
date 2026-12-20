@@ -13,12 +13,18 @@ assert(!read('2027/rmuc/rules/R45.html').includes('href="/conflicts#launcher-on-
 assert(read('stats.html').includes('统计分析'))
 for (const path of ['updates.html', 'stats.html']) assert(read(path).includes('收录说明'))
 assert(!read('conflicts.html').includes('hangar-inspection'))
+assert.equal(stats.views.all.doubts, stats.doubts.length)
+assert.equal(stats.views.all.doubts - stats.views.all.mixed, index.coverage.doubtful.length)
+assert.deepEqual(JSON.parse(read('_routes.json')).include, ['/qa-image/*'])
+assert(!read('_worker.js').includes('qingflow-expire-time='))
 assert.equal(index.coverage.published, index.changes.length)
 assert.equal(
   index.coverage.total,
   index.coverage.published +
     index.coverage.pending.length +
     index.coverage.skipped.length +
+    index.coverage.doubtful.length +
+    index.coverage.awaiting.length +
     index.coverage.unreviewed.length,
 )
 assert.equal(stats.views.all.totals.question, index.changes.length)
@@ -79,6 +85,12 @@ try {
   const errors = []
   const p = await browser.newPage({ viewport: { width: 1440, height: 930 } })
   p.setDefaultTimeout(6000)
+  await p.route('**/qa-image/*', (route) =>
+    route.fulfill({
+      contentType: 'image/svg+xml',
+      body: '<svg xmlns="http://www.w3.org/2000/svg" width="50" height="50"/>',
+    }),
+  )
   p.on('pageerror', (e) => errors.push(e.message))
   p.on('response', (r) => {
     if (r.status() >= 400) errors.push([r.status(), r.url()])
@@ -125,7 +137,7 @@ try {
   }
   await shot('coverage')
   await coverage.locator('summary').click()
-  await p.locator('.conflict-metric').click()
+  await p.locator('.conflict-metric').first().click()
   await p.waitForURL('**/conflicts')
   const issue = p.locator('#launcher-on-workbench')
   await issue.waitFor()
@@ -141,7 +153,27 @@ try {
   await shot('conflicts-mobile')
   assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
   await p.setViewportSize({ width: 1440, height: 930 })
+  await p.getByRole('link', { name: /疑惑答复/ }).click()
+  await p.waitForURL('**/conflicts#doubts')
+  assert.equal(await p.locator('.doubt-list article').count(), stats.views.all.doubts)
+  assert.equal(await p.locator('#qa-634 blockquote').count(), 0)
+  assert.match(await p.locator('#qa-634').innerText(), /正文为空/)
+  await p.locator('#qa-209 summary').click()
+  assert.match(await p.locator('#qa-209').innerText(), /不满足制作规范/)
+  await shot('doubts')
+  await p.route('**/qa-image/242-question-1', (route) =>
+    route.fulfill({ contentType: 'image/png', body: 'invalid' }),
+  )
+  await open('/conflicts?scope=RMUC#qa-242')
+  await p.locator('#qa-242 .qa-image-fallback').waitFor()
+  await open('/2027/specs/rules/S145?qa=102')
+  await p.locator('.reading-note .qa-thumbnail').filter({ hasText: '#102' }).first().click()
+  await p.locator('.qa-lightbox').waitFor()
+  assert.equal(await p.locator('.qa-lightbox a').getAttribute('href'), '/qa-image/102-answer-1')
+  await p.keyboard.press('Escape')
+  await p.locator('.qa-lightbox').waitFor({ state: 'hidden' })
   await open('/conflicts?scope=RMUL')
+  assert.equal(await p.locator('.doubt-list article').count(), stats.views.RMUL.doubts)
   assert.equal(
     await p.locator('.comparison').count(),
     stats.views.RMUL.conflicts.total + stats.views.RMUL.conflicts.possible,
@@ -232,7 +264,9 @@ try {
   await scope.selectOption('all')
   const newsSearch = p.getByRole('searchbox')
   for (const [group, status] of [
-    ['pending', '整题待补证'],
+    ['pending', '本站待核实'],
+    ['doubtful', '疑惑答复'],
+    ['awaiting', '待官方明确'],
     ['skipped', '已跳过'],
     ['partial', '已收录部分问点'],
   ]) {
@@ -430,6 +464,7 @@ async function checkLayout(browser) {
           viewport: { width, height: 850 },
           javaScriptEnabled: false,
         })
+        await p.route('**/qa-image/*', (r) => r.abort())
         await p.route('**/*.{jpg,js}', (r) => r.abort())
         while (items.length) {
           const path = items.pop()

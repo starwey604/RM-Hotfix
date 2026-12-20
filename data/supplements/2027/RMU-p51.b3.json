@@ -1,0 +1,13 @@
+{
+  "fingerprint": "fb1ea9a20edba70818d6a5081997fd6903ff8b4a508adb0ee461441b03c91dfd",
+  "notes": [
+    {
+      "tone": "info",
+      "text": "检查主控模块周围的导电、吸收、屏蔽材料或干扰设备时，灯条模块也在考虑范围内。",
+      "refs": [
+        "216.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

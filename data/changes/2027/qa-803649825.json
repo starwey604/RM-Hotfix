@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803649825",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "803649825",
+    "number": 559,
+    "created_at": "2026-11-19T17:31:50",
+    "question": "装配过程中，面向工作台的装甲模块已被台体实际遮挡，此时安装在重装车体上的夹爪或导轨进入该块板的 S130 禁止遮挡区域，是否适用答疑 #462的回答？",
+    "answer": "适用"
+  },
+  "qa_sha256": "20470ff0b030d29f28f9f0daeec5c679a741d19729bf13950316438565269171",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "装配时工作台已实际遮挡面向它的装甲模块，夹爪或导轨进入该块禁遮区域是否适用 #462？",
+      "start": 0,
+      "answer": "适用",
+      "kind": "clarification",
+      "evidence": "适用",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S130",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "b4ce2956dce2eb3eaf289033f95f6183ed0746a2bb6bf63931e86f1c53b45091"
+      },
+      "related_targets": []
+    }
+  ]
+}

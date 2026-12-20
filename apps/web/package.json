@@ -5,9 +5,9 @@
   "packageManager": "pnpm@12.29.0",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && tsc --noEmit",
+    "build": "vite build && tsc --noEmit && node build-images.mjs",
     "preview": "vite preview --config preview.config.ts",
-    "test": "node check.mjs"
+    "test": "node --test qa-redirect.test.mjs && node check.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.10.0",

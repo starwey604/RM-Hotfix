@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986895",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986895",
+    "number": 176,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "问题描述：\n依据《机器人制作规范手册》V1.0.0（20261015）S113及表3-4，机库的Gimbal接口用于执行机构供电，Mini PC接口用于Mini PC供电，相关设备需满足裁判系统通断控制要求。\n\n若允许机库通过触点为停放其中的空中机器人充电或供电，请问：\n\n充电及停放供电电路应接入哪个电源管理模块接口？\n\n是否允许由机库电池直接供电，并通过对应接口控制继电器或其他开关电路？\n\n对应接口被裁判系统断电时，是否只需立即停止机库向空中机器人的充电和供电？空中机器人是否允许继续由自身电池供电？",
+    "answer": "问题1：通过Gimbal接口供电\n问题2：允许\n问题3：是，空中机器人允许继续由自身电池供电"
+  },
+  "qa_sha256": "5d73ec29ae60e27a05d387e9e5b0790e3c7e3b870e42607cdd54d137e1167b3b",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机库给停放中的空中机器人供电或充电用哪个接口？",
+      "start": 0,
+      "answer": "问题1：通过Gimbal接口供电",
+      "kind": "clarification",
+      "evidence": "问题1：通过Gimbal接口供电",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p58.b5",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "690dd7453fa29d48b31e992e1706625bc524559ac38e0fd4a4118ae928b3e55e"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "机库触点供电能否由接口控制开关？接口断电后空中机器人能否继续用自身电池？",
+      "start": 17,
+      "answer": "问题2：允许\n问题3：是，空中机器人允许继续由自身电池供电",
+      "kind": "clarification",
+      "evidence": "问题2：允许\n问题3：是，空中机器人允许继续由自身电池供电",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S113",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "c8c188c3206e0e7cd0c8972bc8cf0f6c1921d6b36e82d671baf3e1562c241c97"
+      },
+      "related_targets": []
+    }
+  ]
+}

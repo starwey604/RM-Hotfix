@@ -1,3 +1,4 @@
+import { QAImages } from '@/components/qa-images'
 import { Fragment, useState } from 'react'
 import { Dialog } from '@base-ui/react/dialog'
 import { Link } from '@tanstack/react-router'
@@ -71,6 +72,7 @@ function ReadingNotes({
               #{number}
             </button>
           ))}
+          <QAImages refs={note.refs} />
         </div>
       </div>
     )
@@ -119,7 +121,7 @@ function BlockNotes({
       {cases.map((c) => (
         <a key={c.id} className="conflict-link" href={'/conflicts#' + c.id}>
           <strong>
-            {c.status === 'possible' ? '答复待辨析' : '答复冲突 · ' + conflictLabels[c.status]}
+            {c.status === 'possible' ? '答复待辨析' : '冲突答复 · ' + conflictLabels[c.status]}
           </strong>
           <span>
             {c.title} <ArrowUpRight />

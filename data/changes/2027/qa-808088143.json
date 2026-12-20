@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-808088143",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "808088143",
+    "number": 756,
+    "created_at": "2026-12-17T17:29:23",
+    "question": "原文提到定位模块上方 145°内不得被导体遮挡\n1若重装机器人在装配云台的过程中，是否允许模块化弹丸发射机构进入定位模块的干涉范围但是其余机构不会发生干涉\n2若重装机器人在装配云台的过程中，是否允许模块化弹丸发射机构进入定位模块的干涉范围时，用于装配的机构才会与定位模块的干涉范围",
+    "answer": "1.不允许\n2.不允许"
+  },
+  "qa_sha256": "925fca5de14f4af9b5d4f79e3d2616881832693ae82bedf2f20be4302676d8c4",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人装配云台时，只有发射机构进入定位模块干涉范围是否允许？",
+      "start": 0,
+      "answer": "1.不允许\n2.不允许",
+      "kind": "clarification",
+      "evidence": "1.不允许\n2.不允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S151",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "797541518ad9ee4940ed173ed94a56eb025580ea7afbbd909f006a3a0e0e3077"
+      },
+      "related_targets": []
+    }
+  ]
+}

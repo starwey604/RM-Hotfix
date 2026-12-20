@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-803252170",
+  "revision": 1,
+  "id": "2027-qa-803252170-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:10:01Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 539,
+    "created_on": "2026-11-17",
+    "qa_sha256": "03c78f4401d684d99ffb92dc84cb0b8ca197d44b635c5885bccbc2a5e6a25afa",
+    "answer_sha256": "c685f0a0367ea3e2e646d0c5db758257b0a3c2d7f6967a2e434eb1cbc31fcb76",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "under_review",
+        "focus": "组委会对后续电气隔离检录的外部电源及端子检查有何调整计划？",
+        "answer": "后续不再使用外部电源，重装机器人和发射机构连接后，将用于裁判系统通信、供电的端子进行两两短接，并与其他自定义端子任意连接。具体后续将更新规则手册及操作流程。",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      }
+    ]
+  }
+}

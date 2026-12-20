@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803649089",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "803649089",
+    "number": 544,
+    "created_at": "2026-11-19T17:20:21",
+    "question": "对问题二的追问，在测量发射机构的最大收纳尺寸时，是否允许42mm发射模块与辅助装配模块以无法工作的形式进行测量（如42mm发射模块在辅助装配模块之上时二者可正常配合工作，但是在测量发射机构的最大收纳尺寸时将辅助装配模块置于42mm发射模块之上，并且这种情况下是满足最大收纳尺寸的）",
+    "answer": "可以"
+  },
+  "qa_sha256": "1821a309f7532aea824b5e10aab453d23c2a024caa6eec8217cfa73b21b91aac",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "测量收纳尺寸时，能否将辅助装配模块放在 42 mm 发射模块上方，即使此时不能工作？",
+      "start": 0,
+      "answer": "可以",
+      "kind": "clarification",
+      "evidence": "可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p30.b3",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "5b799e58422223f9bacdc0830789b9efa923a073871caf9d48e1f1a56e87634d"
+      },
+      "related_targets": []
+    }
+  ]
+}

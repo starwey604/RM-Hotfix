@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802770349",
+  "revision": 1,
+  "id": "2027-qa-802770349-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:10:01Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 470,
+    "created_on": "2026-11-12",
+    "qa_sha256": "30125e5a41bf2d72c79f3f34fa09e2c50734ce5f55324a613e76af6d2576e983",
+    "answer_sha256": "a51291d8348afa27e32a6b23a5ec8d761a18022fa1397ec5813fa1e5cb15d940",
+    "units": [
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "灯条支架未拆、两侧灯条连线平行地面时能否大面积遮挡灯板？",
+        "answer": "2.可以，但不建议",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S116"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "升变时能否将拆下的部分机械臂留在装配台上？",
+        "answer": "3.可以",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "R46"
+          }
+        ]
+      },
+      {
+        "id": "u4",
+        "kind": "clarification",
+        "focus": "发射机构本体未超出装配台投影时，辅助安装机构能否超出？",
+        "answer": "4.三分钟准备阶段不允许超出",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p120.b1"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-804149359",
+  "revision": 1,
+  "id": "2027-qa-804149359-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:10:01Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 581,
+    "created_on": "2026-11-23",
+    "qa_sha256": "1df34251e491e825877c696e259f92929d085cab913f0a3bc8a00c4cd8e50667",
+    "answer_sha256": "464376d930c859018f5ac511d709f38f34837d9212426715aa363c53b1d90076",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "题述降压供电方案中，连接前后各端子测试结果有何要求？",
+        "answer": "一、车体端和发射机构端未连接时，①②⑤⑥任意两两短接其他裁判系统不会离线损坏；车体端和发射机构端连接时，①②⑤⑥任意两两短接，至多仅测速模块离线且不能损坏",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "检录接口能否自行设计，须预留在哪里？",
+        "answer": "二、可以自行设计，并准备好短接用的工具\n三、安装至车体上，需预留用于检录的端子，端子位置均可。",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      }
+    ]
+  }
+}

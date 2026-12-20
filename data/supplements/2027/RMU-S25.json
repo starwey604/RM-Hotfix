@@ -1,6 +1,13 @@
 {
-  "fingerprint": "a0b53c65650f5355cdb88a8e87225c55bc97848b08af46a66b7e52f3e19d4e49",
+  "fingerprint": "0aa10bbfedbaa4fe6e62599c46637efde0333069e49dd83e348466f05e99ec8c",
   "notes": [
+    {
+      "tone": "condition",
+      "text": "机库指示灯没有队色要求。此答复只涉及机库指示灯的颜色。",
+      "refs": [
+        "625.u1"
+      ]
+    },
     {
       "tone": "info",
       "text": "机库同样适用制作规范 S25、S29、S30、S36 和 S37。",

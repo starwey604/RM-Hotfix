@@ -1,6 +1,13 @@
 {
-  "fingerprint": "916602af094d0a0500600de98118b57a842416e8f5765950b0e4dfdfe09d5ebc",
+  "fingerprint": "ec77713ca7fa48529e4e8f2e3750acab2837d4a243d397427eb5d9db62f1b515",
   "notes": [
+    {
+      "tone": "condition",
+      "text": "重装机器人升变时，可拆下机械臂的一部分并将其留在装配台上。",
+      "refs": [
+        "470.u3"
+      ]
+    },
     {
       "tone": "condition",
       "text": "重装机器人可在装配发射机构时拆下部分模块并留在工作台上。本体不必紧邻工作台，但拆装须全程在工作台上进行，分离部分必须落在台上。",

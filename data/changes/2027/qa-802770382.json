@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-802770382",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802770382",
+    "number": 472,
+    "created_at": "2026-11-12T19:21:55",
+    "question": "后腿变形是指图3交互过程前钩爪和后腿发生变形；图1状态下，不超出范围；图2状态下，超出范围；是否满足规则中的：不视为不满足最大伸展尺寸要求，如图4；",
+    "answer": "理解正确"
+  },
+  "qa_sha256": "a21a8f3cac11e73c81438c210d44b91db7899ad5a7a6558070e99339d963f6fd",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "前钩爪和后腿在外部交互中变形，图 1 未超限、图 2 超出的个案是否符合例外？",
+      "start": 0,
+      "answer": "理解正确",
+      "kind": "clarification",
+      "evidence": "理解正确",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p29.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "fea793615c33c8be04eccf2634b7d4d132515e43a152511f49ce80c3aaaa3a91"
+      },
+      "related_targets": []
+    }
+  ]
+}

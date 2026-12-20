@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986988",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986988",
+    "number": 269,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "考虑到隧道地形机械人需要制作云台折叠结构，在通过隧道时是否可以暂时小部分侵入前装甲板范围（云台折叠时）。",
+    "answer": "不可以"
+  },
+  "qa_sha256": "f4a461c6e7e2a44515034d8296779147739378b9e25fdc7e0d0894ded1f25766",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "通过隧道折叠云台时，能否暂时少量侵入前装甲板的禁遮区域？",
+      "start": 0,
+      "answer": "不可以",
+      "kind": "clarification",
+      "evidence": "不可以",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R45",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "593eedff94b375616234eb74badadc85522adcc0cf8cbb3f336a81361f768572"
+      },
+      "related_targets": []
+    }
+  ]
+}

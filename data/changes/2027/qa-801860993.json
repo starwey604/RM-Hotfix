@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-801860993",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801860993",
+    "number": 370,
+    "created_at": "2026-11-05T19:01:03",
+    "question": "我想知道，如下图所示的nuc算是成品模块吗，jetson系列的开发板属于成品模块吗，那么是否在制作机器人的时候不能使用这些东西？另外如hailo这样的加速卡m.2的，可以使用吗",
+    "answer": "1.nuc属于成品系统，开发板属于成品模块，图示开发套件属于成品系统，此类运算平台在制作机器人时需满足S65条例\n2.允许使用，使用后运算平台的加速算力不高于 160 TOPS，通用算力不高于 25GHz"
+  },
+  "qa_sha256": "c637dcf47147309ebf7346b684ed296e604686f304c2ed73e32f58e544a8840f",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "NUC、开发板和图示开发套件的成品分类有何不同？",
+      "start": 0,
+      "answer": "1.nuc属于成品系统，开发板属于成品模块，图示开发套件属于成品系统，此类运算平台在制作机器人时需满足S65条例",
+      "kind": "clarification",
+      "evidence": "1.nuc属于成品系统，开发板属于成品模块，图示开发套件属于成品系统，此类运算平台在制作机器人时需满足S65条例",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S65",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8fc53cb6b9a692442a6fc7e32ce2f82de20e4b9f0ce44ae4c2c16ff126aea504"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "可以使用 Hailo 等 M.2 加速卡吗？",
+      "start": 57,
+      "answer": "2.允许使用，使用后运算平台的加速算力不高于 160 TOPS，通用算力不高于 25GHz",
+      "kind": "clarification",
+      "evidence": "2.允许使用，使用后运算平台的加速算力不高于 160 TOPS，通用算力不高于 25GHz",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S65",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8fc53cb6b9a692442a6fc7e32ce2f82de20e4b9f0ce44ae4c2c16ff126aea504"
+      },
+      "related_targets": []
+    }
+  ]
+}

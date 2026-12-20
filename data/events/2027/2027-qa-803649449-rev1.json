@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-803649449",
+  "revision": 1,
+  "id": "2027-qa-803649449-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:10:01Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 554,
+    "created_on": "2026-11-19",
+    "qa_sha256": "ce9ca1f3645b2ad2369140c06803600a6a21566ac89144eeff2d6ad176b95df6",
+    "answer_sha256": "97c2b66fe0497c7ae62146c5ebda8bc776af5a4360aa5d67d03e52c54e50d16d",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "示意图中的装甲模块 1 是否符合偏移要求？",
+        "answer": "1.装甲模块1符合偏移要求",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S121"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "携带能量单元时，什么结构属于可以遮挡装甲模块的相关自身结构？",
+        "answer": "2.需用于抓取能量单元的“相关自身结构”",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "R45"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "装甲板安装与伸展尺寸的坐标系是否不同？",
+        "answer": "3.两者为同一坐标系，仅重装机器人最大伸展尺寸要求2可以任选可移动方向为x轴",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p62.b4"
+          }
+        ]
+      },
+      {
+        "id": "u4",
+        "kind": "clarification",
+        "focus": "按要求 1 检录重装机器人时，变形过程中如何判断？",
+        "answer": "4.要求1的坐标系为机体坐标系，可理解为在机器人变形前、中、后机器人任意形态均不得超过最大伸展尺寸要求",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p28.b1"
+          }
+        ]
+      }
+    ]
+  }
+}

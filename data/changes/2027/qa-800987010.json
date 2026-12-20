@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800987010",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800987010",
+    "number": 291,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "对模块化发射机构来说，车上的电池是外部电源；但是第一点对“重装机器人引出的端子接入外部电源”指的是车上的电池以外的电源还是说还是车上的电池？如果是是车上的电池以外的电源是否意味着模块化发射机构可以额外添加电源",
+    "answer": "“外部电源”为重装机器人本体的电源或本体以外的电源，模块化42mm发射机构不可额外添加电源"
+  },
+  "qa_sha256": "306a11230f63efd1354a25d9d17008d98055115e5bad3407bc7de4bffba6adb9",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "旧检录表述中的外部电源是否意味着发射机构能加装电源？",
+      "start": 0,
+      "answer": "“外部电源”为重装机器人本体的电源或本体以外的电源，模块化42mm发射机构不可额外添加电源",
+      "kind": "clarification",
+      "evidence": "“外部电源”为重装机器人本体的电源或本体以外的电源，模块化42mm发射机构不可额外添加电源",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p30.b3",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "5b799e58422223f9bacdc0830789b9efa923a073871caf9d48e1f1a56e87634d"
+      },
+      "related_targets": []
+    }
+  ]
+}

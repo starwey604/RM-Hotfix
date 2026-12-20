@@ -7,6 +7,7 @@ from pathlib import Path
 
 from jsonschema import Draft202012Validator, ValidationError
 
+from .answers import diagrams, doubts
 from .conflicts import conflict_links
 from .coverage import coverage
 from .fetch_qa import SOURCE, atomic_write
@@ -138,12 +139,21 @@ def compile_data(data=DATA, qa_path=None):
 def publish(check=False, qa_path=None):
     books, index = compile_data(qa_path=qa_path)
     index["coverage"] = coverage(DATA, index, qa_path)
+    questions = doubts(DATA, index, qa_path)
+    index["diagrams"] = diagrams(DATA, index, questions, qa_path)
     index["supplements"] = compile_notes(
         books, index, DATA / "supplements" / str(index["season"])
     )
     pairs = build_versions(check=check)
     updates, feeds = artifacts(DATA, books, index, pairs)
     stats = statistics(DATA, books, updates)
+    stats["doubts"] = questions
+    for scope, view in stats["views"].items():
+        selected = [
+            q for q in questions if scope in {"all", q["competition"], q["book"]}
+        ]
+        view["doubts"] = len(selected)
+        view["mixed"] = sum(q["reason"] == "partial" for q in selected)
     index["conflicts"] = conflict_links(stats["conflicts"], index["supplements"])
     if not check:
         dest = DATA / "assets/data"

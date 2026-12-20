@@ -1,6 +1,20 @@
 {
-  "fingerprint": "3f6209fc471bc6a1ba1fb3f4823c6bb5d243c5cbc8f1a0fc43a75a952cd8a942",
+  "fingerprint": "fa393a59bd5dc53027e96d85ccfaa5c4f0934200ad7ae1defd70e968d26d6316",
   "notes": [
+    {
+      "tone": "info",
+      "text": "弹路中的轴承钢和定位销即使很小，也属于可能影响定位模块磁场的结构。",
+      "refs": [
+        "216.u3"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "通过隧道时允许的短暂遮挡不包含电机对定位模块的磁场影响。",
+      "refs": [
+        "367.u1"
+      ]
+    },
     {
       "tone": "condition",
       "text": "RMUC 中，定位模块周边 100 mm 的限制按部件到定位模块的最短距离计算。装甲板、舵机和 NUC 均属于受限部件。",

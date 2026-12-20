@@ -1,0 +1,13 @@
+{
+  "fingerprint": "032464d398f38cbacf5d27e0e1fd4aa39c7474b86b7c477ce758ebfd44fd9c65",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "RMUL 题述机械弹匣可用弹簧推弹，弹簧仅供弹，弹丸由摩擦轮加速。",
+      "refs": [
+        "731.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

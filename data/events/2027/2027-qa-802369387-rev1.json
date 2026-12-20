@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-802369387",
+  "revision": 1,
+  "id": "2027-qa-802369387-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:10:01Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 431,
+    "created_on": "2026-11-09",
+    "qa_sha256": "c44f1935776eb73b853f397d5eb851f72be1d692becac1c195b5e564502472bf",
+    "answer_sha256": "baa8e3167d7491140d223025f952cb3451898562f0d90220be5144adf79a1418",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "模块化 42 mm 发射机构能否在模块侧安装独立电源？",
+        "answer": "1.模块化42mm发射机构须由重装机器人本体进行供电，模块化发射机构不允许安装电源，",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p30.b3"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "第二步检录时能否不连接发射机构与车体，改为外部电源供电？",
+        "answer": "2.不能，可以延伸导线辅助检录",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,6 +1,13 @@
 {
-  "fingerprint": "d4075713ece41dce708253bfbac6b159c8f3cc07325b1027cb6785fb1132db61",
+  "fingerprint": "dd9a72ed3712987ac7868aba50a1a802162958851efb8e60cdbf54bbfa8c0f2e",
   "notes": [
+    {
+      "tone": "condition",
+      "text": "检录时需主动展示全部机械结构的变形情况，包括图 2 和图 3 的姿态。变形前、中、后均不得超过最大伸展尺寸。",
+      "refs": [
+        "343.u1"
+      ]
+    },
     {
       "tone": "condition",
       "text": "RMUC 重装机器人装配模块化 42 mm 发射机构时，“固连”与“物理连接”含义相同。二者一接触即视为连接，即使仍能相对滑动，发射机构也须计入最大伸展尺寸。",

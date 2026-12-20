@@ -1,3 +1,4 @@
+import { imagePreview } from './image-preview.mjs'
 import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { defineConfig } from 'vite'
@@ -43,6 +44,7 @@ export default defineConfig({
   resolve: { alias: { '@': resolve(import.meta.dirname, 'src') } },
   server: { fs: { allow: [import.meta.dirname, assets] } },
   plugins: [
+    imagePreview(resolve(assets, 'data/index.json')),
     tailwindcss(),
     tanstackStart({
       pages,

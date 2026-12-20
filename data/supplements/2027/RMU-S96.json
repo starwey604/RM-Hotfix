@@ -1,0 +1,13 @@
+{
+  "fingerprint": "8cdbdeb9fa7273595a1fefaa5e666cd1b29294541551e7d0fb5eae107e288c17",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "雷达传感器端可以具备运算能力。雷达仍须由传感器端和运算平台端组成，裁判系统须安装在运算平台端。",
+      "refs": [
+        "342.u3"
+      ]
+    }
+  ],
+  "omitted": []
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-803649825",
+  "revision": 1,
+  "id": "2027-qa-803649825-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:10:01Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 559,
+    "created_on": "2026-11-19",
+    "qa_sha256": "20470ff0b030d29f28f9f0daeec5c679a741d19729bf13950316438565269171",
+    "answer_sha256": "dc7b30c10cbbf23cd6bd58dc0297666ca8da03493a1a488a92bb8f6c1c5c9c4b",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "装配时工作台已实际遮挡面向它的装甲模块，夹爪或导轨进入该块禁遮区域是否适用 #462？",
+        "answer": "适用",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S130"
+          }
+        ]
+      }
+    ]
+  }
+}

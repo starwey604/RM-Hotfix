@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-803227221",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803227221",
+    "number": 531,
+    "created_at": "2026-11-16T18:29:56",
+    "question": "规则s151提到“定位模块上方 145°内不得被导体遮挡，如下图所示。若定位模块安装于可主动变形或参与机械联动的机构，则机器人变形前、机器人变形过程中和变形后均需要满足定位模块遮挡的相关要求。”，倘若uwb安装于机械臂上，图传为单独可抬升机构，如图2能否通过电控限位的方式使得臂升起时图传方可升起而满足规则，并且图1姿态在比赛中不会出现，还是说如图1那样存在理论干涉的可能就不行",
+    "answer": "可以"
+  },
+  "qa_sha256": "1f9be7b4d29eac499c4a1ee5f0388fcd1b3ad45ee156d935a07a4fb0b979d7ff",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "可否用电控限位使机械臂抬升后图传才抬升，从而排除图 1 姿态？",
+      "start": 0,
+      "answer": "可以",
+      "kind": "clarification",
+      "evidence": "可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S151",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "797541518ad9ee4940ed173ed94a56eb025580ea7afbbd909f006a3a0e0e3077"
+      },
+      "related_targets": []
+    }
+  ]
+}

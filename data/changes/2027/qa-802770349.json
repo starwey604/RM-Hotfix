@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-802770349",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "802770349",
+    "number": 470,
+    "created_at": "2026-11-12T19:19:11",
+    "question": "1）重装机器人在检录需要贴合1800*900投影中的一个边线。可否使用如图中标蓝结构（机械臂向右旋转，关节向左伸出），从而将这个贴合面正好与机械臂结构边缘重合，以达到将车体尺寸限制范围左移的目的。\n2）是否可以在保证不拆卸灯条支架，和两边指示灯条连线与地面平行的前提下，大面积遮挡灯条灯板。\n3）重装是否可以在升变时，拆卸机械臂的一部分，并将这部分留在装配台上\n4）是否允许重装辅助安装机构超出装配台投影范围（发射机构本体不超出）",
+    "answer": "1.未理解问题，请补充机械臂自由度、坐标系等相关信息\n2.可以，但不建议\n3.可以\n4.三分钟准备阶段不允许超出"
+  },
+  "qa_sha256": "30125e5a41bf2d72c79f3f34fa09e2c50734ce5f55324a613e76af6d2576e983",
+  "units": [
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "灯条支架未拆、两侧灯条连线平行地面时能否大面积遮挡灯板？",
+      "start": 27,
+      "answer": "2.可以，但不建议",
+      "kind": "clarification",
+      "evidence": "2.可以，但不建议",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S116",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "c018e8e2f9e060b9ffc91a1b916c391709718f3b4f5caa8059f48864fb38df75"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "升变时能否将拆下的部分机械臂留在装配台上？",
+      "start": 37,
+      "answer": "3.可以",
+      "kind": "clarification",
+      "evidence": "3.可以",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R46",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "28385e6a319acd53667a44e1c5a3b1bdb00cea49cb20b4e4902cc51487f3dd25"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "发射机构本体未超出装配台投影时，辅助安装机构能否超出？",
+      "start": 42,
+      "answer": "4.三分钟准备阶段不允许超出",
+      "kind": "clarification",
+      "evidence": "4.三分钟准备阶段不允许超出",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p120.b1",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "ca7c0b4bfb9c992125ff2699631fb231006db58a46eaa8ea33a29c45d8a7f1ef"
+      },
+      "related_targets": []
+    }
+  ]
+}

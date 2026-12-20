@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986824",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "800986824",
+    "number": 105,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "针对功率限制上被赦免的底盘电机，应接入至裁判系统的哪个接口？如其功率较大，是否允许直接通过电池供电（中间接入受裁判系统控制的继电器）",
+    "answer": "可以由电池进行供电，需使用继电器通过Chassis接口进行控制。"
+  },
+  "qa_sha256": "bd0c753779c9ec3e293dcf0d637b2cd3d173d48d715d394794f26cb89b3e5c67",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "功率限制获豁免的底盘电机能否由电池供电？",
+      "start": 0,
+      "answer": "可以由电池进行供电，需使用继电器通过Chassis接口进行控制。",
+      "kind": "clarification",
+      "evidence": "可以由电池进行供电，需使用继电器通过Chassis接口进行控制。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S113",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "c8c188c3206e0e7cd0c8972bc8cf0f6c1921d6b36e82d671baf3e1562c241c97"
+      },
+      "related_targets": []
+    }
+  ]
+}

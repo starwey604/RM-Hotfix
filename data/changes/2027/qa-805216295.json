@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-805216295",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "805216295",
+    "number": 625,
+    "created_at": "2026-11-30T16:45:49",
+    "question": "1机库外部可以安装外部灯条，那么颜色是否只限于红蓝（蓝方装蓝色，红方装红色）?\n2,是否可以安装有一定亮度，但是小于300lux的红外设备用于通信?",
+    "answer": "1.机库指示灯颜色无要求\n2.可以展示具体型号、光的波段进行评估"
+  },
+  "qa_sha256": "e7cfa507f0ee48cf644018adba10057c35ade986935689a864ee0c1730b5d0bc",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机库外部指示灯是否只能用对应队色？",
+      "start": 0,
+      "answer": "1.机库指示灯颜色无要求",
+      "kind": "clarification",
+      "evidence": "1.机库指示灯颜色无要求",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S25",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "e2d1e3f17e14c3c4d0a1c1187bf233c8be36ef879283b87105d621eb95fe9b96"
+      },
+      "related_targets": []
+    }
+  ]
+}

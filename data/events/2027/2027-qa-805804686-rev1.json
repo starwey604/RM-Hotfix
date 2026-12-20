@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-805804686",
+  "revision": 1,
+  "id": "2027-qa-805804686-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:10:01Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 653,
+    "created_on": "2026-12-03",
+    "qa_sha256": "ef1676ee27c43fbcbc8f674f90f284e0100f4e26942abab96c3e31ac8ec5d97a",
+    "answer_sha256": "5d90daaa176eec3ba63d33f7cad15a5534a357528da201de77dba97ca90492b6",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "相机图传发送端天线附近 70 mm 半球内避免干扰材料是建议还是强制要求？",
+        "answer": "1、属于建议，可能会导致图像质量下降、图传链路传输不稳定、机器人异常离线等情况，需要自行承担。",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p82.b3"
+          }
+        ]
+      }
+    ]
+  }
+}

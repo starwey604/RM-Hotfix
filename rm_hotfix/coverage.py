@@ -14,8 +14,8 @@ def coverage(data, index, qa_path=None):
         raise ValueError("已收录答疑存在重复公示编号")
     numbers = published.copy()
     groups = {}
-    for key in ("pending", "skipped", "partial", "unreviewed"):
-        group = record[key]
+    for key in ("pending", "skipped", "partial", "unreviewed", "doubtful", "awaiting"):
+        group = record.get(key, [])
         if (
             not isinstance(group, list)
             or not all(type(n) is int and n > 0 for n in group)

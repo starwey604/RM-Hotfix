@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986966",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986966",
+    "number": 247,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "问题涉及重装机器人X轴方向规定，继承自问题编号65\n构想以下重装机器人底盘：以舵轮底盘为基础，为舵轮添加四个摇摆腿机构，形成单自由度四足舵轮（参考东莞理工学院2026赛季工程机器人www.bilibili.com/video/BV1Ki5R6MEjo）\n该底盘本质为舵轮底盘，存在多个最大效率方向，此状态下，可否认定其腿部旋转的径向方向为Y轴方向，轴向为X轴方向",
+    "answer": "可以"
+  },
+  "qa_sha256": "99d955313fbd42cf042044cae20a9c92a72cf2acacb704db8eb30c467822c5b6",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "单自由度四足舵轮底盘有多个最大效率方向时能否按摇摆腿轴向选 X 轴？",
+      "start": 0,
+      "answer": "可以",
+      "kind": "clarification",
+      "evidence": "可以",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p62.b4",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "4954e5cbae586ca0217bee8d031bf6ae2bb476d9ea1044ffcf0cc3d9b6f4fa88"
+      },
+      "related_targets": []
+    }
+  ]
+}

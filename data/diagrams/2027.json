@@ -1,0 +1,428 @@
+[
+  {
+    "number": 102,
+    "side": "answer",
+    "position": 1,
+    "units": [
+      "u1"
+    ],
+    "caption": "隔离模块与裁判系统的连接示意",
+    "page": 3,
+    "qa_sha256": "94a11e710b704349f8bb0bcb3bf1a659d741da33e3d711bb356a5f7503e4155d",
+    "path_sha256": "bf7c7303abe5bd16daa511c542f8e305ee2b036b8d55831cc8a928ed32b1b4f4"
+  },
+  {
+    "number": 157,
+    "side": "question",
+    "position": 1,
+    "units": [
+      "u1"
+    ],
+    "caption": "自制隔离模块与对接触点",
+    "page": 4,
+    "qa_sha256": "a0a421d1b412a2d8a875a2476429c77da9ef48dfdc5a77fde43f1f106dc9acce",
+    "path_sha256": "3bf481e9da37923f6772a864b5b66576b4036df8e3b6c3b628fb1079ae9e514e"
+  },
+  {
+    "number": 220,
+    "side": "question",
+    "position": 2,
+    "units": [
+      "u1"
+    ],
+    "caption": "红蓝轮廓与偏移位置",
+    "page": 5,
+    "qa_sha256": "30d2538b7034b89f6d7896712392083b87ad227dd08b74a4c3ab898fcf021af9",
+    "path_sha256": "ec23bdfb410adb608c187d03e1f4666d855c82ad7c6f75f63af0e14962c0dcc4"
+  },
+  {
+    "number": 225,
+    "side": "question",
+    "position": 1,
+    "units": [
+      "u1"
+    ],
+    "caption": "结构变化前",
+    "page": 5,
+    "qa_sha256": "64369f8abbe4765c00a9631d732835b9b4811dc30fb29e726bfc0b2a72b13402",
+    "path_sha256": "5037d08986c25bbece72bf008289135fcd46ff9cc288e6db4debdc5453dd79b0"
+  },
+  {
+    "number": 225,
+    "side": "question",
+    "position": 2,
+    "units": [
+      "u1"
+    ],
+    "caption": "结构变化后",
+    "page": 5,
+    "qa_sha256": "64369f8abbe4765c00a9631d732835b9b4811dc30fb29e726bfc0b2a72b13402",
+    "path_sha256": "c799ccf6d9b50c85644f66ed18fc5c92abf1ff4e5d742ab59017817feb2361f9"
+  },
+  {
+    "number": 242,
+    "side": "question",
+    "position": 1,
+    "units": [],
+    "caption": "提问中的尺寸图一",
+    "page": 5,
+    "qa_sha256": "8bc185d4148d58dc453bb1eb4e33c92a85a0efe5289c33e2259f9ebcbda6d4f7",
+    "path_sha256": "471a5c74ec1d3dd4e48a1ac4904a3e4bac8627712095ce3ee8cd5581ab0fff25"
+  },
+  {
+    "number": 242,
+    "side": "question",
+    "position": 2,
+    "units": [],
+    "caption": "提问中的尺寸图二",
+    "page": 5,
+    "qa_sha256": "8bc185d4148d58dc453bb1eb4e33c92a85a0efe5289c33e2259f9ebcbda6d4f7",
+    "path_sha256": "40e067cfb9359452aaed998ce5c255d7b96a752f7c230e96b2d964c6cb0cd0cf"
+  },
+  {
+    "number": 285,
+    "side": "question",
+    "position": 1,
+    "units": [
+      "u1"
+    ],
+    "caption": "提问中的图 2",
+    "page": 6,
+    "qa_sha256": "30aaf4291aa28ada5ed3258869e694be5d1599c3b24b6b10f01ad2922fd60f66",
+    "path_sha256": "eb7f291c28f7b12a16a41a9f3ea1b59f6241843b23cb57f48f45e8b5a435890d"
+  },
+  {
+    "number": 285,
+    "side": "question",
+    "position": 2,
+    "units": [
+      "u1"
+    ],
+    "caption": "提问中的图 3",
+    "page": 6,
+    "qa_sha256": "30aaf4291aa28ada5ed3258869e694be5d1599c3b24b6b10f01ad2922fd60f66",
+    "path_sha256": "1219baf4e7783266a510c5019398e6b3ce946f900551e6ebe831084524f9b141"
+  },
+  {
+    "number": 285,
+    "side": "question",
+    "position": 3,
+    "units": [
+      "u1"
+    ],
+    "caption": "提问中的图 1",
+    "page": 6,
+    "qa_sha256": "30aaf4291aa28ada5ed3258869e694be5d1599c3b24b6b10f01ad2922fd60f66",
+    "path_sha256": "ec1a0bfd51532191e0d788f1efc732bd3d137a4ebfedc1f72684ffa1c1b93988"
+  },
+  {
+    "number": 343,
+    "side": "question",
+    "position": 3,
+    "units": [
+      "u1"
+    ],
+    "caption": "提问中的图 2",
+    "page": 7,
+    "qa_sha256": "33e02b9ee30c9341e43dc371f9c525e3b8ca3247e8a93634b3a8c219ef0a66a1",
+    "path_sha256": "f014e93361a2125cc7cd1f57c20869967e300c7e8294e1c70b69862890ef3b1a"
+  },
+  {
+    "number": 343,
+    "side": "question",
+    "position": 4,
+    "units": [
+      "u1"
+    ],
+    "caption": "提问中的图 3",
+    "page": 7,
+    "qa_sha256": "33e02b9ee30c9341e43dc371f9c525e3b8ca3247e8a93634b3a8c219ef0a66a1",
+    "path_sha256": "51f69eb9379d69dbeeaf3573dfd3fa94ff9c0754e9da093cd05f6633e924affe"
+  },
+  {
+    "number": 352,
+    "side": "question",
+    "position": 1,
+    "units": [
+      "u1"
+    ],
+    "caption": "通过隧道时的云台姿态一",
+    "page": 8,
+    "qa_sha256": "40711f856628ce06da80aea4fbae7d1e1803baa88ddd2b02eb10b8becdd7ea73",
+    "path_sha256": "405be23988309162f0f381cb722e79ae1f72120044258ca0a47e85bddfc24b8d"
+  },
+  {
+    "number": 352,
+    "side": "question",
+    "position": 2,
+    "units": [
+      "u1"
+    ],
+    "caption": "通过隧道时的云台姿态二",
+    "page": 8,
+    "qa_sha256": "40711f856628ce06da80aea4fbae7d1e1803baa88ddd2b02eb10b8becdd7ea73",
+    "path_sha256": "2b0029695af952d454ab6223aa1e2fa2ca939d237b8b5cc5c0d26c890da002e9"
+  },
+  {
+    "number": 365,
+    "side": "question",
+    "position": 1,
+    "units": [
+      "u1"
+    ],
+    "caption": "提问中的标识",
+    "page": 8,
+    "qa_sha256": "a747534783323235904abb62deed4ac3241455d1df7c088121711648eceb1c8f",
+    "path_sha256": "6474307dfcefe44a7a4e95199264ce92a0be7ae0dd53f5d5ee97b1d062466eb6"
+  },
+  {
+    "number": 403,
+    "side": "question",
+    "position": 1,
+    "units": [
+      "u1"
+    ],
+    "caption": "黄色地面与红色尺寸范围",
+    "page": 9,
+    "qa_sha256": "118981f7d947dd2e7b27248d3e7e4f8459aff1bf478b81a1967e46156577c9b2",
+    "path_sha256": "9b38e7266fdb46f06de7b222f2124cbc95b45d005144c3907b81167eb360433c"
+  },
+  {
+    "number": 456,
+    "side": "question",
+    "position": 1,
+    "units": [
+      "u1"
+    ],
+    "caption": "活动机构的姿态一",
+    "page": 10,
+    "qa_sha256": "a14f3732da72c68f27fcf0f2d433ec94f81d3a486420fd578f356fef5c0f2aad",
+    "path_sha256": "532f2b0002882d72a6b3bd3e1a06fb2ec36b71b5a2d180ba45da9b858962c01d"
+  },
+  {
+    "number": 456,
+    "side": "question",
+    "position": 2,
+    "units": [
+      "u1"
+    ],
+    "caption": "活动机构的姿态二",
+    "page": 10,
+    "qa_sha256": "a14f3732da72c68f27fcf0f2d433ec94f81d3a486420fd578f356fef5c0f2aad",
+    "path_sha256": "31f2f5e8547a1b39ee120b64484bc4f4c411a7f4f9a5f4b8574b1a9a1ce98f0f"
+  },
+  {
+    "number": 472,
+    "side": "question",
+    "position": 2,
+    "units": [
+      "u1"
+    ],
+    "caption": "提问中的图 1",
+    "page": 10,
+    "qa_sha256": "a21a8f3cac11e73c81438c210d44b91db7899ad5a7a6558070e99339d963f6fd",
+    "path_sha256": "e1454413c6c8e6c98019a629a69ef066ad3b805b85f0e8b8f058165f3a4240a7"
+  },
+  {
+    "number": 472,
+    "side": "question",
+    "position": 3,
+    "units": [
+      "u1"
+    ],
+    "caption": "提问中的图 2",
+    "page": 10,
+    "qa_sha256": "a21a8f3cac11e73c81438c210d44b91db7899ad5a7a6558070e99339d963f6fd",
+    "path_sha256": "542ef254f5d24fea509e7b9dcde445fad7713fe25de7c2e1195a3d63f1685b15"
+  },
+  {
+    "number": 473,
+    "side": "question",
+    "position": 3,
+    "units": [
+      "u1"
+    ],
+    "caption": "提问中的两种方案",
+    "page": 10,
+    "qa_sha256": "8dde704191c1524825ddd72c8880eff4019bb47d7edb9b92c0a681c7c721c8fb",
+    "path_sha256": "3487323c11dfa03beab8afe70dbea90be8e3bc0ec13706c0ca7747c1ea9ba8d2"
+  },
+  {
+    "number": 519,
+    "side": "question",
+    "position": 1,
+    "units": [
+      "u1"
+    ],
+    "caption": "机库调整示意",
+    "page": 11,
+    "qa_sha256": "d397abab064699e24bbd71314ed0f1c6825e783be4bac4041a1ab3cd88100625",
+    "path_sha256": "57c77cd038c6a50f72f9042cca2fe84636b866dc9b1ceab319dedd43dce4ed0b"
+  },
+  {
+    "number": 531,
+    "side": "question",
+    "position": 1,
+    "units": [
+      "u1"
+    ],
+    "caption": "传动结构",
+    "page": 11,
+    "qa_sha256": "1f9be7b4d29eac499c4a1ee5f0388fcd1b3ad45ee156d935a07a4fb0b979d7ff",
+    "path_sha256": "7bf6d01c8793c83f93dac3d48ba9a3330ebeb452f814ed0ee3bb39c43d71bc0b"
+  },
+  {
+    "number": 531,
+    "side": "question",
+    "position": 2,
+    "units": [
+      "u1"
+    ],
+    "caption": "机械臂抬升位置",
+    "page": 11,
+    "qa_sha256": "1f9be7b4d29eac499c4a1ee5f0388fcd1b3ad45ee156d935a07a4fb0b979d7ff",
+    "path_sha256": "3bad1610b4f40199b1ced8ba8640cbb68a360398dea75589be22adf091afd5fd"
+  },
+  {
+    "number": 538,
+    "side": "question",
+    "position": 4,
+    "units": [
+      "u1"
+    ],
+    "caption": "检录限位接触前",
+    "page": 11,
+    "qa_sha256": "a6e4ea2f511ac133c24ff103fee9b587478866b69c2dfdfabc4b9316800a107c",
+    "path_sha256": "ec8452580589d953b2cd9be3169150b1f388394bc450f0dd7384fd9c8a819002"
+  },
+  {
+    "number": 538,
+    "side": "question",
+    "position": 5,
+    "units": [
+      "u1"
+    ],
+    "caption": "检录限位接触后",
+    "page": 11,
+    "qa_sha256": "a6e4ea2f511ac133c24ff103fee9b587478866b69c2dfdfabc4b9316800a107c",
+    "path_sha256": "801a8955e7a67e500ce83d243cf8c699ff74580a3b10f430a91e87e4918676fb"
+  },
+  {
+    "number": 547,
+    "side": "question",
+    "position": 1,
+    "units": [
+      "u1"
+    ],
+    "caption": "提问中的 2a 与 2b",
+    "page": 11,
+    "qa_sha256": "e481aaa5a4ae25fc586d3768d4e4332506816daa7c0e0bfbc321a9e0eed7c834",
+    "path_sha256": "b131d974d40b423965e9aa36e3a6501b592bd6af759fca1aa148167e9cf1a8e4"
+  },
+  {
+    "number": 554,
+    "side": "question",
+    "position": 1,
+    "units": [
+      "u1"
+    ],
+    "caption": "装甲模块偏移示意",
+    "page": 12,
+    "qa_sha256": "ce9ca1f3645b2ad2369140c06803600a6a21566ac89144eeff2d6ad176b95df6",
+    "path_sha256": "3a41c8cdc5400cf34d38055582e37e8be1ee065fce055456f78a109cfc0814c9"
+  },
+  {
+    "number": 554,
+    "side": "question",
+    "position": 2,
+    "units": [
+      "u2"
+    ],
+    "caption": "抓取能量单元示意",
+    "page": 12,
+    "qa_sha256": "ce9ca1f3645b2ad2369140c06803600a6a21566ac89144eeff2d6ad176b95df6",
+    "path_sha256": "06e19d46d0560378bae01b03d7c4f714c5245f996ba7043ff59583128e39ee85"
+  },
+  {
+    "number": 573,
+    "side": "question",
+    "position": 1,
+    "units": [
+      "u1"
+    ],
+    "caption": "提问者引用的 #39 答复",
+    "page": 12,
+    "qa_sha256": "4e82d21c89784d4ba4f5e96998ace1cb188614d35cf85847006098248a402ffa",
+    "path_sha256": "5b6037315ea93dae54a23b9440a5bb9ccfd9abab6cd8c265d14ff541fc28b6f6"
+  },
+  {
+    "number": 573,
+    "side": "question",
+    "position": 2,
+    "units": [
+      "u1"
+    ],
+    "caption": "提问者引用的 #457 答复",
+    "page": 12,
+    "qa_sha256": "4e82d21c89784d4ba4f5e96998ace1cb188614d35cf85847006098248a402ffa",
+    "path_sha256": "c42da75652412ed8c1f8ed3d9f8b1fd851832abe66bdc1fe465b6edb2b475ed5"
+  },
+  {
+    "number": 581,
+    "side": "question",
+    "position": 1,
+    "units": [
+      "u1"
+    ],
+    "caption": "车体端和发射机构端的连接",
+    "page": 12,
+    "qa_sha256": "1df34251e491e825877c696e259f92929d085cab913f0a3bc8a00c4cd8e50667",
+    "path_sha256": "3a3cb8a972d33652ead8cb622c29f2dfb2955218193ee6faba5696604999a318"
+  },
+  {
+    "number": 653,
+    "side": "question",
+    "position": 1,
+    "units": [
+      "u1"
+    ],
+    "caption": "相机图传模块的相对位置",
+    "page": 14,
+    "qa_sha256": "ef1676ee27c43fbcbc8f674f90f284e0100f4e26942abab96c3e31ac8ec5d97a",
+    "path_sha256": "66c5cefdf751b84f2e510b59e722b8335fd533114644e66ea63b00cbbc6262fa"
+  },
+  {
+    "number": 708,
+    "side": "question",
+    "position": 1,
+    "units": [],
+    "caption": "提问中的机械臂和云台位置",
+    "page": 15,
+    "qa_sha256": "df9016928f158fd94b0e02dadac6eb372a3bb9b6662ab3a392bf72c0b9572032",
+    "path_sha256": "bf9a0c0f2531bfc0e1ec51d29fc3e16ef1a0ba8b7ef74dd7882ad2fecc7922be"
+  },
+  {
+    "number": 724,
+    "side": "question",
+    "position": 1,
+    "units": [
+      "u1"
+    ],
+    "caption": "机械臂可达范围（紫色区域）",
+    "page": 15,
+    "qa_sha256": "a98f06571648602ac6de0e84726e9f2d1e231e91f96177af1ea7e439e31f2220",
+    "path_sha256": "0557955e1d1c97b61824d7171297bcbfad79e37d08073a608332d92474cef883"
+  },
+  {
+    "number": 731,
+    "side": "question",
+    "position": 1,
+    "units": [
+      "u1"
+    ],
+    "caption": "弹仓结构示意",
+    "page": 15,
+    "qa_sha256": "ac8c83afa3671bf1ed7bfdd6f48bc9679121b9f07705b05c8acf731c0544c0e1",
+    "path_sha256": "10e51454119c8dad8d5e82c09c92160cbe5cf5a521670135cf7deeeba5f603cf"
+  }
+]

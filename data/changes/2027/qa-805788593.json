@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-805788593",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "805788593",
+    "number": 650,
+    "created_at": "2026-12-03T17:08:36",
+    "question": "对于隔离板子上要加终端电阻120Ω吗，测速模块sm11和裁判系统模块是否自带终端电阻",
+    "answer": "42mm测速模块没有终端电阻。"
+  },
+  "qa_sha256": "579c40c4390b1201c1c0fd1cb28f70ca35b63f341c90a4a584744efdfb452324",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "42 mm 测速模块是否自带终端电阻？",
+      "start": 0,
+      "answer": "42mm测速模块没有终端电阻。",
+      "kind": "clarification",
+      "evidence": "42mm测速模块没有终端电阻。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

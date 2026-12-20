@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-805788593",
+  "revision": 1,
+  "id": "2027-qa-805788593-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:10:01Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 650,
+    "created_on": "2026-12-03",
+    "qa_sha256": "579c40c4390b1201c1c0fd1cb28f70ca35b63f341c90a4a584744efdfb452324",
+    "answer_sha256": "f41018cb435cbec5c81b227a3fbdc193c4a585e7bacfdca8bae6daf435067da2",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "42 mm 测速模块是否自带终端电阻？",
+        "answer": "42mm测速模块没有终端电阻。",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      }
+    ]
+  }
+}

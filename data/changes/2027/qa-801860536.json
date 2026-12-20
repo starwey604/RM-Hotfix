@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-801860536",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801860536",
+    "number": 352,
+    "created_at": "2026-11-05T18:40:46",
+    "question": "机器人为了通过隧道，设计了可折叠云台机构。在折叠状态下，存在一个所有装甲板干涉范围都不被侵入的状态，但其他状态下可能有一块装甲板干涉范围被小幅度侵入，是否允许？",
+    "answer": "不允许"
+  },
+  "qa_sha256": "40711f856628ce06da80aea4fbae7d1e1803baa88ddd2b02eb10b8becdd7ea73",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "折叠云台只有部分姿态会侵入一块装甲板的干涉范围，是否允许？",
+      "start": 0,
+      "answer": "不允许",
+      "kind": "clarification",
+      "evidence": "不允许",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R45",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "593eedff94b375616234eb74badadc85522adcc0cf8cbb3f336a81361f768572"
+      },
+      "related_targets": []
+    }
+  ]
+}

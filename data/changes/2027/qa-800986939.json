@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986939",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986939",
+    "number": 220,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "规则组老师您好，请问如图示意中，若蓝色表示装甲板，红色虚线表示机器人机体坐标系，则该装甲板模块安装方式是否符合制作规范相关要求",
+    "answer": "符合，但不建议"
+  },
+  "qa_sha256": "30d2538b7034b89f6d7896712392083b87ad227dd08b74a4c3ab898fcf021af9",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "装甲板中心连线相互垂直但相对机体坐标轴倾斜，图示安装是否符合要求？",
+      "start": 0,
+      "answer": "符合，但不建议",
+      "kind": "clarification",
+      "evidence": "符合，但不建议",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S121",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "752b3b8d956eb6f639f53806ce27e8721d93bc7d129681bea6f54080fd8b37fb"
+      },
+      "related_targets": []
+    }
+  ]
+}

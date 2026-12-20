@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986944",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986944",
+    "number": 225,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "在图一这种最大伸展尺寸姿态下，在不与外部交互时，不超出范围，在图二 与外部交互时导致超出指定范围。是否满足规则中的：不视为不满足最大伸展尺寸要求。",
+    "answer": "满足"
+  },
+  "qa_sha256": "64369f8abbe4765c00a9631d732835b9b4811dc30fb29e726bfc0b2a72b13402",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人不交互时未超限，仅在与外部交互时超出，图示情形如何判断？",
+      "start": 0,
+      "answer": "满足",
+      "kind": "clarification",
+      "evidence": "满足",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p29.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "fea793615c33c8be04eccf2634b7d4d132515e43a152511f49ce80c3aaaa3a91"
+      },
+      "related_targets": []
+    }
+  ]
+}

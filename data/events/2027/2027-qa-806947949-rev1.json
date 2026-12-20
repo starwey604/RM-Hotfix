@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "source": "qa-806947949",
+  "revision": 1,
+  "id": "2027-qa-806947949-rev1",
+  "type": "qa.backfill",
+  "published_at": "2026-12-20T14:10:01Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 687,
+    "created_on": "2026-12-10",
+    "qa_sha256": "863e0217f6ab3c9fb2d3903a54e8b09aa9a0effab5f52c82f12ed869594541cc",
+    "answer_sha256": "c7db4097b865f95e90e7b3be312f1c24969513331040a6d652e22fff23f68260",
+    "units": [
+      {
+        "id": "u4",
+        "kind": "clarification",
+        "focus": "空中机器人通过挂钩悬挂等方式干扰时，场地道具功能受到影响如何判定？",
+        "answer": "4、不得影响场地道具的正常功能，否则按照规则进行判罚\n5、不得影响场地道具的正常功能，否则按照规则进行判罚",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "R61"
+          }
+        ]
+      }
+    ]
+  }
+}

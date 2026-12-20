@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986935",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986935",
+    "number": 216,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "1.对于主控模块而言，灯条模块是否被算作导电材料、电磁吸收材料、电磁屏蔽材料或电磁干扰设备中的任意一种？\n2.对于测速模块而言，是否允许在对抗赛和联盟赛中的发射机构装配环节中，发射机构未上电/未完全上电的情况下，对于测速模块进行不产生额外形变的抓握，因该抓握过程而可能出现的测速模块灯条的遮挡情况？\n3.对于定位模块而言，是否可以被认为使用在弹路中的轴承钢以及定位销，无论多小，都算作对磁场可以产生影响的结构？\n4.对于定位模块而言，是否允许其被安装在一个被动结构上，该结构在达到行程末端保持刚性，能够通过S150的40N偏转测试，且在其余的所有情况下，均能保证其满足S151-S154的所有要求（如图所示，该结构一个使用弹簧绳（图中未显示）维持其基本姿态，在机构变形行程最末端，结构顶住其他结构受力）？如果可以，这样的结构的检录或者中期视频中应该怎么进行相关结构或者能力的展示（例如全程受力情况展示）？",
+    "answer": "1、属于\n2、不建议\n3、是的\n4、请具体说明该结构用途以及连接的被动结构"
+  },
+  "qa_sha256": "0bf82cf2048147ce7965deca50b30375c80ab588ffecddcd3182e1ec8cb002ce",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "主控模块周边的材料及干扰设备要求是否涵盖灯条模块？",
+      "start": 0,
+      "answer": "1、属于",
+      "kind": "clarification",
+      "evidence": "1、属于",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p51.b3",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "5e56e50529d517e1436dc226ba16e355912b3595cf22fc17072460c33961436c"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "装配时能否抓握未完全上电的测速模块，可能遮挡灯条？",
+      "start": 5,
+      "answer": "2、不建议",
+      "kind": "clarification",
+      "evidence": "2、不建议",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p75.b15",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "a56c18ae4196c9ca88e3e84947cd0aec70011fb7923ad8b22aed40a82f4d9ea8"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "弹路中的轴承钢和定位销是否属于可能影响定位模块磁场的结构？",
+      "start": 11,
+      "answer": "3、是的",
+      "kind": "clarification",
+      "evidence": "3、是的",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S153",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3b5fce302ec834f1c25f90c89c27b074ade32842d206461c97fb3b43f2f25394"
+      },
+      "related_targets": []
+    }
+  ]
+}

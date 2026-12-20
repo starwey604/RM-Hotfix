@@ -1,7 +1,8 @@
 import { ChevronDown } from 'lucide-react'
 import { coverage, sourceQA } from '@/lib/library'
 
-const { day, total, last, published, pending, skipped, partial, unreviewed } = coverage
+const { day, total, last, published, pending, skipped, partial, unreviewed, doubtful, awaiting } =
+  coverage
 
 export function Coverage() {
   return (
@@ -11,7 +12,8 @@ export function Coverage() {
           官方公示 <b>{total}</b> 条，本站收录 <b>{published}</b> 条
         </span>
         <span>
-          另有 {pending.length} 条待补证、{skipped.length} 条已跳过
+          整题疑惑 {doubtful.length} · 待官方明确 {awaiting.length} · 本站待核实 {pending.length} ·
+          已跳过 {skipped.length}
           {unreviewed.length > 0 && `、${unreviewed.length} 条待复核`}
         </span>
         <strong>
@@ -25,7 +27,14 @@ export function Coverage() {
           {partial.length > 0 && `其中 ${partial.length} 条仍有部分问点待补证，已计入收录数。`}
         </p>
         <p>
-          <b>待补证</b>　需要核对图片、补全问题或确认条款适用条件，整条暂未收录。
+          <a href="/conflicts#doubts">疑惑答复</a>
+          　答复正文为空，或官方未理解、需要补充材料，整题没有明确判定。仅部分问点需要补充、已有其他问点收录的，计入已收录。
+        </p>
+        <p>
+          <b>待官方明确</b>　已有回应，但只给出建议、转引或尚未确定具体要求。
+        </p>
+        <p>
+          <b>本站待核实</b>　需进一步核对图示、条款适用条件或历史变动，暂未收录。
         </p>
         <p>
           <b>已跳过</b>　复核后未纳入四本手册，例如仅涉及技术评审、报名流程或资料发布时间的答疑。
@@ -44,15 +53,24 @@ export function Coverage() {
 }
 
 export function CoverageHint({ number }: { number: number }) {
-  const message = pending.includes(number)
-    ? '整题待补证，暂未收录到手册。'
-    : skipped.includes(number)
-      ? '复核后已跳过，未纳入四本手册。'
-      : partial.includes(number)
-        ? '已收录部分问点，其他问点仍待补证。'
-        : unreviewed.includes(number)
-          ? '已采集，等待复核。'
-          : null
+  if (doubtful.includes(number))
+    return (
+      <p className="qa-coverage-hint" role="status">
+        <b>#{number}</b>　疑惑答复，整题尚无判定。{' '}
+        <a href={'/conflicts#qa-' + number}>查看原问与反馈 ↗</a>
+      </p>
+    )
+  const message = awaiting.includes(number)
+    ? '待官方明确，暂未收录到手册。'
+    : pending.includes(number)
+      ? '本站待核实，暂未收录到手册。'
+      : skipped.includes(number)
+        ? '复核后已跳过，未纳入四本手册。'
+        : partial.includes(number)
+          ? '已收录部分问点，其他问点仍待补证。'
+          : unreviewed.includes(number)
+            ? '已采集，等待复核。'
+            : null
   return (
     message && (
       <p className="qa-coverage-hint" role="status">

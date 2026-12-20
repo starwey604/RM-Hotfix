@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "id": "qa-801394477",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801394477",
+    "number": 311,
+    "created_at": "2026-11-02T18:41:28",
+    "question": "1.请问参照102号答疑（下图为官方答疑回复），是否允许以下情况：采用非CAN的协议在连接器之间转发，在满足检录时“任意两两连接”与比赛中裁判系统正常使用情况下，裁判系统通信+供电部分的连接器端子数目并不为4。\n2.裁判系统是否具有类似超时检测，或任何对转发敏感的机制，如有，请问能否提供该机制详细信息如超时上限与计算规则等。\n3.制作规范仅对裁判系统的电气连接做出要求，是否可以认为规则不限制裁判系统之外电气连接的方式，如摩擦轮、电磁发射供电等。",
+    "answer": "1、允许\n2、请参考规则手册“丢包率”的相关描述\n3、不限制裁判系统以外的连接方式，但也建议做好防护。"
+  },
+  "qa_sha256": "12f8999b8a27db5246a79905b8cade3a7f98c5cc29d5be37bce8e31b970345f8",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "在满足检录及裁判系统正常工作的条件下能否用非 CAN 协议在接头间转发？",
+      "start": 0,
+      "answer": "1、允许",
+      "kind": "clarification",
+      "evidence": "1、允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "裁判系统之外的电气连接方式是否受到同样限制？",
+      "start": 25,
+      "answer": "3、不限制裁判系统以外的连接方式，但也建议做好防护。",
+      "kind": "clarification",
+      "evidence": "3、不限制裁判系统以外的连接方式，但也建议做好防护。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

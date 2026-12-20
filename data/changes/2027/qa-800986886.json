@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "id": "qa-800986886",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986886",
+    "number": 167,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "1. 关于重装机器人检录时模块化 42mm 发射机构的拆装要求，我想确认：除 S145 针对裁判系统四芯航空线端子的电气隔离要求外，重装机器人是否需要在“拆除模块化 42mm 发射机构”和“安装模块化 42mm 发射机构”两种状态下均满足手册相关要求并正常工作？还是仅要求在安装状态下满足？检录时是否会针对非裁判系统方面分别检查拆除状态和安装状态？\n2. 安装在发射机构上、用于调整模块化 42mm 发射机构指向的 pitch/yaw 电机，以及重装机器人上用于调整模块化 42mm 发射机构指向的 pitch/yaw 电机，他们分别是应接 Gimbal 还是 Ammo-Booster？",
+    "answer": "1、可参考编号102、157规则答疑\n2、无限制可自行选择上述两个接口"
+  },
+  "qa_sha256": "7170fbbfbcf0bfebd75697baf3938e63c72872ffbbdf853d9431dfd0e49fd8d2",
+  "units": [
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "控制发射机构指向的俯仰、偏航电机应接哪个接口？",
+      "start": 19,
+      "answer": "2、无限制可自行选择上述两个接口",
+      "kind": "clarification",
+      "evidence": "2、无限制可自行选择上述两个接口",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p58.b5",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "690dd7453fa29d48b31e992e1706625bc524559ac38e0fd4a4118ae928b3e55e"
+      },
+      "related_targets": []
+    }
+  ]
+}

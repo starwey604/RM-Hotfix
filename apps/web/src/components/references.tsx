@@ -1,3 +1,4 @@
+import { QAImages } from '@/components/qa-images'
 import { useLayoutEffect, useRef } from 'react'
 import { Link } from '@tanstack/react-router'
 import { CornerDownRight, Table2, X } from 'lucide-react'
@@ -92,6 +93,7 @@ export function References({
                     {!sameKind && <small>{kinds[unit.kind]}</small>}
                     {unit.focus && <b>{unit.focus}</b>}
                     <p>{unit.answer}</p>
+                    <QAImages refs={[qa.number + '.' + unit.id]} />
                     {related.length > 0 && (
                       <div className="qa-related">
                         <small>参考原文</small>
