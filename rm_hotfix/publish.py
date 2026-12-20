@@ -1,0 +1,110 @@
+"""Validate versioned Q&A changes and assemble static frontend data offline."""
+
+import argparse
+import hashlib
+import json
+from pathlib import Path
+
+from jsonschema import Draft202012Validator, ValidationError
+
+from .fetch_qa import SOURCE, atomic_write
+from .layout import BASE
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+
+
+def read(path):
+    return json.loads(path.read_bytes())
+
+
+def validate_change(change, stem, blocks, snapshot=None):
+    qa = change["qa"]
+    if stem != change["id"] or stem != "qa-" + qa["id"]:
+        raise ValueError("文件名、变更 ID 与答疑 ID 不一致")
+    text = qa["question"] + "\n" + qa["answer"]
+    if hashlib.sha256(text.encode()).hexdigest() != change["qa_sha256"]:
+        raise ValueError("问答正文与摘要不符")
+    if change["status"] == "withdrawn":
+        return
+    if snapshot is not None:
+        source = snapshot.get(qa["id"])
+        if not source or any(source[k] != v for k, v in qa.items()):
+            raise ValueError("公示快照中未找到相同问答")
+        expected = {"RMUC": "超级对抗赛", "RMUL": "高校联盟赛"}[change["event"]]
+        if not source["competition"].startswith(expected):
+            raise ValueError("公示快照中的赛项与变更不符")
+    for target in change["targets"]:
+        code, key = target["book"], target["block"]
+        if code not in (change["event"], "RMU"):
+            raise ValueError("赛项与手册不符")
+        if target["base_pdf_md5"] != BASE[code]:
+            raise ValueError(f"{code} 手册已换版，请重新定位")
+        if blocks.get((code, key)) != target["target_sha256"]:
+            raise ValueError(f"{code} {key} 目标缺失或原文已改变")
+
+
+def compile_data(data=DATA, qa_path=None):
+    books, blocks = {}, {}
+    for code, digest in BASE.items():
+        book = read(data / "books" / f"{code}.json")
+        if book["code"] != code or book["source"]["md5"] != digest:
+            raise ValueError(f"{code} 构建产物与预期版本不一致")
+        books[code] = book
+        for page in book["pages"]:
+            for block in page["blocks"]:
+                blocks[code, block["id"]] = hashlib.sha256(
+                    block["text"].encode()
+                ).hexdigest()
+    snapshot = None
+    if qa_path:
+        snapshot = {q["id"]: q for q in read(qa_path)["records"]}
+    validator = Draft202012Validator(read(ROOT / "schemas/change-v1.schema.json"))
+    changes = []
+    directory = data / "changes/2027"
+    if not directory.is_dir():
+        raise ValueError(f"变更目录不存在 {directory}")
+    for path in sorted(directory.glob("*.json")):
+        try:
+            change = read(path)
+            validator.validate(change)
+            validate_change(change, path.stem, blocks, snapshot)
+        except (ValidationError, ValueError) as e:
+            raise ValueError(f"{path.name} 校验失败，{e}") from e
+        if change["status"] == "published":
+            changes.append(change)
+    changes.sort(key=lambda c: c["qa"]["number"], reverse=True)
+    return books, {
+        "schema_version": 1,
+        "season": 2027,
+        "qa_url": SOURCE,
+        "books": {
+            code: {"id": book["id"], "path": f"data/{code}.json"}
+            for code, book in books.items()
+        },
+        "changes": changes,
+    }
+
+
+def publish(check=False, qa_path=None):
+    books, index = compile_data(qa_path=qa_path)
+    if not check:
+        dest = DATA / "assets/data"
+        dest.mkdir(parents=True, exist_ok=True)
+        for name, doc in {**books, "index": index}.items():
+            encoded = json.dumps(doc, ensure_ascii=False, separators=(",", ":")).encode(
+                "utf-8"
+            )
+            atomic_write(dest / f"{name}.json", encoded + b"\n")
+    print(f"已校验 {len(books)} 本手册，{len(index['changes'])} 条发布记录")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="仅校验，不生成文件")
+    parser.add_argument("--qa", type=Path, help="与本地最新公示快照逐条核对")
+    args = parser.parse_args()
+    try:
+        publish(args.check, args.qa)
+    except (OSError, ValueError, KeyError) as exc:
+        raise SystemExit(str(exc)) from exc

@@ -1,8 +1,8 @@
 # RM-Hotfix
 
-将 RoboMaster 中文规则手册解析为可检索、可追溯的 JSON，并单独采集公开规则答疑。当前固定版本为 RMUC、RMUL 2027 比赛规则手册和共用的机器人制作规范手册 V1.0.0，共 303 页、299 个目录节点、271 个编号条款。
+将 RoboMaster 中文规则手册解析为可检索、可追溯的 JSON，并将公开规则答疑作为独立注释关联到原文。当前固定版本为 RMUC、RMUL 2027 比赛规则手册和共用的机器人制作规范手册 V1.0.0，共 303 页、299 个目录节点、271 个编号条款。
 
-[手册数据格式](docs/book-format.md) · [采集和更新](docs/collection.md) · [手册 Schema](schemas/book-v1.schema.json) · [答疑 Schema](schemas/qa-v1.schema.json)
+[服务器到前端的发布流程](docs/workflow.md) · [手册数据格式](docs/book-format.md) · [采集和更新](docs/collection.md) · [手册 Schema](schemas/book-v1.schema.json) · [答疑 Schema](schemas/qa-v1.schema.json)
 
 ## 本地重建
 
@@ -38,12 +38,13 @@ print(rule["body"], rule["penalty"])
 | `data/manuals/2027/` | [固定清单](data/manuals/2027/manifest.json)与三份来源 PDF | 清单用 Git，PDF 用 LFS |
 | `tests/` | 采集与全书完整性测试，含人工确认的答疑定位摘要 | 是 |
 | `docs/` | 数据格式、采集、版本迁移说明 | 是 |
+| `data/changes/2027/` | 经过校验的答疑关联，每条答疑一个 JSON | 是 |
 | `data/qa/` | 答疑快照、历史版本和反馈图片 | 本地 |
 | `data/books/` | 按手册输出的 JSON 和 `layout/` 原始文字片段 | 本地重建 |
-| `data/assets/pages/` | 按原始文件摘要分组的原页 JPEG | 本地重建 |
+| `data/assets/` | 前端静态数据、发布索引与原页 JPEG | 本地重建 |
 | `.cache/geometry/` | 书签、表格线和图片坐标缓存 | 本地重建 |
 
-后续前端计划独立放在 `apps/web/`，自行管理 Vite、依赖和构建流程。它可直接读取 `data/books/{RMUC,RMUL,RMU}.json`，将 `data/assets/` 作为静态资源根目录，通过每页的 `image` 字段定位原图。当前数据构建不依赖前端。
+后续前端计划独立放在 `apps/web/`，自行管理 Vite、依赖和构建流程。将 `data/assets/` 作为静态资源根目录，由 `data/index.json` 列出手册地址与有效变更。日常提交只需更新 `data/changes/2027/`，CI 可从 Git 和 LFS 中的输入重建前端数据。当前数据构建不依赖前端。
 
 ## 当前边界
 

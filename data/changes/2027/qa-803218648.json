@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "qa-803218648",
+  "status": "published",
+  "event": "RMUC",
+  "kind": "clarification",
+  "qa": {
+    "id": "803218648",
+    "number": 485,
+    "created_at": "2026-11-16T16:22:28",
+    "question": "s153：\n请问100mm的距离限制是到uwb的最短距离还是中心距离？\n请问装甲板、舵机和nuc属于会产生强烈磁场的磁体、导磁体、易被磁化的物体或部件吗？\n如果装甲板和舵机属于，请问若对于针对过洞设计的uwb折叠模块，若在过洞期间折叠后装甲板或舵机进入uwb干涉范围应当如何判罚，是该机器人不能通过检录、黄牌还是其他判罚？",
+    "answer": "1.最短距离\n2.属于\n3.依据规则手册进行判罚"
+  },
+  "qa_sha256": "b02fd3ae3dee79feb65a2d492877dcedcc05f63eda2c3d3cce749a82ed1db680",
+  "targets": [
+    {
+      "book": "RMU",
+      "block": "S153",
+      "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+      "target_sha256": "3b5fce302ec834f1c25f90c89c27b074ade32842d206461c97fb3b43f2f25394"
+    }
+  ]
+}
