@@ -8,6 +8,7 @@ from pathlib import Path
 from jsonschema import Draft202012Validator, ValidationError
 
 from .conflicts import conflict_links
+from .coverage import coverage
 from .fetch_qa import SOURCE, atomic_write
 from .layout import BASE, SHARED_BOOKS
 from .statistics import statistics
@@ -136,6 +137,7 @@ def compile_data(data=DATA, qa_path=None):
 
 def publish(check=False, qa_path=None):
     books, index = compile_data(qa_path=qa_path)
+    index["coverage"] = coverage(DATA, index, qa_path)
     index["supplements"] = compile_notes(
         books, index, DATA / "supplements" / str(index["season"])
     )

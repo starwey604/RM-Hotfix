@@ -81,6 +81,7 @@ pnpm --dir apps/web preview
 | `tests/` | 采集与全书完整性测试，含人工确认的答疑定位摘要 | 是 |
 | `docs/` | 数据格式、采集、版本迁移说明 | 是 |
 | `data/changes/2027/` | 经过校验的答疑关联，每条答疑一个 JSON | 是 |
+| `data/coverage/2027.json` | [答疑收录说明](docs/updates.md#答疑收录说明)，公示总数、采集时间和按状态归类的公示编号 | 是 |
 | `data/conflicts/2027.json` | [答复冲突登记](docs/updates.md#答复冲突)，按争议点关联答疑版本和单元 | 是 |
 | `data/supplements/2027/` | [阅读版答疑整理](docs/supplements.md)，按主要位置合并并关联问答单元 | 是 |
 | `data/events/2027/` | 只追加的公开事件，每次发布一个[版本化快照](schemas/event-v1.schema.json) | 是 |

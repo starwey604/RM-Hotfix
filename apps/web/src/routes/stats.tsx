@@ -13,6 +13,7 @@ import {
   MessageSquareText,
   ScrollText,
 } from 'lucide-react'
+import { Coverage } from '@/components/coverage'
 import { ManualNav } from '@/components/manual-nav'
 import { manuals, codes, type Code } from '@/lib/catalog'
 import { books } from '@/lib/library'
@@ -394,6 +395,7 @@ function Dashboard({ scope }: { scope: Scope }) {
           </small>
         </a>
       </div>
+      {scope === 'all' && <Coverage />}
       {selected && (
         <section className="news-box stat-selected">
           <h2>

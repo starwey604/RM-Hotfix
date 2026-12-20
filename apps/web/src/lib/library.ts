@@ -27,6 +27,16 @@ export interface Supplement {
 }
 export const conflictLabels = { open: '待澄清', resolved: '已澄清', possible: '待辨析' }
 interface Index {
+  coverage: {
+    day: string
+    total: number
+    last: number
+    published: number
+    pending: number[]
+    skipped: number[]
+    partial: number[]
+    unreviewed: number[]
+  }
   conflicts: { id: string; title: string; status: keyof typeof conflictLabels; refs: string[] }[]
   supplements?: Record<string, Supplement[]>
   season: number
@@ -134,6 +144,7 @@ export const annotations = feed.changes.flatMap((change) =>
     related: unit.related_targets.map(relatedHit).filter((hit): hit is Hit => !!hit),
   })),
 )
+export const coverage = feed.coverage
 export const conflicts = feed.conflicts
 export const questionByNumber = (number: number) =>
   feed.changes.find((c) => c.qa.number === number)?.qa

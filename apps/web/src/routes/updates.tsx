@@ -15,6 +15,7 @@ import {
   Timer,
   X,
 } from 'lucide-react'
+import { Coverage, CoverageHint } from '@/components/coverage'
 import { ManualNav } from '@/components/manual-nav'
 import { Button } from '@/components/ui/button'
 import { books, compact, sourceQA } from '@/lib/library'
@@ -349,12 +350,14 @@ function Updates() {
             </div>
           ))}
         </dl>
+        {scope === 'all' && <Coverage />}
         <div className="news-grid">
           <div className="news-log">
             <div className="news-controls">
               <div className="news-search">
                 <Search />
                 <input
+                  id="qa-search"
                   type="search"
                   aria-label="搜索更新"
                   placeholder="搜索答疑编号、条款或关键词"
@@ -375,6 +378,7 @@ function Updates() {
                 ))}
               </div>
             </div>
+            {exactNumber && <CoverageHint number={Number(q.slice(1))} />}
             <Timeline history={false} items={visible.filter((i) => !archive(i))} />
             <Timeline
               history

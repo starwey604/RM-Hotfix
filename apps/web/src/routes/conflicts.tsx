@@ -113,7 +113,7 @@ function Conflicts() {
           <b>共 {count('open') + count('resolved')} 组</b>
           <span>待澄清 {count('open')}</span>
           <span>已澄清 {count('resolved')}</span>
-          <span>另有 {count('possible')} 组待辨析</span>
+          {count('possible') > 0 && <span>另有 {count('possible')} 组待辨析</span>}
         </div>
         {cases.map((c) => (
           <section className="news-box comparison" id={c.id} key={c.id}>

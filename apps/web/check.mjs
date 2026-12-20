@@ -11,6 +11,16 @@ const stats = JSON.parse(read('data/stats.json'))
 assert(read('conflicts.html').includes('发射机构还在工作台上时'))
 assert(!read('2027/rmuc/rules/R45.html').includes('href="/conflicts#launcher-on-workbench"'))
 assert(read('stats.html').includes('统计分析'))
+for (const path of ['updates.html', 'stats.html']) assert(read(path).includes('收录说明'))
+assert(!read('conflicts.html').includes('hangar-inspection'))
+assert.equal(index.coverage.published, index.changes.length)
+assert.equal(
+  index.coverage.total,
+  index.coverage.published +
+    index.coverage.pending.length +
+    index.coverage.skipped.length +
+    index.coverage.unreviewed.length,
+)
 assert.equal(stats.views.all.totals.question, index.changes.length)
 assert(read('updates.html').includes('更新动态'))
 assert.equal(updates.feeds.length, 6)
@@ -106,6 +116,15 @@ try {
   await p.waitForURL('**/stats')
   await p.locator('.stat-bars').waitFor()
   await shot('stats')
+  const coverage = p.locator('.qa-coverage')
+  await coverage.locator('summary').click()
+  const coverageText = await coverage.innerText()
+  assert(coverageText.includes('最大编号为 #' + index.coverage.last))
+  if (index.coverage.partial.length) {
+    assert(coverageText.includes(index.coverage.partial.length + ' 条仍有部分问点待补证'))
+  }
+  await shot('coverage')
+  await coverage.locator('summary').click()
   await p.locator('.conflict-metric').click()
   await p.waitForURL('**/conflicts')
   const issue = p.locator('#launcher-on-workbench')
@@ -212,6 +231,17 @@ try {
   )
   await scope.selectOption('all')
   const newsSearch = p.getByRole('searchbox')
+  for (const [group, status] of [
+    ['pending', '整题待补证'],
+    ['skipped', '已跳过'],
+    ['partial', '已收录部分问点'],
+  ]) {
+    const [n] = index.coverage[group]
+    if (!n) continue
+    await newsSearch.fill('#' + n)
+    await p.locator('.qa-coverage-hint').filter({ hasText: status }).waitFor()
+    assert.equal(await p.locator('.news-entry').count(), group === 'partial' ? 1 : 0)
+  }
   await newsSearch.fill('#5')
   assert.equal(await p.locator('.news-entry').count(), 1)
   await p.locator('.news-links a').first().click()
@@ -232,6 +262,8 @@ try {
   await open('/updates')
   await p.setViewportSize({ width: 390, height: 844 })
   await shot('updates-mobile')
+  await coverage.locator('summary').click()
+  await shot('coverage-mobile')
   assert(await p.evaluate(() => document.documentElement.scrollWidth <= 390))
   await p.getByRole('link', { name: '订阅 RSS' }).click()
   await p.waitForURL('**/updates#subscriptions')
