@@ -109,6 +109,7 @@ function Answer({ message, live, close }: { message: AskMessage; live: boolean; 
           )
         })}
       </div>
+      {text && <p className="ask-attribution">AI 生成，仅供参考</p>}
       {!live && !data?.done && <div className="ask-warn">回答已中断，内容可能不完整。</div>}
       {data?.done && (!valid.length || nums.length !== valid.length) && (
         <div className="ask-warn">
@@ -295,6 +296,7 @@ export default function Ask({ request, close }: { request: Request | null; close
                 <p>
                   {season} 赛季 · {pdf} 本手册、{posts} 篇技术评审、{coverage.published} 条官方答疑
                 </p>
+                {!key && <p>查资料无需密钥，使用 AI 回答需配置自己的 DeepSeek 密钥。</p>}
               </div>
             ) : (
               messages.map((m, i) =>
@@ -420,7 +422,7 @@ export default function Ask({ request, close }: { request: Request | null; close
                   <option>RMUC</option>
                   <option>RMUL</option>
                 </select>
-                <span>DeepSeek Flash · 深度思考</span>
+                <span>{busy ? '关闭面板将停止生成' : 'DeepSeek Flash · 深度思考'}</span>
                 {busy ? (
                   <button aria-label="停止回答" className="ask-send" onClick={() => void stop()}>
                     <Square />
@@ -438,13 +440,10 @@ export default function Ask({ request, close }: { request: Request | null; close
                 )}
               </div>
             </div>
-            <div className="ask-disclaimer">
-              {busy
-                ? '关闭面板将停止生成'
-                : key
-                  ? 'AI 回答仅供参考，请核对官方原文'
-                  : '查资料无需密钥，使用 AI 回答需配置自己的 DeepSeek 密钥'}
-            </div>
+            <p className="ask-disclaimer">
+              AI 生成内容仅供参考，可能存在错误或遗漏。具体规则及判罚以 RoboMaster
+              赛事组委会官方发布及解释为准。
+            </p>
           </div>
         </Dialog.Popup>
       </Dialog.Portal>
