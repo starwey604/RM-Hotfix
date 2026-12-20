@@ -1,4 +1,4 @@
-"""Prepare reviewable, source-linked reading notes from published v3 units."""
+"""Prepare reviewable, source-linked reading notes from published units."""
 
 import argparse
 import hashlib
@@ -30,8 +30,6 @@ def packets(books, index):
     }
     groups = defaultdict(dict)
     for c in index["changes"]:
-        if c["schema_version"] != 3:
-            continue
         for u in c["units"]:
             t = u["primary_target"]
             key = t["book"] + "-" + t["block"]
@@ -104,7 +102,7 @@ def generate(packet):
 
 
 def validate(packet, draft):
-    schema = Path(__file__).resolve().parents[1] / "schemas/supplement-v1.schema.json"
+    schema = Path(__file__).resolve().parents[1] / "schemas/supplement.schema.json"
     try:
         Draft202012Validator(json.loads(schema.read_bytes())).validate(draft)
     except ValidationError as exc:

@@ -8,7 +8,7 @@ from pathlib import Path
 
 from jsonschema import Draft202012Validator, ValidationError
 
-SCHEMA = Path(__file__).resolve().parents[1] / "schemas/event-v1.schema.json"
+SCHEMA = Path(__file__).resolve().parents[1] / "schemas/event.schema.json"
 SILENT = {"baseline", "qa.backfill", "annotation.corrected"}
 
 
@@ -190,7 +190,6 @@ def pending(
         revision = old["revision"] + 1 if old else 1
         additions.append(
             {
-                "schema_version": 1,
                 "season": season,
                 "source": key,
                 "revision": revision,

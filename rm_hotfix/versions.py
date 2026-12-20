@@ -103,7 +103,6 @@ def replay(report, old, new, snapshot):
         change = changes.setdefault(
             q["id"],
             {
-                "schema_version": 3,
                 "id": "qa-" + q["id"],
                 "qa": qa,
                 "qa_sha256": digest(q["question"] + "\n" + q["answer"]),
@@ -219,7 +218,7 @@ def build_versions(check=False, qa_path=None):
     if not check:
         write_json(
             ROOT / "data/assets/versions/index.json",
-            {"schema_version": 1, "pairs": pairs},
+            {"pairs": pairs},
         )
     return pairs
 

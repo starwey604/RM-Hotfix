@@ -6,7 +6,7 @@ from pathlib import Path
 
 from jsonschema import Draft202012Validator, ValidationError
 
-SCHEMA = Path(__file__).resolve().parents[1] / "schemas/effects-v1.schema.json"
+SCHEMA = Path(__file__).resolve().parents[1] / "schemas/effects.schema.json"
 
 
 def sources(events):

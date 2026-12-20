@@ -203,7 +203,6 @@ def timeline(data, books, index, pairs=()):
             item.update(units=[], title=f"答疑 #{item['number']}（已撤回）")
     items.sort(key=lambda i: i["day"], reverse=True)
     return {
-        "schema_version": 1,
         "season": season,
         "tracking_since": min(e["published_at"] for e in events),
         "feeds": [

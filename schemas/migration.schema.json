@@ -4,16 +4,12 @@
   "type": "object",
   "additionalProperties": false,
   "required": [
-    "schema_version",
     "season",
     "from",
     "to",
     "units"
   ],
   "properties": {
-    "schema_version": {
-      "const": 1
-    },
     "season": {
       "type": "integer"
     },

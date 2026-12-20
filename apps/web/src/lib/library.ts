@@ -12,14 +12,8 @@ interface Unit {
 type Change = {
   event: string
   qa: { id: string; number: number; question: string; answer: string; created_at: string }
-} & (
-  | { schema_version: 1; kind: Unit['kind']; targets: Target[] }
-  | {
-      schema_version: 2
-      units: (Omit<Unit, 'primary_target' | 'related_targets'> & { targets: Target[] })[]
-    }
-  | { schema_version: 3; units: Unit[] }
-)
+  units: Unit[]
+}
 export interface Supplement {
   tone: 'info' | 'condition' | 'risk'
   text: string
@@ -127,22 +121,6 @@ export const all: Hit[] = books.flatMap((book) =>
 )
 export const compact = (s: string) => s.toLowerCase().replace(/\s/g, '')
 export const blockName = (b: Block) => [b.type === 'rule' ? b.label : '', b.text].join(' ').trim()
-// Legacy records attached a note at every target. Keep those placements on old indexes.
-function publishedUnits(change: Change): Unit[] {
-  if (change.schema_version === 3) return change.units
-  const legacy =
-    change.schema_version === 2
-      ? change.units
-      : [{ id: 'u1', kind: change.kind, targets: change.targets, answer: change.qa.answer }]
-  return legacy.flatMap(({ targets, ...unit }) =>
-    targets.map((primary_target) => ({
-      ...unit,
-      primary_target,
-      related_targets: [],
-    })),
-  )
-}
-
 const hits = new Map(all.map((hit) => [hit.book.code + ':' + hit.block.id, hit]))
 function relatedHit(target: Target) {
   const hit = hits.get(target.book + ':' + target.block)
@@ -151,7 +129,7 @@ function relatedHit(target: Target) {
 }
 
 export const annotations = feed.changes.flatMap((change) =>
-  publishedUnits(change).map((unit) => ({
+  change.units.map((unit) => ({
     qa: change.qa,
     event: change.event,
     unit,

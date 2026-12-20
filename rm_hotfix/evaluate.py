@@ -4,7 +4,7 @@ import argparse
 from collections import Counter
 from pathlib import Path
 
-from .agent_units import fragments
+from .agent import fragments
 from .layout import allowed_books
 from .publish import load_books, read, validate_change
 

@@ -224,7 +224,6 @@ def compile_book(path):
     )
     version = "V" + date.replace("-", ".")
     return {
-        "schema_version": 1,
         "id": f"{season}-{code}-{version}-{digest}",
         "season": season,
         "code": code,

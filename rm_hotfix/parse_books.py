@@ -466,7 +466,6 @@ def parse(code, m, raw, *, season=2027, contents=None, charts=CHARTS):
         a["label"] for a in raw["starts"]
     ]
     return {
-        "schema_version": 1,
         "id": book_id,
         "season": season,
         "code": code,
@@ -480,7 +479,7 @@ def parse(code, m, raw, *, season=2027, contents=None, charts=CHARTS):
 
 
 def main():
-    validator = Draft202012Validator(load(ROOT / "schemas/book-v1.schema.json"))
+    validator = Draft202012Validator(load(ROOT / "schemas/book.schema.json"))
     OUT.mkdir(parents=True, exist_ok=True)
     for code in ("RMUCA", "RMULA"):
         book = compile_book(ROOT / "data/bbs/2027" / f"{code}.json")

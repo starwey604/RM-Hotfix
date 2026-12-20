@@ -50,7 +50,7 @@ class ConflictTests(unittest.TestCase):
 
     def project(self, *cases):
         (self.data / "conflicts/2027.json").write_text(
-            json.dumps({"schema_version": 1, "season": 2027, "cases": cases})
+            json.dumps({"season": 2027, "cases": cases})
         )
         return project_conflicts(self.data, self.books, self.updates, self.events)
 

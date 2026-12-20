@@ -29,13 +29,19 @@ export interface LocationProps {
   focus?: string
   qaNumber?: number
 }
-const storageKey = 'rm-hotfix:bookmarks:v1'
+const storageKey = 'rm-hotfix:bookmarks'
+const legacyKey = 'rm-hotfix:bookmarks:v1'
 
 function useBookmarks(id: string) {
   const [marks, setMarks] = useState<string[]>([])
   const [storageError, setError] = useState(false)
   useEffect(() => {
     try {
+      const legacy = localStorage.getItem(legacyKey)
+      if (legacy !== null && localStorage.getItem(storageKey) === null) {
+        localStorage.setItem(storageKey, legacy)
+        localStorage.removeItem(legacyKey)
+      }
       const saved = JSON.parse(localStorage.getItem(storageKey) ?? '[]')
       if (Array.isArray(saved)) setMarks(saved)
     } catch {

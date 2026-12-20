@@ -41,7 +41,6 @@ class TestMigration(unittest.TestCase):
         }
         answer = "禁止离场。赛后例外。"
         self.change = {
-            "schema_version": 3,
             "id": "qa-101",
             "status": "published",
             "event": "RMUC",
@@ -82,9 +81,7 @@ class TestMigration(unittest.TestCase):
         )
         reviewed = plan(self.old, self.new, [self.change], report)
         (draft,) = drafts(reviewed, [self.change])
-        Draft202012Validator(load(ROOT / "schemas/change-v3.schema.json")).validate(
-            draft
-        )
+        Draft202012Validator(load(ROOT / "schemas/change.schema.json")).validate(draft)
         (u,) = draft["units"]
         self.assertEqual(
             (draft["status"], u["status"], u["start"], u["answer"]),

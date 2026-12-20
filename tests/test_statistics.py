@@ -83,7 +83,6 @@ class StatisticsTests(unittest.TestCase):
             ],
         }
         self.ledger = {
-            "schema_version": 1,
             "season": 2027,
             "effects": [self.effect],
             "excluded": [],

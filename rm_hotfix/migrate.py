@@ -91,7 +91,7 @@ def validate_case(row, old, new):
 
 
 def validate_report(report, old, new):
-    schema = load(ROOT / "schemas/migration-v1.schema.json")
+    schema = load(ROOT / "schemas/migration.schema.json")
     try:
         Draft202012Validator(schema).validate(report)
     except ValidationError as exc:
@@ -129,7 +129,6 @@ def plan(old, new, changes, reviewed=None, *, comparisons=None):
         positions[code] = mapping(book, new[code], rows)
     season = next(iter(old.values()))["season"]
     report = {
-        "schema_version": 1,
         "season": season,
         "from": {c: b["source"]["md5"] for c, b in old.items()},
         "to": {c: b["source"]["md5"] for c, b in new.items()},
@@ -139,7 +138,7 @@ def plan(old, new, changes, reviewed=None, *, comparisons=None):
     if reviewed is not None:
         validate_report(reviewed, old, new)
         approved = {(r["qa_id"], r["unit"]): r for r in reviewed["units"]}
-    validator = Draft202012Validator(load(ROOT / "schemas/change-v3.schema.json"))
+    validator = Draft202012Validator(load(ROOT / "schemas/change.schema.json"))
     for change in changes:
         if change["status"] != "published":
             continue
@@ -195,7 +194,7 @@ def plan(old, new, changes, reviewed=None, *, comparisons=None):
                 if len({(r["book"], r["block"]) for r in proposed}) != len(proposed):
                     proposed = []
                     unchanged = False
-                # A v3 primary/related list alone cannot prove all global dependencies.
+                # A primary/related list alone cannot prove all global dependencies.
                 same_set = report["from"] == report["to"]
                 state = "supplemental" if same_set else "unresolved"
                 reason = (

@@ -170,7 +170,6 @@ def statistics(data, books, updates):
         )
     rows.sort(key=lambda r: (r["day"] or "", r["id"]), reverse=True)
     return {
-        "schema_version": 1,
         "season": season,
         "tracking_since": datetime.fromisoformat(updates["tracking_since"])
         .astimezone(CST)

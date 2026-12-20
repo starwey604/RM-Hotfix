@@ -20,7 +20,7 @@ class TriageTests(unittest.TestCase):
         cls.books, cls.blocks = agent.load_books()
 
     def setUp(self):
-        qa = agent.read(agent.ROOT / "tests/fixtures/qa-v1.json")["qa"]
+        qa = agent.read(agent.ROOT / "tests/fixtures/qa-760.json")["qa"]
         self.record = dict(
             qa,
             question="终端能否通信？",
@@ -34,7 +34,7 @@ class TriageTests(unittest.TestCase):
         self.opts = self.lib.shortlist(self.record, "RMUC", limit=18)
         self.case = {
             "number": 760,
-            "qa_sha256": agent.change_header(self.record, 3)["qa_sha256"],
+            "qa_sha256": agent.change_header(self.record)["qa_sha256"],
             "units": [
                 {
                     "start": 1,

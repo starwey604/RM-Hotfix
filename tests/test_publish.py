@@ -17,9 +17,7 @@ class PublicationTests(unittest.TestCase):
         self.path.parent.mkdir(parents=True)
         self.change = {
             "id": self.path.stem,
-            "schema_version": 1,
             "status": "published",
-            "kind": "clarification",
             "event": "RMUC",
             "qa": {
                 "id": "808089643",
@@ -29,12 +27,22 @@ class PublicationTests(unittest.TestCase):
                 "answer": "A",
             },
             "qa_sha256": hashlib.sha256(b"Q\nA").hexdigest(),
-            "targets": [
+            "units": [
                 {
-                    "book": "RMUC",
-                    "block": "R31",
-                    "base_pdf_md5": BASE["RMUC"],
-                    "target_sha256": hashlib.sha256(b"original").hexdigest(),
+                    "id": "u1",
+                    "status": "published",
+                    "kind": "clarification",
+                    "focus": "测试",
+                    "answer": "A",
+                    "start": 0,
+                    "evidence": "A",
+                    "primary_target": {
+                        "book": "RMUC",
+                        "block": "R31",
+                        "base_pdf_md5": BASE["RMUC"],
+                        "target_sha256": hashlib.sha256(b"original").hexdigest(),
+                    },
+                    "related_targets": [],
                 }
             ],
         }
@@ -63,7 +71,7 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(self.compile()["changes"], [])
 
     def test_missing_block(self):
-        self.change["targets"][0]["block"] = "R999"
+        self.change["units"][0]["primary_target"]["block"] = "R999"
         with self.assertRaisesRegex(ValueError, "目标缺失"):
             self.compile()
 
@@ -83,30 +91,21 @@ class PublicationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Additional properties"):
             self.compile()
 
-    def v2(self):
-        self.change["schema_version"] = 2
-        unit = {
-            "id": "u1",
-            "kind": self.change.pop("kind"),
-            "focus": "测试",
-            "answer": "A",
-            "start": 0,
-            "evidence": "A",
-            "status": "published",
-            "targets": self.change.pop("targets"),
-        }
+    def with_review(self):
+        unit = self.change["units"][0]
         review = unit | {
             "id": "u2",
             "kind": "review",
-            "targets": [],
             "evidence": "",
             "status": "draft",
+            "primary_target": None,
+            "related_targets": [],
         }
-        self.change["units"] = [unit, review]
+        self.change["units"].append(review)
         return unit, review
 
     def test_units_filter_before_export(self):
-        unit, review = self.v2()
+        unit, review = self.with_review()
         self.assertEqual(self.compile()["changes"][0]["units"], [unit])
         review["status"] = "published"
         with self.assertRaises(ValueError):
@@ -119,7 +118,7 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(self.compile()["changes"], [])
 
     def test_units_reject_invalid_location_and_duplicates(self):
-        unit, _ = self.v2()
+        unit, _ = self.with_review()
         for field, value in (
             ("start", 1),
             ("evidence", "B"),
@@ -131,26 +130,15 @@ class PublicationTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 self.compile()
             unit[field] = old
-        unit["targets"][0]["block"] = "R99"
+        unit["primary_target"]["block"] = "R99"
         with self.assertRaisesRegex(ValueError, "目标缺失"):
             self.compile()
         unit["status"] = "withdrawn"
         self.assertEqual(self.compile()["changes"], [])
 
-    def v3(self):
-        unit, review = self.v2()
-        self.change["schema_version"] = 3
-        for item in (unit, review):
-            targets = item.pop("targets")
-            item.update(
-                primary_target=targets[0] if targets else None, related_targets=[]
-            )
-        return unit, review
-
-    def test_v3_primary_required_for_publication(self):
-        unit, review = self.v3()
+    def test_primary_required_for_publication(self):
+        unit, review = self.with_review()
         index = self.compile()
-        self.assertEqual(index["schema_version"], 3)
         self.assertEqual(index["changes"][0]["units"], [unit])
         review["primary_target"] = unit["primary_target"]
         with self.assertRaises(ValueError):
@@ -160,8 +148,8 @@ class PublicationTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.compile()
 
-    def test_v3_related_targets_validated(self):
-        unit, review = self.v3()
+    def test_related_targets_validated(self):
+        unit, review = self.with_review()
         primary = unit["primary_target"]
         for other, error in [
             (primary, "重复"),

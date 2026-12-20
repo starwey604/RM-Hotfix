@@ -6,8 +6,8 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from rm_hotfix import fetch_bbs, fetch_manuals
-from rm_hotfix.agent_tools import Library
 from rm_hotfix.layout import allowed_books
+from rm_hotfix.retrieval import Library
 from rm_hotfix.updates import location
 
 ROOT = Path(__file__).resolve().parents[1]

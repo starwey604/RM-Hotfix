@@ -1,9 +1,4 @@
 {
-  "schema_version": 1,
-  "id": "qa-808089643",
-  "status": "published",
-  "event": "RMUC",
-  "kind": "clarification",
   "qa": {
     "id": "808089643",
     "number": 760,
@@ -11,13 +6,10 @@
     "question": "组委会您好：\n规则手册28页“操作间内所有自定义终端均可以互相有线连接并通信”，对于自定义终端之间的数据收发方式有要求吗？是否允许使用交换机？通信协议后续会更新相关协议吗？\n感谢回答！",
     "answer": "自定义终端之间的相互通信没有要求和限制，可以使用任意满足规范的硬件或中转设备，只要和官方RJ45接口的通信满足通信协议即可。"
   },
-  "qa_sha256": "2e2963086a4ab5a3446296982b7cde6a4cdea52685bfcd1950da6ec766f88ac8",
-  "targets": [
-    {
-      "book": "RMUC",
-      "block": "p29.b10",
-      "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
-      "target_sha256": "2be8a9adc42ca012dad1d413702114198b34baf342fa27baefbd8e47f93bae88"
-    }
-  ]
+  "target": {
+    "book": "RMUC",
+    "block": "p29.b10",
+    "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+    "target_sha256": "2be8a9adc42ca012dad1d413702114198b34baf342fa27baefbd8e47f93bae88"
+  }
 }

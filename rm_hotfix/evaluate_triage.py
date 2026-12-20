@@ -5,7 +5,7 @@ import csv
 from collections import Counter
 from pathlib import Path
 
-from .agent_units import fragments
+from .agent import fragments
 from .evaluate import by_span, match, validate_reference
 from .publish import load_books, read, validate_change
 from .triage import coverage, direct_reason, needs_vote, prioritize, vote_options

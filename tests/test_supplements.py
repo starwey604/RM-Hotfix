@@ -41,7 +41,6 @@ class SupplementTests(unittest.TestCase):
         self.index = {
             "changes": [
                 {
-                    "schema_version": 3,
                     "id": "qa-42",
                     "event": "RMUC",
                     "qa_sha256": "b" * 64,

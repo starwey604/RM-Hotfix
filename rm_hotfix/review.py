@@ -34,7 +34,7 @@ def checkpoint(path, identity, call):
 
 
 def packet(first, second, vote=None):
-    """Keep the proposed v3 change separate from comparison evidence."""
+    """Keep the proposed change separate from comparison evidence."""
     if "visual" in first:
         # All image proposals go directly to human review. A text-only vote cannot see the evidence.
         result = dict(first, priority="focus", signals=[], reasons=[])
@@ -87,11 +87,11 @@ def review_one(record, library, books, blocks, directory, *, image_dir=None):
             "reasons": [("缺少正文" if missing else "无可用静态图片") + "，未请求模型"],
             "usage": {},
             "change": None,
-            "qa": agent.change_header(record, 3)["qa"],
+            "qa": agent.change_header(record)["qa"],
         }
     options = library.shortlist(record, agent.event_for(record), limit=18)
     identity = {
-        "qa": agent.change_header(record, 3),
+        "qa": agent.change_header(record),
         "source": record["source"],
         "model": agent.MODEL,
         "thinking": "high",

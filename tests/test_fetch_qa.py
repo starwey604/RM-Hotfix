@@ -38,7 +38,7 @@ class TestQA(unittest.TestCase):
     def test_snapshot_schema(self):
         from jsonschema import Draft202012Validator
 
-        schema = Path(__file__).resolve().parents[1] / "schemas/qa-v1.schema.json"
+        schema = Path(__file__).resolve().parents[1] / "schemas/qa.schema.json"
         validator = Draft202012Validator(json.loads(schema.read_bytes()))
         snapshot = {
             "title": "示例",

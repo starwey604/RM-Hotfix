@@ -25,7 +25,7 @@ def write_json(path, value):
 def prepare(manifest, render=True):
     catalog = load(manifest)
     season = catalog["season"]
-    validator = Draft202012Validator(load(ROOT / "schemas/book-v1.schema.json"))
+    validator = Draft202012Validator(load(ROOT / "schemas/book.schema.json"))
     for m in catalog["manuals"]:
         pdf = manifest.parent / m["file"]
         if not verified(pdf, m):

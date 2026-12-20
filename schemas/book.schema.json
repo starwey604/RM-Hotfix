@@ -1,0 +1,375 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RM Hotfix document",
+  "type": "object",
+  "required": [
+    "id",
+    "season",
+    "code",
+    "version",
+    "title",
+    "source",
+    "sections",
+    "pages",
+    "rules"
+  ],
+  "properties": {
+    "season": {
+      "type": "integer"
+    },
+    "id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "code": {
+      "enum": [
+        "RMUC",
+        "RMUL",
+        "RMU",
+        "RMUP",
+        "RMUCP",
+        "RMULP",
+        "RMUCA",
+        "RMULA"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "md5",
+        "file",
+        "url",
+        "date",
+        "page"
+      ],
+      "properties": {
+        "kind": {
+          "const": "bbs"
+        },
+        "md5": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{32}$"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "file": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string"
+        },
+        "page": {
+          "type": "string"
+        }
+      }
+    },
+    "rules": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[RS][0-9]+$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "section",
+          "page",
+          "body",
+          "penalty",
+          "blocks"
+        ],
+        "properties": {
+          "section": {
+            "type": "string"
+          },
+          "page": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "body": {
+            "type": "string",
+            "minLength": 1
+          },
+          "penalty": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "blocks": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/section"
+      }
+    },
+    "pages": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/page"
+      }
+    }
+  },
+  "$defs": {
+    "rect": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "number"
+      }
+    },
+    "section": {
+      "type": "object",
+      "required": [
+        "id",
+        "parent",
+        "level",
+        "title",
+        "page",
+        "bbox"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "parent": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "title": {
+          "type": "string"
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "bbox": {
+          "$ref": "#/$defs/rect"
+        }
+      }
+    },
+    "page": {
+      "type": "object",
+      "required": [
+        "pdf_page",
+        "printed_page",
+        "width",
+        "height",
+        "blocks",
+        "image"
+      ],
+      "properties": {
+        "post_id": {
+          "type": "string",
+          "pattern": "^[0-9]+$"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "pdf_page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "printed_page": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "width": {
+          "type": "number"
+        },
+        "height": {
+          "type": "number"
+        },
+        "image": {
+          "type": "string"
+        },
+        "blocks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/block"
+          }
+        }
+      }
+    },
+    "block": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "text",
+        "section",
+        "bbox",
+        "runs",
+        "sha256"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "section": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rule": {
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "cover",
+            "back",
+            "contents",
+            "heading",
+            "paragraph",
+            "item",
+            "rule",
+            "penalty",
+            "note",
+            "example",
+            "table",
+            "figure",
+            "caption",
+            "formula",
+            "legend"
+          ]
+        },
+        "text": {
+          "type": "string"
+        },
+        "bbox": {
+          "$ref": "#/$defs/rect"
+        },
+        "runs": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "label": {
+          "type": "string"
+        },
+        "facsimile": {
+          "type": "boolean"
+        },
+        "continues": {
+          "type": "string"
+        },
+        "rows": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/cell"
+            }
+          }
+        },
+        "columns": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "table"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "rows",
+              "columns"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "rule"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "label",
+              "rule"
+            ]
+          }
+        }
+      ]
+    },
+    "cell": {
+      "type": "object",
+      "required": [
+        "text",
+        "bbox",
+        "col",
+        "rowspan",
+        "colspan"
+      ],
+      "properties": {
+        "header": {
+          "type": "boolean"
+        },
+        "col": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "text": {
+          "type": "string"
+        },
+        "bbox": {
+          "$ref": "#/$defs/rect"
+        },
+        "colspan": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "rowspan": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    }
+  }
+}

@@ -25,7 +25,7 @@ def record(number):
 
 
 def packet(row):
-    change = agent.change_header(row, 3)
+    change = agent.change_header(row)
     change.update(
         status="draft",
         units=[
@@ -111,7 +111,7 @@ class BackfillTests(unittest.TestCase):
             data = root / "data"
             snapshot = {"url": review.SOURCE, "records": [record(1)]}
             review.save(data / "qa/latest.json", snapshot)
-            review.save(root / "schemas/change-v3.schema.json", {})
+            review.save(root / "schemas/change.schema.json", {})
             argv = ["backfill", "--through", "1", "--batch", "demo"]
             with (
                 patch.object(review, "ROOT", root),

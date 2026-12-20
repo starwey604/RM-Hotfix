@@ -7,7 +7,7 @@ from jsonschema import Draft202012Validator, ValidationError
 
 from .updates import location
 
-SCHEMA = Path(__file__).resolve().parents[1] / "schemas/conflicts-v1.schema.json"
+SCHEMA = Path(__file__).resolve().parents[1] / "schemas/conflicts.schema.json"
 
 
 def project_conflicts(data, books, updates, events):

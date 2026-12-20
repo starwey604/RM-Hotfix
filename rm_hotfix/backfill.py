@@ -77,7 +77,7 @@ def load_packet(path, record, blocks, validator):
 def prepare(rows, directory, reuse, blocks):
     """Validate all cache hits before allowing any paid requests."""
     validator = Draft202012Validator(
-        review.read(review.ROOT / "schemas/change-v3.schema.json")
+        review.read(review.ROOT / "schemas/change.schema.json")
     )
     packets, pending = {}, []
     for row in rows:
