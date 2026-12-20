@@ -1,0 +1,134 @@
+# 部署
+
+站点是纯静态构建，部署在 Cloudflare Workers。每日采集是可选的私有任务，运行在 Google Cloud Run。两者互不依赖：公开仓库的 CI 不接触任何模型或采集凭据。
+
+## Cloudflare Workers
+
+推送到 `main`（或手动运行工作流）后，[GitHub Actions](../.github/workflows/deploy-worker.yml) 依次执行：重建手册、Python 测试、发布校验、前端构建与浏览器测试、Wrangler 打包检查，最后部署。部署任务串行执行；若提交已不是 `main` 的最新提交，则跳过部署。
+
+### 首次配置
+
+1. 在 Cloudflare 控制台确认目标域名（本项目为 `rmhotfix.tech`）已托管且状态为 Active，复制账户的 Account ID。
+2. [Wrangler 配置](../apps/web/wrangler.jsonc)指定 Worker 名 `rm-hotfix`，通过 Custom Domain 绑定根域名，Cloudflare 自动创建 DNS 记录并签发证书。默认的 `workers.dev` 地址已关闭。
+3. 在 Account API Tokens 用 **Edit Cloudflare Workers** 模板创建令牌，限定到目标账户，并确认对该域名有 **Workers Routes** 写入权限。
+4. 在 GitHub 仓库配置变量和密钥：
+
+   ```sh
+   repo=starwey604/RM-Hotfix
+   gh variable set RM_HOTFIX_SITE_URL -R "$repo" --body 'https://rmhotfix.tech'
+   gh secret set CLOUDFLARE_ACCOUNT_ID -R "$repo"
+   gh secret set CLOUDFLARE_API_TOKEN -R "$repo"
+   ```
+
+`RM_HOTFIX_SITE_URL` 用于生成 RSS 中的绝对链接。更换域名时，同时修改该变量和 `wrangler.jsonc` 的 `routes`。
+
+### 发布与排查
+
+```sh
+gh run list -R "$repo" --workflow deploy-worker.yml --limit 3
+gh workflow run deploy-worker.yml -R "$repo" --ref main   # 只改了变量或密钥时手动重新发布
+```
+
+需要回滚时，在 `main` 上 `git revert` 有问题的提交并推送。
+
+### 本地复现构建
+
+构建环境需要 Git LFS、Python 3.12、Poppler、Node.js 26、pnpm 12 和 Chromium。构建不重新抓取规则或答疑，同一提交得到同样的产物。
+
+```sh
+git lfs pull
+git lfs fsck --objects --pointers HEAD
+python -m pip install -r requirements.txt -c requirements-vectors.txt Pillow
+RM_HOTFIX_SITE_URL=https://rmhotfix.tech python -m rm_hotfix.build
+python -m unittest
+python -m rm_hotfix.publish --check
+pnpm --dir apps/web install --frozen-lockfile
+pnpm --dir apps/web build
+pnpm --dir apps/web test --layout   # --layout 另在禁用 JavaScript 的浏览器中逐页检查排版
+cd apps/web && npx --yes wrangler@4.176.0 deploy --dry-run
+```
+
+前端以 `data/assets/` 为静态资源根目录，构建期预渲染首页、更新动态、统计、全部印刷页、技术评审原帖和编号条款。修改发布数据后必须重新构建前端，单独替换线上 JSON 不会更新预渲染的正文。Worker 用 Static Assets 托管 `dist/client/`，无扩展名的请求映射到对应 HTML，例如 `/2027/rmuc/rules/R31` 对应 `2027/rmuc/rules/R31.html`。
+
+### 答疑附图跳转
+
+轻流原图需要临时签名，因此站点不保存附图。`pnpm build` 把[跳转逻辑](../apps/web/qa-redirect.mjs)和附图登记表写入 `dist/client/_worker.js`，只处理 `/qa-image/*`。Worker 按页读取公开公示（每页 50 条，短暂缓存），核对轻流 ID、公示编号、问答摘要、附件位置、路径摘要、域名和有效期后返回 302，浏览器直接从轻流下载图片。Worker 不下载、存储或转发原图。
+
+纯静态环境没有跳转服务，阅读器会改为显示公示链接。公示重排、原图被修改或轻流限流时同样回退。
+
+## Cloud Run 每日采集
+
+[每日任务](../rm_hotfix/daily.py)每天北京时间 09:00 抓取公示，对新增和变化的答疑生成复核单，写入私有 Cloud Storage 桶。它没有仓库写权限，不会提交或部署。
+
+### 维护者每天看什么
+
+```sh
+export PROJECT_ID=你的项目ID
+deploy/cloud-run/fetch.sh               # 下载当天产物到 .cache/review/cloud-YYYY-MM-DD/
+deploy/cloud-run/fetch.sh 2026-12-20    # 指定日期
+```
+
+- `run.json`：新增、编辑、本次未见、重点和常规题号等统计。
+- `summary.txt`：Codex 根据 `run.json` 写的中文摘要，数字以 JSON 为准。
+- `review.md`、`queue.json`、`cases/`、`snapshot.json`：有变化时生成，复核方法见[维护手册](maintaining.md#人工复核)。
+
+下载不会覆盖已有的 `decisions.md`。本次未见的答疑须人工核实，不会自动撤回。
+
+### 运行方式
+
+- 以轻流 ID 为键，比较问题、答复、赛项、来源和附件的摘要；公示编号重排不触发模型。每天处理全部新增和编辑，没有题数上限，运行时限两小时。
+- 每题完成即保存缓存，整批写完才推进进度；中断后重新触发会复用已完成的题。
+- 镜像固定当前手册和技术评审快照。换版后需按[维护手册](maintaining.md#切换到新版本)更新数据，再重建镜像并更新进度文件中的 `books`。
+- 初次部署时，从已确认的快照生成 `2027/progress.json`（`books=rm_hotfix.layout.BASE`，`seen=rm_hotfix.daily.fingerprints(基线记录)`），用 `gcloud storage cp --if-generation-match=0` 写入一次。
+
+### 凭据与隔离
+
+- DeepSeek 密钥存于 Secret Manager 的 `rmh-deepseek`。
+- 摘要由 Codex CLI 生成，登录会话存于 `rmh-codex`。在可信设备用独立的 `CODEX_HOME` 执行 `codex -c 'cli_auth_credentials_store="file"' login`，再用 `gcloud secrets versions add rmh-codex --data-file="$CODEX_HOME/auth.json"` 保存，之后不要在本机继续使用该会话。每次执行时会话写入权限 0600 的临时文件，刷新后写回新的 Secret 版本。
+- Codex 使用[任务说明](../deploy/cloud-run/instructions.md)，只接收数值统计；工作目录为空，禁用 shell、插件、子代理和网页搜索。原问答、草稿和 DeepSeek 密钥不进入提示词。
+- 用 Cloud Storage 对象前提条件实现独占锁，防止两次执行同时使用会话；异常退出超过三小时后锁可被接管。
+- 这套登录流程只能用在维护者控制的私有环境，不要交给公开仓库的 CI 或未经审核的代码。
+
+验证会话（会消耗 Codex 额度，不抓取公示、不调用 DeepSeek）：
+
+```sh
+gcloud run jobs execute rmh-daily --project="$PROJECT_ID" --region=us-central1 --args=--check-model --wait
+```
+
+### 部署
+
+需要启用 Cloud Run、Artifact Registry、Secret Manager、Cloud Storage、IAM 和 Cloud Scheduler。
+
+| 资源 | 配置 |
+| --- | --- |
+| 私有桶 `${PROJECT_ID}-private` | 统一桶级权限，禁止公开访问 |
+| 运行身份 `rmh-run` | 桶的 objectUser；两个 Secret 的 secretAccessor；`rmh-codex` 的 secretVersionAdder |
+| 调度身份 `rmh-clock` | 目标 Job 的 run.invoker |
+
+本地准备好解析后的手册 JSON、校验过的 BGE 编码器和索引，安装 Docker 和 uv，把 `CODEX_BINARY` 指向 Linux x86_64 的 Codex CLI，然后运行 `deploy/cloud-run/build.sh`。审查镜像后推送到私有仓库，按摘要部署：
+
+```sh
+export REGION=us-central1
+gcloud run jobs deploy rmh-daily --project="$PROJECT_ID" --region="$REGION" \
+  --image="$IMAGE_BY_DIGEST" --service-account="rmh-run@$PROJECT_ID.iam.gserviceaccount.com" \
+  --set-env-vars="PROJECT_ID=$PROJECT_ID,BUCKET=$PROJECT_ID-private" \
+  --cpu=2 --memory=4Gi --tasks=1 --parallelism=1 --max-retries=0 --task-timeout=7200s
+gcloud run jobs add-iam-policy-binding rmh-daily --project="$PROJECT_ID" --region="$REGION" \
+  --member="serviceAccount:rmh-clock@$PROJECT_ID.iam.gserviceaccount.com" --role=roles/run.invoker
+gcloud scheduler jobs create http rmh-morning --project="$PROJECT_ID" --location="$REGION" \
+  --schedule="0 9 * * *" --time-zone=Asia/Shanghai --http-method=POST \
+  --uri="https://run.googleapis.com/v2/projects/$PROJECT_ID/locations/$REGION/jobs/rmh-daily:run" \
+  --oauth-service-account-email="rmh-clock@$PROJECT_ID.iam.gserviceaccount.com" \
+  --headers="Content-Type=application/json" --message-body='{}' --max-retry-attempts=0
+```
+
+常用操作：
+
+```sh
+gcloud run jobs executions list --job=rmh-daily --project="$PROJECT_ID" --region=us-central1 --limit=5
+gcloud scheduler jobs run rmh-morning --project="$PROJECT_ID" --location=us-central1
+gcloud scheduler jobs pause rmh-morning --project="$PROJECT_ID" --location=us-central1
+gcloud scheduler jobs resume rmh-morning --project="$PROJECT_ID" --location=us-central1
+```
+
+更换镜像时先暂停调度并备份 `2027/progress.json`，只更新其中的 `books`，保留 `seen` 和交接进度，试跑通过后恢复调度。

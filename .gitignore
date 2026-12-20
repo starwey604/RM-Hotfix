@@ -20,7 +20,7 @@ __pycache__/
 /data/manuals/*/latest.json
 /data/manuals/*/index-*.json
 
-# Existing local experiments, separate from the future frontend
+# Local experiments
 /prototype/
 /reader/
 node_modules/

@@ -1,0 +1,42 @@
+name: 核实答疑
+description: 为「本站待核实」或已收录的答疑提供官方依据
+title: "核实答疑 #"
+body:
+  - type: input
+    id: number
+    attributes:
+      label: 公示编号
+      placeholder: "184"
+    validations:
+      required: true
+  - type: dropdown
+    id: competition
+    attributes:
+      label: 赛项
+      options:
+        - RMUC 超级对抗赛
+        - RMUL 高校联盟赛
+        - 两者通用
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 官方来源
+      description: 手册名称与版本、印刷页码或条号；技术评审给出帖子链接
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: 可核对的原文或图号
+    validations:
+      required: true
+  - type: textarea
+    id: conclusion
+    attributes:
+      label: 建议结论与仍需确认的问题
+      description: 只核实了部分问点时，写明哪些仍有疑问
+  - type: markdown
+    attributes:
+      value: 请区分提问者的假设和官方结论。不要粘贴个人信息、带签名的图片链接或密钥。
