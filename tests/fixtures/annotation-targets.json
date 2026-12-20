@@ -1,0 +1,22 @@
+[
+  {
+    "qa_number": 760,
+    "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+    "target_sha256": "2be8a9adc42ca012dad1d413702114198b34baf342fa27baefbd8e47f93bae88"
+  },
+  {
+    "qa_number": 580,
+    "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+    "target_sha256": "a790b6e93054aaf165ed5bb1577fe0215b5274703b526632a2c65fe61afa0689"
+  },
+  {
+    "qa_number": 655,
+    "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+    "target_sha256": "3b5fce302ec834f1c25f90c89c27b074ade32842d206461c97fb3b43f2f25394"
+  },
+  {
+    "qa_number": 485,
+    "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+    "target_sha256": "3b5fce302ec834f1c25f90c89c27b074ade32842d206461c97fb3b43f2f25394"
+  }
+]

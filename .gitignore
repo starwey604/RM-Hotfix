@@ -1,0 +1,24 @@
+# Python, local tools and credentials
+__pycache__/
+*.py[cod]
+.venv/
+.cache/
+.ruff_cache/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# Reproducible outputs and changing snapshots
+/data/books/
+/data/assets/
+/data/qa/
+/data/manuals/*/latest.json
+/data/manuals/*/index-*.json
+
+# Existing local experiments, separate from the future frontend
+/prototype/
+/reader/
+node_modules/
+dist/
