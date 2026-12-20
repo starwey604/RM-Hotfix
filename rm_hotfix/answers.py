@@ -86,6 +86,66 @@ def doubts(data, index, qa_path=None):
     return result
 
 
+def pending_reviews(data, index, qa_path=None):
+    """Only publish curated fields for whole questions awaiting site review."""
+    rows = load(data, "pending", index["season"])
+    if sorted(r["number"] for r in rows) != index["coverage"]["pending"]:
+        raise ValueError("本站待核实条目与收录清单不一致")
+    originals = (
+        {q["id"]: q for q in json.loads(qa_path.read_bytes())["records"]}
+        if qa_path
+        else {}
+    )
+    fields = {
+        "number",
+        "id",
+        "created_at",
+        "competition",
+        "book",
+        "title",
+        "topic",
+        "need",
+        "question",
+        "answer",
+        "excerpt",
+        "qa_sha256",
+    }
+    events = {"RMUC": "超级对抗赛", "RMUL": "高校联盟赛"}
+    ids = set()
+    for item in rows:
+        n = item["number"]
+        if (
+            set(item) != fields
+            or item["id"] in ids
+            or item["competition"] not in events
+            or item["book"] not in {None, "RMU", "RMUP"}
+            or type(item["excerpt"]) is not bool
+            or any(
+                not isinstance(item[k], str) or not item[k].strip()
+                for k in fields - {"number", "book", "excerpt"}
+            )
+            or not re.fullmatch("[0-9a-f]{64}", item["qa_sha256"])
+        ):
+            raise ValueError(f"本站待核实字段有误 #{n}")
+        ids.add(item["id"])
+        source = originals.get(item["id"]) if qa_path else item
+        if qa_path and (
+            not source
+            or not source["competition"].startswith(events[item["competition"]])
+            or any(source[k] != item[k] for k in ("number", "answer", "created_at"))
+            or item["question"] not in source["question"]
+            or item["excerpt"] != (item["question"] != source["question"])
+        ):
+            raise ValueError(f"本站待核实原文有变化 #{n}")
+        if qa_path or not item["excerpt"]:
+            digest = hashlib.sha256(
+                (source["question"] + "\n" + source["answer"]).encode()
+            ).hexdigest()
+            if item["qa_sha256"] != digest:
+                raise ValueError(f"本站待核实摘要不匹配 #{n}")
+    return rows
+
+
 def diagrams(data, index, questions, qa_path=None):
     """Bind each image to its reviewed role, attachment position and question revision."""
     qa = {c["qa"]["number"]: c["qa"] for c in index["changes"]} | {

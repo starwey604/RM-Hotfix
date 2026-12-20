@@ -9,7 +9,6 @@ import {
   FilePenLine,
   History,
   LibraryBig,
-  MessagesSquare,
   MessageCircleQuestion,
   MessageSquareText,
   ScrollText,
@@ -46,7 +45,7 @@ type Row = {
 type Rank = { name: string; book: Code; heading: string; href: string; ids: string[] }
 type View = {
   doubts: number
-  mixed: number
+  pending_reviews: number
   conflicts: { total: number; open: number; resolved: number; possible: number }
   totals: Partial<Record<Kind, number>>
   weeks: { day: string; ids: string[] }[]
@@ -382,36 +381,25 @@ function Dashboard({ scope }: { scope: Scope }) {
           )
         })}
         <a
+          className="anomaly-metric"
           href={scope === 'all' ? '/conflicts' : '/conflicts?scope=' + scope}
-          className="conflict-metric"
-        >
-          <span>
-            <MessagesSquare />
-            冲突答复 <ArrowUpRight />
-          </span>
-          <strong>
-            {view.conflicts.total}
-            <small>组</small>
-          </strong>
-          <small>
-            {view.conflicts.open} 待澄清 · {view.conflicts.resolved} 已澄清
-          </small>
-        </a>
-        <a
-          className="conflict-metric doubt-metric"
-          href={(scope === 'all' ? '/conflicts' : '/conflicts?scope=' + scope) + '#doubts'}
         >
           <span>
             <MessageCircleQuestion />
-            疑惑答复 <ArrowUpRight />
+            异常答疑
+            <ArrowUpRight />
           </span>
-          <strong>
-            {view.doubts}
-            <small>条</small>
-          </strong>
-          <small>
-            {view.doubts - view.mixed} 整题 · {view.mixed} 部分问点
-          </small>
+          <span className="anomaly-counts">
+            <span>
+              <b>{view.pending_reviews}</b>待核实
+            </span>
+            <span>
+              <b>{view.doubts}</b>疑惑
+            </span>
+            <span>
+              <b>{view.conflicts.total}</b>冲突组
+            </span>
+          </span>
         </a>
       </div>
       {scope === 'all' && <Coverage />}

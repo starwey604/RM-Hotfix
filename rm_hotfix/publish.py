@@ -7,7 +7,7 @@ from pathlib import Path
 
 from jsonschema import Draft202012Validator, ValidationError
 
-from .answers import diagrams, doubts
+from .answers import diagrams, doubts, pending_reviews
 from .conflicts import conflict_links
 from .coverage import coverage
 from .fetch_qa import SOURCE, atomic_write
@@ -148,10 +148,15 @@ def publish(check=False, qa_path=None):
     updates, feeds = artifacts(DATA, books, index, pairs)
     stats = statistics(DATA, books, updates)
     stats["doubts"] = questions
+    stats["pending_reviews"] = pending_reviews(DATA, index, qa_path)
     for scope, view in stats["views"].items():
         selected = [
             q for q in questions if scope in {"all", q["competition"], q["book"]}
         ]
+        view["pending_reviews"] = sum(
+            scope in {"all", q["competition"], q["book"]}
+            for q in stats["pending_reviews"]
+        )
         view["doubts"] = len(selected)
         view["mixed"] = sum(q["reason"] == "partial" for q in selected)
     index["conflicts"] = conflict_links(stats["conflicts"], index["supplements"])

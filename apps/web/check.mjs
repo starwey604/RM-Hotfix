@@ -13,6 +13,11 @@ assert(!read('2027/rmuc/rules/R45.html').includes('href="/conflicts#launcher-on-
 assert(read('stats.html').includes('统计分析'))
 for (const path of ['updates.html', 'stats.html']) assert(read(path).includes('收录说明'))
 assert(!read('conflicts.html').includes('hangar-inspection'))
+assert.equal(stats.views.all.pending_reviews, index.coverage.pending.length)
+assert.deepEqual(
+  stats.pending_reviews.map((x) => x.number).sort((a, b) => a - b),
+  index.coverage.pending,
+)
 assert.equal(stats.views.all.doubts, stats.doubts.length)
 assert.equal(stats.views.all.doubts - stats.views.all.mixed, index.coverage.doubtful.length)
 assert.deepEqual(JSON.parse(read('_routes.json')).include, ['/qa-image/*'])
@@ -135,16 +140,48 @@ try {
   await p.locator('.stat-bars').waitFor()
   await shot('stats')
   const coverage = p.locator('.qa-coverage')
-  await coverage.locator('summary').click()
-  const coverageText = await coverage.innerText()
-  assert(coverageText.includes('最大编号为 #' + index.coverage.last))
-  if (index.coverage.partial.length) {
-    assert(coverageText.includes(index.coverage.partial.length + ' 条仍有部分问点待补证'))
+  const checkCoverage = async () => {
+    assert.equal(await coverage.locator('summary').count(), 0)
+    assert.equal(
+      (await coverage.textContent()).replace(/\s/g, ''),
+      '官方公示' + index.coverage.total + '条，本站收录' + index.coverage.published + '条收录说明',
+    )
+    const guide = await coverage.getByRole('link', { name: '收录说明' }).getAttribute('href')
+    assert.equal(
+      decodeURI(guide),
+      'https://github.com/starwey604/RM-Hotfix/blob/main/README.md#收录说明',
+    )
   }
-  await shot('coverage')
-  await coverage.locator('summary').click()
-  await p.locator('.conflict-metric').first().click()
+  await checkCoverage()
+  await p.locator('.anomaly-metric').click()
   await p.waitForURL('**/conflicts')
+  const reviews = p.locator('.review-list article')
+  const selectGroup = async (name) => p.locator('.answer-nav').getByRole('link', { name }).click()
+  assert.equal(await reviews.count(), index.coverage.pending.length)
+  await p.locator('.review-invite').waitFor()
+  assert.match(await p.locator('.review-invite a').getAttribute('href'), /CONTRIBUTING.md$/)
+  if (stats.pending_reviews.length) {
+    const item = stats.pending_reviews[0]
+    const row = p.locator('#qa-' + item.number)
+    await row.locator('summary').click()
+    assert.equal(await row.locator('blockquote').textContent(), item.answer)
+    const url = new URL(await row.locator('.review-actions > a').getAttribute('href'))
+    assert.equal(url.host, 'github.com')
+    assert.equal(
+      url.searchParams.get('filename'),
+      'contributions/' + index.season + '/qa-' + item.number + '.md',
+    )
+    await row.locator('summary').click()
+  }
+  await shot('pending')
+  await p.setViewportSize({ width: 390, height: 844 })
+  await p.locator('#tab-pending b').waitFor()
+  await shot('pending-mobile')
+  assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
+  await p.setViewportSize({ width: 1440, height: 930 })
+  await selectGroup(/冲突答复/)
+  await p.waitForURL('**/conflicts#conflicts')
+  await p.locator('.review-invite').waitFor({ state: 'hidden' })
   const issue = p.locator('#launcher-on-workbench')
   await issue.waitFor()
   assert.equal(await issue.locator('.comparison-answer').count(), 2)
@@ -159,8 +196,9 @@ try {
   await shot('conflicts-mobile')
   assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
   await p.setViewportSize({ width: 1440, height: 930 })
-  await p.getByRole('link', { name: /疑惑答复/ }).click()
+  await selectGroup(/疑惑答复/)
   await p.waitForURL('**/conflicts#doubts')
+  await issue.waitFor({ state: 'hidden' })
   assert.equal(await p.locator('.doubt-list article').count(), stats.views.all.doubts)
   assert.equal(await p.locator('#qa-634 blockquote').count(), 0)
   assert.match(await p.locator('#qa-634').innerText(), /正文为空/)
@@ -178,12 +216,28 @@ try {
   assert.equal(await p.locator('.qa-lightbox a').getAttribute('href'), '/qa-image/102-answer-1')
   await p.keyboard.press('Escape')
   await p.locator('.qa-lightbox').waitFor({ state: 'hidden' })
-  await open('/conflicts?scope=RMUL')
+  await open('/conflicts?scope=RMUL#doubts')
+  assert.equal(await reviews.count(), stats.views.RMUL.pending_reviews)
+  await p.locator('#tab-doubts[aria-current]').waitFor()
   assert.equal(await p.locator('.doubt-list article').count(), stats.views.RMUL.doubts)
   assert.equal(
     await p.locator('.comparison').count(),
     stats.views.RMUL.conflicts.total + stats.views.RMUL.conflicts.possible,
   )
+  await p.getByRole('combobox').selectOption('RMUP')
+  await p.waitForURL('**/conflicts?scope=RMUP#doubts')
+  await p.locator('#tab-doubts[aria-current]').waitFor()
+  await selectGroup(/本站待核实/)
+  if (!stats.views.RMUP.pending_reviews) await p.locator('.review-empty').waitFor()
+  const excerpt = stats.pending_reviews.find((d) => d.excerpt)
+  if (excerpt) {
+    const selector = '#qa-' + excerpt.number
+    await open('/conflicts' + selector)
+    await p.locator('#tab-pending[aria-current]').waitFor()
+    await p.locator(selector + ' summary').click()
+    assert.match(await p.locator(selector + ' .review-source').innerText(), /原问节选/)
+    assert(!read('conflicts.html').includes('feishu.cn'))
+  }
   await open('/2027/specs/rules/S130')
   await p.locator('[data-block="S130"] .conflict-link[href$="#launcher-on-workbench"]').click()
   await p.waitForURL('**/conflicts#launcher-on-workbench')
@@ -280,6 +334,12 @@ try {
     if (!n) continue
     await newsSearch.fill('#' + n)
     await p.locator('.qa-coverage-hint').filter({ hasText: status }).waitFor()
+    if (['pending', 'doubtful'].includes(group)) {
+      assert.equal(
+        await p.locator('.qa-coverage-hint a').getAttribute('href'),
+        '/conflicts#qa-' + n,
+      )
+    }
     assert.equal(await p.locator('.news-entry').count(), group === 'partial' ? 1 : 0)
   }
   await newsSearch.fill('#5')
@@ -302,7 +362,7 @@ try {
   await open('/updates')
   await p.setViewportSize({ width: 390, height: 844 })
   await shot('updates-mobile')
-  await coverage.locator('summary').click()
+  await checkCoverage()
   await shot('coverage-mobile')
   assert(await p.evaluate(() => document.documentElement.scrollWidth <= 390))
   await p.getByRole('link', { name: '订阅 RSS' }).click()

@@ -1,6 +1,8 @@
+import { useLayoutEffect, useSyncExternalStore } from 'react'
+import { contributionGuide, reviewProposal } from '@/lib/repository'
 import { QAImages } from '@/components/qa-images'
 import { createFileRoute, useHydrated } from '@tanstack/react-router'
-import { ArrowUpRight, ChartColumn } from 'lucide-react'
+import { ArrowUpRight, ChartColumn, GitPullRequest, BookOpen } from 'lucide-react'
 import { ManualNav } from '@/components/manual-nav'
 import { codes, manuals, type Code } from '@/lib/catalog'
 import { conflictLabels, questionByNumber, sourceQA } from '@/lib/library'
@@ -35,8 +37,40 @@ type Doubt = {
   question: string
   answer: string
 }
-const { season, conflicts, doubts }: { season: number; conflicts: Dispute[]; doubts: Doubt[] } =
-  JSON.parse(raw)
+type Pending = Omit<Doubt, 'reason' | 'excerpt'> & {
+  title: string
+  topic: string
+  need: string
+  excerpt: boolean
+}
+const {
+  season,
+  conflicts,
+  doubts,
+  pending_reviews: pending,
+}: {
+  season: number
+  conflicts: Dispute[]
+  doubts: Doubt[]
+  pending_reviews: Pending[]
+} = JSON.parse(raw)
+
+function watchHash(update: () => void) {
+  window.addEventListener('hashchange', update)
+  return () => window.removeEventListener('hashchange', update)
+}
+
+function groupFor(hash: string) {
+  if (
+    hash === 'doubts' ||
+    hash === 'whole' ||
+    hash === 'mixed' ||
+    doubts.some((d) => hash === 'qa-' + d.number)
+  )
+    return 'doubts'
+  if (hash === 'conflicts' || conflicts.some((c) => hash === c.id)) return 'conflicts'
+  return 'pending'
+}
 
 export const Route = createFileRoute('/conflicts')({
   validateSearch: (s: Record<string, unknown>) => ({ scope: codes.find((c) => c === s.scope) }),
@@ -46,10 +80,10 @@ export const Route = createFileRoute('/conflicts')({
       { rel: 'stylesheet', href: style },
     ],
     meta: [
-      { title: '冲突答复与疑惑答复 · RM Hotfix' },
+      { title: '异常答疑 · RM Hotfix' },
       {
         name: 'description',
-        content: '对照冲突答复，查阅官方未理解、要求补充材料或正文为空的疑惑答复。',
+        content: '查看本站待核实的问题、疑惑答复和冲突答复，向 GitHub 提交核实依据。',
       },
     ],
   }),
@@ -84,10 +118,83 @@ function Answer({ item, resolution = false }: { item: Evidence; resolution?: boo
   )
 }
 
+function PendingReviews({ items }: { items: Pending[] }) {
+  return (
+    <>
+      <div className="review-invite">
+        <GitPullRequest aria-hidden="true" />
+        <div>
+          <strong>帮忙核实一条答疑</strong>
+          <p>
+            这些答疑已有官方回复，本站仍需核对依据。选一条，附上手册版本、条款或图号，在 GitHub 提交
+            PR。
+          </p>
+        </div>
+        <a href={contributionGuide} target="_blank" rel="noreferrer">
+          <BookOpen />
+          贡献指南
+          <ArrowUpRight />
+        </a>
+      </div>
+      <div className="news-box review-list">
+        {items.map((d) => (
+          <article key={d.number} id={'qa-' + d.number}>
+            <div className="source-line">
+              <a href={'#qa-' + d.number}>#{d.number}</a>
+              <b>{d.topic}</b>
+              <span>
+                {d.competition} · {d.created_at.slice(0, 10)}
+              </span>
+            </div>
+            <h2>{d.title}</h2>
+            <p>{d.need}</p>
+            <div className="review-actions">
+              <details>
+                <summary>查看原问与答复</summary>
+                <div className="review-source">
+                  <p>
+                    {d.excerpt && <strong>原问节选　</strong>}
+                    {d.question}
+                  </p>
+                  <blockquote>{d.answer}</blockquote>
+                  <a href={sourceQA} target="_blank" rel="noreferrer">
+                    在官方公示中查找 #{d.number} ↗
+                  </a>
+                </div>
+              </details>
+              <a
+                href={reviewProposal(season, d.number)}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={'为 #' + d.number + ' 在 GitHub 提交 PR'}
+              >
+                <GitPullRequest />
+                提交 PR
+              </a>
+            </div>
+          </article>
+        ))}
+        {!items.length && <p className="review-empty">当前范围暂无待核实答疑。</p>}
+      </div>
+    </>
+  )
+}
+
 function Conflicts() {
   const hydrated = useHydrated()
   const search = Route.useSearch()
   const scope = hydrated ? search.scope : undefined
+  const hash = useSyncExternalStore(
+    watchHash,
+    () => window.location.hash.slice(1),
+    () => '',
+  )
+  const group = groupFor(hash)
+  useLayoutEffect(() => {
+    if (!hydrated || !hash) return
+    document.getElementById(hash)?.scrollIntoView({ block: 'start' })
+  }, [hydrated, hash, scope])
+  const reviews = pending.filter((d) => !scope || d.competition === scope || d.book === scope)
   const uncertain = doubts.filter((d) => !scope || d.competition === scope || d.book === scope)
   const empty = uncertain.filter((d) => d.reason === 'empty').length
   const mixed = uncertain.filter((d) => d.reason === 'partial').length
@@ -105,7 +212,7 @@ function Conflicts() {
       <main>
         <div className="news-heading">
           <h1>
-            答复对照 <span>{season} 赛季</span>
+            异常答疑 <span>{season} 赛季</span>
           </h1>
           <select
             aria-label="筛选赛项与手册"
@@ -113,7 +220,8 @@ function Conflicts() {
             onChange={(e) =>
               window.location.assign(
                 (e.target.value === 'all' ? '/conflicts' : '/conflicts?scope=' + e.target.value) +
-                  window.location.hash,
+                  '#' +
+                  group,
               )
             }
           >
@@ -125,106 +233,131 @@ function Conflicts() {
             ))}
           </select>
         </div>
-        <nav className="answer-nav" aria-label="答复分类">
-          <a href="#conflicts">
-            冲突答复 <b>{count('open') + count('resolved')} 组</b>
-          </a>
-          <a href="#doubts">
-            疑惑答复 <b>{uncertain.length} 条</b>
-          </a>
+        <nav className="answer-nav" aria-label="异常答疑分类">
+          {[
+            ['pending', '本站待核实', reviews.length + ' 条'],
+            ['doubts', '疑惑答复', uncertain.length + ' 条'],
+            ['conflicts', '冲突答复', count('open') + count('resolved') + ' 组'],
+          ].map(([id, title, total]) => (
+            <a
+              key={id}
+              href={'#' + id}
+              id={'tab-' + id}
+              aria-current={id === group ? 'page' : undefined}
+            >
+              {title}
+              <b>{total}</b>
+            </a>
+          ))}
         </nav>
-        <h2 className="answer-heading" id="conflicts">
-          冲突答复
-        </h2>
-        <p className="comparison-intro">
-          同一争议点只计一组。已澄清的保留历史，待辨析的单独列出。问点由本站整理，引文来自
-          <a href={sourceQA}>官方答疑</a>。日期为提问创建日。
-        </p>
-        <div className="comparison-summary">
-          <b>共 {count('open') + count('resolved')} 组</b>
-          <span>待澄清 {count('open')}</span>
-          <span>已澄清 {count('resolved')}</span>
-          {count('possible') > 0 && <span>另有 {count('possible')} 组待辨析</span>}
-        </div>
-        {cases.map((c) => (
-          <section className="news-box comparison" id={c.id} key={c.id}>
-            <h2>
-              <span data-status={c.status}>{conflictLabels[c.status]}</span>
-              <a href={'#' + c.id}>{c.title}</a>
-            </h2>
-            <p>{c.note}</p>
-            <div className="comparison-grid">
-              {c.sources.map((s) => (
-                <Answer key={s.number} item={s} />
-              ))}
-            </div>
-            {c.resolution && <Answer item={c.resolution} resolution />}
-          </section>
-        ))}
-        {!cases.length && <p>当前范围暂无登记记录。</p>}
-        <h2 className="answer-heading" id="doubts">
-          疑惑答复
-        </h2>
-        <p className="comparison-intro">
-          收录公示中答复正文为空，或组委会明确表示未理解、需要补充材料的答疑。部分问点有疑惑时，其他已明确的问点仍计入手册。本站自行判断证据不足的答疑另计。
-        </p>
-        <div className="comparison-summary">
-          <b>共 {uncertain.length} 条</b>
-          <span>整题需补充 {uncertain.length - empty - mixed}</span>
-          <span>答复正文为空 {empty}</span>
-          <a href="#mixed">部分问点 {mixed} ↓</a>
-          <a href={sourceQA}>官方公示 ↗</a>
-        </div>
-        {[false, true].map((partial) => (
-          <section key={String(partial)} id={partial ? 'mixed' : 'whole'}>
-            <h3>
-              {partial ? '部分问点需补充' : '整题未明确'} ·{' '}
-              {partial ? mixed : uncertain.length - mixed}
-            </h3>
-            <div className="news-box doubt-list">
-              {uncertain
-                .filter((d) => (d.reason === 'partial') === partial)
-                .map((d) => (
-                  <article id={'qa-' + d.number} key={d.number}>
-                    <div className="source-line">
-                      <a href={'#qa-' + d.number}>#{d.number}</a>
-                      <b>
-                        {d.reason === 'empty'
-                          ? '答复正文为空'
-                          : partial
-                            ? '部分问点需补充'
-                            : '未理解或需补充'}
-                      </b>
-                      <span>
-                        {d.competition} · {d.created_at.slice(0, 10)}
-                      </span>
-                    </div>
-                    {d.excerpt ? (
-                      <>
-                        <blockquote>{d.excerpt}</blockquote>
-                        <details>
-                          <summary>查看完整问答</summary>
-                          <p>{d.question}</p>
-                          <blockquote>{d.answer}</blockquote>
-                        </details>
-                      </>
-                    ) : (
-                      <p>{d.question}</p>
-                    )}
-                    <QAImages number={d.number} />
-                    {partial ? null : d.reason === 'empty' ? (
-                      <p className="empty-reply">本次公示快照中未见答复正文。</p>
-                    ) : (
-                      <blockquote>{d.answer}</blockquote>
-                    )}
-                  </article>
+        <section
+          className="answer-group"
+          id="pending"
+          aria-labelledby="tab-pending"
+          hidden={hydrated && group !== 'pending'}
+        >
+          <PendingReviews items={reviews} />
+        </section>
+        <section
+          className="answer-group"
+          id="conflicts"
+          aria-labelledby="tab-conflicts"
+          hidden={hydrated && group !== 'conflicts'}
+        >
+          <p className="comparison-intro">
+            同一争议点只计一组。已澄清的保留历史，待辨析的单独列出。问点由本站整理，引文来自
+            <a href={sourceQA}>官方答疑</a>。日期为提问创建日。
+          </p>
+          <div className="comparison-summary">
+            <b>共 {count('open') + count('resolved')} 组</b>
+            <span>待澄清 {count('open')}</span>
+            <span>已澄清 {count('resolved')}</span>
+            {count('possible') > 0 && <span>另有 {count('possible')} 组待辨析</span>}
+          </div>
+          {cases.map((c) => (
+            <section className="news-box comparison" id={c.id} key={c.id}>
+              <h2>
+                <span data-status={c.status}>{conflictLabels[c.status]}</span>
+                <a href={'#' + c.id}>{c.title}</a>
+              </h2>
+              <p>{c.note}</p>
+              <div className="comparison-grid">
+                {c.sources.map((s) => (
+                  <Answer key={s.number} item={s} />
                 ))}
-              {!(partial ? mixed : uncertain.length - mixed) && (
-                <article>当前范围暂无登记记录。</article>
-              )}
-            </div>
-          </section>
-        ))}
+              </div>
+              {c.resolution && <Answer item={c.resolution} resolution />}
+            </section>
+          ))}
+          {!cases.length && <p>当前范围暂无登记记录。</p>}
+        </section>
+        <section
+          className="answer-group"
+          id="doubts"
+          aria-labelledby="tab-doubts"
+          hidden={hydrated && group !== 'doubts'}
+        >
+          <p className="comparison-intro">
+            按官方答复原文区分整题和部分问点，可展开查看完整上下文。
+          </p>
+          <div className="comparison-summary">
+            <b>共 {uncertain.length} 条</b>
+            <span>整题需补充 {uncertain.length - empty - mixed}</span>
+            <span>答复正文为空 {empty}</span>
+            <a href="#mixed">部分问点 {mixed} ↓</a>
+            <a href={sourceQA}>官方公示 ↗</a>
+          </div>
+          {[false, true].map((partial) => (
+            <section key={String(partial)} id={partial ? 'mixed' : 'whole'}>
+              <h3>
+                {partial ? '部分问点需补充' : '整题未明确'} ·{' '}
+                {partial ? mixed : uncertain.length - mixed}
+              </h3>
+              <div className="news-box doubt-list">
+                {uncertain
+                  .filter((d) => (d.reason === 'partial') === partial)
+                  .map((d) => (
+                    <article id={'qa-' + d.number} key={d.number}>
+                      <div className="source-line">
+                        <a href={'#qa-' + d.number}>#{d.number}</a>
+                        <b>
+                          {d.reason === 'empty'
+                            ? '答复正文为空'
+                            : partial
+                              ? '部分问点需补充'
+                              : '未理解或需补充'}
+                        </b>
+                        <span>
+                          {d.competition} · {d.created_at.slice(0, 10)}
+                        </span>
+                      </div>
+                      {d.excerpt ? (
+                        <>
+                          <blockquote>{d.excerpt}</blockquote>
+                          <details>
+                            <summary>查看完整问答</summary>
+                            <p>{d.question}</p>
+                            <blockquote>{d.answer}</blockquote>
+                          </details>
+                        </>
+                      ) : (
+                        <p>{d.question}</p>
+                      )}
+                      <QAImages number={d.number} />
+                      {partial ? null : d.reason === 'empty' ? (
+                        <p className="empty-reply">本次公示快照中未见答复正文。</p>
+                      ) : (
+                        <blockquote>{d.answer}</blockquote>
+                      )}
+                    </article>
+                  ))}
+                {!(partial ? mixed : uncertain.length - mixed) && (
+                  <article>当前范围暂无登记记录。</article>
+                )}
+              </div>
+            </section>
+          ))}
+        </section>
       </main>
     </div>
   )

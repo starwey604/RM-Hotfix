@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from rm_hotfix.answers import diagrams, doubts, image_entry
+from rm_hotfix.answers import diagrams, doubts, image_entry, pending_reviews
 
 
 class AnswerTests(unittest.TestCase):
@@ -63,6 +63,44 @@ class AnswerTests(unittest.TestCase):
     def save(self, name, rows):
         (self.data / name).mkdir(exist_ok=True)
         (self.data / name / "2027.json").write_text(json.dumps(rows))
+
+    def test_pending_requires_only_reviewed_fields_and_same_snapshot(self):
+        source = self.empty | {
+            "competition": "超级对抗赛",
+            "answer": "有条件允许",
+            "question": "完整原问",
+        }
+        self.source.write_text(json.dumps({"records": [source]}))
+        item = {
+            **self.empty,
+            "question": "原问",
+            "answer": source["answer"],
+            "excerpt": True,
+            "topic": "术语",
+            "title": "核对原问",
+            "need": "请确认术语定义",
+            "qa_sha256": hashlib.sha256("完整原问\n有条件允许".encode()).hexdigest(),
+        }
+        item.pop("reason")
+        self.index["coverage"] = {"pending": [1]}
+        self.save("pending", [item])
+        self.assertEqual(pending_reviews(self.data, self.index, self.source), [item])
+        for edit in [
+            {"id": "12"},
+            {"question": "改写"},
+            {"answer": "允许"},
+            {"excerpt": False},
+            {"qa_sha256": "0" * 64},
+            {"team": "无关资料"},
+            {"number": 2},
+            {"need": ""},
+        ]:
+            self.save("pending", [item | edit])
+            with self.subTest(edit=edit), self.assertRaises(ValueError):
+                pending_reviews(self.data, self.index, self.source)
+        self.save("pending", [])
+        with self.assertRaises(ValueError):
+            pending_reviews(self.data, self.index)
 
     def test_whole_doubt_and_mixed_reference(self):
         items = doubts(self.data, self.index, self.source)

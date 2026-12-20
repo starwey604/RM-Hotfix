@@ -10,6 +10,7 @@ import {
   Copy,
   History,
   MessageSquareText,
+  MessageCircleQuestion,
   Rss,
   Search,
   Timer,
@@ -318,10 +319,19 @@ function Updates() {
           <h1>
             更新动态 <span>{updates.season} 赛季</span>
           </h1>
-          <a href="/stats" className="stats-link">
-            <ChartColumn />
-            统计分析
-          </a>
+          <div className="news-actions">
+            <a
+              href={scope === 'all' ? '/conflicts' : '/conflicts?scope=' + scope}
+              className="stats-link"
+            >
+              <MessageCircleQuestion />
+              异常答疑
+            </a>
+            <a href="/stats" className="stats-link">
+              <ChartColumn />
+              统计分析
+            </a>
+          </div>
           <select
             aria-label="筛选赛项与手册"
             value={scope}

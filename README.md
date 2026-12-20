@@ -4,6 +4,12 @@
 
 [服务器到前端的发布流程](docs/workflow.md) · [人工复核指南](docs/review.md) · [Cloud Run 每日任务](docs/cloud-run.md) · [实测结果](eval/2027/README.md) · [手册数据格式](docs/book-format.md) · [采集和更新](docs/collection.md) · [更新统计与换版设计](docs/updates.md) · [手册 Schema](schemas/book-v1.schema.json) · [答疑快照](schemas/qa-v1.schema.json) · [单元级注释](schemas/change-v3.schema.json)
 
+## 收录说明
+
+[官方公示](https://qingflow.com/appView/g79clgn1kk02/shareView/g79clh9dkk02)按快照实有条目计数。一个问点已收录就计一条，同题不重复计数。2026-12-20 公示 760 条，收录 645 条。其余 115 条包括整题疑惑 16 条、待官方明确 14 条、本站待核实 18 条和[已跳过 67 条](docs/skipped-sources.md)（如技术评审、报名流程或重复提交）。
+
+「异常答疑」集中展示本站待核实、疑惑答复（无正文或官方要求补充说明）和冲突答复。仅部分问点有疑惑的仍计入收录，冲突按争议点分组。在更新动态输入 `#编号` 可查收录状态，也可[提交核实依据](CONTRIBUTING.md)。
+
 ## 复核一批答疑
 
 DeepSeek 生成草稿和 Markdown 复核单，维护者对照手册逐题决定是否发布。已有批次时，直接打开 `.cache/review/<批次名>/review.md`，按[人工复核指南](docs/review.md)记录意见。指南末尾也有首次安装和三题试跑步骤。
@@ -48,8 +54,9 @@ pnpm --dir apps/web dev
 | --- | --- |
 | `/updates` | 更新动态、基础统计、历史答疑和 RSS 订阅 |
 | `/versions` | [2026 历史版本对比](docs/updates.md#第三阶段使用指南)、原页核对与答疑迁移样本 |
-| `/stats` | 每周动态、活动日历、答疑分布、变动排行、生效依据、冲突答复与疑惑答复 |
-| `/conflicts` | 并排对照答复、后续官方澄清和对应条款，支持按赛项和手册筛选 |
+| `/stats` | 每周动态、活动日历、答疑分布、变动排行、生效依据和异常答疑 |
+| `/conflicts` | 异常答疑，默认显示本站待核实条目，支持按赛项和手册筛选 |
+| `/conflicts#conflicts` | 冲突答复、后续澄清和对应条款 |
 | `/conflicts#doubts` | 疑惑答复，分整题和部分问点，可直达 `/conflicts#qa-634` |
 | `/2027/specs/rules/S145?qa=102` | 在阅读版补充或答疑栏查看轻流官方附图 |
 | `/rss.xml` | 全部新发布的更新，首次导入的历史问答不推送 |
@@ -85,7 +92,8 @@ pnpm --dir apps/web preview
 | `tests/` | 采集与全书完整性测试，含人工确认的答疑定位摘要 | 是 |
 | `docs/` | 数据格式、采集、版本迁移说明 | 是 |
 | `data/changes/2027/` | 经过校验的答疑关联，每条答疑一个 JSON | 是 |
-| `data/coverage/2027.json` | [答疑收录说明](docs/updates.md#答疑收录说明)，公示总数、采集时间和按状态归类的公示编号 | 是 |
+| `data/coverage/2027.json` | [收录说明](#收录说明)，公示总数、采集时间和按状态归类的公示编号 | 是 |
+| `data/pending/2027.json` | 待核实的公开问答与需要补充的依据 | 是 |
 | `data/doubts/2027.json` | [疑惑答复登记](docs/updates.md#疑惑答复)，整题原文及复合题引文 | 是 |
 | `data/diagrams/2027.json` | 经复核的附图来源、问点、说明和摘要 | 是 |
 | `data/conflicts/2027.json` | [冲突答复登记](docs/updates.md#冲突答复)，按争议点关联答疑版本和单元 | 是 |

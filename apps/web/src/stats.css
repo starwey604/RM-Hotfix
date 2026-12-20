@@ -457,76 +457,79 @@
     flex-wrap: wrap;
   }
 }
+
 .stat-metrics {
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(224px, 1.3fr);
   align-items: center;
 }
-.conflict-metric {
-  padding: 0 12px;
-  color: #644395;
+.anomaly-metric {
+  padding: 0 19px;
+  display: grid;
+  gap: 9px;
+  font-size: 13px;
+  color: #52647c;
 }
-.conflict-metric span {
+.anomaly-metric > span {
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: 13px;
 }
-.conflict-metric svg {
-  color: inherit;
+.anomaly-metric > span:first-child,
+.anomaly-metric svg {
+  color: var(--blue);
 }
-.conflict-metric strong {
-  display: block;
-  margin-top: 5px;
-  font: bold 30px/1.1 Arial;
-}
-.conflict-metric > small {
-  margin-left: 0;
-  font-size: 12px;
-}
-.conflict-metric:hover span {
+.anomaly-metric:hover > span:first-child {
   text-decoration: underline;
 }
-@media (max-width: 950px) {
-  .conflict-metric {
-    padding: 0 10px;
+.anomaly-counts {
+  justify-content: space-between;
+  white-space: nowrap;
+  min-height: 35px;
+  font-size: 12px;
+}
+.anomaly-counts b {
+  font: bold 20px Arial;
+  color: var(--ink);
+  margin-right: 3px;
+}
+@media (max-width: 910px) {
+  .stat-metrics {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    row-gap: 16px;
+  }
+  .stat-metrics button:nth-child(4) {
+    border: 0;
+  }
+  .anomaly-metric {
+    grid-column: 1/-1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 15px;
+    padding: 10px 0 0;
+    border-top: 1px solid var(--edge);
+  }
+  .anomaly-metric .anomaly-counts {
+    gap: 14px;
   }
 }
 @media (max-width: 690px) {
   .stat-metrics {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .conflict-metric {
-    grid-column: 1/-1;
-    display: flex;
-    gap: 8px;
-    align-items: center;
-    margin: 0 15px;
-    padding: 12px 0 0;
-    border-top: 1px solid var(--edge);
+  .anomaly-metric .anomaly-counts {
+    gap: 9px;
   }
-  .conflict-metric strong {
-    margin: 0;
-    font-size: 21px;
-  }
-  .conflict-metric > small {
-    margin-left: auto;
+  .anomaly-counts b {
+    font-size: 17px;
   }
 }
-
-.doubt-metric {
-  color: #885614;
-}
-@media (min-width: 691px) {
-  .doubt-metric {
-    border-left: 1px solid var(--edge);
+@media (max-width: 370px) {
+  .anomaly-metric {
+    flex-wrap: wrap;
+    gap: 0;
   }
-}
-@media (min-width: 691px) and (max-width: 940px) {
-  .stat-metrics {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    row-gap: 18px;
-  }
-  .stat-metrics button:nth-child(3) {
-    border: 0;
+  .anomaly-metric .anomaly-counts {
+    width: 100%;
   }
 }
