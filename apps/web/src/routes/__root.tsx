@@ -1,3 +1,4 @@
+import { AskProvider } from '@/ask/entry'
 import { HeadContent, Scripts, createRootRoute, Outlet } from '@tanstack/react-router'
 import icon from '@/logo.svg?inline'
 import css from '@/style.css?url'
@@ -20,7 +21,11 @@ export const Route = createRootRoute({
     ],
   }),
   shellComponent: Document,
-  component: Outlet,
+  component: () => (
+    <AskProvider>
+      <Outlet />
+    </AskProvider>
+  ),
   notFoundComponent: () => (
     <main className="m-auto p-12">
       找不到对应的手册或条款。

@@ -1047,7 +1047,7 @@ details[open] > summary .qa-preview {
   }
   header {
     display: grid;
-    grid-template-columns: auto 1fr auto auto auto;
+    grid-template-columns: auto 1fr auto auto auto auto;
     grid-template-rows: 50px 40px;
     gap: 0 8px;
     padding: 0 11px;
@@ -1424,5 +1424,67 @@ header > :not(.manual-rail) {
   .manual-rail a {
     font-size: 14px;
     padding-inline: 0;
+  }
+}
+.ask-entry {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  font-weight: 600;
+  color: var(--blue);
+  background: var(--pale);
+  padding: 7px 11px;
+  border-radius: 7px;
+  font-size: 13px;
+}
+.ask-entry:hover {
+  background: #d9e9ff;
+}
+.ask-entry svg {
+  width: 16px;
+}
+header .ask-entry {
+  margin-left: auto;
+}
+header .ask-entry + .updates-link {
+  margin-left: 0;
+}
+.found {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.found .ask-entry {
+  padding: 4px 6px;
+  font-size: 12px;
+}
+@media (max-width: 520px) {
+  #app .updates-link span {
+    display: none;
+  }
+  #app .updates-link {
+    padding: 6px;
+  }
+  #app header {
+    gap: 0 3px;
+    padding: 0 7px;
+  }
+  .ask-entry {
+    padding: 7px;
+    gap: 4px;
+  }
+}
+@media (max-width: 370px) {
+  #app .ask-entry svg,
+  .news .ask-entry svg {
+    display: none;
+  }
+  .news header {
+    padding: 0 7px;
+    gap: 0 4px;
+  }
+  .news .brand {
+    font-size: 16px;
   }
 }

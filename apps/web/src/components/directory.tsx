@@ -1,3 +1,4 @@
+import { AskButton } from '@/ask/entry'
 import { useMemo, useRef, useState, useLayoutEffect } from 'react'
 import { Link, useNavigate } from '@tanstack/react-router'
 import { BookOpen, ChevronRight, Search, X } from 'lucide-react'
@@ -138,7 +139,7 @@ export function Directory({
       </div>
       {query ? (
         <div className="found" aria-live="polite">
-          全文搜索 · {hits.length} 个结果
+          全文搜索 · {hits.length} 个结果 <AskButton query={query} close={close} />
         </div>
       ) : (
         <div className="tabs">

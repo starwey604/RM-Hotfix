@@ -1,3 +1,4 @@
+import { AskButton } from '@/ask/entry'
 import { Link } from '@tanstack/react-router'
 import { useLayoutEffect, useRef } from 'react'
 import icon from '@/logo.svg?inline'
@@ -102,6 +103,7 @@ export function ManualNav({ book, onSelect }: { book?: Book; onSelect?: () => vo
           )
         })}
       </nav>
+      <AskButton />
     </>
   )
 }

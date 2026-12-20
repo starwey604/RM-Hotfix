@@ -1,3 +1,4 @@
+import { checkAsk } from './check-ask.mjs'
 import assert from 'node:assert/strict'
 import { mkdirSync, readFileSync } from 'node:fs'
 import { preview } from 'vite'
@@ -559,6 +560,7 @@ try {
   }, images)
   assert.deepEqual(errors, [])
   console.log('阅读器交互及全部页图已验证')
+  await checkAsk(browser, url)
   if (process.argv.includes('--layout')) await checkLayout(browser)
 } finally {
   await browser?.close()

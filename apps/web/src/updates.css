@@ -375,7 +375,7 @@
 }
 @media (max-width: 690px) {
   .news header {
-    grid-template-columns: 1fr auto;
+    grid-template-columns: 1fr auto auto;
     height: 90px;
   }
   .news main {

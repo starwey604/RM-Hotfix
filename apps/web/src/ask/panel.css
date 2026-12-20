@@ -1,0 +1,368 @@
+.ask-shade {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  background: #13274366;
+}
+.ask-panel {
+  position: fixed;
+  z-index: 21;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(740px, 94vw);
+  height: min(720px, 90dvh);
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 20px 80px #08265033;
+  overflow: hidden;
+  outline: none;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr);
+  --gutter: 32px;
+}
+.ask-head,
+.ask-head h2,
+.ask-key,
+.ask-config > div,
+.ask-compose > div,
+.ask-hints button,
+.ask-source {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.ask-head {
+  padding: 13px 18px 13px 24px;
+  border-bottom: 1px solid var(--edge);
+}
+.ask-head h2 {
+  margin-right: auto;
+  font-size: 16px;
+  font-weight: 700;
+}
+.ask-head img {
+  width: 26px;
+}
+.ask-key {
+  color: var(--blue);
+  font-size: 13px;
+  border-radius: 6px;
+  padding: 7px 9px;
+  gap: 6px;
+}
+.ask-key svg,
+.ask-source svg,
+.ask-hints button svg {
+  width: 16px;
+}
+.ask-key:hover,
+.ask-key[aria-expanded='true'] {
+  background: var(--pale);
+}
+.ask-body {
+  padding: 20px var(--gutter);
+  overflow: auto;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+}
+.ask-start {
+  padding: clamp(10px, 6vh, 60px) 0 28px;
+}
+.ask-start h2 {
+  font-size: 27px;
+  letter-spacing: 0.02em;
+  color: var(--deep);
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+.ask-start p,
+.ask-hints > span {
+  color: var(--muted);
+}
+.ask-hints {
+  margin: 12px 0 4px;
+}
+.ask-hints p {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 9px;
+}
+.ask-hints button,
+.ask-source {
+  text-align: left;
+  width: 100%;
+  border-top: 1px solid var(--edge);
+  padding: 13px 1px;
+}
+.ask-hints button:hover,
+.ask-source:hover,
+.ask-cites .ask-source:hover {
+  color: var(--blue);
+}
+.ask-hints button svg,
+.ask-source svg:last-child {
+  margin-left: auto;
+  color: var(--blue);
+}
+.ask-source svg:first-child,
+.ask-source b {
+  color: var(--blue);
+}
+.ask-source span {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.ask-bottom {
+  padding: 10px var(--gutter) 13px;
+}
+.ask-compose {
+  border: 1px solid #bdcadc;
+  border-radius: 12px;
+  padding: 12px 13px;
+  background: white;
+}
+.ask-compose:focus-within {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px var(--pale);
+}
+.ask-compose textarea {
+  resize: none;
+  width: 100%;
+  display: block;
+  outline: 0;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.ask-compose > div {
+  margin-top: 10px;
+  gap: 14px;
+}
+.ask-compose select {
+  font-size: 13px;
+  border-radius: 6px;
+  padding: 5px;
+  background: var(--desk);
+  cursor: pointer;
+}
+.ask-compose span,
+.ask-disclaimer {
+  font-size: 12px;
+  color: #576984;
+}
+.ask-disclaimer {
+  text-align: center;
+  margin-top: 10px;
+}
+.ask-send {
+  display: grid;
+  place-items: center;
+  margin-left: auto;
+  background: var(--blue);
+  color: white;
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+}
+.ask-send svg {
+  stroke-width: 2.5;
+}
+.ask-send:enabled:hover {
+  background: var(--deep);
+}
+.ask-question {
+  background: var(--pale);
+  color: var(--deep);
+  white-space: pre-wrap;
+  margin: 12px 0 18px auto;
+  width: fit-content;
+  max-width: 90%;
+  padding: 11px 16px;
+  border-radius: 13px 13px 3px 13px;
+}
+.ask-response {
+  margin-bottom: 26px;
+}
+.ask-trace {
+  font-size: 12px;
+  color: #566b88;
+  margin-bottom: 12px;
+}
+.ask-trace summary {
+  cursor: pointer;
+}
+.ask-trace div {
+  padding-left: 13px;
+  margin-top: 5px;
+}
+.ask-answer {
+  white-space: pre-wrap;
+  line-height: 1.85;
+  font-size: 15px;
+}
+.ask-ref {
+  color: var(--blue);
+  font-size: 12px;
+  vertical-align: super;
+  line-height: 1;
+  font-weight: 600;
+  margin: 0 2px;
+}
+.ask-ref:hover {
+  text-decoration: underline;
+}
+.ask-cites {
+  border-left: 2px solid #bed6fa;
+  padding-left: 12px;
+  margin-top: 16px;
+}
+.ask-cites .ask-source {
+  padding: 5px 0;
+  color: #324e73;
+  font-size: 13px;
+  border: 0;
+}
+.ask-cites svg:last-child {
+  margin-left: 0;
+}
+.ask-warn {
+  display: block;
+  color: #a23815;
+  margin: 10px 0;
+  font-size: 13px;
+}
+.ask-warn button {
+  color: var(--blue);
+  text-decoration: underline;
+}
+.ask-config {
+  background: var(--desk);
+  padding: 13px 15px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  max-height: 37dvh;
+  overflow: auto;
+}
+.ask-config label {
+  font-weight: 600;
+}
+.ask-config p {
+  font-size: 13px;
+  margin-top: 5px;
+  color: #455a78;
+}
+.ask-config input {
+  background: white;
+  border: 1px solid #c4cfdf;
+  border-radius: 6px;
+  padding: 7px;
+  width: 100%;
+  margin: 10px 0;
+}
+.ask-config button:last-child {
+  margin-left: auto;
+}
+@media (max-width: 620px) {
+  .ask-panel {
+    width: 100%;
+    height: 100dvh;
+    border-radius: 0;
+    --gutter: 17px;
+  }
+  .ask-head {
+    padding: 11px 10px 11px 16px;
+    gap: 4px;
+  }
+  .ask-head h2 {
+    gap: 6px;
+  }
+  .ask-key {
+    padding: 6px;
+  }
+  .ask-body {
+    padding-block: 13px;
+  }
+  .ask-start h2 {
+    font-size: 23px;
+  }
+  .ask-start p {
+    font-size: 13px;
+  }
+  .ask-compose textarea,
+  .ask-config input {
+    font-size: 16px;
+  }
+  .ask-compose > div {
+    gap: 8px;
+  }
+  .ask-bottom {
+    padding-bottom: max(env(safe-area-inset-bottom), 12px);
+  }
+  .ask-disclaimer {
+    font-size: 11px;
+  }
+  .ask-question {
+    max-width: 94%;
+  }
+}
+@media (max-height: 560px) {
+  .ask-panel {
+    height: 100dvh;
+    top: 0;
+    transform: translateX(-50%);
+  }
+  .ask-start {
+    padding: 0 0 14px;
+  }
+  .ask-bottom:has(.ask-config) .ask-compose,
+  .ask-disclaimer {
+    display: none;
+  }
+  .ask-config {
+    max-height: 55dvh;
+  }
+}
+.ask-config button {
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+.ask-config button:first-child {
+  border: 1px solid #c4cfdf;
+  background: white;
+}
+.ask-config button:last-child {
+  color: white;
+  background: var(--blue);
+}
+.ask-config button:hover:enabled {
+  box-shadow: inset 0 0 0 1px var(--deep);
+}
+@media (max-width: 360px) {
+  .ask-compose span {
+    font-size: 11px;
+  }
+  .ask-compose > div {
+    gap: 6px;
+  }
+  .ask-send {
+    flex: none;
+  }
+}
+.ask-cites summary {
+  color: var(--blue);
+  font-size: 13px;
+  cursor: pointer;
+}
+.ask-cites blockquote {
+  font-size: 13px;
+  color: #455a78;
+  padding: 1px 0 8px 0;
+  white-space: pre-wrap;
+}
+.ask-cites blockquote b {
+  margin-right: 8px;
+  font-weight: 600;
+}
