@@ -9,6 +9,7 @@ from jsonschema import Draft202012Validator, ValidationError
 
 from .fetch_qa import SOURCE, atomic_write
 from .layout import BASE, SHARED_BOOKS
+from .statistics import statistics
 from .updates import artifacts
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -133,6 +134,7 @@ def compile_data(data=DATA, qa_path=None):
 def publish(check=False, qa_path=None):
     books, index = compile_data(qa_path=qa_path)
     updates, feeds = artifacts(DATA, books, index)
+    stats = statistics(DATA, books, updates)
     if not check:
         dest = DATA / "assets/data"
         dest.mkdir(parents=True, exist_ok=True)
@@ -140,11 +142,20 @@ def publish(check=False, qa_path=None):
             output = DATA / "assets" / path
             output.parent.mkdir(parents=True, exist_ok=True)
             atomic_write(output, xml)
-        for name, doc in {**books, "index": index, "updates": updates}.items():
+        for name, doc in {
+            **books,
+            "index": index,
+            "updates": updates,
+            "stats": stats,
+        }.items():
             encoded = json.dumps(doc, ensure_ascii=False, separators=(",", ":")).encode(
                 "utf-8"
             )
             atomic_write(dest / f"{name}.json", encoded + b"\n")
+    if stats["pending"]:
+        print(
+            f"尚有 {stats['pending']} 个来源待核对，运行 python -m rm_hotfix.effects 查看"
+        )
     print(f"已校验 {len(books)} 本手册，{len(index['changes'])} 条发布记录")
 
 

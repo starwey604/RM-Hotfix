@@ -9,7 +9,7 @@ import { codes, manuals } from './src/lib/catalog.ts'
 const assets = resolve(import.meta.dirname, '../../data/assets')
 const read = (path: string) => JSON.parse(readFileSync(resolve(assets, path), 'utf8'))
 const index = read('data/index.json')
-const pages = [{ path: '/' }, { path: '/updates' }]
+const pages = [{ path: '/' }, { path: '/updates' }, { path: '/stats' }]
 for (const code of codes) {
   const book = read(index.books[code].path)
   if (book.id !== index.books[code].id || book.code !== code)

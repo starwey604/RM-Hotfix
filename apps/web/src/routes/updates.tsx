@@ -3,6 +3,7 @@ import css from '@/updates.css?url'
 import { createFileRoute } from '@tanstack/react-router'
 import {
   ArrowUpRight,
+  ChartColumn,
   BookOpen,
   Check,
   ChevronDown,
@@ -292,6 +293,10 @@ function Updates() {
           <h1>
             更新动态 <span>{updates.season} 赛季</span>
           </h1>
+          <a href="/stats" className="stats-link">
+            <ChartColumn />
+            统计分析
+          </a>
           <select
             aria-label="筛选赛项与手册"
             value={scope}

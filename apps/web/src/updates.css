@@ -468,3 +468,25 @@
     gap: 6px;
   }
 }
+.stats-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+  color: var(--blue);
+  font-weight: 600;
+  padding: 6px 10px;
+}
+.stats-link:hover {
+  text-decoration: underline;
+}
+@media (max-width: 540px) {
+  .news-heading {
+    flex-wrap: wrap;
+  }
+  .news-heading select {
+    order: 3;
+    max-width: none;
+    width: 100%;
+  }
+}

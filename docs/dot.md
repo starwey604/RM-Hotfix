@@ -52,7 +52,7 @@ python -m rm_hotfix.review --batch dot_001 170 374 760 --live
 >
 > 先独立判断问题涉及的赛项、对象、行为和生效状态，再与 change 草稿及 judgments 的各轮判断逐项比较。逐项读取 data/books 中的完整正文和下属条文，检查表头、计量单位、适用条件、例外和被遗漏的子问题。判断日志中的片段从 1 开始，change 单元的 start 是原答复内从 0 开始的字符偏移。不要把模型生成的子问题当作官方证据。
 >
-> 把结果写到 .cache/review/dot_001/review.md。每题列出编号、轻流 ID、保留或改挂的主位置、答复引文、理由和结论。结论使用“通过、修正、跳过、需人工确认”。能通过查阅原文解决的分歧直接给出修正。仅将缺图、缺少关键材料、实质冲突或生效时间无法确认的问题交给人工，并给出核对所需的页码或条号。汇总四类数量、实际 token 用量与未处理项。试跑结束后保持 data/changes、data/events 和 Git 分支不变。
+> 把结果写到 .cache/review/dot_001/review.md。每题列出编号、轻流 ID、保留或改挂的主位置、答复引文、理由和结论。结论使用“通过、修正、跳过、需人工确认”。能通过查阅原文解决的分歧直接给出修正。仅将缺图、缺少关键材料、实质冲突或生效时间无法确认的问题交给人工，并给出核对所需的页码或条号。汇总四类数量、实际 token 用量与未处理项。试跑结束后保持 data/changes、data/events、data/effects 和 Git 分支不变。
 
 `quick` 和 `focus` 表示复核优先级。两组均须核对，模型之间的多数意见也可能出错。附件题或缺正文的记录可能没有 `change`，可按编号回查本次快照。快照和队列可能含个人信息，避免把它们加入版本库。
 
@@ -64,12 +64,16 @@ python -m rm_hotfix.review --batch dot_001 170 374 760 --live
 2. 抓取成功后按轻流 `id` 与上次处理成功的记录比较。正文摘要按 `sha256((question + "\n" + answer).encode("utf-8"))` 计算，另检查赛项、来源及附件变化。把待处理 ID 映射到本次公示编号，分批交给 `review`。没有新增、变化或遗留项时直接结束。旧记录暂时消失时先核实原因，避免自动撤回。
 3. 在持久化存储中保留批次号、原始 ID、输入摘要、手册版本、审阅结果和待处理状态。云电脑重建后须恢复进度。单独记录已确认跳过的答疑。未确认、执行失败或尚未推送的结果保留待办，不能只依赖最后两份抓取快照。
 4. 获准发布后，从审阅过的 `change` 提取 [v3 记录](../schemas/change-v3.schema.json)，保存到 `data/changes/2027/qa-<轻流 ID>.json`。保留既有单元 ID，仅发布审核通过的单元，并设置整条记录的发布状态。不要提交整个复核包。发布任一单元时完整官方问答也会公开。
-5. 按[事件发布规则](updates.md#第一阶段使用指南)预览事件，区分新消息与历史补录，已审核的旧答复编辑需要注明原因。确认类型与 ID 后追加事件。按[发布流程](workflow.md)校验、重建并检查差异。变更和对应事件一起提交。仅暂存本次审核过的文件，存在差异再提交和推送。确认远端接收成功后更新进度。Cloudflare 的发布目录为 `apps/web/dist/client/`，CI 使用 Git LFS 原件和已审记录离线构建。
+5. 按[事件发布规则](updates.md#第一阶段使用指南)预览事件，区分新消息与历史补录，已审核的旧答复编辑需要注明原因。确认类型与 ID 后追加事件。
+6. 执行 `python -m rm_hotfix.effects`。对每个待核对来源，先读同一位置的现有记录，再核对整份 [2027 生效记录](../data/effects/2027.json)。判断要求是否已生效、是否改变参赛方的合规结论、与已有记录是否相同。相同则补来源，独立变化才新增 ID。仅有说明或排版变化时写明排除依据。证据不足时保持待核对并在批次报告中列明。详见[复核方法](updates.md#第二阶段使用指南)。
+7. 按[发布流程](workflow.md)校验、重建并检查差异。变更、对应事件和复核过的生效记录一起提交。仅暂存本次审核过的文件，存在差异再提交和推送。确认远端接收成功后更新进度。Cloudflare 的发布目录为 `apps/web/dist/client/`，CI 使用 Git LFS 原件和已审记录离线构建。
 
 ```sh
 # 仅适用于已获准发布且全部为新增答疑的批次。其他情况按事件发布规则补上分类参数。
 python -m rm_hotfix.events --qa data/qa/latest.json
 python -m rm_hotfix.events --qa data/qa/latest.json --write
+python -m rm_hotfix.effects
+# 核对上述候选后再校验统计和发布输入
 python -m rm_hotfix.publish --check --qa data/qa/latest.json
 python -m rm_hotfix.publish
 python -m unittest discover -s tests

@@ -47,6 +47,7 @@ pnpm --dir apps/web dev
 | 示例路径 | 展示内容 |
 | --- | --- |
 | `/updates` | 更新动态、基础统计、历史答疑和 RSS 订阅 |
+| `/stats` | 每周动态、活动日历、答疑分布、变动排行和生效依据 |
 | `/rss.xml` | 全部新发布的更新，首次导入的历史问答不推送 |
 | `/2027/rmuc/rules/R31` | 超级对抗赛操作间规范和答疑 #580 |
 | `/2027/rmul/rules/R31` | 高校联盟赛同编号条款及跨页判罚 |
@@ -76,6 +77,7 @@ pnpm --dir apps/web preview
 | `docs/` | 数据格式、采集、版本迁移说明 | 是 |
 | `data/changes/2027/` | 经过校验的答疑关联，每条答疑一个 JSON | 是 |
 | `data/events/2027/` | 只追加的公开事件，每次发布一个[版本化快照](schemas/event-v1.schema.json) | 是 |
+| `data/effects/2027.json` | [生效变动与排除记录](schemas/effects-v1.schema.json)，按独立要求去重 | 是 |
 | `data/qa/` | 答疑快照、历史版本和反馈图片 | 本地 |
 | `data/books/` | 按手册输出的 JSON 和 `layout/` 原始文字片段 | 本地重建 |
 | `data/assets/` | 前端静态数据、发布索引与原页 JPEG | 本地重建 |
@@ -83,7 +85,7 @@ pnpm --dir apps/web preview
 
 每条答疑可以拆成多个单元，每个发布单元有一个主要位置和最多两个参考位置。主要位置显示注释，参考位置仅提供跳转。阅读器按公示编号分组展示已发布单元及完整问答。
 
-前端只依赖已发布的 `data/assets/`，日常审核通过后，用 `python -m rm_hotfix.events` 预览，核对后加 `--write` 追加事件。将 `data/changes/2027/` 和 `data/events/2027/` 中对应记录一起提交。CI 只读构建网页与六个 RSS 源，部署目录为 `apps/web/dist/client/`。在 Python 构建前设置 `RM_HOTFIX_SITE_URL` 为正式站点根地址。参见[事件发布与订阅](docs/updates.md#第一阶段使用指南)。
+前端只依赖已发布的 `data/assets/`，日常审核通过后，用 `python -m rm_hotfix.events` 预览，核对后加 `--write` 追加事件。运行 `python -m rm_hotfix.effects` 查看待核对来源，按[生效变动复核流程](docs/updates.md#第二阶段使用指南)更新统计依据。将变更、事件和本次复核过的生效记录一起提交。CI 只读构建网页与六个 RSS 源，部署目录为 `apps/web/dist/client/`。在 Python 构建前设置 `RM_HOTFIX_SITE_URL` 为正式站点根地址。参见[事件发布与订阅](docs/updates.md#第一阶段使用指南)。
 
 ## 当前边界
 

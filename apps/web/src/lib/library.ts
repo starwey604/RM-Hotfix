@@ -75,7 +75,7 @@ export interface Hit {
   block: Block
 }
 const files = import.meta.glob<string>(
-  ['../../../../data/assets/data/*.json', '!../../../../data/assets/data/updates.json'],
+  ['../../../../data/assets/data/RM*.json', '../../../../data/assets/data/index.json'],
   {
     eager: true,
     query: '?raw',
