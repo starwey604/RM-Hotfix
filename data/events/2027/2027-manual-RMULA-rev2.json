@@ -1,0 +1,25 @@
+{
+  "season": 2027,
+  "source": "manual-RMULA",
+  "revision": 2,
+  "id": "2027-manual-RMULA-rev2",
+  "type": "manual.released",
+  "published_at": "2026-12-21T07:49:26Z",
+  "snapshot": {
+    "book": "RMULA",
+    "version": "V2026.12.21",
+    "md5": "bce63b75dcb77d5431cc83b0a52cb1e0"
+  },
+  "articles": [
+    {
+      "post": "1970969",
+      "title": "RMUL 2027 完整形态考核 Final Robot Assessment",
+      "action": "new"
+    },
+    {
+      "post": "1970940",
+      "title": "RMUL 2027 完整形态考核细则 Final Robot Assessment Criteria",
+      "action": "edited"
+    }
+  ]
+}

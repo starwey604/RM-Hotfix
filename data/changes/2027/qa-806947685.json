@@ -22,8 +22,8 @@
       "primary_target": {
         "book": "RMULA",
         "block": "p1970940.b21",
-        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
-        "target_sha256": "0bd7e9b723133aff0e36ac4e75c81b878b2ead94cfd28be20833c247a6fe4e9f"
+        "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+        "target_sha256": "215217ce452e6000fc6b3d8091d8fa2f9d3a2aef9a41c83b3b8b5e3b9b21b9bc"
       },
       "related_targets": []
     },
@@ -38,8 +38,8 @@
       "primary_target": {
         "book": "RMULA",
         "block": "p1970940.b21",
-        "base_pdf_md5": "2bb6aaef3011f1750ba2196167d78657",
-        "target_sha256": "0bd7e9b723133aff0e36ac4e75c81b878b2ead94cfd28be20833c247a6fe4e9f"
+        "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+        "target_sha256": "215217ce452e6000fc6b3d8091d8fa2f9d3a2aef9a41c83b3b8b5e3b9b21b9bc"
       },
       "related_targets": []
     }
