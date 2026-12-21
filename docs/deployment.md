@@ -69,7 +69,12 @@ HTML（包括 `/2027/rmuc/pages/1` 等阅读页）、JSON、RSS 沿用默认的�
 
 ## Cloud Run 每日采集
 
-[每日任务](../rm_hotfix/daily.py)每天北京时间 09:00 抓取公示，对新增和变化的答疑生成复核单，写入私有 Cloud Storage 桶。它没有仓库写权限，不会提交或部署。
+[每日任务](../rm_hotfix/daily.py)每天北京时间 09:00 抓取公示。DeepSeek 为新增和编辑的答疑准备草稿。仅新轻流 ID 进入 [Codex 终审](../rm_hotfix/final_review.py)。程序核验判定后在临时工作区生成一批数据，推送到 GitHub 的 `main`，触发上面的部署工作流。
+
+- 允许 Codex 修正初审意见。程序按原答片段还原引文，核对候选位置、赛项、版本、引用、阅读补充和事件。通过的题生成批注、更新事件与可用的阅读版补充。评估中的事项不写成现行要求。
+- 证据不足的整题进入「异常答疑 → 本站待核实」。疑似私密信息或判定校验失败时仅登记编号等元数据与原文摘要哈希。明确的疑惑答复、待官方明确和跳过沿用既有分类。历史编辑只进私有复核单，未见不撤回。
+- [发布程序](../rm_hotfix/delivery.py)只暂存答疑变更、首发事件、阅读版补充和相关登记表。提交前校验来源和已有数据。禁止强制推送。推送失败、模型调用失败、仓库版本不匹配或发现编号冲突时，任务报错且不推进采集进度。处理原因后重新运行，已缓存的结果可复用。推送已完成但进度未写入时会核对已收录条目，避免重复发事件。
+- GitHub 接收推送后，部署进度单独看 Actions。CI 失败要修复构建并重新部署，不能通过重置采集进度来重发。
 
 ### 维护者每天看什么
 
@@ -79,7 +84,8 @@ deploy/cloud-run/fetch.sh               # 下载当天产物到 .cache/review/cl
 deploy/cloud-run/fetch.sh 2026-12-20    # 指定日期
 ```
 
-- `run.json`：新增、编辑、本次未见、重点和常规题号等统计。
+- `run.json` 记录本次统计、分类题号以及有新增时的 Git 提交号。初审的 `focus` 和 `quick` 不代表人工待办。
+- `final.json` 在有新增时记录每题的判定、补充和私有缓存键。完整终审输出存放在私有桶的 `2027/verdicts/<verdict_key>.json`。
 - `summary.txt`：Codex 根据 `run.json` 写的中文摘要，数字以 JSON 为准。
 - `review.md`、`queue.json`、`cases/`、`snapshot.json`：有变化时生成，复核方法见[维护手册](maintaining.md#人工复核)。
 
@@ -96,7 +102,8 @@ deploy/cloud-run/fetch.sh 2026-12-20    # 指定日期
 
 - DeepSeek 密钥存于 Secret Manager 的 `rmh-deepseek`。
 - 摘要由 Codex CLI 生成，登录会话存于 `rmh-codex`。在可信设备用独立的 `CODEX_HOME` 执行 `codex -c 'cli_auth_credentials_store="file"' login`，再用 `gcloud secrets versions add rmh-codex --data-file="$CODEX_HOME/auth.json"` 保存，之后不要在本机继续使用该会话。每次执行时会话写入权限 0600 的临时文件，刷新后写回新的 Secret 版本。
-- Codex 使用[任务说明](../deploy/cloud-run/instructions.md)，只接收数值统计；工作目录为空，禁用 shell、插件、子代理和网页搜索。原问答、草稿和 DeepSeek 密钥不进入提示词。
+- 终审接收公开问答、可用附图、候选条款、相关历史答疑和初审意见。[交接摘要](../deploy/cloud-run/instructions.md)只接收批次统计。两者都在独立临时目录运行，禁用 shell、插件、子代理和网页搜索，不传入 DeepSeek 或 Git 凭据。
+- GitHub 仓库使用独立可写 Deploy Key，私钥保存在 `rmh-github`。只向任务身份授予该 Secret 的读取权限。密钥能写整个仓库，路径和分支限制由程序执行。仅在推送阶段使用该密钥。撤销写入时先暂停调度，在 GitHub 仓库 Settings → Deploy keys 删除对应公钥。部署其他仓库时修改 `delivery.REPO` 并使用各自的密钥。
 - 用 Cloud Storage 对象前提条件实现独占锁，防止两次执行同时使用会话；异常退出超过三小时后锁可被接管。
 - 这套登录流程只能用在维护者控制的私有环境，不要交给公开仓库的 CI 或未经审核的代码。
 
@@ -106,6 +113,12 @@ deploy/cloud-run/fetch.sh 2026-12-20    # 指定日期
 gcloud run jobs execute rmh-daily --project="$PROJECT_ID" --region=us-central1 --args=--check-model --wait
 ```
 
+用 #760 验证真实采集、草稿、终审和仓库权限，可复用模型缓存。该命令只执行 Git 推送预演，不修改正式分支或每日进度。
+
+```sh
+gcloud run jobs execute rmh-daily --project="$PROJECT_ID" --region=us-central1 --args=--check-publish --wait
+```
+
 ### 部署
 
 需要启用 Cloud Run、Artifact Registry、Secret Manager、Cloud Storage、IAM 和 Cloud Scheduler。
@@ -113,7 +126,7 @@ gcloud run jobs execute rmh-daily --project="$PROJECT_ID" --region=us-central1 -
 | 资源 | 配置 |
 | --- | --- |
 | 私有桶 `${PROJECT_ID}-private` | 统一桶级权限，禁止公开访问 |
-| 运行身份 `rmh-run` | 桶的 objectUser；两个 Secret 的 secretAccessor；`rmh-codex` 的 secretVersionAdder |
+| 运行身份 `rmh-run` | 桶的 objectUser；以上三个 Secret 的 secretAccessor；`rmh-codex` 的 secretVersionAdder |
 | 调度身份 `rmh-clock` | 目标 Job 的 run.invoker |
 
 本地准备好解析后的手册 JSON、校验过的 BGE 编码器和索引，安装 Docker 和 uv，把 `CODEX_BINARY` 指向 Linux x86_64 的 Codex CLI，然后运行 `deploy/cloud-run/build.sh`。审查镜像后推送到私有仓库，按摘要部署：
@@ -142,4 +155,4 @@ gcloud scheduler jobs pause rmh-morning --project="$PROJECT_ID" --location=us-ce
 gcloud scheduler jobs resume rmh-morning --project="$PROJECT_ID" --location=us-central1
 ```
 
-更换镜像时先暂停调度并备份 `2027/progress.json`，只更新其中的 `books`，保留 `seen` 和交接进度，试跑通过后恢复调度。
+更换镜像时先暂停调度并备份 `2027/progress.json`，仅在资料版本变化时更新其中的 `books`，保留 `seen` 和交接进度，试跑通过后恢复调度。

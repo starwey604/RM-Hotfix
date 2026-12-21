@@ -1,4 +1,4 @@
-"""Private Cloud Run Job. Collect, draft and hand off. Never publish."""
+"""Private Cloud Run job. Publish new answers after Codex review, never edit old ones."""
 
 import hashlib
 import json
@@ -13,7 +13,7 @@ from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import fetch_qa, review
+from . import delivery, fetch_qa, final_review, review
 from .layout import BASE
 
 STATE = "2027/progress.json"
@@ -65,8 +65,10 @@ def validate_session(raw):
         raise ValueError("managed ChatGPT login required")
 
 
-def handoff(metrics, read_auth, write_auth, home, instructions):
-    """Never send Q&A text, keys, account identifiers or model logs to Codex."""
+def handoff(
+    metrics, read_auth, write_auth, home, instructions, *, schema=None, images=()
+):
+    """Run Codex without repository access, tools or inherited credentials."""
     seed = read_auth()
     validate_session(seed)
     with tempfile.TemporaryDirectory(dir=home) as root:
@@ -74,6 +76,14 @@ def handoff(metrics, read_auth, write_auth, home, instructions):
         fetch_qa.atomic_write(path, seed)
         work = Path(root) / "work"
         work.mkdir()
+        options = []
+        if schema:
+            (work / "schema.json").write_bytes(encode(schema))
+            options.extend(["--output-schema", "schema.json"])
+        for i, image in enumerate(images):
+            name = f"image-{i}.webp"
+            (work / name).write_bytes(image)
+            options.extend(["--image", name])
         try:
             result = subprocess.run(
                 [
@@ -98,6 +108,7 @@ def handoff(metrics, read_auth, write_auth, home, instructions):
                     'cli_auth_credentials_store="file"',
                     "-c",
                     'web_search="disabled"',
+                    *options,
                     "-o",
                     "summary.txt",
                     "-",
@@ -192,6 +203,21 @@ def draft(snapshot, selected, directory, bucket):
     return review.write_queue(directory, packets)
 
 
+def finalize(bucket, get_secret, save_session, snapshot, rows, directory):
+    def invoke(data, images):
+        return handoff(
+            data,
+            lambda: get_secret("rmh-codex"),
+            save_session,
+            Path.home(),
+            final_review.PROMPT,
+            schema=final_review.SCHEMA,
+            images=images,
+        )
+
+    return final_review.review_new(snapshot, rows, directory, bucket, invoke)
+
+
 def run(bucket, get_secret, save_session, today):
     state = bucket.get_blob(STATE)
     if state is None:
@@ -206,7 +232,20 @@ def run(bucket, get_secret, save_session, today):
         snapshot = fetch_qa.fetch(image_urls=urls)
         rows = snapshot["records"]
         selected, info = plan(rows, progress["seen"])
-        info.update(day=today, total=len(rows), focus=[], quick=[], drafts=0)
+        fresh = [r for r in selected if r["id"] not in progress["seen"]]
+        info.update(
+            day=today,
+            total=len(rows),
+            focus=[],
+            quick=[],
+            drafts=0,
+            edits=[r["number"] for r in selected if r["id"] in progress["seen"]],
+            published=[],
+            pending=[],
+            doubtful=[],
+            awaiting=[],
+            skipped=[],
+        )
         if selected:
             # A private snapshot makes the handoff reproducible even after later edits.
             bucket.blob(prefix + "snapshot.json").upload_from_string(encode(snapshot))
@@ -233,6 +272,21 @@ def run(bucket, get_secret, save_session, today):
                     bucket.blob(
                         prefix + file.relative_to(directory).as_posix()
                     ).upload_from_filename(str(file))
+                if fresh:
+                    results = finalize(
+                        bucket, get_secret, save_session, snapshot, fresh, directory
+                    )
+                    if [r["id"] for r in results] != [r["id"] for r in fresh]:
+                        raise ValueError("incomplete final review")
+                    bucket.blob(prefix + "final.json").upload_from_string(
+                        encode(results)
+                    )
+                    for result in results:
+                        info[result["status"]].append(result["number"])
+                    # Only an acknowledged push (or a verified replay) advances the cursor.
+                    info["commit"] = delivery.deliver(
+                        snapshot, results, lambda: get_secret("rmh-github")
+                    )
         bucket.blob(prefix + "run.json").upload_from_string(encode(info))
         # Keep missing IDs. A disappearance never authorizes withdrawal.
         progress["seen"].update(fingerprints(rows))
@@ -243,9 +297,9 @@ def run(bucket, get_secret, save_session, today):
         return
     info = json.loads(bucket.blob(prefix + "run.json").download_as_bytes())
     metrics = {
-        **info,
+        **{k: v for k, v in info.items() if k != "commit"},
         "missing": len(info["missing"]),
-        "awaiting_review": len(info["quick"]) + len(info["focus"]),
+        "awaiting_review": len(info.get("pending", [])) + info["edited"],
     }
     print("handoff ready", today, info["new"], info["edited"], info["drafts"])
     report = handoff(
@@ -257,6 +311,34 @@ def run(bucket, get_secret, save_session, today):
     )
     summary.upload_from_string(report, content_type="text/plain; charset=utf-8")
     print("daily summary saved", today)
+
+
+def check_publish(bucket, get_secret, save_session):
+    """Rehearse on an existing public Q&A. No new Git refs or daily state writes."""
+    snapshot = fetch_qa.fetch()
+    row = next(r for r in snapshot["records"] if r["number"] == 760)
+    with tempfile.TemporaryDirectory() as tmp:
+        directory = Path(tmp)
+        os.environ["DEEPSEEK_API_KEY"] = get_secret("rmh-deepseek").decode().strip()
+        try:
+            draft(snapshot, [row], directory, bucket)
+        finally:
+            os.environ.pop("DEEPSEEK_API_KEY", None)
+        (result,) = finalize(
+            bucket, get_secret, save_session, snapshot, [row], directory
+        )
+        if result["status"] != "published":
+            raise ValueError("sample decision needs review")
+        unit = result["change"]["units"][0]
+        print(
+            "sample target",
+            unit["primary_target"]["book"],
+            unit["primary_target"]["block"],
+        )
+    head = delivery.deliver(
+        snapshot, [], lambda: get_secret("rmh-github"), dry_run=True
+    )
+    print("GitHub dry run verified", head)
 
 
 def main():
@@ -284,6 +366,9 @@ def main():
         )
 
     with single_run(bucket):
+        if sys.argv[1:] == ["--check-publish"]:
+            check_publish(bucket, get_secret, save_session)
+            return
         if sys.argv[1:] == ["--check-model"]:
             handoff(
                 {},

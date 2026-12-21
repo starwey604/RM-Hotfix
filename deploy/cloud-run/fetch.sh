@@ -16,5 +16,8 @@ if python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); sys.exit(not (d[
     gcloud storage cp "$root/cases/*.json" "$dest/cases/" --quiet
     echo "$dest/review.md"
 fi
+if python3 -c 'import json,sys; sys.exit("commit" not in json.load(open(sys.argv[1])))' "$dest/run.json"; then
+    gcloud storage cp "$root/final.json" "$dest/" --quiet
+fi
 gcloud storage cp "$root/summary.txt" "$dest/summary.txt" --quiet
 echo "$dest/summary.txt"

@@ -1,6 +1,6 @@
 # 架构
 
-RM-Hotfix 由三部分组成：采集与草稿生成在私有环境运行，维护者人工复核后把结果提交到 Git，CI 只读取仓库里已批准的数据，离线构建静态站。
+RM-Hotfix 由三部分组成：采集与草稿生成在私有环境运行，新增答疑经 Codex 终审后由程序提交到 Git，历史变更由维护者处理，CI 只读取仓库里已批准的数据，离线构建静态站。
 
 ```mermaid
 flowchart LR
@@ -8,7 +8,7 @@ flowchart LR
     A["采集<br/>轻流答疑 · 资料中心 PDF · BBS 技术评审"] --> B["草稿<br/>本地检索 + DeepSeek"]
     B --> C["复核单<br/>review.md"]
   end
-  C --> D["维护者复核"]
+  C --> D["新增由 Codex 终审，历史编辑交维护者"]
   D --> E["Git 仓库<br/>变更 · 事件 · 登记表"]
   E --> F["CI 离线构建<br/>解析手册 · 校验 · 预渲染"]
   F --> G["Cloudflare Workers<br/>静态站 · RSS"]
@@ -17,7 +17,7 @@ flowchart LR
 几条贯穿全局的约束：
 
 - **构建可复现**。手册版本由 `data/manuals/<赛季>/manifest.json` 固定，PDF 原件存于 Git LFS。构建不访问网络，同一提交总是得到同样的站点。
-- **发布需人工确认**。模型只产出草稿；定时任务没有仓库写权限，也不会发布。
+- **只自动收录新增答疑**。Codex 给出结构化决定，程序核验原文与手册位置再提交。无法确认的题进入本站待核实。旧答疑不自动修改或撤回。
 - **引用可追溯**。每条批注绑定手册 PDF 的 MD5 和原文块的 SHA-256；手册换版或原文变化时，校验会阻止发布，直到重新定位。
 - **事件只追加**。每次对外可见的变化都在 `data/events/` 记录一个不可变事件，更新动态页和 RSS 都由事件生成。
 
@@ -34,7 +34,7 @@ flowchart LR
 | 草稿 | `retrieval` · `embeddings` | 关键词检索、可选向量检索与引用冲突检查 |
 | | `agent` · `triage` · `vision` | 调用 DeepSeek 生成变更草稿，分流到重点 / 常规复核 |
 | | `review` · `review_report` · `backfill` | 批量生成私有复核队列和 Markdown 复核单 |
-| | `daily` | Cloud Run 每日任务：采集、生成草稿、交接 |
+| | `daily` · `final_review` · `delivery` | 每日采集、终审、校验、推送和交接 |
 | | `supplements` | 生成阅读版补充草稿，并在发布时编译已复核的补充 |
 | | `migrate` | 新版手册到达时，规划已发布答疑的迁移 |
 | 发布 | `publish` | 校验全部发布数据，生成前端静态数据 |

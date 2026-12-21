@@ -119,6 +119,47 @@ def pending_reviews(data, index, qa_path=None):
     ids = set()
     for item in rows:
         n = item["number"]
+        if item.get("withheld") is True:
+            # Keep only an identity and a digest when the text cannot be made public.
+            if set(item) != {
+                "id",
+                "number",
+                "created_at",
+                "competition",
+                "qa_sha256",
+                "withheld",
+            }:
+                raise ValueError("待核实占位记录含有额外字段")
+            if qa_path:
+                source = originals[item["id"]]
+                digest = hashlib.sha256(
+                    (source["question"] + "\n" + source["answer"]).encode()
+                ).hexdigest()
+                if (
+                    digest != item["qa_sha256"]
+                    or source["number"] != n
+                    or source["created_at"] != item["created_at"]
+                    or not source["competition"].startswith(events[item["competition"]])
+                ):
+                    raise ValueError("待核实占位记录与原文不一致")
+            item.pop("withheld")
+            item.update(
+                book=None,
+                title=f"公示 #{n} 待核实",
+                topic="原文核对",
+                need="请在官方公示中核对原文及适用范围。",
+                question="原问暂不展示",
+                answer="答复请查阅官方公示",
+                excerpt=False,
+            )
+            if (
+                item["id"] in ids
+                or item["competition"] not in events
+                or not re.fullmatch("[0-9a-f]{64}", item["qa_sha256"])
+            ):
+                raise ValueError("待核实占位记录无效")
+            ids.add(item["id"])
+            continue
         if (
             set(item) != fields
             or item["id"] in ids

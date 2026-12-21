@@ -1,6 +1,7 @@
 # Use build.sh to create an allowlisted, offline build context.
 FROM python:3.12-slim-bookworm@sha256:632b142d1919e68b62ff253ce73cec78dc0ea7ae7809f096f50e36311ac3d0b2
 ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 HOME=/home/job OPENBLAS_NUM_THREADS=1
+RUN apt-get update && apt-get install -y --no-install-recommends git openssh-client ca-certificates && rm -rf /var/lib/apt/lists/*
 COPY packages/ /usr/local/lib/python3.12/site-packages/
 COPY codex /usr/local/bin/codex
 WORKDIR /app
