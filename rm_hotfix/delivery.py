@@ -6,10 +6,13 @@ import shlex
 import shutil
 import subprocess
 import tempfile
+from contextlib import contextmanager
 from pathlib import Path
 
 from . import agent, answers, events, supplements
 from .coverage import coverage
+from .fetch_bbs import compile_book
+from .layout import BASE, bbs_pins
 from .publish import DATA, ROOT, compile_data, read, validate_change
 from .statistics import statistics
 from .updates import artifacts
@@ -202,7 +205,8 @@ def git(cwd, *args, ssh=None):
     ).stdout.strip()
 
 
-def deliver(snapshot, results, read_key, *, dry_run=False):
+@contextmanager
+def checkout():
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp)
         repo = root / "repo"
@@ -224,6 +228,7 @@ def deliver(snapshot, results, read_key, *, dry_run=False):
             raise ValueError("unexpected symlink or submodule in checkout")
         for rel in (
             "rm_hotfix/layout.py",
+            "schemas/book.schema.json",
             "schemas/change.schema.json",
             "schemas/event.schema.json",
             "schemas/supplement.schema.json",
@@ -231,53 +236,89 @@ def deliver(snapshot, results, read_key, *, dry_run=False):
             if (repo / rel).read_bytes() != (ROOT / rel).read_bytes():
                 raise ValueError("redeploy after schema or edition change")
         shutil.copytree(DATA / "books", repo / "data/books")
-        paths = apply_batch(repo / "data", snapshot, results)
-        if paths:
-            git(repo, "add", "--", *paths)
-            if git(repo, "diff", "--cached", "--name-only").splitlines() != paths:
-                raise ValueError("unexpected staged files")
-            git(repo, "diff", "--cached", "--check")
-            git(
-                repo,
-                "-c",
-                "user.name=RM-Hotfix Daily",
-                "-c",
-                "user.email=rmh-daily@users.noreply.github.com",
-                "commit",
-                "-m",
-                f"Update Q&A after Codex review ({len(results)} records)",
+        data = repo / "data"
+        original = BASE.copy()
+        try:
+            BASE.update(bbs_pins(data))
+            for code in bbs_pins(data):
+                book = compile_book(data / "bbs/2027" / f"{code}.json")
+                supplements.write(data / "books" / f"{code}.json", book)
+            yield repo
+        finally:
+            BASE.update(original)
+
+
+def send(repo, paths, message, read_key, *, dry_run=False):
+    root = repo.parent
+    if paths:
+        if not all(
+            ALLOWED.fullmatch(path)
+            or re.fullmatch(
+                r"data/(?:bbs/2027/(?:editions|RMU[CL]A)|events/2027/2027-manual-RMU[CL]A-rev[1-9][0-9]*)\.json",
+                path,
             )
-        if paths or dry_run:
-            key = root / "key"
-            known = root / "hosts"
-            known.write_text(HOST)
-            key.touch(mode=0o600)
-            key.write_bytes(read_key())
-            ssh = shlex.join(
-                [
-                    "ssh",
-                    "-F",
-                    "/dev/null",
-                    "-i",
-                    str(key),
-                    "-o",
-                    "BatchMode=yes",
-                    "-o",
-                    "IdentitiesOnly=yes",
-                    "-o",
-                    "StrictHostKeyChecking=yes",
-                    "-o",
-                    f"UserKnownHostsFile={known}",
-                    "-o",
-                    "ConnectTimeout=30",
-                ]
-            )
-            git(
-                repo,
-                "push",
-                *(["--dry-run"] if dry_run else []),
-                REMOTE,
-                "HEAD:refs/heads/main",
-                ssh=ssh,
-            )
-        return git(repo, "rev-parse", "HEAD")
+            for path in paths
+        ):
+            raise ValueError("unexpected delivery path")
+        git(repo, "add", "--", *paths)
+        if git(repo, "diff", "--cached", "--name-only").splitlines() != paths:
+            raise ValueError("unexpected staged files")
+        git(repo, "diff", "--cached", "--check")
+        git(
+            repo,
+            "-c",
+            "user.name=RM-Hotfix Daily",
+            "-c",
+            "user.email=rmh-daily@users.noreply.github.com",
+            "commit",
+            "-m",
+            message,
+        )
+    if paths or dry_run:
+        key = root / "key"
+        known = root / "hosts"
+        known.write_text(HOST)
+        key.touch(mode=0o600)
+        key.write_bytes(read_key())
+        ssh = shlex.join(
+            [
+                "ssh",
+                "-F",
+                "/dev/null",
+                "-i",
+                str(key),
+                "-o",
+                "BatchMode=yes",
+                "-o",
+                "IdentitiesOnly=yes",
+                "-o",
+                "StrictHostKeyChecking=yes",
+                "-o",
+                f"UserKnownHostsFile={known}",
+                "-o",
+                "ConnectTimeout=30",
+            ]
+        )
+        git(
+            repo,
+            "push",
+            *(["--dry-run"] if dry_run else []),
+            REMOTE,
+            "HEAD:refs/heads/main",
+            ssh=ssh,
+        )
+    return git(repo, "rev-parse", "HEAD")
+
+
+def deliver(snapshot, results, read_key, *, dry_run=False, repo=None):
+    if repo is None:
+        with checkout() as workspace:
+            return deliver(snapshot, results, read_key, dry_run=dry_run, repo=workspace)
+    paths = apply_batch(repo / "data", snapshot, results)
+    return send(
+        repo,
+        paths,
+        f"Update Q&A after Codex review ({len(results)} records)",
+        read_key,
+        dry_run=dry_run,
+    )

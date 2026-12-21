@@ -9,6 +9,7 @@ trap 'rm -rf "$stage"' EXIT
 install -m755 "$CODEX_BINARY" "$stage/codex"
 mkdir "$stage"/{books,rm_hotfix,embeddings}
 cp "$dir"/{Dockerfile,instructions.md} "$stage/"
+cp data/bbs/2027/editions.json "$stage/"
 cp -r schemas "$stage/"
 cp rm_hotfix/*.py "$stage/rm_hotfix/"
 cp data/books/{RMUC,RMUL,RMU,RMUP,RMUCP,RMULP,RMUCA,RMULA}.json "$stage/books/"

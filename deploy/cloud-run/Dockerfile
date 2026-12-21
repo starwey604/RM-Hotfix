@@ -6,6 +6,7 @@ COPY packages/ /usr/local/lib/python3.12/site-packages/
 COPY codex /usr/local/bin/codex
 WORKDIR /app
 COPY --chown=10001:10001 embeddings/ .cache/embeddings/bge-small-zh-v1.5/
+COPY editions.json data/bbs/2027/editions.json
 COPY books/ data/books/
 COPY rm_hotfix/ rm_hotfix/
 COPY schemas/ schemas/

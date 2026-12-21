@@ -170,8 +170,8 @@ def adjudicate(row, decision, data, library, books, blocks):
         return withheld
 
 
-def review_new(snapshot, rows, directory, bucket, invoke):
-    books, blocks = agent.load_books()
+def review_new(snapshot, rows, directory, bucket, invoke, *, data=agent.DATA):
+    books, blocks = agent.load_books(data)
     library = agent.RankedLibrary(books, snapshot["records"], hybrid=True)
     results = []
     for row in rows:

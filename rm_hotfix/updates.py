@@ -7,7 +7,7 @@ from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 from urllib.parse import quote, urlsplit
 
-from .events import SILENT, load_events, pending
+from .events import SILENT, load_events, pending, rebind
 
 CST = timezone(timedelta(hours=8))
 MANUALS = {
@@ -105,6 +105,17 @@ def project(event, previous, books, pages):
         if code in ("RMU", "RMUP"):
             scopes.update(["RMUC", "RMUL"])
         result.update(title=f"{name} {version}", book=code)
+        if event.get("articles"):
+            result["label"] = "技术评审更新"
+            result["articles"] = [
+                {
+                    "title": ("新增" if a["action"] == "new" else "修订")
+                    + " · "
+                    + a["title"],
+                    "href": f"/{event['season']}/{MANUALS[code][0]}/posts/{a['post']}",
+                }
+                for a in event["articles"]
+            ]
         important = True
     else:
         scopes = {snap["competition"]}
@@ -151,12 +162,17 @@ def timeline(data, books, index, pairs=()):
         for page in book["pages"]
         for block in page["blocks"]
     }
+    newest = {
+        e["source"]: e["revision"] for e in sorted(events, key=lambda e: e["revision"])
+    }
     latest = {}
     items = []
     for event in sorted(
         events, key=lambda e: (e["published_at"], e["revision"], e["id"])
     ):
         source = event["source"]
+        if event["revision"] == newest[source] and event["type"] != "qa.withdrawn":
+            event = dict(event, snapshot=rebind(event["snapshot"], books))
         item = project(event, latest.get(source), books, pages)
         if "book" in item and source in latest:
             before, after = latest[source]["snapshot"], event["snapshot"]
@@ -237,6 +253,9 @@ def rss(updates, key, origin):
         )
         ET.SubElement(item, "category").text = entry["label"]
         parts = []
+        for article in entry.get("articles", []):
+            href = html.escape(origin + article["href"])
+            parts.append(f'<p><a href="{href}">{html.escape(article["title"])}</a></p>')
         if "comparison" in entry:
             link = html.escape(origin + entry["comparison"])
             parts.append(

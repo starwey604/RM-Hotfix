@@ -44,6 +44,20 @@
       "type": "string",
       "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
     },
+    "articles": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["post", "title", "action"],
+        "properties": {
+          "post": { "type": "string", "pattern": "^[0-9]+$" },
+          "title": { "type": "string", "minLength": 1 },
+          "action": { "enum": ["new", "edited"] }
+        }
+      }
+    },
     "snapshot": {
       "oneOf": [
         {

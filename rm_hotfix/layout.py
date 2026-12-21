@@ -1,8 +1,22 @@
 """Poppler text runs and verified 2027 edition identifiers."""
 
+import json
 import re
 import subprocess
 import xml.etree.ElementTree as ET
+from pathlib import Path
+
+ASSESSMENTS = ("RMUCA", "RMULA")
+
+
+def bbs_pins(data):
+    pins = json.loads((data / "bbs/2027/editions.json").read_bytes())
+    if set(pins) != set(ASSESSMENTS) or not all(
+        re.fullmatch("[0-9a-f]{32}", x) for x in pins.values()
+    ):
+        raise ValueError("技术评审版本清单无效")
+    return pins
+
 
 BASE = {
     "RMUC": "4ff71c2945d578c444ae5b9620e43dfb",
@@ -11,8 +25,7 @@ BASE = {
     "RMUP": "1ce2ec4322d6eb989122f6b651ef96a1",
     "RMUCP": "c84ebb8c1e330e2a063c43e7be5b7627",
     "RMULP": "4b954ef55ed6812acb7c9bc1886dca66",
-    "RMUCA": "6dc349b8509d152d164ba956dfb6b6c9",
-    "RMULA": "2bb6aaef3011f1750ba2196167d78657",
+    **bbs_pins(Path(__file__).resolve().parents[1] / "data"),
 }
 SHARED_BOOKS = ("RMU", "RMUP")
 COUNTS = {"RMUCP": 9, "RMULP": 9, "RMUC": 64, "RMUL": 47, "RMU": 160, "RMUP": 0}

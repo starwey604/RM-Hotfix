@@ -1,5 +1,6 @@
 anyio==4.16.0
 attrs==26.1.0
+beautifulsoup4==4.14.3
 certifi==2026.11.20
 cffi==2.1.1
 charset-normalizer==3.5.3
@@ -45,6 +46,7 @@ pyyaml==6.0.5
 referencing==0.37.0
 requests==2.34.2
 rpds-py==2026.9.1
+soupsieve==4.1.6
 tabulate==0.10.0
 tokenizers==0.23.3
 tqdm==4.70.2

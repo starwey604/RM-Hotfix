@@ -13,8 +13,10 @@ from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import delivery, fetch_qa, final_review, review
-from .layout import BASE
+from jsonschema import Draft202012Validator
+
+from . import bbs_sync, delivery, fetch_bbs, fetch_qa, final_review, review
+from .layout import ASSESSMENTS, BASE
 
 STATE = "2027/progress.json"
 FIELDS = (
@@ -168,8 +170,18 @@ def single_run(bucket):
         lock.delete(if_generation_match=lock.generation)
 
 
-def draft(snapshot, selected, directory, bucket):
-    books, blocks = review.load_books()
+def verify_editions(progress):
+    # PDF upgrades still require a coordinated deployment. BBS editions come from main.
+    if set(progress["books"]) != set(BASE) or any(
+        progress["books"][code] != digest
+        for code, digest in BASE.items()
+        if code not in ASSESSMENTS
+    ):
+        raise ValueError("PDF edition changed")
+
+
+def draft(snapshot, selected, directory, bucket, *, data=review.DATA):
+    books, blocks = review.load_books(data)
     library = review.agent.RankedLibrary(books, snapshot["records"], hybrid=True)
     packets = []
     digests = fingerprints(selected)
@@ -203,7 +215,9 @@ def draft(snapshot, selected, directory, bucket):
     return review.write_queue(directory, packets)
 
 
-def finalize(bucket, get_secret, save_session, snapshot, rows, directory):
+def finalize(
+    bucket, get_secret, save_session, snapshot, rows, directory, *, data=review.DATA
+):
     def invoke(data, images):
         return handoff(
             data,
@@ -215,16 +229,16 @@ def finalize(bucket, get_secret, save_session, snapshot, rows, directory):
             images=images,
         )
 
-    return final_review.review_new(snapshot, rows, directory, bucket, invoke)
+    return final_review.review_new(snapshot, rows, directory, bucket, invoke, data=data)
 
 
-def run(bucket, get_secret, save_session, today):
+def run(bucket, get_secret, save_session, today, *, repo=None, bbs=None):
+    data = repo / "data" if repo else review.DATA
     state = bucket.get_blob(STATE)
     if state is None:
         raise RuntimeError("initialize a reviewed baseline before running")
     progress = json.loads(state.download_as_bytes(if_generation_match=state.generation))
-    if progress["books"] != BASE:
-        raise ValueError("book edition changed")
+    verify_editions(progress)
     prefix = f"2027/runs/{today}/"
     summary = bucket.blob(prefix + "summary.txt")
     if progress.get("day") != today:
@@ -246,6 +260,8 @@ def run(bucket, get_secret, save_session, today):
             awaiting=[],
             skipped=[],
         )
+        if bbs is not None:
+            info["bbs"] = {k: bbs[k]["status"] for k in ASSESSMENTS}
         if selected:
             # A private snapshot makes the handoff reproducible even after later edits.
             bucket.blob(prefix + "snapshot.json").upload_from_string(encode(snapshot))
@@ -256,7 +272,7 @@ def run(bucket, get_secret, save_session, today):
                     get_secret("rmh-deepseek").decode().strip()
                 )
                 try:
-                    queue = draft(snapshot, selected, directory, bucket)
+                    queue = draft(snapshot, selected, directory, bucket, data=data)
                 finally:
                     os.environ.pop("DEEPSEEK_API_KEY", None)
                 for item in queue["items"]:
@@ -274,7 +290,13 @@ def run(bucket, get_secret, save_session, today):
                     ).upload_from_filename(str(file))
                 if fresh:
                     results = finalize(
-                        bucket, get_secret, save_session, snapshot, fresh, directory
+                        bucket,
+                        get_secret,
+                        save_session,
+                        snapshot,
+                        fresh,
+                        directory,
+                        data=data,
                     )
                     if [r["id"] for r in results] != [r["id"] for r in fresh]:
                         raise ValueError("incomplete final review")
@@ -285,11 +307,12 @@ def run(bucket, get_secret, save_session, today):
                         info[result["status"]].append(result["number"])
                     # Only an acknowledged push (or a verified replay) advances the cursor.
                     info["commit"] = delivery.deliver(
-                        snapshot, results, lambda: get_secret("rmh-github")
+                        snapshot, results, lambda: get_secret("rmh-github"), repo=repo
                     )
         bucket.blob(prefix + "run.json").upload_from_string(encode(info))
         # Keep missing IDs. A disappearance never authorizes withdrawal.
         progress["seen"].update(fingerprints(rows))
+        progress["books"] = BASE.copy()
         progress["day"] = today
         state.upload_from_string(encode(progress), if_generation_match=state.generation)
     if summary.exists():
@@ -313,7 +336,7 @@ def run(bucket, get_secret, save_session, today):
     print("daily summary saved", today)
 
 
-def check_publish(bucket, get_secret, save_session):
+def check_publish(bucket, get_secret, save_session, repo):
     """Rehearse on an existing public Q&A. No new Git refs or daily state writes."""
     snapshot = fetch_qa.fetch()
     row = next(r for r in snapshot["records"] if r["number"] == 760)
@@ -321,20 +344,77 @@ def check_publish(bucket, get_secret, save_session):
         directory = Path(tmp)
         os.environ["DEEPSEEK_API_KEY"] = get_secret("rmh-deepseek").decode().strip()
         try:
-            draft(snapshot, [row], directory, bucket)
+            draft(snapshot, [row], directory, bucket, data=repo / "data")
         finally:
             os.environ.pop("DEEPSEEK_API_KEY", None)
         (result,) = finalize(
-            bucket, get_secret, save_session, snapshot, [row], directory
+            bucket,
+            get_secret,
+            save_session,
+            snapshot,
+            [row],
+            directory,
+            data=repo / "data",
         )
         if result["status"] == "published":
             for unit in result["change"]["units"]:
                 target = unit["primary_target"]
                 print("sample target", target["book"], target["block"])
     head = delivery.deliver(
-        snapshot, [], lambda: get_secret("rmh-github"), dry_run=True
+        snapshot, [], lambda: get_secret("rmh-github"), dry_run=True, repo=repo
     )
     print("GitHub dry run verified", head)
+
+
+def sync_articles(repo, bucket, get_secret, save_session, today, *, preview=False):
+    state = bucket.get_blob(STATE)
+    progress = json.loads(state.download_as_bytes(if_generation_match=state.generation))
+    verify_editions(progress)
+    prefix = f"2027/runs/{today}/bbs"
+    if preview:
+        prefix = f"2027/previews/{today}/bbs"
+
+    def audit(material):
+        key = hashlib.sha256(
+            encode([bbs_sync.PROMPT, bbs_sync.SCHEMA, material])
+        ).hexdigest()
+        cache = bucket.blob("2027/bbs-reviews/" + key + ".json")
+        if cache.exists():
+            return json.loads(cache.download_as_bytes())
+        raw = handoff(
+            material,
+            lambda: get_secret("rmh-codex"),
+            save_session,
+            Path.home(),
+            bbs_sync.PROMPT,
+            schema=bbs_sync.SCHEMA,
+        )
+        result = json.loads(raw)
+        Draft202012Validator(bbs_sync.SCHEMA).validate(result)
+        cache.upload_from_string(raw, content_type="application/json")
+        return result
+
+    try:
+        sources = fetch_bbs.collect(2027)
+    except (OSError, ValueError, TypeError, KeyError) as exc:
+        report = {
+            code: {"status": "fetch_failed", "error": type(exc).__name__}
+            for code in ASSESSMENTS
+        }
+    else:
+        bucket.blob(prefix + "-snapshot.json").upload_from_string(encode(sources))
+        report = bbs_sync.sync(
+            repo, sources, audit, lambda: get_secret("rmh-github"), dry_run=preview
+        )
+    for code in ASSESSMENTS:
+        print("BBS", code, report[code]["status"], len(report[code].get("changes", [])))
+    bucket.blob(prefix + ".json").upload_from_string(
+        encode(report), content_type="application/json"
+    )
+    if not preview and progress["books"] != BASE:
+        progress["books"] = BASE.copy()
+        state.upload_from_string(encode(progress), if_generation_match=state.generation)
+    return report
 
 
 def main():
@@ -362,9 +442,6 @@ def main():
         )
 
     with single_run(bucket):
-        if sys.argv[1:] == ["--check-publish"]:
-            check_publish(bucket, get_secret, save_session)
-            return
         if sys.argv[1:] == ["--check-model"]:
             handoff(
                 {},
@@ -375,10 +452,26 @@ def main():
             )
             print("Codex session verified")
             return
-        if sys.argv[1:]:
+        args = sys.argv[1:]
+        if args not in ([], ["--check-publish"], ["--check-bbs"], ["--sync-bbs"]):
             raise ValueError("unexpected arguments")
         today = datetime.now(ZoneInfo("Asia/Shanghai")).date().isoformat()
-        run(bucket, get_secret, save_session, today)
+        with delivery.checkout() as repo:
+            if args == ["--check-publish"]:
+                check_publish(bucket, get_secret, save_session, repo)
+                return
+            report = sync_articles(
+                repo,
+                bucket,
+                get_secret,
+                save_session,
+                today,
+                preview=args == ["--check-bbs"],
+            )
+            if not args:
+                run(bucket, get_secret, save_session, today, repo=repo, bbs=report)
+            if any(report[c]["status"] == "fetch_failed" for c in ASSESSMENTS):
+                raise RuntimeError("BBS collection failed")
 
 
 if __name__ == "__main__":

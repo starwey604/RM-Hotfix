@@ -5,7 +5,7 @@ from datetime import date, datetime, timedelta
 
 from .conflicts import counts, project_conflicts
 from .effects import load_review, position_key
-from .events import load_events
+from .events import load_events, rebind
 from .updates import CST, MANUALS, location
 
 
@@ -123,7 +123,7 @@ def statistics(data, books, updates):
             base["title"] = f"#{item['number']} · {item['title']}"
             if item["current"]:
                 targets = {}
-                for unit in event["snapshot"]["units"]:
+                for unit in rebind(event["snapshot"], books)["units"]:
                     ref = unit["targets"][0]
                     point = target(ref)
                     targets[point["key"]] = point

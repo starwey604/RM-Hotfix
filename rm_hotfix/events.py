@@ -3,10 +3,13 @@
 import argparse
 import hashlib
 import json
+from copy import deepcopy
 from datetime import UTC, date, datetime
 from pathlib import Path
 
 from jsonschema import Draft202012Validator, ValidationError
+
+from .layout import ASSESSMENTS
 
 SCHEMA = Path(__file__).resolve().parents[1] / "schemas/event.schema.json"
 # Season baselines and site-side corrections are not updates to the official material.
@@ -93,6 +96,13 @@ def validate(events, season):
     for event in sorted(events, key=lambda item: item["revision"]):
         source = event["source"]
         snap = event["snapshot"]
+        if "articles" in event and (
+            snap.get("book") not in ASSESSMENTS
+            or event["type"] not in {"manual.released", "manual.replaced"}
+            or len({item["post"] for item in event["articles"]})
+            != len(event["articles"])
+        ):
+            raise ValueError("技术评审更新来源无效")
         if "book" in snap:
             if source != "manual-" + snap["book"]:
                 raise ValueError("手册代号与事件来源不符")
@@ -125,6 +135,18 @@ def load_events(data, season):
             raise ValueError(f"{path.name} 事件 ID 与文件名不符")
         events.append(item)
     return events
+
+
+def rebind(snapshot, books):
+    """A BBS collection changed edition, not the Q&A or its post/block identity."""
+    if "units" not in snapshot:
+        return snapshot
+    current = deepcopy(snapshot)
+    for unit in current["units"]:
+        for ref in unit["targets"]:
+            if ref["book"] in ASSESSMENTS and ref["book"] in books:
+                ref["md5"] = books[ref["book"]]["source"]["md5"]
+    return current
 
 
 def pending(
@@ -169,7 +191,11 @@ def pending(
             if action != "qa.withdrawn":
                 raise ValueError(f"{key} 撤回需确认 --withdrawn {key[3:]}")
             snap = old["snapshot"]
-        elif old and old["snapshot"] == snap and old["type"] != "qa.withdrawn":
+        elif (
+            old
+            and rebind(old["snapshot"], books) == snap
+            and old["type"] != "qa.withdrawn"
+        ):
             continue
         elif action is None:
             options = transitions(old, snap)

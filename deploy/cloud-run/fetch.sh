@@ -21,3 +21,7 @@ if python3 -c 'import json,sys; sys.exit("commit" not in json.load(open(sys.argv
 fi
 gcloud storage cp "$root/summary.txt" "$dest/summary.txt" --quiet
 echo "$dest/summary.txt"
+if gcloud storage objects describe "$root/bbs.json" --quiet >/dev/null 2>&1; then
+    gcloud storage cp "$root/bbs.json" "$dest/" --quiet
+    echo "$dest/bbs.json"
+fi

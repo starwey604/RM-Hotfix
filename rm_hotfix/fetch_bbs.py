@@ -152,13 +152,13 @@ def collect(season):
     return result
 
 
-def compile_book(path):
+def compile_book(path, *, expected=None):
     raw = path.read_bytes()
     data = json.loads(raw)
     season = data["season"]
     code = data["event"] + "A"
     digest = hashlib.md5(raw, usedforsecurity=False).hexdigest()
-    if path.stem != code or BASE[code] != digest:
+    if path.stem != code or (expected or BASE[code]) != digest:
         raise ValueError(f"请核对 {path} 快照及答疑定位")
     pages = []
     sections = []

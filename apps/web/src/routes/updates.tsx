@@ -43,6 +43,7 @@ type Entry = {
   current: boolean
   scopes: string[]
   book?: Code
+  articles?: { title: string; href: string }[]
   migration?: string
   comparison?: string
   units: Unit[]
@@ -199,6 +200,13 @@ function RecordItem({ item }: { item: Entry }) {
           ))}
         </details>
       )}
+      {item.articles?.map((article) => (
+        <div className="news-links" key={article.href}>
+          <a href={article.href}>
+            {article.title} <ArrowUpRight />
+          </a>
+        </div>
+      ))}
       {item.comparison && (
         <>
           <p>{item.migration}</p>
