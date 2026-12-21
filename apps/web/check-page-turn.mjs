@@ -30,6 +30,41 @@ export async function checkPageTurn(browser, url) {
     assert.equal(await p.locator('[role="dialog"], aside.reveal').count(), 0)
   }
   try {
+    // 目录第 3 页解码后应预取第 4 页。翻页时即使请求未完成，也不能保留上一张图。
+    const ready = p.locator('.original[data-status="ready"] img')
+    const delayed = '**/webp-v1/5.webp'
+    const gate = Promise.withResolvers()
+    await p.route(delayed, async (route) => {
+      await gate.promise
+      await route.continue()
+    })
+    try {
+      await Promise.all([
+        p.waitForRequest(delayed),
+        p.goto(page(3), { waitUntil: 'domcontentloaded' }),
+      ])
+      const previous = await ready.elementHandle()
+      await swipe(280, 180, -170)
+      await p.waitForURL(page(4))
+      await area.getByRole('status').getByText('正在加载第 4 页').waitFor()
+      assert.equal(await previous.evaluate((img) => img.isConnected), false)
+      const height = await area.locator('.original').evaluate((el) => el.clientHeight)
+      gate.resolve()
+      assert(await ready.evaluate((img) => img.currentSrc.endsWith('/5.webp')))
+      assert.equal(await area.getByRole('status').count(), 0)
+      assert.equal(await area.locator('.original').evaluate((el) => el.clientHeight), height)
+    } finally {
+      gate.resolve()
+      await p.unroute(delayed)
+    }
+
+    // 首次打开图片失败，重试不应改变当前页。
+    await p.route('**/webp-v1/7.webp', (route) => route.abort(), { times: 1 })
+    await p.goto(page(6), { waitUntil: 'domcontentloaded' })
+    await area.getByRole('button', { name: '重新加载' }).tap()
+    assert(await ready.evaluate((img) => img.currentSrc.endsWith('/7.webp')))
+    assert.equal(p.url(), page(6))
+
     await p.goto(page(27), { waitUntil: 'networkidle' })
     await swipe(280, 180, -170)
     await p.waitForURL(page(28))

@@ -486,9 +486,131 @@ article {
 .original {
   position: relative;
 }
+.original picture,
+.page-skeleton,
+.page-error {
+  position: absolute;
+  inset: 0;
+}
 .original img {
-  display: block;
   width: 100%;
+  height: 100%;
+}
+.original:is([data-status='slow'], [data-status='failed']) picture {
+  opacity: 0;
+}
+.page-skeleton,
+.page-error {
+  background: white;
+  color: var(--muted);
+  font-size: 13px;
+}
+.sheet-lines {
+  position: absolute;
+  inset: 6% 9%;
+  overflow: hidden;
+  display: grid;
+  grid-template-rows: 3% 8% repeat(4, 1fr);
+}
+.sheet-header {
+  border-bottom: 1px solid var(--edge);
+}
+.sheet-header::before,
+.sheet-section i,
+.sheet-lines.toc .sheet-section span::after {
+  display: block;
+  content: '';
+  height: 38%;
+  border-radius: 3px;
+  background: #e9eef5;
+}
+.sheet-header::before {
+  width: 18%;
+  height: 50%;
+}
+.sheet-section {
+  display: grid;
+  grid-template-rows: repeat(5, 1fr);
+  align-items: center;
+  padding-bottom: 3%;
+}
+.sheet-section > i {
+  height: 52%;
+  background: #dce4ef;
+}
+.sheet-section span {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+.sheet-lines.toc .sheet-section span {
+  margin-left: 5%;
+  gap: 2%;
+}
+.sheet-lines.toc .sheet-section span::before {
+  content: '';
+  order: 1;
+  flex: 1;
+  border-bottom: 2px dotted var(--edge);
+}
+.sheet-lines.toc .sheet-section span::after {
+  order: 2;
+  width: 4%;
+}
+.page-loading {
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+.page-loading svg {
+  color: var(--blue);
+  width: 15px;
+  height: 15px;
+}
+.page-error {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 12px;
+}
+.page-error button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: 6px;
+  color: var(--blue);
+  background: var(--pale);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .original[data-status='ready'] picture {
+    transition: opacity 150ms ease-out;
+  }
+  .page-loading svg {
+    animation: page-spin 1s linear infinite;
+  }
+  .sheet-lines::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(105deg, transparent 30%, #ffffffa6 50%, transparent 70%);
+    animation: page-shimmer 1.8s ease-in-out infinite;
+  }
+}
+@keyframes page-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes page-shimmer {
+  from {
+    transform: translateX(-85%);
+  }
+  to {
+    transform: translateX(85%);
+  }
 }
 .box {
   position: absolute;

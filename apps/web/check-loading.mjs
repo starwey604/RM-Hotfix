@@ -27,6 +27,15 @@ export async function checkLoading(browser, url, index) {
     await cover.evaluate((img) => img.decode())
     assert((await cover.evaluate((img) => img.naturalWidth)) > 840)
 
+    // 目录结束后是正文。仅在切到原页模式时才需要预取这张整页预览图。
+    await p.goto(url + '/2027/rmuc/pages/11', { waitUntil: 'networkidle' })
+    await p.locator('.original[data-status="ready"]').waitFor()
+    assert(!requests.some((s) => s.endsWith('/webp-v1/13.webp')))
+    await Promise.all([
+      p.waitForRequest('**/webp-v1/13.webp'),
+      p.getByText('原页', { exact: true }).click(),
+    ])
+
     await p.setViewportSize({ width: 1440, height: 900 })
     await p.evaluate(
       (id) => localStorage.setItem('rm-hotfix:bookmarks', JSON.stringify([id + ':2'])),

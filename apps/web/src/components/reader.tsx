@@ -92,7 +92,10 @@ export function Reader({ book, page, focus, qaNumber }: LocationProps) {
   const { marks, storageError, bookmarked, toggle } = useBookmarks(pageKey(book, page))
   const active = page.blocks.find((b) => b.id === focus) ?? page.blocks[0]
   const parents = pathFor(book, active.section)
-  const showingRaw = (!bbs && raw) || ['cover', 'back', 'contents'].includes(page.blocks[0].type)
+  const asOriginal = (p: Page) =>
+    !bbs && (raw || ['cover', 'back', 'contents'].includes(p.blocks[0].type))
+  const showingRaw = asOriginal(page)
+  const next = book.pages[num]
   const close = () => setDrawer('')
   const go = useCallback(
     (n: number) => {
@@ -302,7 +305,11 @@ export function Reader({ book, page, focus, qaNumber }: LocationProps) {
             </button>
           </div>
           <div className="viewport" ref={viewport} onTouchStartCapture={onTouchStartCapture}>
-            <Paper {...{ book, page, focus, zoom, showNotes }} raw={showingRaw} />
+            <Paper
+              {...{ book, page, focus, zoom, showNotes }}
+              raw={showingRaw}
+              nextOriginal={next && asOriginal(next) ? next : undefined}
+            />
           </div>
           <div className="pager" aria-busy={switching}>
             <Button

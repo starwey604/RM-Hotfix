@@ -17,44 +17,19 @@ import {
 } from '@/lib/library'
 import { cn } from '@/lib/utils'
 import { Crop } from './crop'
+import { Original } from './original'
 import { Button } from './ui/button'
 import type { LocationProps } from './reader'
 
 interface PaperProps extends LocationProps {
   zoom: number
   raw: boolean
+  nextOriginal?: Page
   showNotes: (block: string, number?: number) => void
 }
 interface Detail {
   page: Page
   block: Block
-}
-
-function Original({ page, focus, zoom }: Pick<PaperProps, 'page' | 'focus' | 'zoom'>) {
-  const block = page.blocks.find((b) => b.id === focus)
-  const [x, y, r, b] = block?.bbox ?? [0, 0, 0, 0]
-  return (
-    <div className="original" style={{ aspectRatio: page.width + '/' + page.height }}>
-      <picture>
-        {zoom <= 100 && page.preview && (
-          <source media="(max-width: 600px)" type="image/webp" srcSet={'/' + page.preview} />
-        )}
-        {zoom <= 100 && page.large && <source type="image/webp" srcSet={'/' + page.large} />}
-        <img src={'/' + page.image} alt={'PDF 第 ' + page.pdf_page + ' 页'} />
-      </picture>
-      {block && (
-        <div
-          className="box"
-          style={{
-            left: (x / page.width) * 100 + '%',
-            top: (y / page.height) * 100 + '%',
-            width: ((r - x) / page.width) * 100 + '%',
-            height: ((b - y) / page.height) * 100 + '%',
-          }}
-        />
-      )}
-    </div>
-  )
 }
 
 const labels = { info: '释义', condition: '补充', risk: '风险' }
@@ -141,7 +116,7 @@ function BlockNotes({
   )
 }
 
-export function Paper({ book, page, focus, zoom, raw, showNotes }: PaperProps) {
+export function Paper({ book, page, focus, zoom, raw, nextOriginal, showNotes }: PaperProps) {
   const [detail, setDetail] = useState<Detail>()
   const first = page.blocks[0]
   const section = pathFor(book, first.section).at(-1)
@@ -226,7 +201,7 @@ export function Paper({ book, page, focus, zoom, raw, showNotes }: PaperProps) {
       aria-label={book.code + ' ' + book.title}
     >
       {raw ? (
-        <Original page={page} focus={focus} zoom={zoom} />
+        <Original key={page.image} page={page} next={nextOriginal} focus={focus} zoom={zoom} />
       ) : (
         parts.map(({ source, blocks }) => (
           <div className={source.url ? 'paper bbs-paper' : 'paper'} key={source.pdf_page}>
