@@ -38,14 +38,14 @@ export default defineConfig({
         codeSplitting: {
           groups: codes.map((code) => ({
             name: 'manual-' + code,
-            test: (id: string) => id.includes('/data/' + code + '.json?raw'),
+            test: (id: string) => id.includes('/reader/' + code + '.json?raw'),
           })),
         },
       },
     },
   },
   resolve: { alias: { '@': resolve(import.meta.dirname, 'src') } },
-  server: { fs: { allow: [import.meta.dirname, assets] } },
+  server: { fs: { allow: [import.meta.dirname, assets, resolve(assets, '../books/reader')] } },
   plugins: [
     imagePreview(resolve(assets, 'data/index.json')),
     tailwindcss(),

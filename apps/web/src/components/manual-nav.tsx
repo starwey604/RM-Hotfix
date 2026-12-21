@@ -2,7 +2,7 @@ import { AskButton } from '@/ask/entry'
 import { Link } from '@tanstack/react-router'
 import { useLayoutEffect, useRef } from 'react'
 import icon from '@/logo.svg?inline'
-import { books, destination, sectionBlock, type Book } from '@/lib/library'
+import { books, linkTo, type Book } from '@/lib/library'
 import { manuals } from '@/lib/catalog'
 
 export function ManualNav({ book, onSelect }: { book?: Book; onSelect?: () => void }) {
@@ -76,32 +76,25 @@ export function ManualNav({ book, onSelect }: { book?: Book; onSelect?: () => vo
           drag.current = undefined
         }}
       >
-        {books.map((b) => {
-          const start = b.sections.find((s) => s.title.startsWith('1 ')) ?? b.sections[0]
-          const target =
-            b.code === 'RMUC' || b.code === 'RMUL' || b.code === 'RMU' || b.code === 'RMUP'
-              ? destination(b, start.page, sectionBlock(b, start))
-              : destination(b, 1)
-          return (
-            <Link
-              key={b.code}
-              {...target}
-              draggable={false}
-              className={book === b ? 'current' : ''}
-              aria-current={book === b ? 'page' : undefined}
-              onClick={(e) => {
-                if (e.defaultPrevented || book === b) {
-                  e.preventDefault()
-                  return
-                }
-                onSelect?.()
-              }}
-            >
-              {(b.code === 'RMUC' || b.code === 'RMUL') && <b>{b.code}</b>}
-              {manuals[b.code].title}
-            </Link>
-          )
-        })}
+        {books.map((b) => (
+          <Link
+            key={b.code}
+            {...linkTo(b.code, b.start)}
+            draggable={false}
+            className={book?.code === b.code ? 'current' : ''}
+            aria-current={book?.code === b.code ? 'page' : undefined}
+            onClick={(e) => {
+              if (e.defaultPrevented || book?.code === b.code) {
+                e.preventDefault()
+                return
+              }
+              onSelect?.()
+            }}
+          >
+            {(b.code === 'RMUC' || b.code === 'RMUL') && <b>{b.code}</b>}
+            {manuals[b.code].title}
+          </Link>
+        ))}
       </nav>
       <AskButton />
     </>

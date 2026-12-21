@@ -13,7 +13,24 @@ try {
   const { library } = await server.ssrLoadModule('/src/ask/search.ts')
   const { askTransport, references, normalizeCitations } =
     await server.ssrLoadModule('/src/ask/agent.ts')
-  const { annotations, diagrams } = await server.ssrLoadModule('/src/lib/library.ts')
+  const { allAnnotations, diagrams, loadAll } = await server.ssrLoadModule('/src/lib/library.ts')
+  await loadAll()
+  const annotations = allAnnotations()
+  // 每个发布问点都要保留原文、顺序和跨手册引用。
+  const published = JSON.parse(readFileSync('../../data/assets/data/index.json', 'utf8'))
+  let cursor = 0
+  for (const { qa, units } of published.changes) {
+    for (const unit of units) {
+      const note = annotations[cursor++]
+      assert.deepEqual(note.qa, qa)
+      assert.equal(note.unit.id, unit.id)
+      assert.equal(note.unit.answer, unit.answer)
+      const key = (t) => t.book + ':' + t.block
+      assert.equal(key(note), key(unit.primary_target))
+      assert.deepEqual(note.related.map(key), unit.related_targets.map(key))
+    }
+  }
+  assert.equal(cursor, annotations.length)
   const shared = library('全部')
   const visible = (scope, q) =>
     library(scope)

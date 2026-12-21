@@ -1,7 +1,11 @@
 import { createContext, lazy, Suspense, useContext, useState, type ReactNode } from 'react'
 import { Sparkles } from 'lucide-react'
+import { loadAll } from '../lib/library'
 
-const Ask = lazy(() => import('./panel'))
+const Ask = lazy(async () => {
+  const [panel] = await Promise.all([import('./panel'), loadAll()])
+  return panel
+})
 export type Request = { query?: string }
 const Open = createContext<(query?: string) => void>(() => {})
 export function AskProvider({ children }: { children: ReactNode }) {

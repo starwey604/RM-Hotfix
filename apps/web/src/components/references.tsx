@@ -2,7 +2,15 @@ import { QAImages } from '@/components/qa-images'
 import { useLayoutEffect, useRef } from 'react'
 import { Link } from '@tanstack/react-router'
 import { CornerDownRight, Table2, X } from 'lucide-react'
-import { all, destination, notesFor, pathFor, sectionBlock, sourceQA } from '@/lib/library'
+import {
+  bookHits,
+  linkTo,
+  destination,
+  notesFor,
+  pathFor,
+  sectionBlock,
+  sourceQA,
+} from '@/lib/library'
 import { cn } from '@/lib/utils'
 import { Crop } from './crop'
 import type { LocationProps } from './reader'
@@ -47,10 +55,8 @@ export function References({
     if (!group.some((n) => n.unit.id === note.unit.id)) group.push(note)
     groups.set(note.qa.id, group)
   }
-  const figures = all
-    .filter(
-      (h) => h.book === book && h.block.type === 'caption' && h.block.section === active.section,
-    )
+  const figures = bookHits(book)
+    .filter((h) => h.block.type === 'caption' && h.block.section === active.section)
     .map(({ page: p, block: b }) => {
       const crop = p.blocks.find((other) => other.type !== 'caption' && other.label === b.label)
       return { b, p, crop, caption: b.text.replace(/^(?:图|表)\s*\d+-\d+\s*|^附录图\s*\d+\s*/, '') }
@@ -97,16 +103,16 @@ export function References({
                     {related.length > 0 && (
                       <div className="qa-related">
                         <small>参考原文</small>
-                        {related.map(({ book: other, page: targetPage, block }) => (
+                        {related.map((target) => (
                           <Link
-                            key={other.code + ':' + block.id}
-                            {...destination(other, targetPage.pdf_page, block.id)}
+                            key={target.book + ':' + target.block}
+                            {...linkTo(target.book, target)}
                             onClick={close}
-                            title={block.text}
+                            title={target.text}
                           >
-                            {other.code} ·{' '}
-                            {block.label ||
-                              '第 ' + targetPage.printed_page + ' 页 · ' + block.text.slice(0, 18)}
+                            {target.book} ·{' '}
+                            {target.label ||
+                              '第 ' + target.page + ' 页 · ' + target.text.slice(0, 18)}
                           </Link>
                         ))}
                       </div>

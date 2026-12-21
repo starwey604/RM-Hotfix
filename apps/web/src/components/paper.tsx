@@ -30,12 +30,18 @@ interface Detail {
   block: Block
 }
 
-function Original({ page, focus }: Pick<LocationProps, 'page' | 'focus'>) {
+function Original({ page, focus, zoom }: Pick<PaperProps, 'page' | 'focus' | 'zoom'>) {
   const block = page.blocks.find((b) => b.id === focus)
   const [x, y, r, b] = block?.bbox ?? [0, 0, 0, 0]
   return (
     <div className="original" style={{ aspectRatio: page.width + '/' + page.height }}>
-      <img src={'/' + page.image} alt={'PDF 第 ' + page.pdf_page + ' 页'} />
+      <picture>
+        {zoom <= 100 && page.preview && (
+          <source media="(max-width: 600px)" type="image/webp" srcSet={'/' + page.preview} />
+        )}
+        {zoom <= 100 && page.large && <source type="image/webp" srcSet={'/' + page.large} />}
+        <img src={'/' + page.image} alt={'PDF 第 ' + page.pdf_page + ' 页'} />
+      </picture>
       {block && (
         <div
           className="box"
@@ -179,7 +185,7 @@ export function Paper({ book, page, focus, zoom, raw, showNotes }: PaperProps) {
             aria-label={'放大 ' + (b.label || '原文')}
             onClick={() => setDetail({ page: p, block: b })}
           >
-            <Crop page={p} block={b} />
+            <Crop page={p} block={b} original={zoom > 100} />
             <Maximize2 />
           </button>
         </>
@@ -220,7 +226,7 @@ export function Paper({ book, page, focus, zoom, raw, showNotes }: PaperProps) {
       aria-label={book.code + ' ' + book.title}
     >
       {raw ? (
-        <Original page={page} focus={focus} />
+        <Original page={page} focus={focus} zoom={zoom} />
       ) : (
         parts.map(({ source, blocks }) => (
           <div className={source.url ? 'paper bbs-paper' : 'paper'} key={source.pdf_page}>
@@ -305,7 +311,7 @@ export function Paper({ book, page, focus, zoom, raw, showNotes }: PaperProps) {
                   <X />
                 </Dialog.Close>
               </div>
-              <Crop {...detail} />
+              <Crop {...detail} original />
             </Dialog.Popup>
           </Dialog.Portal>
         )}

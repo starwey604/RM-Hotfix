@@ -12,6 +12,7 @@ from .conflicts import conflict_links
 from .coverage import coverage
 from .fetch_qa import SOURCE, atomic_write
 from .layout import BASE, allowed_books
+from .reader_assets import compile_reader
 from .statistics import statistics
 from .supplements import compile_notes
 from .updates import artifacts
@@ -145,6 +146,7 @@ def publish(check=False, qa_path=None):
         view["mixed"] = sum(q["reason"] == "partial" for q in selected)
     index["conflicts"] = conflict_links(stats["conflicts"], index["supplements"])
     if not check:
+        compile_reader(books, index)
         dest = DATA / "assets/data"
         dest.mkdir(parents=True, exist_ok=True)
         for path, xml in feeds.items():

@@ -1,5 +1,5 @@
 import { createFileRoute, notFound, useHydrated } from '@tanstack/react-router'
-import { books, pageTitle, pathFor, resolveAddress, season } from '@/lib/library'
+import { getBook, pageTitle, pathFor, resolveAddress, season } from '@/lib/library'
 import { Reader } from '@/components/reader'
 
 export const Route = createFileRoute('/{-$season}/{-$manual}/{-$kind}/{-$id}')({
@@ -7,14 +7,14 @@ export const Route = createFileRoute('/{-$season}/{-$manual}/{-$kind}/{-$id}')({
     block: typeof search.block === 'string' ? search.block : undefined,
     qa: typeof search.qa === 'number' && Number.isSafeInteger(search.qa) ? search.qa : undefined,
   }),
-  loader: ({ params }) => {
-    const address = resolveAddress(params)
+  loader: async ({ params }) => {
+    const address = await resolveAddress(params)
     if (!address) throw notFound()
     return address
   },
   head: ({ loaderData: data }) => {
     if (!data) return {}
-    const book = books.find((b) => b.code === data.code)!
+    const book = getBook(data.code)
     const page = book.pages[data.num - 1]
     const section = data.rule ? pathFor(book, book.rules[data.rule].section).at(-1) : undefined
     const title = [
@@ -37,7 +37,7 @@ export const Route = createFileRoute('/{-$season}/{-$manual}/{-$kind}/{-$id}')({
 function ReaderRoute() {
   const { code, num, rule } = Route.useLoaderData()
   const { block, qa } = Route.useSearch()
-  const book = books.find((b) => b.code === code)!
+  const book = getBook(code)
   const page = book.pages[num - 1]
   // 静态页没有查询参数，水合后再定位到具体段落。
   const hydrated = useHydrated()

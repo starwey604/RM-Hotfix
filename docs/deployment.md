@@ -38,7 +38,7 @@ gh workflow run deploy-worker.yml -R "$repo" --ref main   # 只改了变量或�
 ```sh
 git lfs pull
 git lfs fsck --objects --pointers HEAD
-python -m pip install -r requirements.txt -c requirements-vectors.txt Pillow
+python -m pip install -r requirements.txt
 RM_HOTFIX_SITE_URL=https://rmhotfix.tech python -m rm_hotfix.build
 python -m unittest
 python -m rm_hotfix.publish --check
@@ -49,6 +49,17 @@ cd apps/web && npx --yes wrangler@4.176.0 deploy --dry-run
 ```
 
 前端以 `data/assets/` 为静态资源根目录，构建期预渲染首页、更新动态、统计、全部印刷页、技术评审原帖和编号条款。修改发布数据后必须重新构建前端，单独替换线上 JSON 不会更新预渲染的正文。Worker 用 Static Assets 托管 `dist/client/`，无扩展名的请求映射到对应 HTML，例如 `/2027/rmuc/rules/R31` 对应 `2027/rmuc/rules/R31.html`。
+
+### 浏览器缓存
+
+构建时将 [`_headers`](../apps/web/_headers) 复制到 `dist/client/`，为两个存放版本化资源的目录启用长期缓存。
+
+- `/assets/*` 缓存一年，标记为 `immutable`。Vite 将内容哈希写入文件名，手册或答疑更新后，新 HTML 会引用新的资源地址。
+- `/pages/*` 下的手册图片缓存 30 天。PDF 换版会更换路径中的 MD5，裁剪范围变化也会更换图表文件名。变更 WebP 编码参数时，在 [reader_assets.py](../rm_hotfix/reader_assets.py) 中同步递增 `webp-v1` 目录版本。若改变原页 JPG 的渲染方式且需要立即生效，也要更换原图地址。
+
+HTML（包括 `/2027/rmuc/pages/1` 等阅读页）、JSON、RSS 沿用默认的重新验证策略。请勿把固定地址的发布数据放入上述两个目录。`/qa-image/*` 的临时跳转仍由 Worker 单独控制缓存。
+
+首次使用分册加载时，请按上方步骤重建数据。之后仅更新答疑时，运行 `python -m rm_hotfix.publish` 和 `pnpm --dir apps/web build` 即可。发布会复用已生成的 WebP，不需要重新渲染 PDF。
 
 ### 答疑附图跳转
 

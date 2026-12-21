@@ -42,8 +42,7 @@ jobs:
           git lfs fsck --objects --pointers HEAD
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends poppler-utils fonts-noto-cjk
-          # Include the optional image test without installing the vector search stack.
-          python -m pip install -r requirements.txt -c requirements-vectors.txt Pillow
+          python -m pip install -r requirements.txt
           python -m rm_hotfix.build
           python -m unittest
           python -m rm_hotfix.publish --check

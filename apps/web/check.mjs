@@ -1,7 +1,8 @@
+import { checkLoading } from './check-loading.mjs'
 import { checkAsk } from './check-ask.mjs'
 import { checkPageTurn } from './check-page-turn.mjs'
 import assert from 'node:assert/strict'
-import { mkdirSync, readFileSync } from 'node:fs'
+import { mkdirSync, readdirSync, readFileSync } from 'node:fs'
 import { preview } from 'vite'
 import { chromium } from 'playwright-core'
 import { manuals } from './src/lib/catalog.ts'
@@ -24,6 +25,10 @@ assert.equal(stats.views.all.doubts, stats.doubts.length)
 assert.equal(stats.views.all.doubts - stats.views.all.mixed, index.coverage.doubtful.length)
 assert.deepEqual(JSON.parse(read('_routes.json')).include, ['/qa-image/*'])
 assert.deepEqual(read('.assetsignore').trim().split('\n'), ['_worker.js', '_routes.json'])
+// 长期缓存仅覆盖带版本的资源，避免把正文、答疑数据和订阅源一并缓存。
+assert.deepEqual(read('_headers').match(/^\/\S+/gm), ['/assets/*', '/pages/*'])
+for (const file of readdirSync('dist/client/assets')) assert.match(file, /-[\w-]{8}\.\w+$/)
+for (const directory of readdirSync('dist/client/pages')) assert.match(directory, /^[a-f0-9]{32}$/)
 assert(!read('_worker.js').includes('qingflow-expire-time='))
 assert.equal(index.coverage.published, index.changes.length)
 assert.equal(
@@ -391,8 +396,10 @@ try {
   await open('/2027/specs/rules/S153')
   await shot('specs')
   await p.getByText('书签', { exact: true }).click()
+  await p.locator('.hit').first().waitFor()
   assert.equal(await p.locator('.hit').count(), 1)
   await search.fill('R31')
+  await p.locator('.hit[href$="/rmul/rules/R31"]').waitFor()
   assert((await p.locator('.hit').count()) >= 2)
   await p.locator('.hit').first().click()
   await p.waitForURL('**/rmuc/rules/R31')
@@ -580,6 +587,7 @@ try {
   }, images)
   assert.deepEqual(errors, [])
   console.log('阅读器交互及全部页图已验证')
+  await checkLoading(browser, url, index)
   await checkPageTurn(browser, url)
   await checkAsk(browser, url)
   if (process.argv.includes('--layout')) await checkLayout(browser)
@@ -599,7 +607,7 @@ async function checkLayout(browser) {
           javaScriptEnabled: false,
         })
         await p.route('**/qa-image/*', (r) => r.abort())
-        await p.route('**/*.{jpg,js}', (r) => r.abort())
+        await p.route('**/*.{jpg,webp,js}', (r) => r.abort())
         while (items.length) {
           const path = items.pop()
           await p.goto(url + path, { waitUntil: 'load' })

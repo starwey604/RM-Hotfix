@@ -43,7 +43,13 @@ flowchart LR
 | | `effects` · `coverage` · `answers` · `conflicts` | 生效变动、收录清单、疑惑答复与附图、冲突答复 |
 | 评测 | `evaluate` · `evaluate_triage` | 对照固定参考集离线评分 |
 
-前端位于 `apps/web/`，构建期读取 `data/assets/` 并预渲染全部页面。答疑附图通过 Worker 的 `/qa-image/*` 跳转到轻流原图，站点本身不存储附图，详见[部署](deployment.md#答疑附图跳转)。
+## 阅读器
+
+前端位于 `apps/web/`。发布时，[reader_assets.py](../rm_hotfix/reader_assets.py) 从已校验的手册和答疑生成 `data/books/reader/`。公共目录包含各册入口、版本和来源，正文与答疑按册分别打包。完整的公开 JSON 仍位于 `data/assets/data/`。
+
+Vite 预渲染全部页面。浏览器首次打开阅读页时只加载当前册正文和对应答疑，同册翻页复用已解析的数据。跨册引用带有目标地址和标签，打开链接时再加载目标手册。书签只补齐收藏涉及的手册正文，全文搜索补齐所有正文。打开 AI 答疑时才需要全部手册和答疑。
+
+现行手册的移动端原页、封面、正文图表和侧栏缩略图使用预生成的 WebP。放大时使用高清原页 JPG。官方答疑附图通过 Worker 的 `/qa-image/*` 跳转到轻流原图，站点本身不存储这类附图，详见[部署](deployment.md#答疑附图跳转)。
 
 ## AI 答疑
 

@@ -1,4 +1,4 @@
-import { all, annotations, conflicts, pathFor, type Hit } from '../lib/library'
+import { allHits, allAnnotations, conflicts, pathFor, type Hit } from '../lib/library'
 import { manuals } from '../lib/catalog'
 
 export type Scope = '全部' | 'RMUC' | 'RMUL'
@@ -68,6 +68,8 @@ function terms(s: string) {
   return tokens.filter((t) => !stop.has(t))
 }
 function build() {
+  const all = allHits()
+  const annotations = allAnnotations()
   const docs = new Map<string, Source>()
   const refs = new Map(conflicts.flatMap((c) => c.refs.map((ref) => [ref, c] as const)))
   for (const hit of all) {
@@ -100,7 +102,7 @@ function build() {
     if (!hit) continue
     const key = qa.number + '.' + unit.id
     const id = 'QA:' + key
-    const links = [book + ':' + block, ...related.map((h) => h.book.code + ':' + h.block.id)]
+    const links = [book + ':' + block, ...related.map((h) => h.book + ':' + h.block)]
     docs.set(id, {
       id,
       hit,

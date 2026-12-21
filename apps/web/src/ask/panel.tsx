@@ -36,7 +36,7 @@ const examples = [
   '自定义终端之间可以用交换机通信吗？',
 ]
 const pdf = books.filter((b) => !b.source.kind).length
-const posts = books.filter((b) => b.source.kind === 'bbs').reduce((n, b) => n + b.pages.length, 0)
+const posts = books.filter((b) => b.source.kind === 'bbs').reduce((n, b) => n + b.length, 0)
 function Citation({
   doc,
   n,

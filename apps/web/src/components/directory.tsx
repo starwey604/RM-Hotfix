@@ -1,10 +1,12 @@
 import { AskButton } from '@/ask/entry'
-import { useMemo, useRef, useState, useLayoutEffect } from 'react'
+import { useEffect, useMemo, useRef, useState, useLayoutEffect } from 'react'
 import { Link, useNavigate } from '@tanstack/react-router'
 import { BookOpen, ChevronRight, Search, X } from 'lucide-react'
 import github from '@/github.svg?inline'
 import {
-  all,
+  bookHits,
+  getBook,
+  texts,
   blockName,
   books,
   destination,
@@ -60,28 +62,67 @@ export function Directory({
   const [expanded, setExpanded] = useState(selected)
   const branches = new Set(book.sections.map((s) => s.parent))
   const tree = useRef<HTMLDivElement>(null)
+  // 仅搜索时补齐全部手册，书签只加载确实被收藏的手册。
+  const searching = !!query
+  const needed = useMemo(
+    () =>
+      books.filter(
+        (b) => searching || (panel === '书签' && marks.some((m) => m.startsWith(b.id + ':'))),
+      ),
+    [searching, panel, marks],
+  )
+  const [settled, setSettled] = useState<typeof needed>()
+  const missing = needed.some((b) => !texts.has(b.code))
+  const loading = missing && needed !== settled
+  const failed = missing && needed === settled
+  const [submitted, setSubmitted] = useState('')
+  useEffect(() => {
+    if (!loading) return
+    let active = true
+    Promise.allSettled(needed.map((b) => texts.load(b.code))).then(() => {
+      if (active) setSettled(needed)
+    })
+    return () => {
+      active = false
+    }
+  }, [needed, loading])
   const hits = useMemo(
     () =>
-      query
-        ? lookup(query)
-        : panel === '条款'
-          ? all.filter(
-              (h) =>
-                h.book === book &&
-                h.block.type ===
+      missing
+        ? []
+        : query
+          ? lookup(query)
+          : panel === '条款'
+            ? bookHits(book).filter(
+                (h) =>
+                  h.block.type ===
                   (book.source.kind === 'bbs'
                     ? 'table'
                     : book.code === 'RMUP'
                       ? 'caption'
                       : 'rule'),
-            )
-          : [],
-    [query, panel, book],
+              )
+            : [],
+    [query, panel, book, missing],
   )
-  const favorites = books.flatMap((b) =>
-    b.pages.filter((p) => marks.includes(pageKey(b, p))).map((p) => ({ b, p })),
-  )
+  const favorites =
+    missing || searching
+      ? []
+      : needed
+          .map((b) => getBook(b.code))
+          .flatMap((b) =>
+            b.pages.filter((p) => marks.includes(pageKey(b, p))).map((p) => ({ b, p })),
+          )
 
+  useEffect(() => {
+    if (!submitted || (loading && query === submitted)) return
+    setSubmitted('')
+    if (query === submitted && hits[0] && input.current === document.activeElement) {
+      const h = hits[0]
+      close()
+      void navigate(destination(h.book, h.page.pdf_page, h.block.id))
+    }
+  }, [submitted, query, loading, hits, close, navigate, input])
   const lastBook = useRef(book)
   useLayoutEffect(() => {
     const changed = lastBook.current !== book
@@ -118,10 +159,8 @@ export function Directory({
           placeholder="搜索全部手册"
           onChange={(e) => setQuery(e.target.value)}
           onKeyDown={(e) => {
-            if (e.key === 'Enter' && !e.nativeEvent.isComposing && query && hits[0]) {
-              const h = hits[0]
-              close()
-              void navigate(destination(h.book, h.page.pdf_page, h.block.id))
+            if (e.key === 'Enter' && !e.nativeEvent.isComposing && query) {
+              setSubmitted(query)
             }
           }}
         />
@@ -141,7 +180,9 @@ export function Directory({
       </div>
       {query ? (
         <div className="found" aria-live="polite">
-          全文搜索 · {hits.length} 个结果 <AskButton query={query} close={close} />
+          全文搜索 ·{' '}
+          {failed ? '加载失败，请清空后重试' : loading ? '正在加载手册…' : hits.length + ' 个结果'}{' '}
+          <AskButton query={query} close={close} />
         </div>
       ) : (
         <div className="tabs">
@@ -158,7 +199,9 @@ export function Directory({
         </div>
       )}
       <div className="tree" ref={tree}>
-        {query && !hits.length && <p className="empty">无结果 · 试试条款编号或更短的关键词</p>}
+        {query && !loading && !failed && !hits.length && (
+          <p className="empty">无结果 · 试试条款编号或更短的关键词</p>
+        )}
         {hits.map(({ book: b, block, page: p }) => (
           <Link
             key={b.code + block.id}
@@ -246,7 +289,12 @@ export function Directory({
         )}
         {!query && panel === '书签' && (
           <>
-            {!favorites.length && <p className="empty">暂无书签 · 点击阅读区上方的书签图标添加</p>}
+            {(loading || failed) && (
+              <p className="empty">{failed ? '加载失败，请重新打开书签' : '正在加载书签…'}</p>
+            )}
+            {!failed && !loading && !favorites.length && (
+              <p className="empty">暂无书签 · 点击阅读区上方的书签图标添加</p>
+            )}
             {favorites.map(({ b, p }) => (
               <Link
                 className="hit"
