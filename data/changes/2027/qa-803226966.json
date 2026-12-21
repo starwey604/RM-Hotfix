@@ -1,0 +1,47 @@
+{
+  "id": "qa-803226966",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "803226966",
+    "number": 518,
+    "created_at": "2026-11-16T18:20:20",
+    "question": "1.如果用24v转12v模块给测速模块供电，需要给24v供电接口部分进行电气隔离吗\n2.对于检录步骤，图中的①~⑥号触点，有哪些是需要进行“两两短接”操作？",
+    "answer": "1、用于给裁判系统供电、信号需要进行短接\n2、③④⑤⑥任意两两短接，并与①或②连接"
+  },
+  "qa_sha256": "46e0a640b0eb9c03c194bb0b0d1aff739b260a19655208dcace9402a7db1055e",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "图中经 24 V 转 12 V 给测速模块供电，如何确定须参加短接测试的线路？",
+      "start": 0,
+      "answer": "1、用于给裁判系统供电、信号需要进行短接",
+      "kind": "clarification",
+      "evidence": "1、用于给裁判系统供电、信号需要进行短接",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "图中①②为发射动力供电、③④为降压模块输入、⑤⑥为 CAN 信号。对接后检查哪些触点组合？",
+      "start": 21,
+      "answer": "2、③④⑤⑥任意两两短接，并与①或②连接",
+      "kind": "clarification",
+      "evidence": "2、③④⑤⑥任意两两短接，并与①或②连接",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

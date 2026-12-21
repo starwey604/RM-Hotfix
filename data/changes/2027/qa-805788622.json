@@ -1,0 +1,44 @@
+{
+  "id": "qa-805788622",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "805788622",
+    "number": 652,
+    "created_at": "2026-12-03T17:08:59",
+    "question": "按照 5.6.1.3 机器人变形章节 的 S124 和 S125 规则，视频所示的倾斜陀螺是否违反比赛规则？若在赛场上出现是否会实施某种等级的判罚？",
+    "answer": "属于不符合制作规范，比赛过程中如不符合制作规范，裁判可能根据实际异常的情况免除判罚，但机器人主动进入的任何状态均不视为异常工况。"
+  },
+  "qa_sha256": "d3eb3e7fd55deed14c52507635e950b525c9d3ba8d4c36abd525c3ec253a63eb",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "视频中机器人在平地倾斜旋转的状态是否符合制作规范？主动进入该状态能否按异常工况免罚？",
+      "start": 0,
+      "answer": "属于不符合制作规范，比赛过程中如不符合制作规范，裁判可能根据实际异常的情况免除判罚，但机器人主动进入的任何状态均不视为异常工况。",
+      "kind": "clarification",
+      "evidence": "属于不符合制作规范，比赛过程中如不符合制作规范，裁判可能根据实际异常的情况免除判罚，但机器人主动进入的任何状态均不视为异常工况。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S124",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "dbe5ed926d73b3af8d89e9c94dac67593c0b752305d97f958aa3ef1c2ae0ab3b"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S125",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "06b0c04beb76285e7833732bb818430a8e747742e1dce7af1cc9f0bd4fe9fc6f"
+        },
+        {
+          "book": "RMUC",
+          "block": "R36",
+          "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+          "target_sha256": "c08775c4c1feb7b8a8e97642fd12001cdad8d318804779a8f641bcf8148eb7a2"
+        }
+      ]
+    }
+  ]
+}

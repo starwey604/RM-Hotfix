@@ -1,0 +1,13 @@
+{
+  "fingerprint": "9b40fcd35f8d8ab25647c631aebbbcabfa637a4ebc4e65f355679588d960edce",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "双轮机器人倾斜旋转时，仍须按机体坐标系核对装甲模块方向偏差和下边缘高度差。",
+      "refs": [
+        "745.u1"
+      ]
+    }
+  ],
+  "omitted": []
+}

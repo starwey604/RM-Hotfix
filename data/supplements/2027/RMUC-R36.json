@@ -1,11 +1,18 @@
 {
-  "fingerprint": "552b6f46a0b1af233bad6b416ccafab79dce166d50a11a111b458a2bc01bc65a",
+  "fingerprint": "40f60f4ab31e25b7510cfe13311d005e0a8552945f5d4b6564a2830d8ce4fb86",
   "notes": [
     {
       "tone": "risk",
       "text": "仅在过隧道时定位模块距电机不足 100 mm、持续不超过 2 秒的题述情形允许通过检录，赛中按 R36 判罚。",
       "refs": [
         "367.u3"
+      ]
+    },
+    {
+      "tone": "risk",
+      "text": "主动进入不符合制作规范的倾斜旋转状态，会按不符合的情况分级判罚。",
+      "refs": [
+        "745.u2"
       ]
     }
   ],

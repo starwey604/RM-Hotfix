@@ -1,0 +1,83 @@
+{
+  "id": "qa-803649124",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "803649124",
+    "number": 548,
+    "created_at": "2026-11-19T17:21:11",
+    "question": "规则手册第28页中关于雷达系统多机通信的表述为：可以向所有己方机器人发送数据，但只能接收哨兵机器人的数据。\n在规则变更前瞻手册第11页中，对空中系统典型用途的表述含有“悬停并获取信息，返回机库后将信息传回机库，并进一步提供给雷达等系统。”\n二者表述有矛盾。\n疑问：1.机库是否可以向雷达回传空中机器人获得的信息？2.如果1被允许，则在规则答疑405中提到，使用非无线方式（如超声）向机库回传信息是被允许的。这是否意味着可以在飞行途中将信息通过非无线方式（如超声）回传给机库，再进一步提供给雷达等系统？",
+    "answer": "1.可以\n2.可以。\n感谢反馈，后续将修正对应表述。"
+  },
+  "qa_sha256": "3f6943ea51b8296dfc4567e6856e39847b85b16e81af20dcaa8e004887228e94",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "机库能否把空中机器人获取的信息转发给雷达？",
+      "start": 0,
+      "answer": "1.可以",
+      "kind": "clarification",
+      "evidence": "1.可以",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p29.b4",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "37ba4d5f34bb056ff5bf68f69912fda396882297ed7dcf1afaae384d85b67c6d"
+      },
+      "related_targets": [
+        {
+          "book": "RMUC",
+          "block": "p28.b7",
+          "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+          "target_sha256": "ef5a61c91a5058d36b6c032e4941f17766e1857a1fafa70f55a91e01df4a828d"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "飞行中的空中机器人能否先用超声等题述方式向机库传数，再由机库转发给雷达？",
+      "start": 5,
+      "answer": "2.可以。",
+      "kind": "clarification",
+      "evidence": "2.可以。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p28.b5",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "345729c2ff4d3d35ad19a4ff5e3373abab38d68d33cf36ff8e43ed3bc266cacc"
+      },
+      "related_targets": [
+        {
+          "book": "RMUC",
+          "block": "p29.b4",
+          "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+          "target_sha256": "37ba4d5f34bb056ff5bf68f69912fda396882297ed7dcf1afaae384d85b67c6d"
+        },
+        {
+          "book": "RMU",
+          "block": "S22",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "35cd14e2c94d57e081592ba89ae6bc465479a5032d51b4b5815d066538aecc14"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "雷达多机通信接收方向与机库转发场景的表述差异将如何处理？",
+      "start": 11,
+      "answer": "感谢反馈，后续将修正对应表述。",
+      "kind": "under_review",
+      "evidence": "感谢反馈，后续将修正对应表述。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p29.b4",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "37ba4d5f34bb056ff5bf68f69912fda396882297ed7dcf1afaae384d85b67c6d"
+      },
+      "related_targets": []
+    }
+  ]
+}

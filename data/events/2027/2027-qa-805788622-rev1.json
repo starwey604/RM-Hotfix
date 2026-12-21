@@ -1,0 +1,30 @@
+{
+  "season": 2027,
+  "source": "qa-805788622",
+  "revision": 1,
+  "id": "2027-qa-805788622-rev1",
+  "type": "qa.published",
+  "published_at": "2026-12-21T07:11:29Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 652,
+    "created_on": "2026-12-03",
+    "qa_sha256": "d3eb3e7fd55deed14c52507635e950b525c9d3ba8d4c36abd525c3ec253a63eb",
+    "answer_sha256": "760b19bde57161d0bce694d76168b32cdccdea08e6b51d682de8f6e53fa8dace",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "视频中机器人在平地倾斜旋转的状态是否符合制作规范？主动进入该状态能否按异常工况免罚？",
+        "answer": "属于不符合制作规范，比赛过程中如不符合制作规范，裁判可能根据实际异常的情况免除判罚，但机器人主动进入的任何状态均不视为异常工况。",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S124"
+          }
+        ]
+      }
+    ]
+  }
+}

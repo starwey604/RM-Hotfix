@@ -1,0 +1,95 @@
+{
+  "season": 2027,
+  "source": "qa-806948243",
+  "revision": 1,
+  "id": "2027-qa-806948243-rev1",
+  "type": "qa.published",
+  "published_at": "2026-12-21T07:11:29Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 694,
+    "created_on": "2026-12-10",
+    "qa_sha256": "48c5919e8e9dac948104629c62dc6db0ac86c08a3de897496d85026e28b9796a",
+    "answer_sha256": "91e922e79c1b673aefec3883d9450021b93a7ef529c93844ed16ff621efc0326",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "流程 1（表 2-1）中，未对接时车体上电、A3 至 A6 两两短接且车体裁判系统正常的六项检查是否正确？",
+        "answer": "问题1：存在，流程正确",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "流程 2（表 2-2）是否单独对未连接的发射机构 B3 至 B6 做外部电源测试？电源来源和测试序号如何选？",
+        "answer": "问题2、3、4：流程不存在",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "流程 3 已对接。表 2-3 中哪些序号要检查？1 至 12 为单线连接，13 至 24 为双线连接。",
+        "answer": "问题5：序号1-12",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      },
+      {
+        "id": "u4",
+        "kind": "clarification",
+        "focus": "完成对接后，表 2-3 还漏列了哪些裁判系统端子间的检查？",
+        "answer": "问题6：缺少C3、C4、C5、C6相互短接",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      },
+      {
+        "id": "u5",
+        "kind": "clarification",
+        "focus": "能否为通过检录专门断开发射机构供电，使 A1、A2 在检录时不供电？",
+        "answer": "问题7：不允许针对检录特殊设置检录模式",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      },
+      {
+        "id": "u6",
+        "kind": "clarification",
+        "focus": "能否在发射机构侧将电池电源降压后给测速模块供电？",
+        "answer": "问题8：可以通过降压给测速模块供电",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      }
+    ]
+  }
+}

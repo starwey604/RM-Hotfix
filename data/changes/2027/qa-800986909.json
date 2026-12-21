@@ -1,0 +1,38 @@
+{
+  "id": "qa-800986909",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986909",
+    "number": 190,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "制作规范中所提及的最大工作电压,指的是模块内部任意时刻任意一点电压相对于电池负极均不能大于30V ,那么对于半桥栅极驱动自举电容产生的周期性高于30V这种情况,是否豁免?",
+    "answer": "不允许"
+  },
+  "qa_sha256": "5edc6fe0ed3f2ea09ea1b1d41ec1ab2b9a8c0e69b1b0b8cc93fc59f3da00c707",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "半桥栅极驱动自举电容周期性对地超过 30 V，早期答复是否给予豁免？工作电压的判定另见 #503、#560。",
+      "start": 0,
+      "answer": "不允许",
+      "kind": "clarification",
+      "evidence": "不允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p18.b11",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "6d0567d083896d362a23a9e065b14650d1fdacf45a5cfa553a9ab216e197daa1"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "p28.b1",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "40e98a542e599672100fb9028991414cfac757781208e961f879f956db5aec63"
+        }
+      ]
+    }
+  ]
+}

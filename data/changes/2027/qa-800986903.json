@@ -1,0 +1,44 @@
+{
+  "id": "qa-800986903",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "800986903",
+    "number": 184,
+    "created_at": "2026-10-30T18:45:03",
+    "question": "根据《机器人制作规范》S25、S80、S81：\n\n 无人机是否允许在 S80 规定的七颗航行外观灯之外，额外安装用于 VLC 可见光通信的红色或蓝色 LED，并通过 PWM/OOK 等方式调制通信数据？此类通信 LED 是否视为 S81 允许的指示灯，而不属于 S25 禁止的明显发光设备？",
+    "answer": "允许，指示灯照度有照度要求，参考制作规范手册S24条例"
+  },
+  "qa_sha256": "686a4beab5f559c2fff7b8bc98b6963850e7492f141beb94a687f7df2d2b8852",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人能否在七颗航行外观灯之外，另装与队色一致的 LED，用 PWM/OOK 调制进行可见光通信？",
+      "start": 0,
+      "answer": "允许，指示灯照度有照度要求，参考制作规范手册S24条例",
+      "kind": "clarification",
+      "evidence": "允许，指示灯照度有照度要求，参考制作规范手册S24条例",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S81",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "06f9284b6e1db54d4efe11ae841a6ab48c389f6f8bc59bfc67999d5da2e28185"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S24",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "a31113bf23cfa638a6f72a3176f041fff7ad0fd2aea16a777a15793cedb50cf1"
+        },
+        {
+          "book": "RMU",
+          "block": "S80",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "f50422cadbf113f2fe79a733a3f14cf02850b627940ca35f65576ce5a6c6e3ca"
+        }
+      ]
+    }
+  ]
+}

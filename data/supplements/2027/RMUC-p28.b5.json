@@ -1,5 +1,5 @@
 {
-  "fingerprint": "bc5876887aa4036df6a9426b0cf8301b3e8204af16c8710604bf202f7a2e4f82",
+  "fingerprint": "d94466b0c7e98af9f59d4800f5c84d8bb80d38e0e8246fb23d5c08819d9822f8",
   "notes": [
     {
       "tone": "condition",
@@ -22,6 +22,13 @@
       "refs": [
         "53.u6",
         "294.u3"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "飞行中的空中机器人可用超声向机库回传信息，再由机库转发给雷达。使用声波传数仍须申报，不得影响人身安全和现场转播。",
+      "refs": [
+        "548.u2"
       ]
     }
   ],

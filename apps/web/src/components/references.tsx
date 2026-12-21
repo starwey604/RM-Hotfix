@@ -123,8 +123,12 @@ export function References({
                   {qa.created_at.slice(0, 10)} · {event}
                 </small>
                 <details className="question">
-                  <summary>查看完整问答</summary>
-                  <small>公示原文 · 本页批注仅取上方摘录</small>
+                  <summary>{qa.source_sha256 ? '查看提问摘录与完整答复' : '查看完整问答'}</summary>
+                  <small>
+                    {qa.source_sha256
+                      ? '提问已略去含外链的引言'
+                      : '公示原文 · 本页批注仅取上方摘录'}
+                  </small>
                   <p>{qa.question}</p>
                   <p>{qa.answer}</p>
                 </details>

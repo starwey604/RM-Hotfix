@@ -1,0 +1,102 @@
+{
+  "id": "qa-808033492",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "808033492",
+    "number": 745,
+    "created_at": "2026-12-17T12:14:59",
+    "question": "组委会您好！针对答疑编号432的问题，请问问题中描述的该倾斜旋转方式违反了哪几条制作规范？\n结合2026年10月15日发布的制作规范手册，我队认为可能违反的制作规范如下：\n1. P61 3.6.1 。该机器人X轴正方向由最大效率方向可知机器人机体坐标系定义为图3-17右下方双轮机器人X轴定义。\n2. P62 S120。视频所示倾斜旋转状态下4块装甲模块的方向向量与机器人机体坐标系对应坐标轴夹角超过了5°。由 S121“机器人本身的运动学方程也需建立在上述机体坐标系下。装甲模块的安装方式需与机器人本身的结构特性或者运动学特性共享同一个参考坐标系。” 理解，装甲模块的方向向量在机器人运行状态下也需要满足S120。\n3. P63 S124。视频所示倾斜旋转状态下最高点装甲板下边缘与最低点装甲板下边缘高度差可能超过100mm。\n（1）请问我队理解是否正确且完善？如果有违反其他制作规范烦请补充。\n（2）机器人主动进入视频状态会触发什么判罚？\n在此基础上，如果倾斜旋转下4块装甲模块方向向量与机器人机体坐标系对应坐标轴夹角小于5°，装甲模块受力面所在平面的法向量所在直线与Z轴负方向所在直线的锐角夹角为75°，装甲模块不含侧灯的两条边与XY平面夹角小于5°，同时倾斜旋转状态下最高点装甲板下边缘与最低点装甲板下边缘高度差小于100mm，\n（3）请问符合此描述的倾斜旋转符合制作规范与规则手册吗？如果仍有违反烦请告知违反了哪些条例。",
+    "answer": "1、理解正确\n2、主动进入会根据不符合的情况分级进行判罚\n3、按照字面描述符合要求，需要注意，目前规则定义的机体坐标系z轴始终铅垂，不跟随机器人旋转。"
+  },
+  "qa_sha256": "e9741aaa4db704bd069d58d974fbea5061c9f72ed3744df45e4b20e4e68c48d7",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "对所附倾斜旋转视频，按双轮底盘确定 X 轴并检查装甲方向偏差与下边缘高度差的理解是否正确？",
+      "start": 0,
+      "answer": "1、理解正确",
+      "kind": "clarification",
+      "evidence": "1、理解正确",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S120",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "fefe151cd3b664908beb7d86459a0a040feba331b3b217687649caf1da75be92"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S121",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "752b3b8d956eb6f639f53806ce27e8721d93bc7d129681bea6f54080fd8b37fb"
+        },
+        {
+          "book": "RMU",
+          "block": "S124",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "dbe5ed926d73b3af8d89e9c94dac67593c0b752305d97f958aa3ef1c2ae0ab3b"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "主动进入视频中不符合制作规范的倾斜旋转状态会如何判罚？",
+      "start": 7,
+      "answer": "2、主动进入会根据不符合的情况分级进行判罚",
+      "kind": "clarification",
+      "evidence": "2、主动进入会根据不符合的情况分级进行判罚",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R36",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "c08775c4c1feb7b8a8e97642fd12001cdad8d318804779a8f641bcf8148eb7a2"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S120",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "fefe151cd3b664908beb7d86459a0a040feba331b3b217687649caf1da75be92"
+        },
+        {
+          "book": "RMU",
+          "block": "S124",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "dbe5ed926d73b3af8d89e9c94dac67593c0b752305d97f958aa3ef1c2ae0ab3b"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "仅按第 3 问假设，各项装甲角度和高度差满足题述条件时，倾斜旋转是否合规？Z 轴如何确定？",
+      "start": 29,
+      "answer": "3、按照字面描述符合要求，需要注意，目前规则定义的机体坐标系z轴始终铅垂，不跟随机器人旋转。",
+      "kind": "clarification",
+      "evidence": "3、按照字面描述符合要求，需要注意，目前规则定义的机体坐标系z轴始终铅垂，不跟随机器人旋转。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p62.b4",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "4954e5cbae586ca0217bee8d031bf6ae2bb476d9ea1044ffcf0cc3d9b6f4fa88"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S120",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "fefe151cd3b664908beb7d86459a0a040feba331b3b217687649caf1da75be92"
+        },
+        {
+          "book": "RMU",
+          "block": "S124",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "dbe5ed926d73b3af8d89e9c94dac67593c0b752305d97f958aa3ef1c2ae0ab3b"
+        }
+      ]
+    }
+  ]
+}

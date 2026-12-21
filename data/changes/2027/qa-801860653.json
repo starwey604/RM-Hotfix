@@ -1,0 +1,38 @@
+{
+  "id": "qa-801860653",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801860653",
+    "number": 360,
+    "created_at": "2026-11-05T18:45:04",
+    "question": "在适应性训练的三分钟准备阶段以及自由调试时间、正式比赛的三分准备阶段，是否允许携带激光等级3R的全站仪，或激光等级2的激光测距仪等激光测距工具？如果允许是否需要提供激光安全等级证明？如果不允许请问可以携带激光等级小于多少的测距仪？",
+    "answer": "不限制，准备阶段使用激光需注意人身安全。"
+  },
+  "qa_sha256": "1725993bdc251641dd71e5847b5939021de21e0be6b07c03b4caa32c6dd5e161",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "适应性训练的三分钟准备阶段、自由调试及正式比赛准备阶段，能否携带题述激光测量工具？",
+      "start": 0,
+      "answer": "不限制，准备阶段使用激光需注意人身安全。",
+      "kind": "clarification",
+      "evidence": "不限制，准备阶段使用激光需注意人身安全。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p119.b12",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "7662eec04a2e736232abcd992f60e0e8694e022f4a1c383fb03cb0bd72ad88fb"
+      },
+      "related_targets": [
+        {
+          "book": "RMUC",
+          "block": "p142.b13",
+          "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+          "target_sha256": "50a1c59c94ed6ae36a1d4d7bea0011bf7f3c8b09afb07d98d1217d1789300048"
+        }
+      ]
+    }
+  ]
+}

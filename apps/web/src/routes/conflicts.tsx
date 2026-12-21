@@ -107,7 +107,7 @@ function Answer({ item, resolution = false }: { item: Evidence; resolution?: boo
       <p>{item.focus}</p>
       <blockquote>{item.answer}</blockquote>
       <details>
-        <summary>查看完整问答</summary>
+        <summary>{qa.source_sha256 ? '查看提问摘录与完整答复' : '查看完整问答'}</summary>
         <p>{qa.question}</p>
         <blockquote>{qa.answer}</blockquote>
         <QAImages number={item.number} />

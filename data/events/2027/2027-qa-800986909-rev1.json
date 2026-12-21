@@ -1,0 +1,30 @@
+{
+  "season": 2027,
+  "source": "qa-800986909",
+  "revision": 1,
+  "id": "2027-qa-800986909-rev1",
+  "type": "qa.published",
+  "published_at": "2026-12-21T07:11:29Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 190,
+    "created_on": "2026-10-30",
+    "qa_sha256": "5edc6fe0ed3f2ea09ea1b1d41ec1ab2b9a8c0e69b1b0b8cc93fc59f3da00c707",
+    "answer_sha256": "4a044484f863c5e5b36bfaf7d3b6786dab109c03f07faa7edfd323c4b2c10549",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "半桥栅极驱动自举电容周期性对地超过 30 V，早期答复是否给予豁免？工作电压的判定另见 #503、#560。",
+        "answer": "不允许",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p18.b11"
+          }
+        ]
+      }
+    ]
+  }
+}

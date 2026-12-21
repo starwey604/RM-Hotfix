@@ -1,0 +1,31 @@
+{
+  "id": "qa-804554554",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "804554554",
+    "number": 600,
+    "created_at": "2026-11-26T17:19:30",
+    "question": "轻流答疑给出更详细的检录流程，其中没有再提到30V的外部电源，结合轻流其他队伍的提问的回答，是不是检录流程中不再存在外部电源的概念",
+    "answer": "是的"
+  },
+  "qa_sha256": "e7654634d9cd9a57f86bcd6010a00ef20e9ca9350ffce2eeadc6b08c42f90e62",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "后续重装对接检录流程是否取消独立外部电源测试？",
+      "start": 0,
+      "answer": "是的",
+      "kind": "clarification",
+      "evidence": "是的",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

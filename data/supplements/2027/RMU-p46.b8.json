@@ -1,5 +1,5 @@
 {
-  "fingerprint": "f1fc7f3b53b66be6f177543615f1c299f66c09909bca63e0acffed55ad6d08d4",
+  "fingerprint": "455f32248504598c668166b1fc7217eacc72bd75e26ef7697790380c5aa12eff",
   "notes": [
     {
       "tone": "risk",
@@ -15,6 +15,13 @@
       "refs": [
         "262.u1",
         "132.u1"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "隧道内允许短暂遮挡的模块不包括装甲模块。通过隧道时，云台也不得短暂进入装甲模块禁止遮挡区域。",
+      "refs": [
+        "322.u1"
       ]
     }
   ],

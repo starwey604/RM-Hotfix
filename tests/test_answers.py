@@ -115,6 +115,22 @@ class AnswerTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 doubts(self.data, self.index, self.source)
 
+    def test_excerpt_diagram_uses_full_record_digest(self):
+        qa = self.index["changes"][0]["qa"]
+        source = dict(
+            qa,
+            question="https://example.org\n问题",
+            question_files=[{"path": "test.png"}],
+        )
+        self.source.write_text(json.dumps({"records": [source]}))
+        img = image_entry([source], 2, "question", 1, "示意图", ["u1"])
+        self.save("diagrams", [img])
+        qa["source_sha256"] = img["qa_sha256"]
+        self.assertIn("2-question-1", diagrams(self.data, self.index, [], self.source))
+        del qa["source_sha256"]
+        with self.assertRaisesRegex(ValueError, "附图所引答疑"):
+            diagrams(self.data, self.index, [], self.source)
+
     def test_image_uses_position_role_and_source(self):
         def digest(x):
             return hashlib.sha256(x.encode()).hexdigest()

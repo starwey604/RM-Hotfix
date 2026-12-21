@@ -246,7 +246,8 @@ def diagrams(data, index, questions, qa_path=None):
         digest = hashlib.sha256(
             (row["question"] + "\n" + row["answer"]).encode()
         ).hexdigest()
-        if digest != item["qa_sha256"] or not re.fullmatch(
+        # The image redirect checks the full public record, even for excerpts.
+        if row.get("source_sha256", digest) != item["qa_sha256"] or not re.fullmatch(
             "[0-9a-f]{64}", item["path_sha256"]
         ):
             raise ValueError(f"附图所引答疑有变化 {key}")

@@ -1,0 +1,31 @@
+{
+  "id": "qa-801394087",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "801394087",
+    "number": 303,
+    "created_at": "2026-11-02T18:34:11",
+    "question": "针对102规则解答\n请问检录二的短接具体指的是什么\n1.1234四根线任意两两短接\n2.用外部30V电源任意两两短接1234四根线\n3.用重装底盘侧供电引出线任意两两短接1234四根线",
+    "answer": "1、2点需同时满足"
+  },
+  "qa_sha256": "4757b70232bb6ea6d906fd997a68e09ea102b7d2beb12da3ef79448310af7df3",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "早期检录要求中，①四线两两短接、②外部 30 V 电源误接、③底盘供电引出线误接，哪些需满足？后续流程见 #694。",
+      "start": 0,
+      "answer": "1、2点需同时满足",
+      "kind": "clarification",
+      "evidence": "1、2点需同时满足",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

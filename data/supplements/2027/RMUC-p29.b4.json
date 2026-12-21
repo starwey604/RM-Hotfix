@@ -1,0 +1,18 @@
+{
+  "fingerprint": "e2cbf51b347f07ebb00722fe3f80fd9dd6c4f6e0a704ab87332c6ba8dd3ee81d",
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "机库可以向雷达转发空中机器人获取的信息。该许可限于所问的机库转发场景。",
+      "refs": [
+        "548.u1"
+      ]
+    }
+  ],
+  "omitted": [
+    {
+      "ref": "548.u3",
+      "reason": "仅预告修正表述，未给出新版条文。"
+    }
+  ]
+}

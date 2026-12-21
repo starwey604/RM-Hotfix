@@ -1,5 +1,5 @@
 {
-  "fingerprint": "ffae134b66f2104c9f486fcaf4de79f1c6e56faa24404a2ed760cc157169a093",
+  "fingerprint": "d82c5661c3c4d7164d0778b1dddaf2ec1b3a8e16d7e7d89931ffc55faaad0948",
   "notes": [
     {
       "tone": "condition",
@@ -9,5 +9,10 @@
       ]
     }
   ],
-  "omitted": []
+  "omitted": [
+    {
+      "ref": "448.u1",
+      "reason": "原答仅为“属于”。保留钩挂与固连的问点，不单独据此推定遮挡判罚。"
+    }
+  ]
 }

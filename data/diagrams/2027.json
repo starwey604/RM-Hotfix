@@ -116,6 +116,18 @@
     "path_sha256": "ec1a0bfd51532191e0d788f1efc732bd3d137a4ebfedc1f72684ffa1c1b93988"
   },
   {
+    "number": 322,
+    "side": "question",
+    "position": 1,
+    "units": [
+      "u1"
+    ],
+    "caption": "云台位置红框与装甲模块上缘禁遮边界",
+    "page": 7,
+    "qa_sha256": "c08e19ebf1ae469f63dc285fec0b2ac86b1407ca4bf275f4e1ac189c200229c3",
+    "path_sha256": "180e94bcb7596272caa371555ea12ea35434b17d5ea9931f2f437409c78eee89"
+  },
+  {
     "number": 343,
     "side": "question",
     "position": 3,
@@ -246,6 +258,19 @@
     "page": 10,
     "qa_sha256": "8dde704191c1524825ddd72c8880eff4019bb47d7edb9b92c0a681c7c721c8fb",
     "path_sha256": "3487323c11dfa03beab8afe70dbea90be8e3bc0ec13706c0ca7747c1ea9ba8d2"
+  },
+  {
+    "number": 518,
+    "side": "question",
+    "position": 2,
+    "units": [
+      "u1",
+      "u2"
+    ],
+    "caption": "发射动力、测速模块降压供电和 CAN 的六个触点",
+    "page": 11,
+    "qa_sha256": "46e0a640b0eb9c03c194bb0b0d1aff739b260a19655208dcace9402a7db1055e",
+    "path_sha256": "68e90ad3159dcdae200ab26666a3c29372b427bc891384a4d6ab6d8db5fc8027"
   },
   {
     "number": 519,
@@ -390,6 +415,87 @@
     "page": 14,
     "qa_sha256": "ef1676ee27c43fbcbc8f674f90f284e0100f4e26942abab96c3e31ac8ec5d97a",
     "path_sha256": "66c5cefdf751b84f2e510b59e722b8335fd533114644e66ea63b00cbbc6262fa"
+  },
+  {
+    "number": 694,
+    "side": "question",
+    "position": 1,
+    "units": [
+      "u1",
+      "u2",
+      "u3",
+      "u4"
+    ],
+    "caption": "表 1-1　端子、单线和双线测试定义",
+    "page": 14,
+    "qa_sha256": "c807ad32d393374d63107b0d2dda8dbdc256254f85e9bf7558a47b3ce4e4f2b2",
+    "path_sha256": "293dc1e6664bce8494b4bba19302991cef553b95ebce0c2f0165be2986f7e92b"
+  },
+  {
+    "number": 694,
+    "side": "question",
+    "position": 2,
+    "units": [
+      "u1",
+      "u2",
+      "u5",
+      "u6"
+    ],
+    "caption": "图 1-1　未对接时车体 A 侧与发射机构 B 侧",
+    "page": 14,
+    "qa_sha256": "c807ad32d393374d63107b0d2dda8dbdc256254f85e9bf7558a47b3ce4e4f2b2",
+    "path_sha256": "ef0c618458e94d7cbf1039dd924a22931ac9bd613246e4be455930e077898cdf"
+  },
+  {
+    "number": 694,
+    "side": "question",
+    "position": 3,
+    "units": [
+      "u3",
+      "u4",
+      "u6"
+    ],
+    "caption": "图 1-2　对接后共用的 C 端网络",
+    "page": 14,
+    "qa_sha256": "c807ad32d393374d63107b0d2dda8dbdc256254f85e9bf7558a47b3ce4e4f2b2",
+    "path_sha256": "ec71497bbeb929751dcc8542e1201c67cc26a9ee18d06f69fa27395b910a87d8"
+  },
+  {
+    "number": 694,
+    "side": "question",
+    "position": 4,
+    "units": [
+      "u1"
+    ],
+    "caption": "表 2-1　车体侧的六种组合",
+    "page": 14,
+    "qa_sha256": "c807ad32d393374d63107b0d2dda8dbdc256254f85e9bf7558a47b3ce4e4f2b2",
+    "path_sha256": "9c7df4e7e4ef096aec8bf2a6616a7b5d1c6bc83c2da412ce712dc328dfc0cc0e"
+  },
+  {
+    "number": 694,
+    "side": "question",
+    "position": 5,
+    "units": [
+      "u2"
+    ],
+    "caption": "表 2-2　提问中假设的外电源流程，答复已否定",
+    "page": 14,
+    "qa_sha256": "c807ad32d393374d63107b0d2dda8dbdc256254f85e9bf7558a47b3ce4e4f2b2",
+    "path_sha256": "0d76b828de801f3cb209be766f29f757b895f4fd44bdb9f0ad716bb85bdf83da"
+  },
+  {
+    "number": 694,
+    "side": "question",
+    "position": 6,
+    "units": [
+      "u3",
+      "u4"
+    ],
+    "caption": "表 2-3　对接后的单线和双线组合",
+    "page": 14,
+    "qa_sha256": "c807ad32d393374d63107b0d2dda8dbdc256254f85e9bf7558a47b3ce4e4f2b2",
+    "path_sha256": "1576c46431bd7d5cab7a292b9f3b08e97c81b1b2235a845a84619e61eb061c27"
   },
   {
     "number": 708,

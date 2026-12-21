@@ -37,7 +37,24 @@ def validate_change(change, stem, blocks, snapshot=None):
         return
     if snapshot is not None:
         source = snapshot.get(qa["id"])
-        if not source or any(source[k] != v for k, v in qa.items()):
+        if not source:
+            raise ValueError("公示快照中未找到相同问答")
+        if "source_sha256" in qa:
+            # A reviewed excerpt may omit a link-bearing introduction only.
+            full = source["question"]
+            original = full + "\n" + source["answer"]
+            prefix = full.removesuffix(qa["question"])
+            if (
+                not full.endswith(qa["question"])
+                or not prefix.endswith("\n")
+                or not any(url in prefix for url in ("https://", "http://"))
+                or hashlib.sha256(original.encode()).hexdigest() != qa["source_sha256"]
+            ):
+                raise ValueError("提问摘录与公示快照不符")
+            source = dict(
+                source, question=qa["question"], source_sha256=qa["source_sha256"]
+            )
+        if any(source[k] != v for k, v in qa.items()):
             raise ValueError("公示快照中未找到相同问答")
         expected = {"RMUC": "超级对抗赛", "RMUL": "高校联盟赛"}[change["event"]]
         if not source["competition"].startswith(expected):

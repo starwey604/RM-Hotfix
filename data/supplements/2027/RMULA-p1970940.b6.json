@@ -1,5 +1,5 @@
 {
-  "fingerprint": "9de012956fab1915029c1a8d32a69e18609e329d00cf03889f5d9368121930ec",
+  "fingerprint": "f18dca1ab93257d3858e422a86d582466fde73dd8c44a5d7c233e7a7138c8f03",
   "notes": [
     {
       "refs": [
@@ -18,6 +18,13 @@
       ],
       "text": "旋转装甲板击打项目的证明材料须清晰展示命中率，展示形式不限。",
       "tone": "condition"
+    },
+    {
+      "tone": "condition",
+      "text": "联盟赛完整形态考核可任选新装甲板或旧 AM02 的一组孔位进行设计和展示。此答复未确定正式比赛用板。",
+      "refs": [
+        "744.u1"
+      ]
     }
   ],
   "omitted": []

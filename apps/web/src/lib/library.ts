@@ -18,7 +18,14 @@ type Annotation = {
   block: string
   order: number
   event: string
-  qa: { id: string; number: number; question: string; answer: string; created_at: string }
+  qa: {
+    id: string
+    number: number
+    question: string
+    answer: string
+    created_at: string
+    source_sha256?: string
+  }
   unit: Unit
   related: (LinkTarget & { book: Code; block: string; text: string; label?: string | null })[]
 }

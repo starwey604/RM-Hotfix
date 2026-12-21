@@ -1,5 +1,5 @@
 {
-  "fingerprint": "772ed3f3e6db0483f4125083e88e675d2367618cee0802d5242b42565d95a7d8",
+  "fingerprint": "166196e22fdac2bc2ed4c8b8da45f5d5195d74b0173f665d5991546cf1bbc708",
   "notes": [
     {
       "tone": "condition",
@@ -17,5 +17,10 @@
       ]
     }
   ],
-  "omitted": []
+  "omitted": [
+    {
+      "ref": "190.u1",
+      "reason": "早期答复未区分内部浮动电位与工作电压。判定依据见 #503、#504。"
+    }
+  ]
 }

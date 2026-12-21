@@ -1,0 +1,112 @@
+{
+  "id": "qa-806948243",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "806948243",
+    "number": 694,
+    "created_at": "2026-12-10T17:28:28",
+    "question": "1.明确定义\n- 根据本文描述，进行如下定义，仅限本文，如表1-1，图1-1，图1-2\n\n2. 检录流程\n2.1 流程1\n- 重装机器人在未完成接口对接时，对于重装机器人接口处的A3~A6两两分别短接，即满足如下6种情况（如表2-1）\n- 要求机器人在上电状态下，六种测试情况中，重装机器人裁判系统均能正常工作\n问题1：该流程是否存在，流程是否正确\n\n2.2 流程2\n- 重装机器人在未完成接口对接时，对于模块化42mm发射机构接口处的B3~B6，需要与一个小于30V电源进行连接，针对连接方式满足如下几种情况（如表2-2）\n- 其中序号1~8为B3~B6单独连接电源正或电源负，且B3~B6在同一时刻只有一个口进行该连接测试，即单线测试\n- 序号9~20为B3~B6中的其中两个同时分别连接电源正负极，即双线测试\n- 要求机器人在上述测试情况中，模块化42mm发射机构裁判系统不损坏\n问题2：该检录流程是否存在\n问题3：小于30V电源是自行准备还是使用A1和A2\n问题4：需要满足上述表格序号中的哪一些测试，请列举序号\n\n2.3 流程3\n- 重装机器人完成接口对接后，此时处于正常工作状态，没有任何裁判系统离线，此时进行第三步测试，满足如下几种情况（如表2-3）\n- 其中序号1~12为B3~B6单独连接C1或C2或Cn，且B3~B6在同一时刻只有一个口进行该连接测试，即单线测试\n- 序号13~24为B3~B6中的其中两个同时分别连接C1和C2，即双线测试\n- 要求此时模块化42mm发射机构的裁判系统，即测速模块至多离线但不能损坏，重装机器人其他裁判系统不能离线不能损坏\n问题5：需要满足上述表格序号中的哪一些测试，请列举序号\n问题6：检录流程如有遗漏请补充\n\n3. 其他相关疑问\n3.1 情况1\n- 参赛队伍自行在A1和A2处增加控制电路，如继电器或电子开关，在该项检录过程中，等效于A1和A2所对应的触点不连接电源，即不进行供电，此时满足检录流程3的所有项\n问题7：该方案是否可以通过检录，注：此时裁判系统保持正常工作状态\n3.2 情况2\n- 参赛队伍省略接口处的A3/A4/B3/B4设计，即不存在C3/C4网络，裁判系统使用电池电源（由裁判系统12V供电控制，类似轮腿关节电机控制一类）在模块化42mm发射机构一侧进行降压供电\n问题8：该方案是否可以通过检录\n感谢组委耐心阅读",
+    "answer": "问题1：存在，流程正确\n问题2、3、4：流程不存在\n问题5：序号1-12\n问题6：缺少C3、C4、C5、C6相互短接\n问题7：不允许针对检录特殊设置检录模式\n问题8：可以通过降压给测速模块供电",
+    "source_sha256": "c807ad32d393374d63107b0d2dda8dbdc256254f85e9bf7558a47b3ce4e4f2b2"
+  },
+  "qa_sha256": "48c5919e8e9dac948104629c62dc6db0ac86c08a3de897496d85026e28b9796a",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "流程 1（表 2-1）中，未对接时车体上电、A3 至 A6 两两短接且车体裁判系统正常的六项检查是否正确？",
+      "start": 0,
+      "answer": "问题1：存在，流程正确",
+      "kind": "clarification",
+      "evidence": "问题1：存在，流程正确",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "流程 2（表 2-2）是否单独对未连接的发射机构 B3 至 B6 做外部电源测试？电源来源和测试序号如何选？",
+      "start": 12,
+      "answer": "问题2、3、4：流程不存在",
+      "kind": "clarification",
+      "evidence": "问题2、3、4：流程不存在",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "流程 3 已对接。表 2-3 中哪些序号要检查？1 至 12 为单线连接，13 至 24 为双线连接。",
+      "start": 26,
+      "answer": "问题5：序号1-12",
+      "kind": "clarification",
+      "evidence": "问题5：序号1-12",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "完成对接后，表 2-3 还漏列了哪些裁判系统端子间的检查？",
+      "start": 37,
+      "answer": "问题6：缺少C3、C4、C5、C6相互短接",
+      "kind": "clarification",
+      "evidence": "问题6：缺少C3、C4、C5、C6相互短接",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u5",
+      "status": "published",
+      "focus": "能否为通过检录专门断开发射机构供电，使 A1、A2 在检录时不供电？",
+      "start": 59,
+      "answer": "问题7：不允许针对检录特殊设置检录模式",
+      "kind": "clarification",
+      "evidence": "问题7：不允许针对检录特殊设置检录模式",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u6",
+      "status": "published",
+      "focus": "能否在发射机构侧将电池电源降压后给测速模块供电？",
+      "start": 79,
+      "answer": "问题8：可以通过降压给测速模块供电",
+      "kind": "clarification",
+      "evidence": "问题8：可以通过降压给测速模块供电",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

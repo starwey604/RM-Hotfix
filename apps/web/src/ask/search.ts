@@ -115,7 +115,7 @@ function build() {
       links,
       title: event + ' 答疑 #' + qa.number + ' · ' + (unit.focus || qa.question),
       text: [
-        '提问原文：' + qa.question,
+        (qa.source_sha256 ? '提问摘录：' : '提问原文：') + qa.question,
         '本问点官方回复：' + unit.answer,
         unit.kind === 'under_review' ? '仍在评估，不能视为生效变更。' : '',
       ]

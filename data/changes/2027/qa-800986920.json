@@ -1,0 +1,31 @@
+{
+  "id": "qa-800986920",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "800986920",
+    "number": 201,
+    "created_at": "2026-10-30T18:45:04",
+    "question": "重装电气隔离具体指的是什么，电源供电是否需要应用隔离型供电，检录时发射部分用外部供电任意短接裁判系统四根线，此时是否要求发射部分、测速模块正常工作",
+    "answer": "可参考编号102、157规则答疑"
+  },
+  "qa_sha256": "812de89d4d325acb656513d5e77ad1d3f0609bf28bd9db082171118e96e8467a",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人电气隔离的检录位置和对接前后的工作要求，可查哪两条答疑及示意图？",
+      "start": 0,
+      "answer": "可参考编号102、157规则答疑",
+      "kind": "clarification",
+      "evidence": "可参考编号102、157规则答疑",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "qa-801399434",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "801399434",
+    "number": 322,
+    "created_at": "2026-11-02T21:24:45",
+    "question": "机器人在通过隧道时，云台部分是否允许短暂进入装甲板禁止遮挡区域，如图中红色方框部分所示",
+    "answer": "不允许"
+  },
+  "qa_sha256": "c08e19ebf1ae469f63dc285fec0b2ac86b1407ca4bf275f4e1ac189c200229c3",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "过隧道时，云台能否短暂进入红框与装甲模块禁止遮挡区域相交的部分？",
+      "start": 0,
+      "answer": "不允许",
+      "kind": "clarification",
+      "evidence": "不允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p46.b8",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "465c178a9c51a7b2987c154ef24b4be459775625621be346ceaf0c33154e084f"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S129",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "205a4336dee28aa32e0b58a2d215e08cde6a1bcd1d7cdf490c73efa7358c84a1"
+        },
+        {
+          "book": "RMUC",
+          "block": "R45",
+          "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+          "target_sha256": "593eedff94b375616234eb74badadc85522adcc0cf8cbb3f336a81361f768572"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "season": 2027,
+  "source": "qa-800986903",
+  "revision": 1,
+  "id": "2027-qa-800986903-rev1",
+  "type": "qa.published",
+  "published_at": "2026-12-21T07:11:29Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 184,
+    "created_on": "2026-10-30",
+    "qa_sha256": "686a4beab5f559c2fff7b8bc98b6963850e7492f141beb94a687f7df2d2b8852",
+    "answer_sha256": "023ced433d8db023e0037974f2649bbba250aaf92780003790a923902a8db330",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "空中机器人能否在七颗航行外观灯之外，另装与队色一致的 LED，用 PWM/OOK 调制进行可见光通信？",
+        "answer": "允许，指示灯照度有照度要求，参考制作规范手册S24条例",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S81"
+          }
+        ]
+      }
+    ]
+  }
+}

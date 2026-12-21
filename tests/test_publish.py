@@ -70,6 +70,40 @@ class PublicationTests(unittest.TestCase):
         self.change["status"] = "withdrawn"
         self.assertEqual(self.compile()["changes"], [])
 
+    def test_reviewed_excerpt_keeps_source_and_public_text_distinct(self):
+        snapshot = self.data / "latest.json"
+        qa = self.change["qa"]
+        source = dict(qa, competition="超级对抗赛", question="https://example.org\nQ")
+        snapshot.write_text(json.dumps({"records": [source]}))
+        self.compile()
+        with self.assertRaisesRegex(ValueError, "公示快照"):
+            compile_data(self.data, snapshot)
+
+        def original_hash():
+            return hashlib.sha256((source["question"] + "\nA").encode()).hexdigest()
+
+        qa["source_sha256"] = original_hash()
+        self.compile()
+        exported = compile_data(self.data, snapshot)[1]["changes"][0]["qa"]
+        self.assertEqual(exported, qa)
+        self.assertNotIn("example.org", json.dumps(exported))
+        source["question"] = "https://example.org/edited\nQ"
+        snapshot.write_text(json.dumps({"records": [source]}))
+        with self.assertRaisesRegex(ValueError, "提问摘录"):
+            compile_data(self.data, snapshot)
+
+        for question in (
+            "https://example.org\nQ!",
+            "前提\nQ",
+            "https://example.org\n前提Q",
+        ):
+            source["question"] = question
+            snapshot.write_text(json.dumps({"records": [source]}))
+            qa["source_sha256"] = original_hash()
+            self.compile()
+            with self.assertRaisesRegex(ValueError, "提问摘录"):
+                compile_data(self.data, snapshot)
+
     def test_missing_block(self):
         self.change["units"][0]["primary_target"]["block"] = "R999"
         with self.assertRaisesRegex(ValueError, "目标缺失"):
