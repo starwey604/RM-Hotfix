@@ -24,7 +24,7 @@ export function usePageTurn(
   blocked: boolean,
 ) {
   const previous = useRef({ manual, num })
-  const canSwipe = useRef(false)
+  const swipe = useRef<{ prev: boolean; next: boolean } | null>(null)
 
   // 在手势开始前区分横向平移和翻页，避免右滑同时触发浏览器后退。
   useLayoutEffect(() => {
@@ -47,7 +47,7 @@ export function usePageTurn(
   useLayoutEffect(() => {
     const from = previous.current
     previous.current = { manual, num }
-    canSwipe.current = false
+    swipe.current = null
     const step = num - from.num
     if (from.manual !== manual || Math.abs(step) !== 1) return
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
@@ -61,18 +61,23 @@ export function usePageTurn(
     return () => animation?.cancel()
   }, [viewport, manual, num])
 
-  // 第二根手指先抬起时，仍要把整次操作视为多指手势。
   const onTouchStartCapture: TouchEventHandler<HTMLDivElement> = (e) => {
-    canSwipe.current =
-      e.touches.length === 1 &&
-      e.currentTarget.hasAttribute('data-swipe') &&
-      !(e.target instanceof Element && e.target.closest('a, button, summary, .tablewrap'))
+    swipe.current = null
+    if (e.touches.length !== 1 || !e.currentTarget.hasAttribute('data-swipe')) return
+
+    // 只看起手时的位置，避免同一次滑动既滚到表格边缘又翻页。
+    const table = e.target instanceof Element && e.target.closest('.tablewrap')
+    swipe.current = {
+      prev: !table || table.scrollLeft <= 1,
+      next: !table || table.scrollWidth - table.clientWidth - table.scrollLeft <= 1,
+    }
   }
 
   useDrag<TouchEvent>(
     ({ last, event, movement: [dx, dy] }) => {
-      if (!last || event.type !== 'touchend' || !canSwipe.current || event.touches.length) return
+      if (!last || event.type !== 'touchend' || !swipe.current || event.touches.length) return
       if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5) return
+      if (!(dx < 0 ? swipe.current.next : swipe.current.prev)) return
       if (document.querySelector('[role="dialog"]') || window.getSelection()?.type === 'Range')
         return
       go(num + (dx < 0 ? 1 : -1))
