@@ -273,8 +273,12 @@ export function linkTo(code: Code, { page, post, block, rule }: LinkTarget) {
     search: { block: rule ? undefined : (block ?? undefined) },
   } as const
 }
-export function manualCode(manual?: string) {
+function manualCode(manual?: string) {
   return manual ? codes.find((code) => manuals[code].slug === manual) : 'RMUC'
+}
+export function bookForPath(pathname: string) {
+  const [, year, slug] = pathname.split('/')
+  return !year || year === season ? manualCode(slug) : undefined
 }
 export async function resolveAddress(params: {
   season?: string

@@ -11,6 +11,7 @@ export async function checkLoading(browser, url, index) {
       .flatMap((path) => path.match(new RegExp('^/assets/' + name + '-(RM[A-Z]+)-'))?.[1] ?? [])
       .sort()
   const gate = Promise.withResolvers()
+  const switching = Promise.withResolvers()
   try {
     await p.goto(url, { waitUntil: 'networkidle' })
     assert.deepEqual(bundles('manual'), ['RMUC'])
@@ -65,11 +66,20 @@ export async function checkLoading(browser, url, index) {
     const reference = p.locator('.qa-related a[href$="/specs/rules/S23"]').first()
     assert.equal(await reference.count(), 1)
     assert.deepEqual(bundles('manual'), ['RMUC'])
+    await p.route('**/assets/notes-RMU-*.js', async (route) => {
+      await switching.promise
+      await route.continue()
+    })
     await reference.evaluate((link) => link.click())
+    await p.getByRole('spinbutton', { disabled: true }).waitFor()
+    await p.keyboard.press('ArrowRight')
+    switching.resolve()
     await p.locator('#block-S23.target').waitFor()
+    assert(await p.getByRole('spinbutton').isEnabled())
     assert.deepEqual(bundles('manual'), ['RMU', 'RMUC'])
   } finally {
     gate.resolve()
+    switching.resolve()
     await p.close()
   }
 }

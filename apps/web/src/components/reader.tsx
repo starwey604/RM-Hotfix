@@ -1,6 +1,6 @@
 import { ManualNav } from './manual-nav'
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
-import { Link, useNavigate } from '@tanstack/react-router'
+import { Link, useLocation, useNavigate } from '@tanstack/react-router'
 import {
   Bookmark,
   BookmarkCheck,
@@ -17,7 +17,15 @@ import {
   Plus,
   Rss,
 } from 'lucide-react'
-import { destination, pageKey, pageTitle, pathFor, type Book, type Page } from '@/lib/library'
+import {
+  bookForPath,
+  destination,
+  pageKey,
+  pageTitle,
+  pathFor,
+  type Book,
+  type Page,
+} from '@/lib/library'
 import { Button } from './ui/button'
 import { Directory } from './directory'
 import { Paper } from './paper'
@@ -73,6 +81,9 @@ export function Reader({ book, page, focus, qaNumber }: LocationProps) {
   const input = useRef<HTMLInputElement>(null)
   const viewport = useRef<HTMLDivElement>(null)
   const navigate = useNavigate()
+  // 跨册加载时地址已更新，旧手册仍在屏幕上。防止翻页操作跳回旧册。
+  const targetBook = useLocation({ select: (location) => bookForPath(location.pathname) })
+  const switching = !!targetBook && targetBook !== book.code
   const num = page.pdf_page
   const max = book.pages.length
   const bbs = book.source.kind === 'bbs'
@@ -85,12 +96,12 @@ export function Reader({ book, page, focus, qaNumber }: LocationProps) {
   const close = () => setDrawer('')
   const go = useCallback(
     (n: number) => {
-      if (Number.isInteger(n) && n >= 1 && n <= book.pages.length) {
+      if (!switching && Number.isInteger(n) && n >= 1 && n <= book.pages.length) {
         setDrawer('')
         void navigate(destination(book, n))
       }
     },
-    [book, navigate],
+    [book, navigate, switching],
   )
   const onTouchStartCapture = usePageTurn(viewport, book.id, num, go, !!drawer)
 
@@ -293,14 +304,14 @@ export function Reader({ book, page, focus, qaNumber }: LocationProps) {
           <div className="viewport" ref={viewport} onTouchStartCapture={onTouchStartCapture}>
             <Paper {...{ book, page, focus, zoom, showNotes }} raw={showingRaw} />
           </div>
-          <div className="pager">
+          <div className="pager" aria-busy={switching}>
             <Button
               variant="ghost"
               size="icon"
               className="icon"
               title="上一页"
               aria-keyshortcuts="ArrowLeft PageUp Shift+Space"
-              disabled={num <= 1}
+              disabled={switching || num <= 1}
               onClick={() => go(num - 1)}
             >
               <ChevronLeft />
@@ -308,6 +319,7 @@ export function Reader({ book, page, focus, qaNumber }: LocationProps) {
             <input
               key={display}
               type="number"
+              disabled={switching}
               aria-label={bbs ? '帖子序号' : offset ? '印刷页码，0 为封面' : '印刷页码'}
               min={1 - offset}
               max={max - offset}
@@ -329,13 +341,14 @@ export function Reader({ book, page, focus, qaNumber }: LocationProps) {
               className="icon"
               title="下一页"
               aria-keyshortcuts="ArrowRight PageDown Space"
-              disabled={num >= max}
+              disabled={switching || num >= max}
               onClick={() => go(num + 1)}
             >
               <ChevronRight />
             </Button>
             <input
               type="range"
+              disabled={switching}
               aria-label="翻页进度"
               min={1}
               max={max}

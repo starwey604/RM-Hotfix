@@ -1,6 +1,6 @@
 import { createRouter } from '@tanstack/react-router'
 import { routeTree } from './routeTree.gen'
-import { loadBook, manualCode, season } from './lib/library'
+import { bookForPath, loadBook } from './lib/library'
 export function getRouter() {
   return createRouter({
     routeTree,
@@ -8,8 +8,7 @@ export function getRouter() {
     defaultPreload: 'intent',
     // 预渲染的首屏会复用 loader 的页码，水合前只补齐当前手册。
     hydrate: async () => {
-      const [, year, slug] = window.location.pathname.split('/')
-      const code = !year || year === season ? manualCode(slug) : undefined
+      const code = bookForPath(window.location.pathname)
       if (code) await loadBook(code)
     },
   })
