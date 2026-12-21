@@ -1,4 +1,5 @@
 import { checkAsk } from './check-ask.mjs'
+import { checkPageTurn } from './check-page-turn.mjs'
 import assert from 'node:assert/strict'
 import { mkdirSync, readFileSync } from 'node:fs'
 import { preview } from 'vite'
@@ -417,6 +418,25 @@ try {
   await p.locator('.original img').waitFor()
   await p.keyboard.press('ArrowRight')
   await p.waitForURL('**/rmul/pages/1')
+  for (const [key, page] of [
+    ['Space', 2],
+    ['Shift+Space', 1],
+    ['PageDown', 2],
+    ['PageUp', 1],
+    ['ArrowLeft', 0],
+  ]) {
+    await p.keyboard.press(key)
+    await p.waitForURL('**/rmul/pages/' + page)
+  }
+  await search.fill('R3')
+  await search.press('Space')
+  await search.press('ArrowRight')
+  assert.equal(await search.inputValue(), 'R3 ')
+  await p.keyboard.press('Escape')
+  await p.getByTitle('添加书签').press('Space')
+  await p.getByTitle('删除书签').waitFor()
+  assert(p.url().endsWith('/rmul/pages/0'))
+  await p.getByTitle('删除书签').click()
   await open('/2027/rmuc/pages/28?block=p29.b10')
   assert.match(await p.locator('[data-block="p29.b10"] .footnote').innerText(), /^原答 \d+ 条$/)
   await p.locator('[data-block="p29.b10"] .footnote').click()
@@ -560,6 +580,7 @@ try {
   }, images)
   assert.deepEqual(errors, [])
   console.log('阅读器交互及全部页图已验证')
+  await checkPageTurn(browser, url)
   await checkAsk(browser, url)
   if (process.argv.includes('--layout')) await checkLayout(browser)
 } finally {

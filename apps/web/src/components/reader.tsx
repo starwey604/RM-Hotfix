@@ -22,6 +22,7 @@ import { Button } from './ui/button'
 import { Directory } from './directory'
 import { Paper } from './paper'
 import { References } from './references'
+import { pageTurnKey, usePageTurn } from './use-page-turn'
 
 export interface LocationProps {
   book: Book
@@ -91,6 +92,7 @@ export function Reader({ book, page, focus, qaNumber }: LocationProps) {
     },
     [book, navigate],
   )
+  const onTouchStartCapture = usePageTurn(viewport, book.id, num, go, !!drawer)
 
   useLayoutEffect(() => {
     const area = viewport.current!
@@ -123,17 +125,11 @@ export function Reader({ book, page, focus, qaNumber }: LocationProps) {
         requestAnimationFrame(() => input.current?.focus())
         return
       }
-      if (
-        e.target instanceof HTMLSelectElement ||
-        e.target instanceof HTMLInputElement ||
-        e.altKey ||
-        e.metaKey ||
-        e.ctrlKey ||
-        drawer
-      )
-        return
-      if (e.key === 'ArrowLeft' || e.key === 'ArrowRight')
-        go(num + (e.key === 'ArrowLeft' ? -1 : 1))
+      if (drawer) return
+      const step = pageTurnKey(e)
+      if (!step) return
+      e.preventDefault()
+      if (!e.repeat) go(num + step)
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
@@ -294,7 +290,7 @@ export function Reader({ book, page, focus, qaNumber }: LocationProps) {
               <MessageSquareText />
             </button>
           </div>
-          <div className="viewport" ref={viewport}>
+          <div className="viewport" ref={viewport} onTouchStartCapture={onTouchStartCapture}>
             <Paper {...{ book, page, focus, zoom, showNotes }} raw={showingRaw} />
           </div>
           <div className="pager">
@@ -303,6 +299,7 @@ export function Reader({ book, page, focus, qaNumber }: LocationProps) {
               size="icon"
               className="icon"
               title="上一页"
+              aria-keyshortcuts="ArrowLeft PageUp Shift+Space"
               disabled={num <= 1}
               onClick={() => go(num - 1)}
             >
@@ -331,6 +328,7 @@ export function Reader({ book, page, focus, qaNumber }: LocationProps) {
               size="icon"
               className="icon"
               title="下一页"
+              aria-keyshortcuts="ArrowRight PageDown Space"
               disabled={num >= max}
               onClick={() => go(num + 1)}
             >
