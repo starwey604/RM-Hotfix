@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 
-export async function checkPageTurn(browser, url) {
+export async function checkPageTurn(browser, url, rmulPosts) {
   const p = await browser.newPage({
     viewport: { width: 390, height: 844 },
     isMobile: true,
@@ -146,15 +146,19 @@ export async function checkPageTurn(browser, url) {
     await turnFrom('.original .box', 120, 128)
 
     // 右滑只能翻到上一篇，不能再回退到历史记录中的上一本手册。
-    await p.goto(post(1970940), { waitUntil: 'networkidle' })
+    await p.goto(post(rmulPosts.at(-1)), { waitUntil: 'networkidle' })
+    for (const id of rmulPosts.slice(0, -1).reverse()) {
+      await swipe(120, 170, 160)
+      await p.waitForURL(post(id))
+    }
     await swipe(120, 170, 160)
-    await p.waitForURL(post(2290105))
-    await swipe(120, 170, 160)
-    assert.equal(p.url(), post(2290105))
+    assert.equal(p.url(), post(rmulPosts[0]))
+    for (const id of rmulPosts.slice(1)) {
+      await swipe(280, 170, -160)
+      await p.waitForURL(post(id))
+    }
     await swipe(280, 170, -160)
-    await p.waitForURL(post(1970940))
-    await swipe(280, 170, -160)
-    assert.equal(p.url(), post(1970940))
+    assert.equal(p.url(), post(rmulPosts.at(-1)))
     assert.deepEqual(errors, [])
   } finally {
     await p.close()

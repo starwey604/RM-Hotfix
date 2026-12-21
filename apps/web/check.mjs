@@ -9,6 +9,9 @@ import { manuals } from './src/lib/catalog.ts'
 
 const read = (path) => readFileSync('dist/client/' + path, 'utf8')
 const index = JSON.parse(read('data/index.json'))
+const rmulPosts = JSON.parse(read(index.books.RMULA.path)).pages.map((page) => page.post_id)
+const assessmentNumber = rmulPosts.indexOf('1970940') + 1
+assert(assessmentNumber > 0 && rmulPosts.length >= 2)
 const updates = JSON.parse(read('data/updates.json'))
 const stats = JSON.parse(read('data/stats.json'))
 assert(read('conflicts.html').includes('发射机构还在工作台上时'))
@@ -559,9 +562,9 @@ try {
   await jump(13)
   await p.locator('[data-block="p13.b4"] .footnote').waitFor()
   await rail.getByRole('link', { name: 'RMUL 技术评审' }).click()
-  await p.waitForURL('**/rmul-assessment/posts/2290105')
+  await p.waitForURL('**/rmul-assessment/posts/' + rmulPosts[0])
   const postNumber = p.getByRole('spinbutton', { name: '帖子序号' })
-  await postNumber.fill('2')
+  await postNumber.fill(String(assessmentNumber))
   await postNumber.press('Enter')
   await p.waitForURL('**/rmul-assessment/posts/1970940')
   assert.equal(await p.getByText('原页', { exact: true }).count(), 0)
@@ -591,7 +594,7 @@ try {
   assert.deepEqual(errors, [])
   console.log('阅读器交互及全部页图已验证')
   await checkLoading(browser, url, index)
-  await checkPageTurn(browser, url)
+  await checkPageTurn(browser, url, rmulPosts)
   await checkAsk(browser, url)
   if (process.argv.includes('--layout')) await checkLayout(browser)
 } finally {
