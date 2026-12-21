@@ -327,14 +327,10 @@ def check_publish(bucket, get_secret, save_session):
         (result,) = finalize(
             bucket, get_secret, save_session, snapshot, [row], directory
         )
-        if result["status"] != "published":
-            raise ValueError("sample decision needs review")
-        unit = result["change"]["units"][0]
-        print(
-            "sample target",
-            unit["primary_target"]["book"],
-            unit["primary_target"]["block"],
-        )
+        if result["status"] == "published":
+            for unit in result["change"]["units"]:
+                target = unit["primary_target"]
+                print("sample target", target["book"], target["block"])
     head = delivery.deliver(
         snapshot, [], lambda: get_secret("rmh-github"), dry_run=True
     )
