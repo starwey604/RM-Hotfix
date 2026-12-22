@@ -6,12 +6,18 @@
   --color-primary-foreground: white;
   --color-muted: var(--pale);
   --color-muted-foreground: var(--muted);
+  --color-accent: var(--pale);
+  --color-accent-foreground: var(--ink);
   --color-border: var(--edge);
   --color-input: var(--edge);
   --color-ring: var(--blue);
   --color-secondary: var(--desk);
   --color-secondary-foreground: var(--ink);
   --color-destructive: #b42318;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 14px;
 }
 :root {
   --blue: #1662d1;
@@ -32,56 +38,58 @@
   color: var(--ink);
   font-synthesis: none;
 }
-* {
-  box-sizing: border-box;
-  scrollbar-width: thin;
-  scrollbar-color: #c5cfdd transparent;
-}
-body {
-  background: var(--desk);
-}
-button,
-input,
-a {
-  font: inherit;
-  color: inherit;
-}
-button,
-a {
-  cursor: pointer;
-}
-a {
-  text-decoration: none;
-}
-button {
-  border: 0;
-  background: none;
-  padding: 0;
-}
-input {
-  border: 0;
-  min-width: 0;
-  background: none;
-}
-input:focus {
-  outline: none;
-}
-button:focus-visible,
-a:focus-visible,
-input:focus-visible {
-  outline: 2px solid #4583db;
-  outline-offset: -2px;
-}
-button:disabled {
-  opacity: 0.38;
-  cursor: default;
-}
-svg {
-  width: 18px;
-  height: 18px;
-  flex: none;
-  stroke-width: 1.75;
-  display: block;
+@layer base {
+  * {
+    box-sizing: border-box;
+    scrollbar-width: thin;
+    scrollbar-color: #c5cfdd transparent;
+  }
+  body {
+    background: var(--desk);
+  }
+  button,
+  input,
+  a {
+    font: inherit;
+    color: inherit;
+  }
+  button,
+  a {
+    cursor: pointer;
+  }
+  a {
+    text-decoration: none;
+  }
+  button {
+    border: 0;
+    background: none;
+    padding: 0;
+  }
+  input {
+    border: 0;
+    min-width: 0;
+    background: none;
+  }
+  input:focus {
+    outline: none;
+  }
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible {
+    outline: 2px solid #4583db;
+    outline-offset: -2px;
+  }
+  button:disabled {
+    opacity: 0.38;
+    cursor: default;
+  }
+  svg {
+    width: 18px;
+    height: 18px;
+    flex: none;
+    stroke-width: 1.75;
+    display: block;
+  }
 }
 .icon {
   border-radius: 6px;
@@ -386,14 +394,23 @@ kbd {
   align-items: center;
   justify-content: space-between;
   gap: 6px;
-  padding: 3px 6px 3px 19px;
+  padding: 6px 8px 6px 16px;
   font-size: 12px;
   color: var(--muted);
   border-top: 1px solid var(--edge);
 }
+.disclaimer > span {
+  min-width: 0;
+}
+.disclaimer-actions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex: none;
+}
 .disclaimer .icon {
-  width: 44px;
-  height: 44px;
+  width: 34px;
+  height: 34px;
 }
 .disclaimer .icon:hover {
   background: var(--desk);

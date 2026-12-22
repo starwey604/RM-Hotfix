@@ -1,8 +1,10 @@
 import assert from 'node:assert/strict'
+import { suppressAnnouncement } from './check-announcement.mjs'
 
 // Exercise the production bundle, with no API credentials or external requests.
 export async function checkAsk(browser, url) {
   const page = await browser.newPage({ viewport: { width: 1366, height: 840 } })
+  await suppressAnnouncement(page)
   page.setDefaultTimeout(8000)
   const calls = []
   const errors = []

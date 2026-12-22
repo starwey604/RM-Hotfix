@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict'
+import { suppressAnnouncement } from './check-announcement.mjs'
 
 export async function checkPageTurn(browser, url, rmulPosts) {
   const p = await browser.newPage({
@@ -6,6 +7,7 @@ export async function checkPageTurn(browser, url, rmulPosts) {
     isMobile: true,
     hasTouch: true,
   })
+  await suppressAnnouncement(p)
   p.setDefaultTimeout(5000)
   const errors = []
   p.on('pageerror', (error) => errors.push(error.message))

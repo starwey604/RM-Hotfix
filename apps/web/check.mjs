@@ -1,3 +1,4 @@
+import { checkAnnouncement, suppressAnnouncement } from './check-announcement.mjs'
 import { checkLoading } from './check-loading.mjs'
 import { checkAsk } from './check-ask.mjs'
 import { checkPageTurn } from './check-page-turn.mjs'
@@ -104,6 +105,7 @@ try {
   browser = await chromium.launch({ executablePath: process.env.CHROMIUM || '/usr/bin/chromium' })
   const errors = []
   const p = await browser.newPage({ viewport: { width: 1440, height: 930 } })
+  await suppressAnnouncement(p)
   p.setDefaultTimeout(6000)
   await p.route('**/qa-image/*', (route) =>
     route.fulfill({
@@ -593,6 +595,7 @@ try {
   }, images)
   assert.deepEqual(errors, [])
   console.log('阅读器交互及全部页图已验证')
+  await checkAnnouncement(browser, url, shots)
   await checkLoading(browser, url, index)
   await checkPageTurn(browser, url, rmulPosts)
   await checkAsk(browser, url)

@@ -1,4 +1,5 @@
 import { AskButton } from '@/ask/entry'
+import { AnnouncementButton } from './announcement'
 import { useEffect, useMemo, useRef, useState, useLayoutEffect } from 'react'
 import { Link, useNavigate } from '@tanstack/react-router'
 import { BookOpen, ChevronRight, Search, X } from 'lucide-react'
@@ -313,16 +314,19 @@ export function Directory({
       </div>
       <div className="disclaimer">
         <span>{storageError ? '浏览器未允许保存书签' : '非官方整理 · 以组委会原文为准'}</span>
-        <a
-          className="icon"
-          href={repository}
-          target="_blank"
-          rel="noopener"
-          title="在 GitHub 查看项目"
-          aria-label="GitHub 项目仓库"
-        >
-          <img src={github} width="18" alt="" />
-        </a>
+        <div className="disclaimer-actions">
+          <AnnouncementButton onOpen={close} />
+          <a
+            className="icon"
+            href={repository}
+            target="_blank"
+            rel="noopener"
+            title="在 GitHub 查看项目"
+            aria-label="GitHub 项目仓库"
+          >
+            <img src={github} width="18" alt="" />
+          </a>
+        </div>
       </div>
     </div>
   )

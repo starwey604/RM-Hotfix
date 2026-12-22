@@ -1,8 +1,10 @@
 import assert from 'node:assert/strict'
+import { suppressAnnouncement } from './check-announcement.mjs'
 
 // The first page must not silently preload the entire library again.
 export async function checkLoading(browser, url, index) {
   const p = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true })
+  await suppressAnnouncement(p)
   p.setDefaultTimeout(8000)
   const requests = []
   p.on('request', (req) => requests.push(new URL(req.url()).pathname))

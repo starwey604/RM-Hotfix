@@ -1,4 +1,5 @@
 import { AskProvider } from '@/ask/entry'
+import { AnnouncementProvider } from '@/components/announcement'
 import { HeadContent, Scripts, createRootRoute, Outlet } from '@tanstack/react-router'
 import icon from '@/logo.svg?inline'
 import css from '@/style.css?url'
@@ -22,9 +23,11 @@ export const Route = createRootRoute({
   }),
   shellComponent: Document,
   component: () => (
-    <AskProvider>
-      <Outlet />
-    </AskProvider>
+    <AnnouncementProvider>
+      <AskProvider>
+        <Outlet />
+      </AskProvider>
+    </AnnouncementProvider>
   ),
   notFoundComponent: () => (
     <main className="m-auto p-12">
