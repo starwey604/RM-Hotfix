@@ -4,6 +4,8 @@ import { ArrowUpRight, GitPullRequest, Info, Star } from 'lucide-react'
 import {
   announcement,
   clearAnnouncementDismissal,
+  isAnnouncementDismissedForWeek,
+  markAnnouncementSeenInSession,
   saveAnnouncementDismissal,
   shouldAutoOpenAnnouncement,
 } from '@/lib/announcement'
@@ -37,7 +39,7 @@ export function AnnouncementProvider({ children }: { children: ReactNode }) {
   }, [])
 
   const openAnnouncement = useCallback(() => {
-    const dismissed = !shouldAutoOpenAnnouncement()
+    const dismissed = isAnnouncementDismissedForWeek()
     setHadDismissal(dismissed)
     setSuppressWeek(dismissed)
     setOpen(true)
@@ -46,6 +48,7 @@ export function AnnouncementProvider({ children }: { children: ReactNode }) {
   const handleOpenChange = useCallback(
     (next: boolean) => {
       if (!next) {
+        markAnnouncementSeenInSession()
         if (suppressWeek && !hadDismissal) saveAnnouncementDismissal()
         else if (!suppressWeek && hadDismissal) clearAnnouncementDismissal()
       }

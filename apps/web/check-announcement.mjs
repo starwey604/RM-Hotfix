@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 
 const storageKey = 'rm-hotfix:announcement'
+const sessionKey = 'rm-hotfix:announcement:seen'
 const weekMs = 7 * 24 * 60 * 60 * 1000
 
 export async function suppressAnnouncement(page) {
@@ -28,7 +29,7 @@ export async function checkAnnouncement(browser, url, shots) {
   })
   const dialog = p.locator('[role="dialog"][aria-label="站点公告"]')
   try {
-    // 任意子页首次访问也会自动弹出公告。
+    // 任意子页作为首访入口时自动弹出公告。
     await p.goto(url + '/updates', { waitUntil: 'networkidle' })
     await dialog.waitFor()
     const text = await dialog.innerText()
@@ -45,14 +46,40 @@ export async function checkAnnouncement(browser, url, shots) {
       /CONTRIBUTING\.md$/,
     )
 
-    // 不勾选直接关闭：不写入静默期，刷新后重新弹出。
+    // 点击「我知道了」（未勾选 7 天）：同会话内切到首页或其他页面不再重复弹出。
     await dialog.getByRole('button', { name: '我知道了' }).click()
     await dialog.waitFor({ state: 'hidden' })
     assert.equal(await p.evaluate((k) => localStorage.getItem(k), storageKey), null)
-    await p.reload({ waitUntil: 'networkidle' })
-    await dialog.waitFor()
+    assert.equal(await p.evaluate((k) => sessionStorage.getItem(k), sessionKey), '1')
+    for (const path of ['/', '/updates', '/stats', '/conflicts', '/versions']) {
+      await p.goto(url + path, { waitUntil: 'networkidle' })
+      assert.equal(await dialog.count(), 0, '同会话跳转到 ' + path + ' 不应重复弹出')
+    }
 
-    // 首页桌面端截图，然后勾选一周内不再弹出并关闭。
+    // 侧栏手动打开时，未勾选 7 天的状态应保持未勾选。
+    await p.goto(url + '/', { waitUntil: 'networkidle' })
+    const disclaimer = p.locator('.disclaimer')
+    const infoBtn = disclaimer.getByRole('button', { name: '站点公告' })
+    await infoBtn.click()
+    await dialog.waitFor()
+    assert.equal(await dialog.getByRole('checkbox').getAttribute('aria-checked'), 'false')
+    await dialog.getByRole('button', { name: '我知道了' }).click()
+    await dialog.waitFor({ state: 'hidden' })
+
+    // 新会话首次进入首页后，再跳转到 /updates 不应再次弹出。
+    await p.evaluate((k) => sessionStorage.removeItem(k), sessionKey)
+    await p.goto(url + '/', { waitUntil: 'networkidle' })
+    await dialog.waitFor()
+    await dialog.getByRole('button', { name: '我知道了' }).click()
+    await dialog.waitFor({ state: 'hidden' })
+    await p.getByRole('link', { name: '更新动态' }).click()
+    await p.waitForURL('**/updates')
+    assert.equal(await dialog.count(), 0)
+    await p.goto(url + '/updates', { waitUntil: 'networkidle' })
+    assert.equal(await dialog.count(), 0)
+
+    // 新会话在首页弹出并截图，勾选一周内不再弹出并关闭。
+    await p.evaluate((k) => sessionStorage.removeItem(k), sessionKey)
     await p.goto(url + '/', { waitUntil: 'networkidle' })
     await dialog.waitFor()
     await p.waitForFunction(() => {
@@ -71,7 +98,8 @@ export async function checkAnnouncement(browser, url, shots) {
     assert(saved.dismissedUntil >= before + weekMs - 5000)
     assert(saved.dismissedUntil <= Date.now() + weekMs + 5000)
 
-    // 7 天内刷新或跳转其他页面不再自动弹出。
+    // 7 天内即使进入新会话（清空 sessionStorage）也不再自动弹出。
+    await p.evaluate((k) => sessionStorage.removeItem(k), sessionKey)
     await p.reload({ waitUntil: 'networkidle' })
     assert.equal(await dialog.count(), 0)
     await p.goto(url + '/stats', { waitUntil: 'networkidle' })
@@ -79,12 +107,10 @@ export async function checkAnnouncement(browser, url, shots) {
 
     // 返回阅读器，从侧栏底部 GitHub 图标旁的 Info 图标手动打开。
     await p.goto(url + '/', { waitUntil: 'networkidle' })
-    const disclaimer = p.locator('.disclaimer')
     assert(
       await disclaimer.evaluate((el) => el.scrollWidth <= el.clientWidth + 1),
       '侧栏底部出现横向溢出',
     )
-    const infoBtn = disclaimer.getByRole('button', { name: '站点公告' })
     const ghLink = disclaimer.getByRole('link', { name: 'GitHub 项目仓库' })
     assert.equal(await infoBtn.count(), 1)
     assert.equal(await ghLink.count(), 1)
@@ -121,10 +147,13 @@ export async function checkAnnouncement(browser, url, shots) {
     await dialog.getByRole('button', { name: '我知道了' }).click()
     await dialog.waitFor({ state: 'hidden' })
 
-    // 超过 7 天到期后重新自动弹出。
+    // 超过 7 天到期后，新会话重新自动弹出。
     await p.evaluate(
-      (k) => localStorage.setItem(k, JSON.stringify({ dismissedUntil: Date.now() - 1000 })),
-      storageKey,
+      ({ lsKey, ssKey }) => {
+        localStorage.setItem(lsKey, JSON.stringify({ dismissedUntil: Date.now() - 1000 }))
+        sessionStorage.removeItem(ssKey)
+      },
+      { lsKey: storageKey, ssKey: sessionKey },
     )
     await p.reload({ waitUntil: 'networkidle' })
     await dialog.waitFor()
