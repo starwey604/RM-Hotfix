@@ -103,10 +103,9 @@ export async function checkAsk(browser, url) {
     )
     await page.getByText('[出处无效]').waitFor()
     assert((await page.locator('.ask-cites blockquote').innerText()).includes('开始比赛后即可起飞'))
-    assert(
-      !(await page.evaluate(() =>
-        JSON.stringify([localStorage, sessionStorage]).includes('test-only-key'),
-      )),
+    assert.equal(
+      await page.evaluate(() => localStorage.getItem('rm-hotfix:ask-key')),
+      'test-only-key',
     )
     await page.click('.ask-ref')
     await page.waitForURL('**/rmuc/pages/27?block=p28.b5&qa=142')
@@ -129,10 +128,14 @@ export async function checkAsk(browser, url) {
     assert.equal(await page.locator('.ask-answer + .ask-attribution').count(), 2)
     assert.equal(await page.locator('.ask-question .ask-attribution').count(), 0)
     await checkDisclaimer()
+    await page.reload({ waitUntil: 'networkidle' })
+    await page.click('header .ask-entry')
     await page.click('.ask-key')
     await checkDisclaimer()
+    assert.equal(await page.locator('#ask-secret').inputValue(), 'test-only-key')
     await page.getByText('清除密钥').click()
     assert.equal(await page.locator('#ask-secret').inputValue(), '')
+    assert.equal(await page.evaluate(() => localStorage.getItem('rm-hotfix:ask-key')), null)
     await page.keyboard.press('Escape')
     await page.locator('.ask-panel').waitFor({ state: 'hidden' })
     assert.deepEqual(errors, [])

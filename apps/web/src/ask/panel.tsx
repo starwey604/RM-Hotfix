@@ -30,6 +30,7 @@ import icon from '@/logo.svg?inline'
 import './panel.css'
 
 type Close = () => void
+const storageKey = 'rm-hotfix:ask-key'
 const examples = [
   '无人机能通过机库和地面机器人通信吗？起飞有什么限制？',
   'RMUC 和 RMUL 的 R31 分别规定了什么？',
@@ -151,11 +152,29 @@ function Answer({ message, live, close }: { message: AskMessage; live: boolean; 
   )
 }
 
+function readStoredKey() {
+  try {
+    return localStorage.getItem(storageKey)?.trim() ?? ''
+  } catch {
+    return ''
+  }
+}
+function writeStoredKey(value: string) {
+  try {
+    if (value) localStorage.setItem(storageKey, value)
+    else localStorage.removeItem(storageKey)
+    return true
+  } catch {
+    return false
+  }
+}
+
 export default function Ask({ request, close }: { request: Request | null; close: Close }) {
   const [question, setQuestion] = useState(request?.query?.slice(0, 2000) ?? '')
   const [query, setQuery] = useState('')
   const [config, configure] = useState(false)
-  const [key, setKey] = useState('')
+  const [key, setKey] = useState(readStoredKey)
+  const [storageError, setStorageError] = useState(false)
   const [scope, setScope] = useState<Scope>('全部')
   const [connection, setConnection] = useState('')
   const [testing, setTesting] = useState(false)
@@ -191,6 +210,18 @@ export default function Ask({ request, close }: { request: Request | null; close
   useEffect(() => {
     if (config) document.getElementById('ask-secret')?.focus()
   }, [config])
+  useEffect(() => {
+    function onStorage(event: StorageEvent) {
+      if (event.storageArea !== localStorage) return
+      if (event.key !== null && event.key !== storageKey) return
+      const next = event.newValue?.trim() ?? ''
+      settings.current.key = next
+      setKey(next)
+      setStorageError(false)
+    }
+    window.addEventListener('storage', onStorage)
+    return () => window.removeEventListener('storage', onStorage)
+  }, [])
   function reset() {
     configure(false)
     clearError()
@@ -200,12 +231,14 @@ export default function Ask({ request, close }: { request: Request | null; close
     input.current?.focus()
   }
   function updateKey(value: string) {
+    const next = value.trim()
     check.current?.abort()
     check.current = null
     setTesting(false)
     setConnection('')
-    settings.current.key = value.trim()
-    setKey(value.trim())
+    settings.current.key = next
+    setKey(next)
+    setStorageError(!writeStoredKey(next))
   }
   async function test() {
     const controller = new AbortController()
@@ -352,7 +385,7 @@ export default function Ask({ request, close }: { request: Request | null; close
               <div className="ask-config">
                 <label htmlFor="ask-secret">DeepSeek API Key</label>
                 <ul>
-                  <li>仅保存在当前页面内存，刷新即清除</li>
+                  <li>保存在当前浏览器本地，刷新或重开仍有效；公用设备用完请清除</li>
                   <li>问题、近期对话和相关资料直接发往 DeepSeek</li>
                   <li>按你的 DeepSeek 账户计费</li>
                 </ul>
@@ -393,6 +426,9 @@ export default function Ask({ request, close }: { request: Request | null; close
                     完成
                   </Button>
                 </div>
+                {storageError && (
+                  <p role="status">浏览器未允许本地保存，当前密钥仅在本次页面有效</p>
+                )}
                 {connection && <p role="status">{connection}</p>}
               </div>
             )}
