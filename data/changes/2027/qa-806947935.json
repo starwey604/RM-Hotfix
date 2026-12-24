@@ -22,7 +22,7 @@
       "primary_target": {
         "book": "RMUCA",
         "block": "p1971755.b25",
-        "base_pdf_md5": "6dc349b8509d152d164ba956dfb6b6c9",
+        "base_pdf_md5": "b637f6352c3b8403ed92eb0f3468f742",
         "target_sha256": "95850c67553b6a279e2730c3f3bb238d80c05b21027ebb491078741831656e00"
       },
       "related_targets": []
@@ -38,7 +38,7 @@
       "primary_target": {
         "book": "RMUCA",
         "block": "p1971755.b18",
-        "base_pdf_md5": "6dc349b8509d152d164ba956dfb6b6c9",
+        "base_pdf_md5": "b637f6352c3b8403ed92eb0f3468f742",
         "target_sha256": "9e1b98d1c3d6157705fc4289d4fe5d3383df688ec35ddd4bc25037e4183b9e8c"
       },
       "related_targets": []
