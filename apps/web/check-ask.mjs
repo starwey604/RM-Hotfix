@@ -136,6 +136,32 @@ export async function checkAsk(browser, url) {
     await page.getByText('清除密钥').click()
     assert.equal(await page.locator('#ask-secret').inputValue(), '')
     assert.equal(await page.evaluate(() => localStorage.getItem('rm-hotfix:ask-key')), null)
+    await page.click('.ask-mcp-btn')
+    await page.locator('.ask-mcp').waitFor()
+    await checkDisclaimer()
+    assert(
+      await page
+        .locator('.ask-mcp-prompt')
+        .innerText()
+        .then((t) => t.includes(url + '/mcp')),
+    )
+    await page.getByRole('tab', { name: 'Claude Code' }).click()
+    assert(
+      await page
+        .locator('.ask-mcp-card pre')
+        .innerText()
+        .then((t) => t.includes('claude mcp add --transport http rm-hotfix ' + url + '/mcp')),
+    )
+    await page.getByRole('tab', { name: 'Cursor' }).click()
+    assert(
+      (await page.locator('.ask-mcp-install').getAttribute('href'))?.startsWith(
+        'cursor://anysphere.cursor-deeplink/mcp/install?name=rm-hotfix&config=',
+      ),
+    )
+    await page.getByRole('button', { name: '测试连接' }).click()
+    await page.locator('.ask-mcp-status').getByText('已连接 rm-hotfix MCP 服务').waitFor()
+    await page.getByRole('button', { name: '返回对话' }).click()
+    await page.locator('.ask-mcp').waitFor({ state: 'hidden' })
     await page.keyboard.press('Escape')
     await page.locator('.ask-panel').waitFor({ state: 'hidden' })
     assert.deepEqual(errors, [])

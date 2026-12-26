@@ -8,6 +8,7 @@ import {
   BookOpen,
   KeyRound,
   MessagesSquare,
+  Plug,
   Square,
   SquarePen,
   X,
@@ -25,6 +26,7 @@ import {
   type AskMessage,
 } from './agent'
 import { library, type Scope, type Source } from './search'
+import { McpGuide } from './mcp-guide'
 import type { Request } from './entry'
 import icon from '@/logo.svg?inline'
 import './panel.css'
@@ -173,6 +175,7 @@ export default function Ask({ request, close }: { request: Request | null; close
   const [question, setQuestion] = useState(request?.query?.slice(0, 2000) ?? '')
   const [query, setQuery] = useState('')
   const [config, configure] = useState(false)
+  const [mcpOpen, setMcpOpen] = useState(false)
   const [key, setKey] = useState(readStoredKey)
   const [storageError, setStorageError] = useState(false)
   const [scope, setScope] = useState<Scope>('全部')
@@ -192,7 +195,10 @@ export default function Ask({ request, close }: { request: Request | null; close
     [query, scope],
   )
   useEffect(() => {
-    if (request?.query) setQuestion(request.query.slice(0, 2000))
+    if (request?.query) {
+      setQuestion(request.query.slice(0, 2000))
+      setMcpOpen(false)
+    }
     if (request) stick.current = true
   }, [request])
   useEffect(() => {
@@ -224,6 +230,7 @@ export default function Ask({ request, close }: { request: Request | null; close
   }, [])
   function reset() {
     configure(false)
+    setMcpOpen(false)
     clearError()
     setMessages([])
     setQuestion('')
@@ -278,6 +285,7 @@ export default function Ask({ request, close }: { request: Request | null; close
   function dismiss() {
     if (busy) void stop()
     configure(false)
+    setMcpOpen(false)
     close()
   }
   const first = !messages.length
@@ -295,7 +303,25 @@ export default function Ask({ request, close }: { request: Request | null; close
             <Dialog.Title>
               <img src={icon} alt="" /> AI 答疑
             </Dialog.Title>
-            <button className="ask-key" aria-expanded={config} onClick={() => configure(!config)}>
+            <button
+              className="ask-mcp-btn"
+              aria-expanded={mcpOpen}
+              onClick={() => {
+                setMcpOpen((open) => !open)
+                configure(false)
+              }}
+            >
+              <Plug />
+              MCP
+            </button>
+            <button
+              className="ask-key"
+              aria-expanded={config}
+              onClick={() => {
+                configure((open) => !open)
+                setMcpOpen(false)
+              }}
+            >
               <KeyRound />
               {key ? '管理密钥' : '配置密钥'}
             </button>
@@ -323,13 +349,27 @@ export default function Ask({ request, close }: { request: Request | null; close
               stick.current = el.scrollHeight - el.clientHeight - el.scrollTop < 60
             }}
           >
-            {first ? (
+            {mcpOpen ? (
+              <McpGuide back={() => setMcpOpen(false)} />
+            ) : first ? (
               <div className="ask-start">
                 <h2>想查哪条规则？</h2>
                 <p>
                   {season} 赛季 · {pdf} 本手册、{posts} 篇技术评审、{coverage.published} 条官方答疑
                 </p>
-                {!key && <p>检索无需密钥 · AI 回答需填写自己的 DeepSeek 密钥</p>}
+                {!key && (
+                  <p>
+                    检索无需密钥 · AI 回答需填写 DeepSeek 密钥，也可{' '}
+                    <button
+                      type="button"
+                      className="ask-inline-link"
+                      onClick={() => setMcpOpen(true)}
+                    >
+                      接入本地 Agent（MCP）
+                    </button>{' '}
+                    免密钥查证
+                  </p>
+                )}
               </div>
             ) : (
               messages.map((m, i) =>
@@ -347,13 +387,13 @@ export default function Ask({ request, close }: { request: Request | null; close
                 ),
               )
             )}
-            {status === 'submitted' && <div role="status">正在检索资料…</div>}
-            {error && (
+            {!mcpOpen && status === 'submitted' && <div role="status">正在检索资料…</div>}
+            {!mcpOpen && error && (
               <div role="alert" className="ask-warn">
                 {error.message} <button onClick={() => submit(true)}>重试</button>
               </div>
             )}
-            {!busy && query && (
+            {!mcpOpen && !busy && query && (
               <div className="ask-hints">
                 <p>本地检索 · {scope === '全部' ? '全部赛项' : scope}</p>
                 {results.map((doc) => (
@@ -362,7 +402,7 @@ export default function Ask({ request, close }: { request: Request | null; close
                 {!results.length && <span>无匹配资料 · 试试条款编号或换个说法</span>}
               </div>
             )}
-            {first && !query && (
+            {!mcpOpen && first && !query && (
               <div className="ask-hints">
                 <p>试试这样问</p>
                 {examples.map((q) => (
@@ -432,51 +472,53 @@ export default function Ask({ request, close }: { request: Request | null; close
                 {connection && <p role="status">{connection}</p>}
               </div>
             )}
-            <div className="ask-compose">
-              <textarea
-                ref={input}
-                aria-label="向 AI 提问"
-                rows={2}
-                maxLength={2000}
-                value={question}
-                onChange={(e) => setQuestion(e.target.value)}
-                placeholder={first ? '输入问题，先在全站查找资料…' : '继续提问…'}
-                onKeyDown={(e) => {
-                  if (!e.nativeEvent.isComposing && e.key === 'Enter' && !e.shiftKey) {
-                    e.preventDefault()
-                    submit()
-                  }
-                }}
-              />
-              <div>
-                <select
-                  aria-label="答疑赛项"
-                  disabled={busy}
-                  value={scope}
-                  onChange={(e) => setScope(e.target.value as Scope)}
-                >
-                  <option value="全部">全部赛项</option>
-                  <option>RMUC</option>
-                  <option>RMUL</option>
-                </select>
-                <span>{busy ? '关闭面板将停止生成' : 'DeepSeek Flash · 深度思考'}</span>
-                {busy ? (
-                  <button aria-label="停止回答" className="ask-send" onClick={() => void stop()}>
-                    <Square />
-                  </button>
-                ) : (
-                  <button
-                    className="ask-send"
-                    disabled={!question.trim()}
-                    aria-label={key ? '发送问题' : '配置密钥后提问'}
-                    title={key ? '发送问题' : '配置密钥后提问'}
-                    onClick={() => submit()}
+            {!mcpOpen && (
+              <div className="ask-compose">
+                <textarea
+                  ref={input}
+                  aria-label="向 AI 提问"
+                  rows={2}
+                  maxLength={2000}
+                  value={question}
+                  onChange={(e) => setQuestion(e.target.value)}
+                  placeholder={first ? '输入问题，先在全站查找资料…' : '继续提问…'}
+                  onKeyDown={(e) => {
+                    if (!e.nativeEvent.isComposing && e.key === 'Enter' && !e.shiftKey) {
+                      e.preventDefault()
+                      submit()
+                    }
+                  }}
+                />
+                <div>
+                  <select
+                    aria-label="答疑赛项"
+                    disabled={busy}
+                    value={scope}
+                    onChange={(e) => setScope(e.target.value as Scope)}
                   >
-                    <ArrowUp />
-                  </button>
-                )}
+                    <option value="全部">全部赛项</option>
+                    <option>RMUC</option>
+                    <option>RMUL</option>
+                  </select>
+                  <span>{busy ? '关闭面板将停止生成' : 'DeepSeek Flash · 深度思考'}</span>
+                  {busy ? (
+                    <button aria-label="停止回答" className="ask-send" onClick={() => void stop()}>
+                      <Square />
+                    </button>
+                  ) : (
+                    <button
+                      className="ask-send"
+                      disabled={!question.trim()}
+                      aria-label={key ? '发送问题' : '配置密钥后提问'}
+                      title={key ? '发送问题' : '配置密钥后提问'}
+                      onClick={() => submit()}
+                    >
+                      <ArrowUp />
+                    </button>
+                  )}
+                </div>
               </div>
-            </div>
+            )}
             <p className="ask-disclaimer">
               AI 生成内容可能有误，规则与判罚以 RoboMaster 组委会官方发布为准
             </p>

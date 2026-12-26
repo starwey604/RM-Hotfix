@@ -85,3 +85,5 @@ node --env-file=../../.env eval-ask.mjs --live            # 隐藏原答复，�
 ```
 
 可加 `--cases=25,702` 限定题号。结果缓存在 `apps/web/.cache/`，已完成的题会跳过；重复采样前先移走缓存。
+
+本地 AI Agent 接入 `/mcp` 与直接查原始 PDF、轻流公示的端到端对照实验与复现方法见 [MCP 场景验证](mcp-benchmark.md)。

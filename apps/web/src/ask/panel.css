@@ -25,6 +25,7 @@
 .ask-head,
 .ask-head h2,
 .ask-key,
+.ask-mcp-btn,
 .ask-config > div,
 .ask-compose > div,
 .ask-hints button,
@@ -45,20 +46,25 @@
 .ask-head img {
   width: 26px;
 }
-.ask-key {
+.ask-key,
+.ask-mcp-btn {
   color: var(--blue);
   font-size: 13px;
   border-radius: 6px;
   padding: 7px 9px;
   gap: 6px;
+  white-space: nowrap;
 }
 .ask-key svg,
+.ask-mcp-btn svg,
 .ask-source svg,
 .ask-hints button svg {
   width: 16px;
 }
 .ask-key:hover,
-.ask-key[aria-expanded='true'] {
+.ask-key[aria-expanded='true'],
+.ask-mcp-btn:hover,
+.ask-mcp-btn[aria-expanded='true'] {
   background: var(--pale);
 }
 .ask-body {
@@ -291,8 +297,11 @@
   .ask-head h2 {
     gap: 6px;
   }
-  .ask-key {
-    padding: 6px;
+  .ask-key,
+  .ask-mcp-btn {
+    padding: 5px 6px;
+    font-size: 12px;
+    gap: 4px;
   }
   .ask-body {
     padding-block: 13px;
@@ -396,4 +405,195 @@
 .ask-cites blockquote b {
   margin-right: 8px;
   font-weight: 600;
+}
+.ask-inline-link {
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.ask-inline-link:hover {
+  color: var(--deep);
+}
+.ask-mcp {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.ask-mcp-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.ask-mcp-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  color: var(--blue);
+  padding: 4px 8px 4px 4px;
+  border-radius: 6px;
+}
+.ask-mcp-back svg,
+.ask-mcp-install svg,
+.ask-mcp-llms svg {
+  width: 15px;
+  height: 15px;
+}
+.ask-mcp-back:hover {
+  background: var(--pale);
+}
+.ask-mcp-badge {
+  margin-left: auto;
+  font-size: 12px;
+  color: #455a78;
+  background: var(--desk);
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+.ask-mcp h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--deep);
+}
+.ask-mcp-lead {
+  font-size: 13px;
+  line-height: 1.65;
+  color: #455a78;
+}
+.ask-mcp-endpoint {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  background: var(--desk);
+  border: 1px solid var(--edge);
+  border-radius: 10px;
+  padding: 9px 11px;
+}
+.ask-mcp-endpoint code {
+  flex: 1 1 200px;
+  font-size: 13px;
+  color: var(--deep);
+  word-break: break-all;
+}
+.ask-mcp-status {
+  font-size: 12px;
+  color: var(--blue);
+}
+.ask-mcp-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  border-bottom: 1px solid var(--edge);
+  padding-bottom: 8px;
+}
+.ask-mcp-tabs button {
+  font-size: 13px;
+  color: #455a78;
+  padding: 5px 10px;
+  border-radius: 7px;
+  background: transparent;
+}
+.ask-mcp-tabs button:hover {
+  background: var(--desk);
+  color: var(--deep);
+}
+.ask-mcp-tabs button.active {
+  background: var(--pale);
+  color: var(--blue);
+  font-weight: 600;
+}
+.ask-mcp-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: var(--desk);
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+.ask-mcp-card p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #455a78;
+}
+.ask-mcp-card pre {
+  margin: 0;
+  background: white;
+  border: 1px solid #d4deec;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--deep);
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.ask-mcp-card pre.ask-mcp-prompt {
+  font-family: inherit;
+  font-size: 13px;
+}
+.ask-mcp-cursor {
+  display: flex;
+}
+.ask-mcp-install {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  font-weight: 600;
+  color: white;
+  background: var(--blue);
+  padding: 6px 12px;
+  border-radius: 7px;
+}
+.ask-mcp-install:hover {
+  background: var(--deep);
+}
+.ask-mcp-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.ask-mcp-llms {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 12px;
+  color: var(--blue);
+}
+.ask-mcp-llms:hover {
+  text-decoration: underline;
+}
+.ask-mcp-tools {
+  font-size: 13px;
+  color: #455a78;
+  border-top: 1px solid var(--edge);
+  padding-top: 10px;
+}
+.ask-mcp-tools summary {
+  cursor: pointer;
+  color: var(--blue);
+  font-weight: 500;
+}
+.ask-mcp-tools ul {
+  margin-top: 8px;
+  display: grid;
+  gap: 6px;
+}
+.ask-mcp-tools li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: baseline;
+}
+.ask-mcp-tools code {
+  font-size: 12px;
+  color: var(--deep);
+  background: var(--desk);
+  padding: 1px 6px;
+  border-radius: 5px;
 }

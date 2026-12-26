@@ -1,6 +1,7 @@
 import { checkAnnouncement, suppressAnnouncement } from './check-announcement.mjs'
 import { checkLoading } from './check-loading.mjs'
 import { checkAsk } from './check-ask.mjs'
+import { checkMcp } from './check-mcp.mjs'
 import { checkPageTurn } from './check-page-turn.mjs'
 import assert from 'node:assert/strict'
 import { mkdirSync, readdirSync, readFileSync } from 'node:fs'
@@ -27,8 +28,10 @@ assert.deepEqual(
 )
 assert.equal(stats.views.all.doubts, stats.doubts.length)
 assert.equal(stats.views.all.doubts - stats.views.all.mixed, index.coverage.doubtful.length)
-assert.deepEqual(JSON.parse(read('_routes.json')).include, ['/qa-image/*'])
+assert.deepEqual(JSON.parse(read('_routes.json')).include, ['/qa-image/*', '/mcp'])
 assert.deepEqual(read('.assetsignore').trim().split('\n'), ['_worker.js', '_routes.json'])
+assert(read('llms.txt').includes('/mcp'))
+assert(JSON.parse(read('data/mcp-corpus.json')).docs.length > 0)
 // 长期缓存仅覆盖带版本的资源，避免把正文、答疑数据和订阅源一并缓存。
 assert.deepEqual(read('_headers').match(/^\/\S+/gm), ['/assets/*', '/pages/*'])
 for (const file of readdirSync('dist/client/assets')) assert.match(file, /-[\w-]{8}\.\w+$/)
@@ -599,6 +602,7 @@ try {
   await checkLoading(browser, url, index)
   await checkPageTurn(browser, url, rmulPosts)
   await checkAsk(browser, url)
+  await checkMcp(url)
   if (process.argv.includes('--layout')) await checkLayout(browser)
 } finally {
   await browser?.close()

@@ -19,6 +19,7 @@ RoboMaster 规则手册阅读器。把官方 PDF 手册解析成可检索、可�
 | 异常答疑 | `/conflicts`，本站待核实、疑惑答复、冲突答复 |
 | 历史版本 | `/versions`，同赛季两版手册的逐条对比与答疑迁移样本 |
 | AI 答疑 | 浏览器本地检索；填写自己的 DeepSeek API Key 后可生成带引用的回答 |
+| MCP 服务 | `/mcp`（Streamable HTTP 公开只读）与 `/llms.txt`，可在 AI 答疑面板一键接入 Claude Code、Cursor、Codex 等本地 Agent |
 
 ## 收录说明
 
@@ -78,6 +79,7 @@ print(rule["body"], rule["penalty"])
 | [答疑草稿生成](docs/review-agent.md) | DeepSeek 草稿流程、检索方式、复核单 |
 | [部署](docs/deployment.md) | Cloudflare Workers 静态站与 Cloud Run 每日采集 |
 | [评测](docs/evaluation.md) | 草稿流程与 AI 答疑的评测方法和结果 |
+| [MCP 场景验证](docs/mcp-benchmark.md) | 本地 Agent 接入 MCP 与原始 PDF/轻流的对照测试与复现方法 |
 | [JSON Schema](schemas/) | 全部数据格式的机器可读定义 |
 
 ## 目录结构

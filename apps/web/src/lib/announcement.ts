@@ -8,8 +8,13 @@ export interface AnnouncementUpdate {
 }
 
 export const announcement = {
-  date: '2026-12-22',
+  date: '2026-12-26',
   updates: [
+    {
+      title: '支持接入本地 AI Agent（MCP）',
+      detail:
+        '新增公开只读 /mcp（Streamable HTTP）与 /llms.txt，在「AI 答疑 → MCP」可一键复制提示词或配置，让 Claude Code、Cursor、Codex 等本地工具免密钥查证规则',
+    },
     {
       title: '技术评审同步',
       detail: '每日同步 RMUC / RMUL 论坛技术评审文章，支持目录与全文检索',

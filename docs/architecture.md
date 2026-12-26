@@ -56,10 +56,11 @@ Vite 预渲染全部页面。浏览器首次打开阅读页时只加载当前册
 
 AI 答疑完全在浏览器中运行，站点没有服务端参与。
 
-- **检索**：[`search.ts`](../apps/web/src/ask/search.ts) 读取与阅读器相同的已发布 JSON，按需建立 BM25 索引（中文二元字组、英文与编号、术语别名），并利用已复核的问点关联在手册和答疑之间互相补充。默认覆盖当前赛季全部手册、技术评审和已收录答疑；限定赛项时保留两本共用手册。不读取图片、历史版本和草稿。
+- **检索**：[`corpus.ts`](../apps/web/src/ask/corpus.ts) 与 [`search.ts`](../apps/web/src/ask/search.ts) 读取与阅读器相同的已发布 JSON，按需建立 BM25 索引（中文二元字组、英文与编号、术语别名），并利用已复核的问点关联在手册和答疑之间互相补充。默认覆盖当前赛季全部手册、技术评审和已收录答疑；限定赛项时保留两本共用手册。不读取图片、历史版本和草稿。
 - **模型**：[`agent.ts`](../apps/web/src/ask/agent.ts) 通过 AI SDK 调用 DeepSeek，固定 `deepseek-flash` 并开启高强度思考。只发送当前问题、最近最多六条对话和检索到的资料。模型可调用的工具（搜索手册与答疑、查条款、查整题、读上下文、查冲突）都在本地只读执行，不能访问任意 URL。每题最多三次请求，超时三分钟，不自动重试。
 - **引用**：[`panel.tsx`](../apps/web/src/ask/panel.tsx) 只接受本轮检索实际返回的资料编号，并生成阅读器链接；没有引用或引用越界时显示提示。
 - **密钥**：用户自己的 DeepSeek API Key 保存在浏览器本地（`localStorage`），不会发送到本站，可随时在面板中清除；对话记录只保存在页面内存中，刷新即清除，费用由用户账户承担。
+- **MCP 与 `llms.txt`**：Worker 在 `/mcp` 提供无状态公开只读 Streamable HTTP MCP 服务（[`server.ts`](../apps/web/src/mcp/server.ts) 与 [`http.ts`](../apps/web/src/mcp/http.ts)），复用同一套 [`corpus.ts`](../apps/web/src/ask/corpus.ts) BM25 检索核心，从静态资源 `data/mcp-corpus.json` 按需加载语料并在 Isolate 内存缓存。对外暴露 `get_overview`、`search_rules`、`search_qa`、`get_rule`、`get_qa`、`get_section`、`get_conflicts` 七个只读工具，不调用任何大模型。构建期同时生成静态 `/llms.txt`。AI 答疑面板内置 [`mcp-guide.tsx`](../apps/web/src/ask/mcp-guide.tsx) 提供「发给 Agent」提示词、各客户端命令/JSON 配置与连通性测试。
 
 实测表现见[评测](evaluation.md#ai-答疑)。
 
