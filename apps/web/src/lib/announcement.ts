@@ -1,29 +1,14 @@
+import { siteUpdates, type SiteUpdate } from './changelog'
+
 export const announcementStorageKey = 'rm-hotfix:announcement'
 export const announcementSessionKey = 'rm-hotfix:announcement:seen'
 export const announcementDismissMs = 7 * 24 * 60 * 60 * 1000
 
-export interface AnnouncementUpdate {
-  title: string
-  detail: string
-}
+export type AnnouncementUpdate = Pick<SiteUpdate, 'title' | 'detail'>
 
 export const announcement = {
-  date: '2026-12-26',
-  updates: [
-    {
-      title: '支持接入本地 AI Agent（MCP）',
-      detail:
-        '新增公开只读 /mcp（Streamable HTTP）与 /llms.txt，在「AI 答疑 → MCP」可一键复制提示词或配置，让 Claude Code、Cursor、Codex 等本地工具免密钥查证规则',
-    },
-    {
-      title: '技术评审同步',
-      detail: '每日同步 RMUC / RMUL 论坛技术评审文章，支持目录与全文检索',
-    },
-    {
-      title: '阅读体验优化',
-      detail: '支持手机端滑动翻页、空格翻页及按需加载加速',
-    },
-  ] satisfies AnnouncementUpdate[],
+  date: siteUpdates[0].date,
+  updates: siteUpdates.slice(0, 2).map(({ title, detail }) => ({ title, detail })),
 }
 
 export function readAnnouncementDismissedUntil(now = Date.now()): number | undefined {

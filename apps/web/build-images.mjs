@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto'
 import { copyFileSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { build } from 'vite'
@@ -231,3 +232,31 @@ writeFileSync(
 // Workers 复用 Pages 入口，禁止将脚本和路由配置作为静态文件公开。
 writeFileSync(output + '.assetsignore', '_worker.js\n_routes.json\n')
 copyFileSync('_headers', output + '_headers')
+
+const manifest = {
+  id: '/',
+  name: 'RM Hotfix · RoboMaster 规则阅读器',
+  short_name: 'RM Hotfix',
+  description: 'RoboMaster 规则手册与官方答疑速查阅读器',
+  lang: 'zh-CN',
+  start_url: '/',
+  scope: '/',
+  display: 'standalone',
+  background_color: '#f1f4f8',
+  theme_color: '#1662d1',
+  icons: [
+    { src: '/pwa-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
+    { src: '/pwa-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
+    { src: '/pwa-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+  ],
+}
+writeFileSync(output + 'manifest.webmanifest', JSON.stringify(manifest, null, 2))
+const icons = [...manifest.icons.map(({ src }) => src.slice(1)), 'apple-touch-icon.png']
+for (const file of icons) copyFileSync('src/pwa/' + file, output + file)
+
+const worker = readFileSync('src/pwa/sw.js', 'utf8')
+const version = createHash('sha1').update(worker)
+for (const file of ['index.html', 'data/index.json', 'manifest.webmanifest', ...icons]) {
+  version.update(readFileSync(output + file))
+}
+writeFileSync(output + 'sw.js', worker.replace('__VERSION__', version.digest('hex').slice(0, 12)))

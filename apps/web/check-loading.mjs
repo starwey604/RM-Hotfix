@@ -3,7 +3,12 @@ import { suppressAnnouncement } from './check-announcement.mjs'
 
 // The first page must not silently preload the entire library again.
 export async function checkLoading(browser, url, index) {
-  const p = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true })
+  // 让 page.route 能确定性地延迟或中断真实请求，缓存路径由 check-pwa 覆盖。
+  const p = await browser.newPage({
+    serviceWorkers: 'block',
+    viewport: { width: 390, height: 844 },
+    isMobile: true,
+  })
   await suppressAnnouncement(p)
   p.setDefaultTimeout(8000)
   const requests = []
@@ -38,11 +43,13 @@ export async function checkLoading(browser, url, index) {
       p.getByText('原页', { exact: true }).click(),
     ])
 
-    await p.setViewportSize({ width: 1440, height: 900 })
     await p.evaluate(
       (id) => localStorage.setItem('rm-hotfix:bookmarks', JSON.stringify([id + ':2'])),
       index.books.RMUL.id,
     )
+    // 先离开原页，避免切到桌面宽度时第 11 页的 picture 请求 JPG，混入第 30 页的统计。
+    await p.goto('about:blank')
+    await p.setViewportSize({ width: 1440, height: 900 })
     requests.length = 0
     await p.goto(url + '/2027/rmuc/pages/30', { waitUntil: 'networkidle' })
     assert(!requests.some((s) => s.endsWith('.jpg')))

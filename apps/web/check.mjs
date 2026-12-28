@@ -1,4 +1,6 @@
+import { checkPwa } from './check-pwa.mjs'
 import { checkAnnouncement, suppressAnnouncement } from './check-announcement.mjs'
+import { checkChangelog } from './check-changelog.mjs'
 import { checkLoading } from './check-loading.mjs'
 import { checkAsk } from './check-ask.mjs'
 import { checkMcp } from './check-mcp.mjs'
@@ -33,7 +35,22 @@ assert.deepEqual(read('.assetsignore').trim().split('\n'), ['_worker.js', '_rout
 assert(read('llms.txt').includes('/mcp'))
 assert(JSON.parse(read('data/mcp-corpus.json')).docs.length > 0)
 // 长期缓存仅覆盖带版本的资源，避免把正文、答疑数据和订阅源一并缓存。
-assert.deepEqual(read('_headers').match(/^\/\S+/gm), ['/assets/*', '/pages/*'])
+assert.deepEqual(
+  read('_headers')
+    .trim()
+    .split(/\n+/)
+    .map((line) => line.trim()),
+  [
+    '/assets/*',
+    'Cache-Control: public, max-age=31536000, immutable',
+    '/pages/*',
+    'Cache-Control: public, max-age=2592000',
+    '/sw.js',
+    'Cache-Control: no-cache',
+    '/manifest.webmanifest',
+    'Cache-Control: no-cache',
+  ],
+)
 for (const file of readdirSync('dist/client/assets')) assert.match(file, /-[\w-]{8}\.\w+$/)
 for (const directory of readdirSync('dist/client/pages')) assert.match(directory, /^[a-f0-9]{32}$/)
 assert(!read('_worker.js').includes('qingflow-expire-time='))
@@ -153,6 +170,7 @@ try {
   assert.equal(await p.locator('.news-entry').count(), updates.items.length)
   assert.equal(await p.locator('.news-metrics dd').first().innerText(), index.changes.length + '条')
   await shot('updates')
+  await checkChangelog(p, open, shot, updates.items.length)
   await p.getByRole('link', { name: '统计分析' }).click()
   await p.waitForURL('**/stats')
   await p.locator('.stat-bars').waitFor()
@@ -599,6 +617,7 @@ try {
   assert.deepEqual(errors, [])
   console.log('阅读器交互及全部页图已验证')
   await checkAnnouncement(browser, url, shots)
+  await checkPwa(browser, url, shots)
   await checkLoading(browser, url, index)
   await checkPageTurn(browser, url, rmulPosts)
   await checkAsk(browser, url)

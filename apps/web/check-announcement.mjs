@@ -34,6 +34,19 @@ export async function checkAnnouncement(browser, url, shots) {
     await dialog.waitFor()
     const text = await dialog.innerText()
     assert(text.includes('站点公告'))
+    assert.equal(await dialog.getByText('2026-12-28', { exact: true }).count(), 1)
+    const recent = dialog.locator('section').filter({ hasText: '近期更新' })
+    assert.equal(await recent.getByRole('listitem').count(), 2)
+    assert.deepEqual(await recent.locator('li > div').allTextContents(), [
+      '支持安装到本地应用（PWA）',
+      '支持接入本地 AI Agent（MCP）',
+    ])
+    const changelog = recent.getByRole('link', { name: '功能更新记录' })
+    assert.equal(await changelog.getAttribute('href'), '/updates?view=site')
+    assert.equal(
+      await recent.getByRole('link', { name: '更新动态' }).getAttribute('href'),
+      '/updates',
+    )
     assert(text.includes('支持项目'))
     assert(text.includes('指出疏漏'))
     assert(text.includes('一周内不再弹出'))
@@ -63,8 +76,11 @@ export async function checkAnnouncement(browser, url, shots) {
     await infoBtn.click()
     await dialog.waitFor()
     assert.equal(await dialog.getByRole('checkbox').getAttribute('aria-checked'), 'false')
-    await dialog.getByRole('button', { name: '我知道了' }).click()
+    await changelog.click()
     await dialog.waitFor({ state: 'hidden' })
+    await p.waitForURL('**/updates?view=site')
+    await p.getByRole('heading', { name: '站点更新概览' }).waitFor()
+    assert.equal(await p.locator('.news-entry').count(), 7)
 
     // 新会话首次进入首页后，再跳转到 /updates 不应再次弹出。
     await p.evaluate((k) => sessionStorage.removeItem(k), sessionKey)

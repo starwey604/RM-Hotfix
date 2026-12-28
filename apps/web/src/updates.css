@@ -70,7 +70,7 @@
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   padding: 21px 0;
-  margin: 19px 0 22px;
+  margin-bottom: 22px;
 }
 .news-metrics div {
   padding: 0 30px;
@@ -395,7 +395,7 @@
     padding: 6px;
   }
   .news-metrics {
-    margin: 14px 0;
+    margin-bottom: 14px;
     padding: 15px 0;
     grid-template-columns: repeat(2, 1fr);
     row-gap: 18px;
@@ -548,5 +548,58 @@
   }
   .news-actions .stats-link svg {
     display: none;
+  }
+}
+
+.news-views {
+  display: inline-flex;
+  gap: 4px;
+  margin: 16px 0 19px;
+  padding: 4px;
+  border: 1px solid var(--edge);
+  border-radius: 10px;
+  background: white;
+}
+.news-views button {
+  min-width: 112px;
+  padding: 7px 16px;
+  border-radius: 7px;
+  color: #53647b;
+  font-weight: 600;
+}
+.news-views [aria-pressed='false']:hover {
+  background: var(--pale);
+  color: var(--blue);
+}
+.news-views [aria-pressed='true'] {
+  background: var(--blue);
+  color: white;
+}
+.news-meta span[data-kind='improvement'] {
+  background: #e3f6f0;
+  color: #14715e;
+}
+.news-meta span[data-kind='milestone'] {
+  background: #f0ebff;
+  color: #6843ab;
+}
+.site-overview {
+  grid-column: 1 / -1;
+}
+.site-overview dl {
+  padding-bottom: 12px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid var(--edge);
+}
+@media (max-width: 690px) {
+  .news-views {
+    display: flex;
+    margin: 12px 0 14px;
+  }
+  .news-views button {
+    flex: 1;
+  }
+  .site-updates .news-tabs {
+    grid-template-columns: repeat(4, 1fr);
   }
 }

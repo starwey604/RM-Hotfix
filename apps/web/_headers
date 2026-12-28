@@ -3,3 +3,9 @@
 
 /pages/*
   Cache-Control: public, max-age=2592000
+
+/sw.js
+  Cache-Control: no-cache
+
+/manifest.webmanifest
+  Cache-Control: no-cache

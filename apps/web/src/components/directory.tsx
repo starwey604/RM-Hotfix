@@ -1,4 +1,5 @@
 import { AskButton } from '@/ask/entry'
+import { InstallAppButton } from './pwa'
 import { AnnouncementButton } from './announcement'
 import { useEffect, useMemo, useRef, useState, useLayoutEffect } from 'react'
 import { Link, useNavigate } from '@tanstack/react-router'
@@ -315,6 +316,7 @@ export function Directory({
       <div className="disclaimer">
         <span>{storageError ? '浏览器未允许保存书签' : '非官方整理 · 以组委会原文为准'}</span>
         <div className="disclaimer-actions">
+          <InstallAppButton onOpen={close} />
           <AnnouncementButton onOpen={close} />
           <a
             className="icon"

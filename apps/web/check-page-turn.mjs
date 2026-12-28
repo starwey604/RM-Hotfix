@@ -2,7 +2,9 @@ import assert from 'node:assert/strict'
 import { suppressAnnouncement } from './check-announcement.mjs'
 
 export async function checkPageTurn(browser, url, rmulPosts) {
+  // 让 page.route 能确定性地延迟或中断真实请求，缓存路径由 check-pwa 覆盖。
   const p = await browser.newPage({
+    serviceWorkers: 'block',
     viewport: { width: 390, height: 844 },
     isMobile: true,
     hasTouch: true,

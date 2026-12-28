@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react'
 import { Link } from '@tanstack/react-router'
-import { ArrowUpRight, GitPullRequest, Info, Star } from 'lucide-react'
+import { GitPullRequest, Info, Star } from 'lucide-react'
 import {
   announcement,
   clearAnnouncementDismissal,
@@ -86,16 +86,29 @@ export function AnnouncementProvider({ children }: { children: ReactNode }) {
                   </li>
                 ))}
               </ul>
-              <div className="flex items-center gap-1 text-[13px] text-muted-foreground">
-                <span>完整规则与答疑变动见</span>
-                <Link
-                  to="/updates"
-                  onClick={() => handleOpenChange(false)}
-                  className="inline-flex items-center gap-0.5 font-medium text-primary underline-offset-4 hover:underline"
-                >
-                  更新动态
-                  <ArrowUpRight className="size-3.5" />
-                </Link>
+              <div className="flex flex-wrap items-center gap-x-5 gap-y-1 text-[13px] text-muted-foreground">
+                <span>
+                  查看全部功能更新 →
+                  <Link
+                    to="/updates"
+                    search={{ view: 'site' }}
+                    onClick={() => handleOpenChange(false)}
+                    className="ml-1 font-medium text-primary underline-offset-4 hover:underline"
+                  >
+                    功能更新记录
+                  </Link>
+                </span>
+                <span>
+                  查看规则与答疑变动 →
+                  <Link
+                    to="/updates"
+                    search={{}}
+                    onClick={() => handleOpenChange(false)}
+                    className="ml-1 font-medium text-primary underline-offset-4 hover:underline"
+                  >
+                    更新动态
+                  </Link>
+                </span>
               </div>
             </section>
 
