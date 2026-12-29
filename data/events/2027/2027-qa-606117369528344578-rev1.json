@@ -1,0 +1,56 @@
+{
+  "season": 2027,
+  "source": "qa-606117369528344578",
+  "revision": 1,
+  "id": "2027-qa-606117369528344578-rev1",
+  "type": "qa.published",
+  "published_at": "2026-12-29T01:08:28Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 764,
+    "created_on": "2026-12-28",
+    "qa_sha256": "b78bfe7a075f11cff831eae020dda2c5717f10d923fcc9a27a729791a6e3c288",
+    "answer_sha256": "65ae4080d35a28205d409e34307256a908bbc7fce8c78cf4658893238529608c",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "哨兵机器人是否需要在同一姿态累计满3分钟才能进入强化姿态？",
+        "answer": "1.开局就可以进入",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p110.b5"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "强化姿态中断后，累计使用时间未满15秒时能否再次进入？",
+        "answer": "2.可以",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p110.b5"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "进入强化姿态前是否必须先切换至对应的普通姿态？",
+        "answer": "3.不需要。可以直接在防御姿态切换为强化进攻姿态。",
+        "targets": [
+          {
+            "book": "RMUC",
+            "md5": "4ff71c2945d578c444ae5b9620e43dfb",
+            "block": "p110.b5"
+          }
+        ]
+      }
+    ]
+  }
+}

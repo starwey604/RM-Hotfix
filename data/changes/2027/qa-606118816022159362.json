@@ -1,0 +1,44 @@
+{
+  "id": "qa-606118816022159362",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "606118816022159362",
+    "number": 766,
+    "created_at": "2026-12-28T22:50:06.904",
+    "question": "考虑这样的方案：让空中机器人自主导航并挂在基地或前哨站上，通过自身机构多次按压/冲击装甲板，从而在一个架次中打出多次空中机器人冲击伤害。\n请问组委会，这样的方案是否是规则设计中所期望和鼓励的？还是会在将来的规则中予以禁止？从我的角度看，这确实符合组委会一贯鼓励的“付出更多的代价，获得更多的收益”，要实现降落和栖息，要求的导航精度远高于撞击靶面，同时更多的机构对重量也有要求。",
+    "answer": "该问题非规则答疑范畴。\n行为本身是允许的。"
+  },
+  "qa_sha256": "5db7d204b979facf7ea7163f98f78b085562161b3620b205a32c4105887bcaff",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人能否挂在基地或前哨站上，在同一架次内多次按压或冲击装甲板？",
+      "start": 0,
+      "answer": "该问题非规则答疑范畴。\n行为本身是允许的。",
+      "kind": "clarification",
+      "evidence": "该问题非规则答疑范畴。\n行为本身是允许的。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p66.b5",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "e55bb0fca0b7dfb4c6aa57d8575b822e91ef6cc91185fc4bb209b8c4f0468e6c"
+      },
+      "related_targets": [
+        {
+          "book": "RMUC",
+          "block": "p65.b9",
+          "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+          "target_sha256": "6cd0463d273abf852b6987dd12a49d64689a044a8eab00ec7c6db2c5db59bb61"
+        },
+        {
+          "book": "RMUC",
+          "block": "p66.b8",
+          "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+          "target_sha256": "06979a77a883e60156b840a1bb092e5487d6c4fdd0198ce63e8ba352037bcc21"
+        }
+      ]
+    }
+  ]
+}

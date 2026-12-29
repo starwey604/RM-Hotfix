@@ -1,0 +1,84 @@
+{
+  "id": "qa-606117608658165762",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "606117608658165762",
+    "number": 765,
+    "created_at": "2026-12-28T22:45:19.052",
+    "question": "比赛开始后，指挥手通过自定义终端向己方机库发送指令，指定某一架空中机器人起飞。机库收到指令后，通过符合制作规范的通信方式向对应空中机器人下发起飞指令，由空中机器人自主完成起飞及后续飞行任务。整个过程中，指挥手仅决定起飞时机和起飞的飞机编号，不直接干预飞行姿态、速度及航迹，安全员遥控器仅用于紧急停桨。\n\n请问：\n1. 上述方案是否符合空中机器人全自动运行的要求？\n2. 是否允许指挥手自主决定各架空中机器人的起飞时机及起飞顺序？\n3. 若不允许，是否要求空中机器人必须完全自主判断起飞时机，不能接受任何由指挥手通过机库间接下发的起飞指令？\n4.由于机库运行方式不限，是否允许指挥手通过自定义终端或机库遥控器，手动操控机库内的机械机构，为已降落并停桨的空中机器人完成电池更换？该换电过程是否允许完全由指挥手远程手动操作，而无需实现全自动换电？",
+    "answer": "1.符合\n2.允许\n4.允许"
+  },
+  "qa_sha256": "77470eed51e55d227605ebaef3091b41c8cea23ac8bc5fa82925495cf8b82b1c",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "指挥手通过机库指定空中机器人起飞是否符合全自动运行要求",
+      "start": 0,
+      "answer": "1.符合",
+      "kind": "clarification",
+      "evidence": "1.符合",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p33.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8a885348935ceb0ca1d71fdae817f021851e8c3a0a27231ef97df81539cd5b63"
+      },
+      "related_targets": [
+        {
+          "book": "RMUC",
+          "block": "p28.b5",
+          "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+          "target_sha256": "345729c2ff4d3d35ad19a4ff5e3373abab38d68d33cf36ff8e43ed3bc266cacc"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "指挥手能否自主决定各架空中机器人的起飞时机及顺序",
+      "start": 5,
+      "answer": "2.允许",
+      "kind": "clarification",
+      "evidence": "2.允许",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p28.b5",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "345729c2ff4d3d35ad19a4ff5e3373abab38d68d33cf36ff8e43ed3bc266cacc"
+      },
+      "related_targets": [
+        {
+          "book": "RMUC",
+          "block": "R29",
+          "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+          "target_sha256": "1b5ca533fd60cefd73473ffff63752aa8cfac1cdb3003cad82b2ccc8959e4454"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "指挥手能否远程手动操控机库机械机构完成换电",
+      "start": 10,
+      "answer": "4.允许",
+      "kind": "clarification",
+      "evidence": "4.允许",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R29",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "1b5ca533fd60cefd73473ffff63752aa8cfac1cdb3003cad82b2ccc8959e4454"
+      },
+      "related_targets": [
+        {
+          "book": "RMUC",
+          "block": "p28.b5",
+          "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+          "target_sha256": "345729c2ff4d3d35ad19a4ff5e3373abab38d68d33cf36ff8e43ed3bc266cacc"
+        }
+      ]
+    }
+  ]
+}

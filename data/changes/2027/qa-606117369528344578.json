@@ -1,0 +1,77 @@
+{
+  "id": "qa-606117369528344578",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "606117369528344578",
+    "number": 764,
+    "created_at": "2026-12-28T22:44:22.040",
+    "question": "每局中，哨兵机器人若累计处于一个姿态时间超过3分钟，该姿态效果下\n降。哨兵可以进入强化姿态，其能力将进一步强化，但每种强化姿态至多仅能累计进入15s，不同强化姿\n态的计时相互独立，超时后便不能再进入强化的该姿态\n\n1.这里“哨兵可以进入强化姿态”的前提是否为在一个姿态累计3分钟后才可以进入，如果不是，进入的条件是什么？是开局就可以进入强化姿态吗。\n2.强化姿态中断（即处于强化姿态中时 切换到别的姿态）是否还能够继续进入强化姿态？（并未超过15s时）\n3.进入强化姿态的前提是否为需要处于这个强化姿态对应的姿态？例:进入强化进攻姿态是否需要先切换为进攻姿态 还是可以直接在防御姿态切换为强化进攻姿态。",
+    "answer": "1.开局就可以进入\n2.可以\n3.不需要。可以直接在防御姿态切换为强化进攻姿态。"
+  },
+  "qa_sha256": "b78bfe7a075f11cff831eae020dda2c5717f10d923fcc9a27a729791a6e3c288",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "哨兵机器人是否需要在同一姿态累计满3分钟才能进入强化姿态？",
+      "start": 0,
+      "answer": "1.开局就可以进入",
+      "kind": "clarification",
+      "evidence": "1.开局就可以进入",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p110.b5",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "c1a8a0879f7418d5bbe0caa430c1626101b9a5ce722d701f3f5cc5e8b0d38c0d"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "强化姿态中断后，累计使用时间未满15秒时能否再次进入？",
+      "start": 10,
+      "answer": "2.可以",
+      "kind": "clarification",
+      "evidence": "2.可以",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p110.b5",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "c1a8a0879f7418d5bbe0caa430c1626101b9a5ce722d701f3f5cc5e8b0d38c0d"
+      },
+      "related_targets": [
+        {
+          "book": "RMUP",
+          "block": "p23.b1",
+          "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+          "target_sha256": "dc2f86beb4a6171a0b48dbad53754b60ca613d89c58e4b4e1105696ce8273a44"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "进入强化姿态前是否必须先切换至对应的普通姿态？",
+      "start": 15,
+      "answer": "3.不需要。可以直接在防御姿态切换为强化进攻姿态。",
+      "kind": "clarification",
+      "evidence": "3.不需要。可以直接在防御姿态切换为强化进攻姿态。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p110.b5",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "c1a8a0879f7418d5bbe0caa430c1626101b9a5ce722d701f3f5cc5e8b0d38c0d"
+      },
+      "related_targets": [
+        {
+          "book": "RMUP",
+          "block": "p32.b1",
+          "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+          "target_sha256": "45ac9a85c366338dbfba469ac28b5ce83dcc88c81d62b3851bc3fef6f794de72"
+        }
+      ]
+    }
+  ]
+}
