@@ -1,0 +1,13 @@
+{
+  "notes": [
+    {
+      "tone": "info",
+      "text": "官方暂无提供裁判系统CAN总线上涉及42mm测速模块的CAN帧类型及帧ID取值的计划。",
+      "refs": [
+        "771.u2"
+      ]
+    }
+  ],
+  "omitted": [],
+  "fingerprint": "735892a3863148f8b235f3c3a2735b8945fb9c1e0989fdc8f6c3624562059a18"
+}

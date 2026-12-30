@@ -1,0 +1,47 @@
+{
+  "id": "qa-606411502021107714",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "606411502021107714",
+    "number": 771,
+    "created_at": "2026-12-29T18:13:08.687",
+    "question": "我们注意到模块化42mm发射机构与裁判系统主控模块间通信丢包率大于等于5%时，42mm弹丸伤害将被屏蔽。现有如下问题：\n1.我方是否有较为直接的途径来获取模块化42mm发射机构与主控模块之间的丢包率，并且精确到具体数值？（例如：裁判系统串口数据、选手端UI提示等）\n2.官方能否提供上述通信丢包率的测定原理？（例如：计算公式、示例程序等）\n3.官方能否提供裁判系统CAN总线上涉及到42mm测速模块的CAN帧类型以及帧ID取值？",
+    "answer": "1.选手端UI提示会提示丢包率是否在范围内\n2.暂无提供计划\n3.暂无提供计划，如有特定需求可进一步阐述"
+  },
+  "qa_sha256": "40858374fe3173ab49107af2cf3409708cd138e24e5f498da35169a147043774",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "如何获知模块化42mm发射机构与裁判系统主控模块间的通信丢包率，官方是否提供测定原理？",
+      "start": 0,
+      "answer": "1.选手端UI提示会提示丢包率是否在范围内\n2.暂无提供计划",
+      "kind": "clarification",
+      "evidence": "1.选手端UI提示会提示丢包率是否在范围内\n2.暂无提供计划",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p78.b2",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "be94df31642ea9d15aec1c6d97f9eb4f8538f7e618174cca5f964d4b812dad22"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "官方是否提供裁判系统CAN总线上涉及42mm测速模块的CAN帧类型及帧ID取值？",
+      "start": 31,
+      "answer": "3.暂无提供计划，如有特定需求可进一步阐述",
+      "kind": "clarification",
+      "evidence": "3.暂无提供计划，如有特定需求可进一步阐述",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p47.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8375b6c4eb091cd62abae2e967ee3409349e77687f703bc1710566f38a842bc5"
+      },
+      "related_targets": []
+    }
+  ]
+}

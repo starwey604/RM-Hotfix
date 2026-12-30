@@ -1,0 +1,38 @@
+{
+  "id": "qa-606411329773658113",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "606411329773658113",
+    "number": 770,
+    "created_at": "2026-12-29T18:12:27.620",
+    "question": "在规则答疑689中提到，重装机器人在第二种最大伸展尺寸的检录中两次的x方向需要分别满足x∈[0,900]与x'∈[-900,0]，那是否可以这样理解：\n在第二种最大伸展尺寸的检录中，等效的伸展范围为一个X*1800*1250的长方体，其中X＝man(车体在x方向的最大垂直距离，900)\n从上向下看就是图1中黄色框的范围",
+    "answer": "理解有误，需按照手册要求的检录步骤进行测量"
+  },
+  "qa_sha256": "aaaa9e4694f0c822ce723324b7a4c8d48150936be5e8cfc58719cb28c6e2c57f",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人采用第二种最大伸展尺寸要求时，能否将两个方向的伸展限制等效为题述单一长方体范围？",
+      "start": 0,
+      "answer": "理解有误，需按照手册要求的检录步骤进行测量",
+      "kind": "clarification",
+      "evidence": "理解有误，需按照手册要求的检录步骤进行测量",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p28.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "40e98a542e599672100fb9028991414cfac757781208e961f879f956db5aec63"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "p29.b1",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "fea793615c33c8be04eccf2634b7d4d132515e43a152511f49ce80c3aaaa3a91"
+        }
+      ]
+    }
+  ]
+}

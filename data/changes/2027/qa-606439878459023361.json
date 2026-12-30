@@ -1,0 +1,44 @@
+{
+  "id": "qa-606439878459023361",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "606439878459023361",
+    "number": 775,
+    "created_at": "2026-12-29T20:05:54.157",
+    "question": "您好，请问规则中对重装机器人底盘50W的功率限制，是只包括轮组电机，还是也包括上台机构或龙门架的电机？",
+    "answer": "功率限制为底盘功率限制。关于底盘功率定义可自行查阅规则和规范手册。"
+  },
+  "qa_sha256": "4a443dd5902e4c672983a460fa2eaad1c48009475e7730b8872441feae75a2b1",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人50W功率限制如何界定轮组、上台机构及龙门架电机的计入范围？",
+      "start": 0,
+      "answer": "功率限制为底盘功率限制。关于底盘功率定义可自行查阅规则和规范手册。",
+      "kind": "clarification",
+      "evidence": "功率限制为底盘功率限制。关于底盘功率定义可自行查阅规则和规范手册。",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p18.b1",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "72cb62e402b14c5e6d7078283d5c56b5c2dbd7a137a2202511caf1514c0c2de3"
+      },
+      "related_targets": [
+        {
+          "book": "RMUL",
+          "block": "p14.b1",
+          "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+          "target_sha256": "af70e541424c0cb79728dca1619f60e5c3cb1d50c4a53cf28e1ffce68d264ab0"
+        },
+        {
+          "book": "RMU",
+          "block": "p46.b6",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "604051b98c0de6dcc74600f9249cf4ec3cb7ec80e084b9e931e90aab3e9fafd1"
+        }
+      ]
+    }
+  ]
+}

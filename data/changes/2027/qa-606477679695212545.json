@@ -1,0 +1,44 @@
+{
+  "id": "qa-606477679695212545",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "606477679695212545",
+    "number": 777,
+    "created_at": "2026-12-29T22:36:06.673",
+    "question": "用于42mm弹丸加速的发射机构（列如摩擦轮发射机构）是否可以和拨蛋/拨盘机构分离，例如拨盘机构放至于重装车辆本体上，发射机构放在比赛场地指定的工作台上，比赛过程中只装配42mm弹丸加速发射机构",
+    "answer": "允许分离"
+  },
+  "qa_sha256": "3dd0d34a958e7c539c72530113a41d20d6c7b5176d894cc5727eb9449961200e",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人的42mm弹丸加速发射机构能否与拨弹机构分离，比赛时仅装配加速发射机构？",
+      "start": 0,
+      "answer": "允许分离",
+      "kind": "clarification",
+      "evidence": "允许分离",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S69",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8e0d539e8a2d73429bc91288dbe7cd43cc536977b2ace5acdb92f1ca79976820"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "p18.b3",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "e3f90276d39e5a2c90703d4a0d41fa23d1eda39cbbc2d1baecc8f2fdb890b475"
+        },
+        {
+          "book": "RMUC",
+          "block": "p109.b5",
+          "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+          "target_sha256": "9a0e59f0917466552ceaa3bbdead0da037567f0e062f94e66040107d1215c3a4"
+        }
+      ]
+    }
+  ]
+}

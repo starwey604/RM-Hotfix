@@ -1,0 +1,47 @@
+{
+  "id": "qa-606435589598633985",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "606435589598633985",
+    "number": 774,
+    "created_at": "2026-12-29T19:48:51.610",
+    "question": "根据比赛规则手册表3-1，哨兵机器人允许配备1个自定义终端，操作手数量为0人。同时，第3.1.3节要求哨兵全自动运行且禁止多机通信。\n请问在比赛过程中，哨兵对应的自定义终端是否允许在完全无人操作的情况下，接收赛事服务器公开下发的双方机器人血量、控制度和击杀事件等信息，并通过官方允许的通信链路自动同步给哨兵机器人？\n该行为是否属于违规多机通信，或者违反哨兵全自动运行要求？哨兵对应的自定义终端是否具有区别于步兵、重装自定义终端的数据接收及发送权限？\n希望组委会明确相关规定。",
+    "answer": "此处描述有误，哨兵不配备操作手，也不配备自定义终端。\n该问题将在最新版本中修复。"
+  },
+  "qa_sha256": "f326bc0a40abccbe93c7e3242df2355ade032c07713c720cb28ff118f2816975",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "哨兵机器人是否允许配备自定义终端",
+      "start": 0,
+      "answer": "此处描述有误，哨兵不配备操作手，也不配备自定义终端。",
+      "kind": "clarification",
+      "evidence": "此处描述有误，哨兵不配备操作手，也不配备自定义终端。",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p17.b7",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "5ef72be0c89228f9ce115165f8548e87e3eee1342061f0f6cacd36e706904022"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "哨兵机器人自定义终端配置表述的修正安排",
+      "start": 27,
+      "answer": "该问题将在最新版本中修复。",
+      "kind": "under_review",
+      "evidence": "该问题将在最新版本中修复。",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p17.b7",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "5ef72be0c89228f9ce115165f8548e87e3eee1342061f0f6cacd36e706904022"
+      },
+      "related_targets": []
+    }
+  ]
+}
