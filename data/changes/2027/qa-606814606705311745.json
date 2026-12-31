@@ -1,0 +1,44 @@
+{
+  "id": "qa-606814606705311745",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "606814606705311745",
+    "number": 827,
+    "created_at": "2026-12-30T20:54:56.334",
+    "question": "重装机器人的臂采用电磁铁连接，电磁铁供电能不能接入PC供电",
+    "answer": "允许接入电源管理的Mini PC口供电，但因机器人在战亡后MiniPC接口不会进行断电，所以仍需通过继电器或其他方式控制通断，确保机器人阵亡时电磁铁可以断电。"
+  },
+  "qa_sha256": "582f0ee393520dadeb9e805f2678e449aa77a070ae24bff7d874fed4664f4a7e",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人臂部连接用电磁铁能否接入 Mini PC 接口供电，战亡时如何断电",
+      "start": 0,
+      "answer": "允许接入电源管理的Mini PC口供电，但因机器人在战亡后MiniPC接口不会进行断电，所以仍需通过继电器或其他方式控制通断，确保机器人阵亡时电磁铁可以断电。",
+      "kind": "clarification",
+      "evidence": "允许接入电源管理的Mini PC口供电，但因机器人在战亡后MiniPC接口不会进行断电，所以仍需通过继电器或其他方式控制通断，确保机器人阵亡时电磁铁可以断电。",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p58.b5",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "690dd7453fa29d48b31e992e1706625bc524559ac38e0fd4a4118ae928b3e55e"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S113",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "c8c188c3206e0e7cd0c8972bc8cf0f6c1921d6b36e82d671baf3e1562c241c97"
+        },
+        {
+          "book": "RMUL",
+          "block": "p13.b6",
+          "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+          "target_sha256": "58db4f47570111d9e94ec4487705b1b336ef8f5f7af04904320ebbd2c035f83e"
+        }
+      ]
+    }
+  ]
+}

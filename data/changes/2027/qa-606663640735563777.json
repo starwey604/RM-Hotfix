@@ -1,0 +1,63 @@
+{
+  "id": "qa-606663640735563777",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "606663640735563777",
+    "number": 781,
+    "created_at": "2026-12-30T10:55:03.241",
+    "question": "1.关于使用 MCU 中继转发裁判系统 CAN 报文，答疑编号 268（“形式不做限制，不允许作弊和逆向等行为”）与答疑编号 735（“允许，但不允许进行拆包和解包”）在执行边界上存在不同理解。请问在检录与判罚中应以哪一项为准？\n2.若采信答疑 735，使用 MCU 进行 CAN 中继时，MCU 的 CAN 外设不可避免地会将总线帧解析为帧 ID、RTR、DLC 及数据域后重新组帧发送。请问该硬件外设层面的解析与重发是否属于答疑 735 所禁止的“拆包和解包”？\n3. 是否允许采用光耦合、近场磁耦合、电容耦合或毫米波等非实体线缆方式实现重装机器人与模块化发射机构之间的裁判系统通信？如允许：\n（a）在采用上述非接触通信且不保留裸露的用于对接的端子的情况下，检录时是否仍需按 S145 引出对应四芯连接端子用于短接测试？\n（b）是否允许通过 MCU 将裁判系统 CAN 报文调制后在重装机器人和模块化发射机构间传输并在对端原样还原为 CAN 报文？",
+    "answer": "1.两答疑无冲突，可以以735表述为准，仍有疑问可见回复2\n2.允许该行为，不属于“拆包和解包”\n3.允许\n(a)若无裸露端子，则可免于该测试\n(b)请描述具体调制方案以便评估"
+  },
+  "qa_sha256": "c6f93d4fa447e3e372a05a88a860f795967a498c31802ac7851db34724aae7ae",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "使用 MCU 中继转发裁判系统 CAN 报文时，检录与判罚以何种表述为准？",
+      "start": 0,
+      "answer": "1.两答疑无冲突，可以以735表述为准，仍有疑问可见回复2",
+      "kind": "clarification",
+      "evidence": "1.两答疑无冲突，可以以735表述为准，仍有疑问可见回复2",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "MCU 的 CAN 硬件外设解析帧字段并重新组帧发送是否属于禁止的拆包和解包？",
+      "start": 30,
+      "answer": "2.允许该行为，不属于“拆包和解包”",
+      "kind": "clarification",
+      "evidence": "2.允许该行为，不属于“拆包和解包”",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "重装机器人与模块化发射机构之间能否采用非接触方式实现裁判系统通信，无裸露对接端子时能否免于短接测试？",
+      "start": 49,
+      "answer": "3.允许\n(a)若无裸露端子，则可免于该测试\n(b)请描述具体调制方案以便评估",
+      "kind": "clarification",
+      "evidence": "3.允许\n(a)若无裸露端子，则可免于该测试\n(b)请描述具体调制方案以便评估",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "qa-606811410553352193",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "606811410553352193",
+    "number": 801,
+    "created_at": "2026-12-30T20:42:14.308",
+    "question": "雷达系统采用纯单目视觉方案，不具备无线电接收及信息波解析功能，未安装天线和解调电路，能否通过雷达完整形态考核？能否正常获得雷达识别功能（6分）的评分？",
+    "answer": "可以参加完整形态考核，并根据实际完成情况判定得分"
+  },
+  "qa_sha256": "12e521efb78491611445a931ce9d86bb4e8afa78d660007e8ac32d47b46c0004",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "未安装天线和解调电路、不具备无线电接收及信息波解析功能的纯单目视觉雷达能否参加完整形态考核，如何评分？",
+      "start": 0,
+      "answer": "可以参加完整形态考核，并根据实际完成情况判定得分",
+      "kind": "clarification",
+      "evidence": "可以参加完整形态考核，并根据实际完成情况判定得分",
+      "primary_target": {
+        "book": "RMUCA",
+        "block": "p1971755.b12",
+        "base_pdf_md5": "b637f6352c3b8403ed92eb0f3468f742",
+        "target_sha256": "a918162c3e0a5bbf30ad8a91bea0b04b2fcba736fa8c48b843175f261dbce41a"
+      },
+      "related_targets": [
+        {
+          "book": "RMUCA",
+          "block": "p1971755.b35",
+          "base_pdf_md5": "b637f6352c3b8403ed92eb0f3468f742",
+          "target_sha256": "d033e54458df702fd0f543a3dc1d878913b6b6d878fe4acd819f849e0433fe84"
+        },
+        {
+          "book": "RMUCA",
+          "block": "p1971755.b5",
+          "base_pdf_md5": "b637f6352c3b8403ed92eb0f3468f742",
+          "target_sha256": "ab6c23d194c2026b35460fecfb9b1fba111a490503497857c0b36442016dfb26"
+        }
+      ]
+    }
+  ]
+}

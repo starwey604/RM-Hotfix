@@ -1,0 +1,30 @@
+{
+  "season": 2027,
+  "source": "qa-606814514095042561",
+  "revision": 1,
+  "id": "2027-qa-606814514095042561-rev1",
+  "type": "qa.published",
+  "published_at": "2026-12-31T01:39:03Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 823,
+    "created_on": "2026-12-30",
+    "qa_sha256": "cd36bef2c6f5f8cf2275882b7c047232bcb81078ceb03fab749df95a891c680b",
+    "answer_sha256": "bd567e71c3f87e89c78ae6463f48417952b0549d6b9572347ebd3888bdbf01d9",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "电池架安装要求是否适用于无人机，是否允许修改电池供电出线接口？",
+        "answer": "对无人机适用，无人机上需要有稳定固定电池的结构\n允许对电池供电出线接口进行修改",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S3"
+          }
+        ]
+      }
+    ]
+  }
+}

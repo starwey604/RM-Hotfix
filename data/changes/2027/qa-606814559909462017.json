@@ -1,0 +1,54 @@
+{
+  "id": "qa-606814559909462017",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "606814559909462017",
+    "number": 825,
+    "created_at": "2026-12-30T20:54:45.175",
+    "question": "关于超级电容模组：S160描述的仅允许使用一个供电接口的含义是否是超级电容模组只允许存在一个XT30接口？还是只允许一个给超级电容组供电的接口？\n目前制作的主动均衡超级电容模组的框图如下：\n\n本体是（34F+10F）×10的电容组，额外有一个PWM发生器PCB(用于电容组主动均衡)。如图采用一分为2的XT30线束连接是否符合规则，电容组和PWM发生器PCB整体作为超级电容模组，且总供电只有超级电容管理模块接口（输入，XT30 公头）⸺连接超级电容模组 ，这样是否符合规则？",
+    "answer": "1.只允许存在一个XT30接口\n2.不符合，若电容组和PWM发生器PCB整体作为一个超级电容模组，则整个超级电容模组仅允许使用一个供电接口"
+  },
+  "qa_sha256": "67ed6318ca56debc0489f037547fa6b022393efd6112037f8a13ba53f148d022",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "超级电容模组仅允许使用一个供电接口是否指只能存在一个 XT30 接口？",
+      "start": 0,
+      "answer": "1.只允许存在一个XT30接口",
+      "kind": "clarification",
+      "evidence": "1.只允许存在一个XT30接口",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S160",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "75267b94965e02a60f081e1c42040f43b832d54eee23ae7033bf140d15db8e1a"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "电容组和 PWM 发生器 PCB 整体作为超级电容模组时，采用一分二的 XT30 线束连接是否合规？",
+      "start": 16,
+      "answer": "2.不符合，若电容组和PWM发生器PCB整体作为一个超级电容模组，则整个超级电容模组仅允许使用一个供电接口",
+      "kind": "clarification",
+      "evidence": "2.不符合，若电容组和PWM发生器PCB整体作为一个超级电容模组，则整个超级电容模组仅允许使用一个供电接口",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S160",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "75267b94965e02a60f081e1c42040f43b832d54eee23ae7033bf140d15db8e1a"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "p86.b2",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "12b10747db09dc1f32e3e97ba11d8826b228e41c94fcb1c2bcda5bd31580a0aa"
+        }
+      ]
+    }
+  ]
+}

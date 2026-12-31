@@ -1,0 +1,60 @@
+{
+  "id": "qa-606813206243962882",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "606813206243962882",
+    "number": 816,
+    "created_at": "2026-12-30T20:49:22.422",
+    "question": "由于赛事规则要求走线不得外露，以我队伍哨兵为例大部分底盘走线在大yaw底下和铝管内，内部走线较为复杂，是否需要以及允许拆卸机器人来实现看清走线的实物？拍摄的时候能否仅以电源管理模块为核心对其走线进行说明即可无需拆卸云台来观察走线",
+    "answer": "1.允许拆卸\n2.需证明机器人上各部分机构，是否均可以通过制作规范手册中所写的相应电源管理模块接口进行通断控制"
+  },
+  "qa_sha256": "78919f95e258e7740212f6c3d6d0f3baa30d8d60361996fe02838b44dc5c5bcb",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "为拍清哨兵机器人底盘内部的实物接线，是否允许拆卸机器人？",
+      "start": 0,
+      "answer": "1.允许拆卸",
+      "kind": "clarification",
+      "evidence": "1.允许拆卸",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "拍摄哨兵机器人底盘接线展示视频时，需证明哪些供电控制关系？",
+      "start": 7,
+      "answer": "2.需证明机器人上各部分机构，是否均可以通过制作规范手册中所写的相应电源管理模块接口进行通断控制",
+      "kind": "clarification",
+      "evidence": "2.需证明机器人上各部分机构，是否均可以通过制作规范手册中所写的相应电源管理模块接口进行通断控制",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p58.b5",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "690dd7453fa29d48b31e992e1706625bc524559ac38e0fd4a4118ae928b3e55e"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S113",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "c8c188c3206e0e7cd0c8972bc8cf0f6c1921d6b36e82d671baf3e1562c241c97"
+        },
+        {
+          "book": "RMULA",
+          "block": "p1970940.b12",
+          "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+          "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+        }
+      ]
+    }
+  ]
+}

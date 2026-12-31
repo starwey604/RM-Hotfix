@@ -1,0 +1,92 @@
+{
+  "id": "qa-606812765909151746",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "606812765909151746",
+    "number": 814,
+    "created_at": "2026-12-30T20:47:37.439",
+    "question": "1. 拓扑图展示范围\n   是否仅需展示底盘供电系统及相关接线，还是需要完整展示云台、发射机构、视觉系统及裁判系统各模块的供电与通信关系？\n2. 实车视频拍摄要求\n   是否必须拍摄实车接线视频，并对照拓扑图逐一展示实际线路，还是仅提交清晰完整的接线拓扑图即可？若必须提交视频，是否允许采用拓扑图配合实物照片及视频解说的形式完成展示？\n3. 裁判系统尚未配备\n   由于我队为新参赛队伍，目前尚未获得裁判系统电源管理模块，是否允许通过展示预留接口、现有实车接线及规划接线拓扑图完成该项考核？是否必须安装真实的裁判系统电源管理模块后才能进行拍摄？\n4. 实车接线与规划接线的差异\n   现阶段机器人采用电池直接连接分电板的供电方式，后续获得裁判系统后将按照制作规范调整供电线路。是否允许同时提交现阶段实际接线拓扑图与裁判系统接入后的规划拓扑图，并对两者的差异进行说明？",
+    "answer": "1.需证明机器人上各部分机构，是否均可以通过制作规范手册中所写的相应电源管理模块接口进行通断控制\n2.采用拓扑图或实物的方式均可\n3.允许通过预留接口、规划接线拓扑图的方式完成考核\n4.提交裁判系统接入后的拓扑图即可"
+  },
+  "qa_sha256": "7b462b3145662871393b288b70e517cacbe59a4b45cebfded143e1fa7eee62e5",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "电源管理模块底盘接线拓扑图需展示哪些机构的供电控制关系？",
+      "start": 0,
+      "answer": "1.需证明机器人上各部分机构，是否均可以通过制作规范手册中所写的相应电源管理模块接口进行通断控制",
+      "kind": "clarification",
+      "evidence": "1.需证明机器人上各部分机构，是否均可以通过制作规范手册中所写的相应电源管理模块接口进行通断控制",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "p58.b5",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "690dd7453fa29d48b31e992e1706625bc524559ac38e0fd4a4118ae928b3e55e"
+        },
+        {
+          "book": "RMU",
+          "block": "S113",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "c8c188c3206e0e7cd0c8972bc8cf0f6c1921d6b36e82d671baf3e1562c241c97"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "接线展示是否必须拍摄实车接线视频？",
+      "start": 49,
+      "answer": "2.采用拓扑图或实物的方式均可",
+      "kind": "clarification",
+      "evidence": "2.采用拓扑图或实物的方式均可",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "尚未配备裁判系统电源管理模块时如何完成接线考核？",
+      "start": 65,
+      "answer": "3.允许通过预留接口、规划接线拓扑图的方式完成考核",
+      "kind": "clarification",
+      "evidence": "3.允许通过预留接口、规划接线拓扑图的方式完成考核",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "现阶段实车接线与裁判系统接入后的规划接线不同时需提交哪种拓扑图？",
+      "start": 91,
+      "answer": "4.提交裁判系统接入后的拓扑图即可",
+      "kind": "clarification",
+      "evidence": "4.提交裁判系统接入后的拓扑图即可",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": []
+    }
+  ]
+}

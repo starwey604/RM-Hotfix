@@ -1,0 +1,56 @@
+{
+  "season": 2027,
+  "source": "qa-606708493800419329",
+  "revision": 1,
+  "id": "2027-qa-606708493800419329-rev1",
+  "type": "qa.published",
+  "published_at": "2026-12-31T01:39:03Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 789,
+    "created_on": "2026-12-30",
+    "qa_sha256": "2cc511eaa0b056f142f88c77ddbc4cbd8f5714c3070f9a4cb2a82df4c59a4bf3",
+    "answer_sha256": "d104833b93a5363b00c90717825ef1920326c06259169c2cc31a2613f6b6703e",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "检录使用的照度计品牌及型号如何确定？",
+        "answer": "1-2：照度计品牌及具体型号以后续公布为准",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S24"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "检录现场环境照度超过300 lux时如何处理？",
+        "answer": "3.以现场实际环境为准，正常环境照度不会超过300lux，若实测现场环境照度超过300lux，会进行一定的遮光处理",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S24"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "发光设备的照度测量距离是否固定，测量起点如何确定？",
+        "answer": "4.固定距离40mm，从最外侧透光表面计算距离\n5.请说明具体使用的发光设备及变化情况",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S24"
+          }
+        ]
+      }
+    ]
+  }
+}

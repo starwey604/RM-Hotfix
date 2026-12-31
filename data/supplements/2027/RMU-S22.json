@@ -1,5 +1,5 @@
 {
-  "fingerprint": "9f100c1e38b8e008f444a0a652d7de5c0ab0ede0cd5e1ec18b6aaf3fce026ab7",
+  "fingerprint": "2fae03a18db88a344cdf9dd342f9b03176e2f9a03dc31bbb67dbe94fac233683",
   "notes": [
     {
       "tone": "condition",
@@ -140,6 +140,13 @@
       "text": "不得在官方图传基础上加装通过 Wi-Fi 通信的自制图传。",
       "refs": [
         "17.u1"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "重装机器人本体与模块化42mm发射机构之间允许进行无线通信，具体要求以后续发布的最新版《机器人制作规范手册》为准。",
+      "refs": [
+        "831.u1"
       ]
     }
   ],

@@ -1,0 +1,13 @@
+{
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "比赛中因机器人碰撞导致装甲模块倾角超过5°时，主裁判会根据碰撞主动方和异常情况判断是否豁免判罚。",
+      "refs": [
+        "779.u4"
+      ]
+    }
+  ],
+  "omitted": [],
+  "fingerprint": "c788ec442b0ed0826014014441cf1ebed8c88a89b130fa9b8e5bde2f8357cfda"
+}

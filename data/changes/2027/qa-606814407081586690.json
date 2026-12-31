@@ -1,0 +1,38 @@
+{
+  "id": "qa-606814407081586690",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "606814407081586690",
+    "number": 820,
+    "created_at": "2026-12-30T20:54:08.723",
+    "question": "如图所示是一个腿部带有yaw自由度的四足底盘，根据根据机器人制作规范手册27页的最大伸展尺寸要求2，需要依托“机体的外边缘”建立Y‘轴，请问机体外边缘应当是机身主体部分的边缘，还是经过整车可达最远一点的一条平行线，亦或者可以自由选择？为辅助理解，上述三种情况分别对应附图中的红线、蓝线、或与前两条线平行的任意一条轴线",
+    "answer": "以“最远一点”认定为“机体的外边缘”"
+  },
+  "qa_sha256": "c8f2ccfae0b04ae3e61fc5659bf1df91c1134294360dc1d27164f1925c37e7bf",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人最大伸展尺寸要求中，建立 Y′ 轴所依据的机体外边缘如何认定？",
+      "start": 0,
+      "answer": "以“最远一点”认定为“机体的外边缘”",
+      "kind": "clarification",
+      "evidence": "以“最远一点”认定为“机体的外边缘”",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p28.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "40e98a542e599672100fb9028991414cfac757781208e961f879f956db5aec63"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "p27.b3",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "491515486f9b4fe549ccc0c20bcbc230c55d7ccc6c7ebd24dfa3f76a24d88cd4"
+        }
+      ]
+    }
+  ]
+}

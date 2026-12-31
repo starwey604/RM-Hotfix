@@ -1,0 +1,31 @@
+{
+  "id": "qa-606814474274357250",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "606814474274357250",
+    "number": 821,
+    "created_at": "2026-12-30T20:54:24.756",
+    "question": "规则答疑370号提到nuc属于成品系统，根据s65规定\n“成品系统：由数个成品模组或自制模组（含至少一个成品模组）的组合组成的具备完整功能的系统。例如：笔记本电脑、台式一体机。”\n请问：\n1. nuc这一成品系统是否可视为由主板，内存与硬盘三种成品模组组成？\n2. 在nuc不满足运算平台豁免条件时，若其价格不超过成品系统的价格限制，组成其的成品模组是否都需要满足“产品单价不得高于 5000 元人民币”的价格限制？",
+    "answer": "nuc属于成品系统，需满足相关价格限制"
+  },
+  "qa_sha256": "57c6d0f242bda87d8c9ff247d055c0bda04e2f3790979d00775fa1d635b2f983",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "NUC 不满足运算平台豁免条件时，按何种类别适用价格限制？",
+      "start": 0,
+      "answer": "nuc属于成品系统，需满足相关价格限制",
+      "kind": "clarification",
+      "evidence": "nuc属于成品系统，需满足相关价格限制",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S65",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "8fc53cb6b9a692442a6fc7e32ce2f82de20e4b9f0ce44ae4c2c16ff126aea504"
+      },
+      "related_targets": []
+    }
+  ]
+}

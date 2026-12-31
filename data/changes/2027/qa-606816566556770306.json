@@ -1,0 +1,44 @@
+{
+  "id": "qa-606816566556770306",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "606816566556770306",
+    "number": 845,
+    "created_at": "2026-12-30T21:02:43.600",
+    "question": "在收纳情况下，该情况不会在场上出现，装甲模块是否允许不满足s120-s128的相关安装规定",
+    "answer": "允许"
+  },
+  "qa_sha256": "e35c3782f399a7e4db8c7440ddbbf4a2472bc71d19464a1f49043b342975c386",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "在不会于场上出现的收纳状态下，装甲模块是否允许不满足 S120 至 S128 的安装规定？",
+      "start": 0,
+      "answer": "允许",
+      "kind": "clarification",
+      "evidence": "允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S120",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "fefe151cd3b664908beb7d86459a0a040feba331b3b217687649caf1da75be92"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S127",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "b236581842412b67c4a7e2870b65cde559dd1047480e7650dd0675febea55990"
+        },
+        {
+          "book": "RMU",
+          "block": "S128",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "33fc28316021fbe904669ff0439ee04f827bb758a95419b1b73508ea79cfeb19"
+        }
+      ]
+    }
+  ]
+}

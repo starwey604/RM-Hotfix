@@ -1,5 +1,5 @@
 {
-  "fingerprint": "0ad3c3b9551438d65537d28569fd0c03612863e64980badd211279d83a56a4f6",
+  "fingerprint": "bdcae36f5edeff034fd752369b99c0d169c844b258696fbcbe3b0e439c97bc2f",
   "notes": [
     {
       "tone": "info",
@@ -13,6 +13,13 @@
       "text": "机器人阵亡时，底盘舵向电机或足式机器人的关节电机须断电，不能只发送失能指令。",
       "refs": [
         "601.u1"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "机器人战亡时，仅用于控制图传转向的舵机也须断电。",
+      "refs": [
+        "783.u1"
       ]
     }
   ],

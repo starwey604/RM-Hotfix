@@ -1,0 +1,30 @@
+{
+  "season": 2027,
+  "source": "qa-606816243603714050",
+  "revision": 1,
+  "id": "2027-qa-606816243603714050-rev1",
+  "type": "qa.published",
+  "published_at": "2026-12-31T01:39:03Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 837,
+    "created_on": "2026-12-30",
+    "qa_sha256": "a54a16090709a28afa6c2bc16842bd5fa2086179f358576d58da63fdfabc208f",
+    "answer_sha256": "ce7ef28b670ade5872ed7a6dd6077d20f63d6e5e9cbd275cb71cc6d1d6d455c2",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "能否使用黑色风筝布制作云台局部保护罩，防止弹丸进入云台变形机构下方",
+        "answer": "允许",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S32"
+          }
+        ]
+      }
+    ]
+  }
+}

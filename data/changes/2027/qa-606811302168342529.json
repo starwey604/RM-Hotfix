@@ -1,0 +1,31 @@
+{
+  "id": "qa-606811302168342529",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "606811302168342529",
+    "number": 798,
+    "created_at": "2026-12-30T20:41:48.469",
+    "question": "关于rmul完整形态制作规范中的第四条。这一条中的展示必须需要实物吗？安装孔位和是否拆除原装螺丝，可以通过检测图纸干涉展示吗？",
+    "answer": "可以通过图纸展示"
+  },
+  "qa_sha256": "ea43885ce942eb8497f5d5c0ad372c7e594340edcd137fb9801f05b03668e6db",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "测速模块的安装孔位及是否拆除原装螺丝能否通过图纸展示？",
+      "start": 0,
+      "answer": "可以通过图纸展示",
+      "kind": "clarification",
+      "evidence": "可以通过图纸展示",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": []
+    }
+  ]
+}

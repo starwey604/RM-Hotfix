@@ -1,0 +1,31 @@
+{
+  "id": "qa-606815201625370625",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "606815201625370625",
+    "number": 834,
+    "created_at": "2026-12-30T20:57:18.157",
+    "question": "制作规范手册S66中禁止在连接结构上使用依赖吸附/摩擦维持的连接，那么：\n1. 飞镖镖架的抓取机构能否算作机器人的连接结构？\n2.能否使用电磁铁抓取飞镖？",
+    "answer": "1.否\n2.允许使用"
+  },
+  "qa_sha256": "7489033ab1c0a749aec3c1e1aebbeb24b8ec83400ceaaf0120b5744ec990def6",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "飞镖发射架的抓取机构是否属于机器人连接结构，能否使用电磁铁抓取飞镖？",
+      "start": 0,
+      "answer": "1.否\n2.允许使用",
+      "kind": "clarification",
+      "evidence": "1.否\n2.允许使用",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S66",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "65572ac75ac4d2ac6615db1f69aec8507211419e8e7b5938ecf5d358da98e9e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

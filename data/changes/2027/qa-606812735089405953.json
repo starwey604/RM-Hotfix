@@ -1,0 +1,38 @@
+{
+  "id": "qa-606812735089405953",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "606812735089405953",
+    "number": 812,
+    "created_at": "2026-12-30T20:47:30.090",
+    "question": "你好，我们的重装机器人没有搭载运算平台，但完整形态考核中第二条写着必拍，需要怎么办",
+    "answer": "删除“在此处上传视频”字样，并填写文字描述：机器人未装载运算平台"
+  },
+  "qa_sha256": "ee36575baab889cb49f186aad8ca286c4657f8fa926c13ae1968fc6bbc0ab22d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人未装载运算平台时，完整形态考核的运算平台必做项如何填写？",
+      "start": 0,
+      "answer": "删除“在此处上传视频”字样，并填写文字描述：机器人未装载运算平台",
+      "kind": "clarification",
+      "evidence": "删除“在此处上传视频”字样，并填写文字描述：机器人未装载运算平台",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": [
+        {
+          "book": "RMULA",
+          "block": "p1970969.b17",
+          "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+          "target_sha256": "d7c5bfc5c7edeb8df3a2e79a1551227988c9bc5ce8827f92458def5d882efecf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "qa-606816260313837570",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "606816260313837570",
+    "number": 838,
+    "created_at": "2026-12-30T21:01:30.569",
+    "question": "我们可不可以做一个支架辅助装配，支架上面加电机，但通过我们重装机器人供电",
+    "answer": "允许"
+  },
+  "qa_sha256": "140c7a9ac44039e112216007a50211489d0c230e2ef7248dfe7827001b5f8e24",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "辅助装配支架上能否安装电机并由重装机器人供电",
+      "start": 0,
+      "answer": "允许",
+      "kind": "clarification",
+      "evidence": "允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S113",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "c8c188c3206e0e7cd0c8972bc8cf0f6c1921d6b36e82d671baf3e1562c241c97"
+      },
+      "related_targets": []
+    }
+  ]
+}

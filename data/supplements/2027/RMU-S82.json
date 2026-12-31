@@ -1,5 +1,5 @@
 {
-  "fingerprint": "e0b66e205f9f106c08e2e778a750178ebf7575e22378f2f5ff50316c8d8ca46d",
+  "fingerprint": "eeee4b0e3aa6567340aa4c7a6e0786cd56fab105c8b7b6735e1f256b3dfcbea5",
   "notes": [
     {
       "tone": "condition",
@@ -44,6 +44,13 @@
       "text": "机库换下的电池须有可靠稳定的存放机构，仅保证电池落在机库内不足以满足要求。存放位置不限于原满电电池仓位。",
       "refs": [
         "773.u1"
+      ]
+    },
+    {
+      "tone": "info",
+      "text": "机库无需强制具备保护空中机器人免受17mm和42mm弹丸击打的能力。",
+      "refs": [
+        "828.u1"
       ]
     }
   ],

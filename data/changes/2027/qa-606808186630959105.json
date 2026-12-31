@@ -1,0 +1,38 @@
+{
+  "id": "qa-606808186630959105",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "606808186630959105",
+    "number": 791,
+    "created_at": "2026-12-30T20:29:25.653",
+    "question": "您好，针对高校联盟赛的完整性态考核，是否可以使用AM02小装甲板，并且保留侧边灯条的特征，来通过完整形态考核",
+    "answer": "可以"
+  },
+  "qa_sha256": "c68b99fca8acc366bf4b3dc0eb36ffee8118c35947212752f0a2c3bdd5e8231f",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "联盟赛完整形态考核是否允许使用AM02小装甲板并保留侧边灯条特征？",
+      "start": 0,
+      "answer": "可以",
+      "kind": "clarification",
+      "evidence": "可以",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970969.b13",
+        "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+        "target_sha256": "7b4418ddb8ec48267f9786add3aaca9a50e6cd1b430a80f127b67ca6d7acfdcb"
+      },
+      "related_targets": [
+        {
+          "book": "RMULA",
+          "block": "p1970969.b12",
+          "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+          "target_sha256": "eea71ac17c7f67f31f0d36596b15f2375323b2b648e9eb402179da2449c46f64"
+        }
+      ]
+    }
+  ]
+}

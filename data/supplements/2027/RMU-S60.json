@@ -1,5 +1,5 @@
 {
-  "fingerprint": "d478dcc52b987887a0992e1490aa0ce8f775459580230dc25ea6275b2868a0dc",
+  "fingerprint": "54852baf6deb0fc798ee021fab87a6207d4975c8869a420d3b3a274b622f17f2",
   "notes": [
     {
       "tone": "condition",
@@ -20,6 +20,13 @@
       "text": "自定义终端也受开源操作系统要求约束，不得使用 Windows 等闭源操作系统。",
       "refs": [
         "347.u1"
+      ]
+    },
+    {
+      "tone": "info",
+      "text": "手机主板上运行的原生 Android（AOSP）符合开源操作系统要求。",
+      "refs": [
+        "792.u1"
       ]
     }
   ],

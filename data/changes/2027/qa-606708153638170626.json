@@ -1,0 +1,31 @@
+{
+  "id": "qa-606708153638170626",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "606708153638170626",
+    "number": 788,
+    "created_at": "2026-12-30T13:51:55.945",
+    "question": "该规则答疑提到我们在机器人上安装一个 24/77 GHz 毫米波测距雷达模块（仅接收测距，不做通讯），用于测量固定目标的距离，需要报备并证明该模块仅用于测试。\n如果我队也采用毫米波雷达或其它无线测距模块，应该提交什么材料证明该模块仅用于测距？应该通过什么渠道报备？",
+    "answer": "检录时报备其安装情况和功能即可。"
+  },
+  "qa_sha256": "11a9da850bf2dc0d075cc87bf323aba58fc0b32a1641a4796158f828ef32fa4f",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "仅用于测距的毫米波雷达或其他无线测距模块如何报备？",
+      "start": 0,
+      "answer": "检录时报备其安装情况和功能即可。",
+      "kind": "clarification",
+      "evidence": "检录时报备其安装情况和功能即可。",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p118.b4",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "aa42e9450d55a39f00ad4457bcbdf5822d52ce258e5d621a906d9ec9cab09d99"
+      },
+      "related_targets": []
+    }
+  ]
+}

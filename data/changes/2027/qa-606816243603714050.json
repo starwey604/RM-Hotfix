@@ -1,0 +1,38 @@
+{
+  "id": "qa-606816243603714050",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "606816243603714050",
+    "number": 837,
+    "created_at": "2026-12-30T21:01:26.599",
+    "question": "制作规范中描述     “机器人的外观中不得出现明显影响美观的材料，如洗脸盆、塑料瓶、瓦楞纸、床单、白色泡沫板、气垫膜等。 不得使用渔网作为外观设计材料，但是可以用于制作空中机器人保护罩。”   我们能否使用黑色风筝布对云台的部分做保护罩来预防弹丸会进入云台变形机构的下方的情况",
+    "answer": "允许"
+  },
+  "qa_sha256": "a54a16090709a28afa6c2bc16842bd5fa2086179f358576d58da63fdfabc208f",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "能否使用黑色风筝布制作云台局部保护罩，防止弹丸进入云台变形机构下方",
+      "start": 0,
+      "answer": "允许",
+      "kind": "clarification",
+      "evidence": "允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S32",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "d10677927990b44572100030f41319ec8cc7a9e8322b455c54c72e3a3f706465"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S57",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "9507547aa61d25112ec558006323bcfc352824d12922c70c821a20325e40fa09"
+        }
+      ]
+    }
+  ]
+}

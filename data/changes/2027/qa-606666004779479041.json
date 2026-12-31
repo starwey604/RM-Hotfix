@@ -1,0 +1,31 @@
+{
+  "id": "qa-606666004779479041",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "606666004779479041",
+    "number": 783,
+    "created_at": "2026-12-30T11:04:26.870",
+    "question": "在之前的规则答疑（695）中提到，minipc可以用于舵机供电，但需要确保舵机不是执行机构，对此有以下问题：\n我们使用舵机控制图传的转向，且该舵机仅用于控制图传的转动，那么该舵机是否被认定为执行机构，即在机器人战亡的时候需要将舵机断电。",
+    "answer": "机器人战亡的时候需舵机断电"
+  },
+  "qa_sha256": "dd2baef4b04e4c6ef48f2214d501c67ebbf820a1a656e6a7628ba4954f252918",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "仅用于控制图传转向的舵机在机器人战亡时是否需要断电？",
+      "start": 0,
+      "answer": "机器人战亡的时候需舵机断电",
+      "kind": "clarification",
+      "evidence": "机器人战亡的时候需舵机断电",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "p18.b1",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "87e1be787342d62c5e02cc86cecf671198dc548872fc639143cc8972b3c575a2"
+      },
+      "related_targets": []
+    }
+  ]
+}

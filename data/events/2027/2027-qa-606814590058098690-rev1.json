@@ -1,0 +1,56 @@
+{
+  "season": 2027,
+  "source": "qa-606814590058098690",
+  "revision": 1,
+  "id": "2027-qa-606814590058098690-rev1",
+  "type": "qa.published",
+  "published_at": "2026-12-31T01:39:03Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 826,
+    "created_on": "2026-12-30",
+    "qa_sha256": "91e0dfa03a67def07ba01627fc10105b72c50caa33d3d80dc6583245f55580a6",
+    "answer_sha256": "594d88ca48eee4cc9ba535a31cefbf403fd8e90c217600c0f4c891c58810f8cd",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "裁判系统四芯线相互短接后，是否还需测试其余四根线与裁判系统线的短接？",
+        "answer": "问题1：需要",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "双板通信 CAN_H 与裁判系统 12V 线短接时，是否需要增加隔离保护？",
+        "answer": "问题2：如队伍实测结果为双板通信中CAN线的CAN_H和裁判系统四芯线中的12V线短接，会导致C板故障，建议增加隔离保护",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "检录是否检查短接时的弹丸发射工况，短接时裁判系统允许出现何种异常？",
+        "answer": "问题3：不会检查短接时弹丸发射的工况，参赛队需保证短接时模块化 42mm 发射机构的裁判系统至多离线但不能损坏",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S145"
+          }
+        ]
+      }
+    ]
+  }
+}

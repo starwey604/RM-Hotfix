@@ -1,0 +1,13 @@
+{
+  "notes": [
+    {
+      "tone": "info",
+      "text": "RMUL 完整形态考核允许使用非大疆品牌的锂电池和非 RoboMaster 官方弹丸。",
+      "refs": [
+        "805.u1"
+      ]
+    }
+  ],
+  "omitted": [],
+  "fingerprint": "518e8f2af9b220f6ea01b2c4bec1cd293d2f582ee9657ab3e9699c1a492fb940"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "qa-606814540976336898",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "606814540976336898",
+    "number": 824,
+    "created_at": "2026-12-30T20:54:40.658",
+    "question": "最大伸展尺寸如果选择要求1的话，不与外界交互时不超尺寸，交互时会超是否也和要求2一样，符合要求，或者说再与外界交互的时候，机械臂不会使用的前提下超出最大伸展尺寸，是否满足要求。",
+    "answer": "最大伸展尺寸选择要求1，交互时依旧需满足示例内容的尺寸限制"
+  },
+  "qa_sha256": "004ab0aca7ca3418bd61d5b90bf402888b1517df7646630bedc750e44d254759",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人选择最大伸展尺寸要求1时，因外部交互导致尺寸超限是否合规？",
+      "start": 0,
+      "answer": "最大伸展尺寸选择要求1，交互时依旧需满足示例内容的尺寸限制",
+      "kind": "clarification",
+      "evidence": "最大伸展尺寸选择要求1，交互时依旧需满足示例内容的尺寸限制",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p28.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "40e98a542e599672100fb9028991414cfac757781208e961f879f956db5aec63"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "p29.b1",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "fea793615c33c8be04eccf2634b7d4d132515e43a152511f49ce80c3aaaa3a91"
+        }
+      ]
+    }
+  ]
+}

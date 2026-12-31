@@ -1,0 +1,38 @@
+{
+  "id": "qa-606812750390210561",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "606812750390210561",
+    "number": 813,
+    "created_at": "2026-12-30T20:47:33.756",
+    "question": "（1）我们的minipc年后才到，我们步兵的完整形态展示没有办法拍摄展示minipc这个部分，但可以确保检录时符合要求，请问对此处完整形态评分的影响。\n（2）提交的线路拓扑图会包含给minipc预留的线路，实物亦然无法展示，是否影响此处完整形态评分",
+    "answer": "在提交材料中，说明上述实际情况即可"
+  },
+  "qa_sha256": "cad4353c7f301a916ec768b7ea75353880f5e28f94d11c3c91565e9a3a7b5c6d",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "Mini PC 尚未到货，无法展示实物及预留线路时，完整形态考核材料应如何说明？",
+      "start": 0,
+      "answer": "在提交材料中，说明上述实际情况即可",
+      "kind": "clarification",
+      "evidence": "在提交材料中，说明上述实际情况即可",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b12",
+        "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+        "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+      },
+      "related_targets": [
+        {
+          "book": "RMULA",
+          "block": "p1970969.b12",
+          "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+          "target_sha256": "eea71ac17c7f67f31f0d36596b15f2375323b2b648e9eb402179da2449c46f64"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "qa-606814491173187585",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "606814491173187585",
+    "number": 822,
+    "created_at": "2026-12-30T20:54:28.773",
+    "question": "请问在收纳状态时，其中一个装甲板为兵种车的最外沿（不符合装甲模块保护要求）可以吗？",
+    "answer": "若此状态仅用于满足最大收纳尺寸，比赛过程中全程不出现，允许"
+  },
+  "qa_sha256": "bf305a18a339133a861314884fb680ce63e12d323775837aaa082ca1ff319f3f",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "收纳状态下，是否允许一块装甲模块位于机器人最外沿而不满足装甲模块保护要求？",
+      "start": 0,
+      "answer": "若此状态仅用于满足最大收纳尺寸，比赛过程中全程不出现，允许",
+      "kind": "clarification",
+      "evidence": "若此状态仅用于满足最大收纳尺寸，比赛过程中全程不出现，允许",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S127",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "b236581842412b67c4a7e2870b65cde559dd1047480e7650dd0675febea55990"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "p27.b2",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "bd4fc3a908b5f8f8e0dbc0f663b181e7da8fa0473460eabf743c3b845a9c74ce"
+        }
+      ]
+    }
+  ]
+}

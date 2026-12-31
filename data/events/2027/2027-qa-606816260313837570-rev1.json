@@ -1,0 +1,30 @@
+{
+  "season": 2027,
+  "source": "qa-606816260313837570",
+  "revision": 1,
+  "id": "2027-qa-606816260313837570-rev1",
+  "type": "qa.published",
+  "published_at": "2026-12-31T01:39:03Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 838,
+    "created_on": "2026-12-30",
+    "qa_sha256": "140c7a9ac44039e112216007a50211489d0c230e2ef7248dfe7827001b5f8e24",
+    "answer_sha256": "ce7ef28b670ade5872ed7a6dd6077d20f63d6e5e9cbd275cb71cc6d1d6d455c2",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "辅助装配支架上能否安装电机并由重装机器人供电",
+        "answer": "允许",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S113"
+          }
+        ]
+      }
+    ]
+  }
+}

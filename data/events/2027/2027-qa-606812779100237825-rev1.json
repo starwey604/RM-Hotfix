@@ -1,0 +1,30 @@
+{
+  "season": 2027,
+  "source": "qa-606812779100237825",
+  "revision": 1,
+  "id": "2027-qa-606812779100237825-rev1",
+  "type": "qa.published",
+  "published_at": "2026-12-31T01:39:03Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 815,
+    "created_on": "2026-12-30",
+    "qa_sha256": "6915f9f941339e63e7c9deaa9d452189b8dbe292d2bdd59364d16af8b9c952fb",
+    "answer_sha256": "1b2243d9ef086b752fe1263502a2d7b9070d3f0fe523bee3ed98ecf171afcc24",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "RMUL 完整形态拍摄时，电源管理模块底盘接线拓扑图需证明什么？",
+        "answer": "需证明机器人上各部分机构，是否均可以通过制作规范手册中所写的相应电源管理模块接口进行通断控制即可",
+        "targets": [
+          {
+            "book": "RMULA",
+            "md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+            "block": "p1970940.b12"
+          }
+        ]
+      }
+    ]
+  }
+}

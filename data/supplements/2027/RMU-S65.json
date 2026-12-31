@@ -1,5 +1,5 @@
 {
-  "fingerprint": "a606c115b6a98f6859c28ab38b1b2d4d57ca6a0f6d324b685e4d829ace1c397a",
+  "fingerprint": "192d8d36504aafcf1f38d946f0f4540483750bd192dea003ec3ce3275f309da3",
   "notes": [
     {
       "tone": "info",
@@ -21,6 +21,13 @@
       "refs": [
         "433.u1",
         "23.u1"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "NUC 属于成品系统，在不满足运算平台豁免条件时，需满足相关价格限制。",
+      "refs": [
+        "821.u1"
       ]
     }
   ],

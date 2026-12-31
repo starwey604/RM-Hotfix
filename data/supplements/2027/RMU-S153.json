@@ -1,5 +1,5 @@
 {
-  "fingerprint": "fa393a59bd5dc53027e96d85ccfaa5c4f0934200ad7ae1defd70e968d26d6316",
+  "fingerprint": "ce571b3b073fe853900f23c90b8516a45145ecb4ac23e006ed75aadfddb195bd",
   "notes": [
     {
       "tone": "info",
@@ -38,6 +38,13 @@
       "text": "RMUC 机器人折叠通过隧道时，若装甲板或舵机进入定位模块周边 100 mm 范围，将按规则判罚。",
       "refs": [
         "485.u3"
+      ]
+    },
+    {
+      "tone": "info",
+      "text": "定位模块周边 100mm 范围内对磁体、导磁体、易被磁化的物体或部件的限制已修改，具体要求以已发布的最新版《制作规范手册》为准。",
+      "refs": [
+        "832.u1"
       ]
     }
   ],

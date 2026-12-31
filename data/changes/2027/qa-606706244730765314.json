@@ -1,0 +1,70 @@
+{
+  "id": "qa-606706244730765314",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "606706244730765314",
+    "number": 784,
+    "created_at": "2026-12-30T13:44:20.828",
+    "question": "规则答疑694的3.2节中提到“裁判系统使用电池电源（由裁判系统12V供电控制，类似轮腿关节电机控制一类）在模块化42mm发射机构一侧进行降压供电”，回复是“允许”。在此基础上有如下追问：\n1.裁判系统电源管理模块引出的四芯航空线中的+12V是否始终有电（即+12V不会主动断电）？\n2.若采用发射机构端24V转12V供电方案，是否需要以车体端四芯线的+12V作为控制信号，对24V转12V的输出进行开关控制？\n3.在上一问的情景下，电气接口“+24V”与“GND”针脚将成为模块化发射机构的唯一电源，其他电源均派生自该电源。此时如何界定+24V与GND的性质（自定义针脚/裁判系统针脚）？是否需要在检录时将+24V与GND短接？",
+    "answer": "1.裁判系统正常工作情况下始终有电\n2.不需要\n3.该24V和GND同时属于自定义针脚和裁判系统针脚；需要短接"
+  },
+  "qa_sha256": "89f729b73dfd91feab6b58bfdaa04271ffcd56d78e69dbff10a39504a9b77336",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "电源管理模块引出的四芯航空线中的+12V是否始终有电？",
+      "start": 0,
+      "answer": "1.裁判系统正常工作情况下始终有电",
+      "kind": "clarification",
+      "evidence": "1.裁判系统正常工作情况下始终有电",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p56.b1",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "16bad245b6693313f592a6410da74d45d4e96ac0a97566ff0717931eef0f7021"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "模块化42mm发射机构端采用24V转12V供电时，是否需要由车体端四芯线的+12V控制降压输出？",
+      "start": 18,
+      "answer": "2.不需要",
+      "kind": "clarification",
+      "evidence": "2.不需要",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "p56.b1",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "16bad245b6693313f592a6410da74d45d4e96ac0a97566ff0717931eef0f7021"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "+24V与GND为模块化发射机构唯一供电针脚时，其属性及检录短接要求是什么？",
+      "start": 24,
+      "answer": "3.该24V和GND同时属于自定义针脚和裁判系统针脚；需要短接",
+      "kind": "clarification",
+      "evidence": "3.该24V和GND同时属于自定义针脚和裁判系统针脚；需要短接",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

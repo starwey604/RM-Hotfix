@@ -1,0 +1,43 @@
+{
+  "season": 2027,
+  "source": "qa-606814559909462017",
+  "revision": 1,
+  "id": "2027-qa-606814559909462017-rev1",
+  "type": "qa.published",
+  "published_at": "2026-12-31T01:39:03Z",
+  "snapshot": {
+    "competition": "RMUC",
+    "number": 825,
+    "created_on": "2026-12-30",
+    "qa_sha256": "67ed6318ca56debc0489f037547fa6b022393efd6112037f8a13ba53f148d022",
+    "answer_sha256": "42f56bca07900acb84c7de85653292757746dd80eca75a5f9f152b7fc31cca85",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "超级电容模组仅允许使用一个供电接口是否指只能存在一个 XT30 接口？",
+        "answer": "1.只允许存在一个XT30接口",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S160"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "电容组和 PWM 发生器 PCB 整体作为超级电容模组时，采用一分二的 XT30 线束连接是否合规？",
+        "answer": "2.不符合，若电容组和PWM发生器PCB整体作为一个超级电容模组，则整个超级电容模组仅允许使用一个供电接口",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S160"
+          }
+        ]
+      }
+    ]
+  }
+}

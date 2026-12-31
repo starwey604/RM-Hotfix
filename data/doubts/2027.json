@@ -284,5 +284,25 @@
     "number": 733,
     "id": "807574128",
     "excerpt": "可以具体说明，实现方案"
+  },
+  {
+    "id": "606816295655063553",
+    "number": 839,
+    "created_at": "2026-12-30T21:01:39.008",
+    "question": "可不可以通过重装机器人的机械臂给支架供电，支架电机为我们做装配？",
+    "answer": "请重新清晰地表述问题",
+    "competition": "RMUL",
+    "book": null,
+    "reason": "unclear"
+  },
+  {
+    "id": "606816318765678594",
+    "number": 840,
+    "created_at": "2026-12-30T21:01:44.517",
+    "question": "连接可不可以不用机械臂。",
+    "answer": "请重新清晰地表述问题",
+    "competition": "RMUL",
+    "book": null,
+    "reason": "unclear"
   }
 ]

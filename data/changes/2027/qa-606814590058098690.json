@@ -1,0 +1,70 @@
+{
+  "id": "qa-606814590058098690",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "606814590058098690",
+    "number": 826,
+    "created_at": "2026-12-30T20:54:52.348",
+    "question": "1.情况：重装底盘和发射机构连接后，共有8根线，分别是四根裁判系统线，一组双板通信的can，一对24v供电线。问题：1.其中4根裁判系统线相互短接后，是否还要把其它的四根线和任意裁判系统四芯线短接？问题2：如果将双板通信中can线的canh和裁判系统四芯线中的12V线短接的话，会导致C板会产生故障损坏吗？是否要做双板通信CAN线的隔离保护？\n2.情况：重装底盘和发射机构连接后，将裁判系统的12V线与CANH短接或者gnd与canl短接之后，将弹丸填入测速模块中，使弹丸从中掉出来，测速模块边上的LED正常工作显示了运动轨迹，在这个阶段之后led显示全红，查询规则之后得知红色方led显示全红表示红色方本身阵亡，随后断开电源并重新启动，枪管恢复正常功能。问题3：这样算是满足检录条件通过检录吗（其它任意短接已经测过）",
+    "answer": "问题1：需要\n问题2：如队伍实测结果为双板通信中CAN线的CAN_H和裁判系统四芯线中的12V线短接，会导致C板故障，建议增加隔离保护\n问题3：不会检查短接时弹丸发射的工况，参赛队需保证短接时模块化 42mm 发射机构的裁判系统至多离线但不能损坏"
+  },
+  "qa_sha256": "91e0dfa03a67def07ba01627fc10105b72c50caa33d3d80dc6583245f55580a6",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "裁判系统四芯线相互短接后，是否还需测试其余四根线与裁判系统线的短接？",
+      "start": 0,
+      "answer": "问题1：需要",
+      "kind": "clarification",
+      "evidence": "问题1：需要",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "双板通信 CAN_H 与裁判系统 12V 线短接时，是否需要增加隔离保护？",
+      "start": 7,
+      "answer": "问题2：如队伍实测结果为双板通信中CAN线的CAN_H和裁判系统四芯线中的12V线短接，会导致C板故障，建议增加隔离保护",
+      "kind": "clarification",
+      "evidence": "问题2：如队伍实测结果为双板通信中CAN线的CAN_H和裁判系统四芯线中的12V线短接，会导致C板故障，建议增加隔离保护",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "p77.b9",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "445419ceb12572ef77e800a1ed4fc6d4dca8f6a183842dec9f5f1ec97d4d431e"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "检录是否检查短接时的弹丸发射工况，短接时裁判系统允许出现何种异常？",
+      "start": 68,
+      "answer": "问题3：不会检查短接时弹丸发射的工况，参赛队需保证短接时模块化 42mm 发射机构的裁判系统至多离线但不能损坏",
+      "kind": "clarification",
+      "evidence": "问题3：不会检查短接时弹丸发射的工况，参赛队需保证短接时模块化 42mm 发射机构的裁判系统至多离线但不能损坏",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S145",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "3e9fa817aa3f71ac259ceb3d531e4c7c0d92d30bdeabccf1eed37b5b772269e5"
+      },
+      "related_targets": []
+    }
+  ]
+}

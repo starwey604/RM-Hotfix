@@ -1,0 +1,43 @@
+{
+  "season": 2027,
+  "source": "qa-606811207842676738",
+  "revision": 1,
+  "id": "2027-qa-606811207842676738-rev1",
+  "type": "qa.published",
+  "published_at": "2026-12-31T01:39:03Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 794,
+    "created_on": "2026-12-30",
+    "qa_sha256": "debf2efff73b74c3c47dc88c4f4d69700549dc0335d3cb96aef0774c9ee25da2",
+    "answer_sha256": "c848e880b9c548eb425c7680472f4847f8ae565915d96f3f6656a15a49067f7f",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "拾取与装配发射机构时是否必须使用自定义终端，能否使用两台遥控器分别控制不同机构？",
+        "answer": "1、不强制要求使用自定义终端；不可以、重装机器人最多配置 1 个遥控器和 1 个自定义终端；",
+        "targets": [
+          {
+            "book": "RMUL",
+            "md5": "d75e932a7d69dd2fa53906dfc67512be",
+            "block": "p17.b15"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "完整形态考核中能否通过临时有线连接传输发射机构拾取与装配的控制数据？",
+        "answer": "2和3、允许临时有线连接，仅可用于通信；",
+        "targets": [
+          {
+            "book": "RMULA",
+            "md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+            "block": "p1970940.b19"
+          }
+        ]
+      }
+    ]
+  }
+}

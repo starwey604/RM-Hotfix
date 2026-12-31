@@ -1,0 +1,54 @@
+{
+  "id": "qa-606812546891005954",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "606812546891005954",
+    "number": 805,
+    "created_at": "2026-12-30T20:46:45.235",
+    "question": "完整形态考核可以不用大疆的锂电池和robomaster的官方弹丸吗，我们底盘上预留了孔专门放装甲板支架，装甲板贴纸该咋贴",
+    "answer": "完整形态允许不使用大疆的锂电池和robomaster的官方弹丸；\n队伍自行解决，贴在车身醒目处即可；"
+  },
+  "qa_sha256": "85dc689544400b8328115048e1a2e87f2408615b48c93934c554f2aeb2924604",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "完整形态考核是否必须使用大疆锂电池和 RoboMaster 官方弹丸",
+      "start": 0,
+      "answer": "完整形态允许不使用大疆的锂电池和robomaster的官方弹丸；",
+      "kind": "clarification",
+      "evidence": "完整形态允许不使用大疆的锂电池和robomaster的官方弹丸；",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970969.b12",
+        "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+        "target_sha256": "eea71ac17c7f67f31f0d36596b15f2375323b2b648e9eb402179da2449c46f64"
+      },
+      "related_targets": [
+        {
+          "book": "RMULA",
+          "block": "p1970969.b11",
+          "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+          "target_sha256": "e148b5fa80cd0faa57ba82af32a8683b6662b38a877c34f6ccc51f8bfd37ed27"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "底盘已预留装甲板支架安装孔时，技术评审装甲图如何张贴",
+      "start": 33,
+      "answer": "队伍自行解决，贴在车身醒目处即可；",
+      "kind": "clarification",
+      "evidence": "队伍自行解决，贴在车身醒目处即可；",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970969.b13",
+        "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+        "target_sha256": "7b4418ddb8ec48267f9786add3aaca9a50e6cd1b430a80f127b67ca6d7acfdcb"
+      },
+      "related_targets": []
+    }
+  ]
+}

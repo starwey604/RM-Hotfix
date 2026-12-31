@@ -1,0 +1,31 @@
+{
+  "id": "qa-606810259636334594",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "606810259636334594",
+    "number": 793,
+    "created_at": "2026-12-30T20:37:39.914",
+    "question": "在RMUL完整形态考核中 对于重装机器人的命中率的测试中我们是否可以使用与大弹丸外观相似的高尔夫球替代测试。",
+    "answer": "可以"
+  },
+  "qa_sha256": "7525a6e4e410aa34df022afd31ae805306e756c9e5d185c637bc989bac2199e7",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "RMUL 完整形态考核中，重装机器人命中率测试能否使用与大弹丸外观相似的高尔夫球替代大弹丸？",
+      "start": 0,
+      "answer": "可以",
+      "kind": "clarification",
+      "evidence": "可以",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b19",
+        "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+        "target_sha256": "90652177aab23424bd845298ffd9ad5fd15c4509a21cb3e8951deaea4a332509"
+      },
+      "related_targets": []
+    }
+  ]
+}

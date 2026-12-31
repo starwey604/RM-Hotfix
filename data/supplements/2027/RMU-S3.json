@@ -1,5 +1,5 @@
 {
-  "fingerprint": "0657f1c429c3c6f5ce91dfa3badb9c699d597041da7385e0d4dbcd1e0c4a0a22",
+  "fingerprint": "7d9777a52b2958da92d67bb31e67f640a11949b22d774c5a2774d5dc7a9a0b0c",
   "notes": [
     {
       "tone": "condition",
@@ -13,6 +13,13 @@
       "text": "电池须稳定安装在电池架上，不能直接放在没有防护的机库平台上。",
       "refs": [
         "635.u2"
+      ]
+    },
+    {
+      "tone": "info",
+      "text": "无人机同样适用电池安装要求，机上须有能够稳定固定电池的结构。允许修改无人机电池的供电出线接口。",
+      "refs": [
+        "823.u1"
       ]
     }
   ],

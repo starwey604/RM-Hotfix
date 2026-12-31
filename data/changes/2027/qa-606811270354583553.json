@@ -1,0 +1,70 @@
+{
+  "id": "qa-606811270354583553",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "606811270354583553",
+    "number": 797,
+    "created_at": "2026-12-30T20:41:40.885",
+    "question": "哨兵机器人完整系统考核展示\n1.细则3对障碍物的摆放有要求吗  \n2.细则3只要做了就是满分吗  如果不是  如何判定不同队伍的得分高低  \n3.细则1是根据时间长短判定分数高低吗",
+    "answer": "1、尽量贴合比赛实际场景摆放；\n2、根据机器人功能复杂度和赛场适应性赋分；\n3、是的；"
+  },
+  "qa_sha256": "37f6670db6589dd656b8024b10993d74afa81deb7bd29f64df6ad13aa9148fc1",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "哨兵机器人自动运行展示中障碍物的摆放要求",
+      "start": 0,
+      "answer": "1、尽量贴合比赛实际场景摆放；",
+      "kind": "clarification",
+      "evidence": "1、尽量贴合比赛实际场景摆放；",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b21",
+        "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+        "target_sha256": "215217ce452e6000fc6b3d8091d8fa2f9d3a2aef9a41c83b3b8b5e3b9b21b9bc"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "哨兵机器人自动运行展示是否完成即得满分及评分依据",
+      "start": 16,
+      "answer": "2、根据机器人功能复杂度和赛场适应性赋分；",
+      "kind": "clarification",
+      "evidence": "2、根据机器人功能复杂度和赛场适应性赋分；",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b21",
+        "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+        "target_sha256": "215217ce452e6000fc6b3d8091d8fa2f9d3a2aef9a41c83b3b8b5e3b9b21b9bc"
+      },
+      "related_targets": [
+        {
+          "book": "RMULA",
+          "block": "p1970940.b6",
+          "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+          "target_sha256": "ab6c23d194c2026b35460fecfb9b1fba111a490503497857c0b36442016dfb26"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "哨兵机器人绕行转弯标志物项目是否按用时评分",
+      "start": 38,
+      "answer": "3、是的；",
+      "kind": "clarification",
+      "evidence": "3、是的；",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b21",
+        "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+        "target_sha256": "215217ce452e6000fc6b3d8091d8fa2f9d3a2aef9a41c83b3b8b5e3b9b21b9bc"
+      },
+      "related_targets": []
+    }
+  ]
+}

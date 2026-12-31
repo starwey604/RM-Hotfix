@@ -1,0 +1,31 @@
+{
+  "id": "qa-606811247160082433",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "606811247160082433",
+    "number": 796,
+    "created_at": "2026-12-30T20:41:35.357",
+    "question": "进行重装机器人考核时，能否使用与大弹丸相似打高尔夫球进行完整形态考核",
+    "answer": "可以"
+  },
+  "qa_sha256": "e1ff250783f39dcbb53a77ab781b4fd5b4422f70bf3853f691bf033985b33f2a",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人完整形态考核能否使用与大弹丸相似的高尔夫球？",
+      "start": 0,
+      "answer": "可以",
+      "kind": "clarification",
+      "evidence": "可以",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b19",
+        "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+        "target_sha256": "90652177aab23424bd845298ffd9ad5fd15c4509a21cb3e8951deaea4a332509"
+      },
+      "related_targets": []
+    }
+  ]
+}

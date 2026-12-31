@@ -1,0 +1,13 @@
+{
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "裁判系统正常工作时，电源管理模块引出的四芯航空线中的+12V始终有电。",
+      "refs": [
+        "784.u1"
+      ]
+    }
+  ],
+  "omitted": [],
+  "fingerprint": "3e98d3b53742609ade41f92734957b46c407c1bb69a38c5ef1864b1fc1d6434c"
+}

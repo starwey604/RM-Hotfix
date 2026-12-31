@@ -1,0 +1,31 @@
+{
+  "id": "qa-606808165273546753",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "606808165273546753",
+    "number": 790,
+    "created_at": "2026-12-30T20:29:20.573",
+    "question": "完整形态考核中提到，对于自定义终端的展示要求展示“电池安装位置及电池相关参数（按照规范手册要求正确安装）”，那么如果使用成品笔记本电脑作为自定义终端的一部分，应该如何展示笔记本电脑的电池安装位置及电池安装参数？",
+    "answer": "说明电池位置，展示相关佐证参数即可"
+  },
+  "qa_sha256": "c99c99449a05e870a1a099c3a5732d86167ce1196c54e8a85da0e1623536ccf7",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "完整形态考核中，使用成品笔记本电脑作为自定义终端的一部分时，如何展示其电池安装位置及相关参数？",
+      "start": 0,
+      "answer": "说明电池位置，展示相关佐证参数即可",
+      "kind": "clarification",
+      "evidence": "说明电池位置，展示相关佐证参数即可",
+      "primary_target": {
+        "book": "RMUCA",
+        "block": "p1971755.b12",
+        "base_pdf_md5": "b637f6352c3b8403ed92eb0f3468f742",
+        "target_sha256": "a918162c3e0a5bbf30ad8a91bea0b04b2fcba736fa8c48b843175f261dbce41a"
+      },
+      "related_targets": []
+    }
+  ]
+}
