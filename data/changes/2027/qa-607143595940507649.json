@@ -1,0 +1,77 @@
+{
+  "id": "qa-607143595940507649",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "607143595940507649",
+    "number": 865,
+    "created_at": "2026-12-31T18:42:13.463",
+    "question": "1.对接过程中是否允许辅助对接装置（对接前在工作台上，对接后还在工作台上）供电\n2.如果可以，这一路电源是不是接到云台（gimbal）上\n3.热插拔会不会对电管造成影响，判罚。",
+    "answer": "1.辅助对接装置不可独立供电，只可通过机器人本体供电\n2.允许接入Gimbal\n3.不会判罚，但若因热插拔导致电管出现“通道过载”等常规战损问题，后果由参赛队自行承担"
+  },
+  "qa_sha256": "5d7ea4e842703c1e5277a27a249b2f9c83958e7c4536eae945e590861d0d67e8",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "对接前后均留在工作台上的辅助对接装置能否独立供电",
+      "start": 0,
+      "answer": "1.辅助对接装置不可独立供电，只可通过机器人本体供电",
+      "kind": "clarification",
+      "evidence": "1.辅助对接装置不可独立供电，只可通过机器人本体供电",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S113",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "c8c188c3206e0e7cd0c8972bc8cf0f6c1921d6b36e82d671baf3e1562c241c97"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "辅助对接装置能否接入电源管理模块的 Gimbal 接口",
+      "start": 27,
+      "answer": "2.允许接入Gimbal",
+      "kind": "clarification",
+      "evidence": "2.允许接入Gimbal",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p58.b5",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "690dd7453fa29d48b31e992e1706625bc524559ac38e0fd4a4118ae928b3e55e"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S113",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "c8c188c3206e0e7cd0c8972bc8cf0f6c1921d6b36e82d671baf3e1562c241c97"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "辅助对接装置热插拔是否会被判罚及由此造成的战损责任",
+      "start": 40,
+      "answer": "3.不会判罚，但若因热插拔导致电管出现“通道过载”等常规战损问题，后果由参赛队自行承担",
+      "kind": "clarification",
+      "evidence": "3.不会判罚，但若因热插拔导致电管出现“通道过载”等常规战损问题，后果由参赛队自行承担",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "p49.b10",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "c1ce53f03c8929d677e3dcd178b46c03fd647566a004302270b394cfbf9843a7"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S113",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "c8c188c3206e0e7cd0c8972bc8cf0f6c1921d6b36e82d671baf3e1562c241c97"
+        }
+      ]
+    }
+  ]
+}

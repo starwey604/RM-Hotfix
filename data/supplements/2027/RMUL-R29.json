@@ -1,11 +1,18 @@
 {
-  "fingerprint": "7f3fc40c8283cb3403b71544cb1ca82f59f5ad2cc25df183ebc7e101ea748e8e",
+  "fingerprint": "667fc559859a8c1015ae79b9812bd737a0435118445b4b7227f410b29ede898b",
   "notes": [
     {
       "tone": "condition",
       "text": "用作自定义终端的笔记本电脑仅连接操作间提供的一个 RJ45 网口，不接其他设备或外网，符合网口使用要求。",
       "refs": [
         "631.u3"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "RMUL 3V3 对抗赛重装机器人操作位的电脑会提供外置网卡，自定义终端需使用网线接入该外置网卡的 RJ45 网口。",
+      "refs": [
+        "864.u1"
       ]
     }
   ],

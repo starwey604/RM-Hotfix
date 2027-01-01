@@ -1,0 +1,31 @@
+{
+  "id": "qa-607145618580717569",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "607145618580717569",
+    "number": 866,
+    "created_at": "2026-12-31T18:50:15.715",
+    "question": "请问空中机器人在检录时是否允许斜置放入检录容器？具体来说，是否要求机器人的长、宽、高分别与容器的长、宽、高方向平行，还是只要求机器人在任意姿态下的整体外包络不超过容器内径即可？",
+    "answer": "允许，任意姿态下整机外包络不超容器内径即可"
+  },
+  "qa_sha256": "50e2b1d17f6a5e33206f5ebb009a3e13768afc63d041c527d165c4d14cc52fbf",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "空中机器人检录时是否允许斜置放入容器，是否要求机体与容器的长、宽、高方向分别平行？",
+      "start": 0,
+      "answer": "允许，任意姿态下整机外包络不超容器内径即可",
+      "kind": "clarification",
+      "evidence": "允许，任意姿态下整机外包络不超容器内径即可",
+      "primary_target": {
+        "book": "RMU",
+        "block": "S77",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "b86b666b5dcfa40b86a5f96f77e397ff7bca006c92f65c75497749ef502ecacb"
+      },
+      "related_targets": []
+    }
+  ]
+}

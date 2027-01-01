@@ -1,5 +1,5 @@
 {
-  "fingerprint": "e26e1f0b8c873f48a75021fa82eafdecef3f4c02ebd1ebeb6bd94cdb198e8ef9",
+  "fingerprint": "a1a21d6b7d78d66c19e1c3d2684f57c39bc1b789846cb6070624cb411c793a2a",
   "notes": [
     {
       "tone": "condition",
@@ -48,6 +48,13 @@
       "text": "拍摄哨兵机器人底盘接线展示视频时，需证明机器人各部分机构均可通过制作规范手册规定的相应电源管理模块接口进行通断控制。",
       "refs": [
         "816.u2"
+      ]
+    },
+    {
+      "tone": "info",
+      "text": "辅助对接装置允许接入机器人电源管理模块的 Gimbal 接口供电。",
+      "refs": [
+        "865.u2"
       ]
     }
   ],

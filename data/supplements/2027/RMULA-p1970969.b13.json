@@ -20,8 +20,15 @@
       "refs": [
         "791.u1"
       ]
+    },
+    {
+      "tone": "condition",
+      "text": "RMUL完整形态考核统一使用与AM02小装甲模块尺寸相同的装甲板或等价指示物，对其视觉特征不作要求。",
+      "refs": [
+        "859.u1"
+      ]
     }
   ],
   "omitted": [],
-  "fingerprint": "d67e565e1b3e63e900e525f32eb09a111885faeb6e95463f822a78567ddefb10"
+  "fingerprint": "ca08608207e21faf405b234dedb000df261ef3337a1b188a9ae474bf25ad4a28"
 }

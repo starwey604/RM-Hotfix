@@ -1,0 +1,31 @@
+{
+  "id": "qa-607122263496474626",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "607122263496474626",
+    "number": 860,
+    "created_at": "2026-12-31T17:17:27.429",
+    "question": "RMUL 2027完整形态考核细则中，哨兵机器人展示是否全部要求全自动，如果不是，具体是序号几要求全自动",
+    "answer": "哨兵机器人仅项目3要求全自动，其余项目均不要求全自动。"
+  },
+  "qa_sha256": "7a700263fc77fe9ac435d8aeda397f228f28a6e3ca1f7a356fe589ddf4d753e0",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "RMUL 2027 完整形态考核中，哨兵机器人是否所有展示项目均要求全自动，具体哪些项目要求全自动？",
+      "start": 0,
+      "answer": "哨兵机器人仅项目3要求全自动，其余项目均不要求全自动。",
+      "kind": "clarification",
+      "evidence": "哨兵机器人仅项目3要求全自动，其余项目均不要求全自动。",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970940.b21",
+        "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+        "target_sha256": "215217ce452e6000fc6b3d8091d8fa2f9d3a2aef9a41c83b3b8b5e3b9b21b9bc"
+      },
+      "related_targets": []
+    }
+  ]
+}

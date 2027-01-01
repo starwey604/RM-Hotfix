@@ -1,5 +1,5 @@
 {
-  "fingerprint": "abbd757805f8a6bc323f0125ff340d312abececacc9cc59df8900b3e9e397ad7",
+  "fingerprint": "8fd66f4eefb65a9b5186caf8a319068669ba60ca729ab59bda2253483efbed62",
   "notes": [
     {
       "tone": "condition",
@@ -22,6 +22,13 @@
       "text": "四台空中机器人可逐台完成检录和完整形态考核。",
       "refs": [
         "482.u1"
+      ]
+    },
+    {
+      "tone": "condition",
+      "text": "空中机器人检录时允许斜置放入容器，无需机体与容器的长、宽、高方向分别平行，但任意姿态下整机外包络均不得超出容器内部空间。",
+      "refs": [
+        "866.u1"
       ]
     }
   ],

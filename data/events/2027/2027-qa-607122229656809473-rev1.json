@@ -1,0 +1,30 @@
+{
+  "season": 2027,
+  "source": "qa-607122229656809473",
+  "revision": 1,
+  "id": "2027-qa-607122229656809473-rev1",
+  "type": "qa.published",
+  "published_at": "2027-01-01T01:12:48Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 858,
+    "created_on": "2026-12-31",
+    "qa_sha256": "ba7e9c44aa0649afff0be982d4b3265f407c6f5695e5d182a43fbaf218325960",
+    "answer_sha256": "d4c5072ce2fbc54948003220b79d6ddcf5959c67e950a9679cdb3de74ca543cf",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "重装机器人因长弹链等原因能否额外装填弹丸，以及命中率如何计算",
+        "answer": "要求连续发射十发弹丸，命中率按实际发射的这 10 发计算；\n如因长弹链等特殊原因，允许在清点的 10 发弹丸之外多装一定数量弹丸；但须在视频中说明这一情况，并展示项目过程中实际仅发射 10 发弹丸，且全程不得人工干预；",
+        "targets": [
+          {
+            "book": "RMULA",
+            "md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+            "block": "p1970940.b19"
+          }
+        ]
+      }
+    ]
+  }
+}

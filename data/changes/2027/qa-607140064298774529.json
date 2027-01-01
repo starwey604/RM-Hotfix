@@ -1,0 +1,54 @@
+{
+  "id": "qa-607140064298774529",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "607140064298774529",
+    "number": 864,
+    "created_at": "2026-12-31T18:28:11.471",
+    "question": "您好，我们参加 RoboMaster 2027 机甲大师高校联盟赛 3V3 对抗赛，计划使用队伍自带的自定义终端接收重装机器人的自定义上传数据，用于显示夹爪第二视角。\n\n根据《高校联盟赛比赛规则手册》V1.0.0 第 21 页「3.1.4 自定义终端」和第 28 页「3.2.5.2 操作间」，自定义终端可通过操作间的 1GbE（RJ45）网口接入。想确认两个现场接入问题：\n1. 3V3 重装机器人操作位供自定义终端使用的 RJ45 网口，具体位于什么设备或面板上？队伍自带电脑的网线应插到哪里？\n2. 接入该网口后，能否按《高校系列赛通信协议》V1.0.0 第 46、49 页的说明，通过 MQTT 订阅 CustomByteBlock，接收本方重装机器人经官方图传链路上传的 0x0310 数据？如 3V3 有单独的配置或接入要求，请告知对应说明。非常感谢！",
+    "answer": "1、操作间电脑会提供外置网卡，自定义终端需要使用网线接入该外置网卡的网口\n2、可以按所述方式通讯"
+  },
+  "qa_sha256": "e692a6c0f70befdc90070aabd2789cb576c2bfe72664bca2ea87c05f46945b69",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "重装机器人操作位的 RJ45 网口位置及自定义终端接线方式",
+      "start": 0,
+      "answer": "1、操作间电脑会提供外置网卡，自定义终端需要使用网线接入该外置网卡的网口",
+      "kind": "clarification",
+      "evidence": "1、操作间电脑会提供外置网卡，自定义终端需要使用网线接入该外置网卡的网口",
+      "primary_target": {
+        "book": "RMUL",
+        "block": "R29",
+        "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+        "target_sha256": "8bf03eb634967bb88af043971357c8e48f455f41421aadc4cf76df6f801894ad"
+      },
+      "related_targets": [
+        {
+          "book": "RMUL",
+          "block": "p22.b6",
+          "base_pdf_md5": "d75e932a7d69dd2fa53906dfc67512be",
+          "target_sha256": "2be8a9adc42ca012dad1d413702114198b34baf342fa27baefbd8e47f93bae88"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "接入操作位网口后能否通过 MQTT 订阅本方重装机器人的自定义上传数据",
+      "start": 37,
+      "answer": "2、可以按所述方式通讯",
+      "kind": "clarification",
+      "evidence": "2、可以按所述方式通讯",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p50.b1",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "ec86da006a92593b789a1e616ebca653006324da9ef19383af32b28167c6083c"
+      },
+      "related_targets": []
+    }
+  ]
+}

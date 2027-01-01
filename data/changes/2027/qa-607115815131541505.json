@@ -1,0 +1,31 @@
+{
+  "id": "qa-607115815131541505",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "607115815131541505",
+    "number": 850,
+    "created_at": "2026-12-31T16:51:50.003",
+    "question": "1. 请问自定义终端 HEVC 码流是否使用 B 帧；若有，最大连续 B 帧数是多少。\n2. 能否说明 GOP （图像组）结构？",
+    "answer": "1.没有B帧\n2.没有固定的gop图像组，使用的是i帧加p帧的形式，首帧为i其次为p帧，若图像出现异常波动，则会再次发送i帧"
+  },
+  "qa_sha256": "1fbdcb0ef82b94d47c8a52be15aac8efd97ff7f258109aa5a0965a7a9bc39281",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "自定义终端 HEVC 码流是否使用 B 帧及其 GOP 结构",
+      "start": 0,
+      "answer": "1.没有B帧\n2.没有固定的gop图像组，使用的是i帧加p帧的形式，首帧为i其次为p帧，若图像出现异常波动，则会再次发送i帧",
+      "kind": "clarification",
+      "evidence": "1.没有B帧\n2.没有固定的gop图像组，使用的是i帧加p帧的形式，首帧为i其次为p帧，若图像出现异常波动，则会再次发送i帧",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p47.b9",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "900410949b081c838ed3612659dbcf4f1885ae00aa5aca0b7d9662dfefdfcb0e"
+      },
+      "related_targets": []
+    }
+  ]
+}

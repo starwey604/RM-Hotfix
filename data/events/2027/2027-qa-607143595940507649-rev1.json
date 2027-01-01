@@ -1,0 +1,56 @@
+{
+  "season": 2027,
+  "source": "qa-607143595940507649",
+  "revision": 1,
+  "id": "2027-qa-607143595940507649-rev1",
+  "type": "qa.published",
+  "published_at": "2027-01-01T01:12:48Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 865,
+    "created_on": "2026-12-31",
+    "qa_sha256": "5d7ea4e842703c1e5277a27a249b2f9c83958e7c4536eae945e590861d0d67e8",
+    "answer_sha256": "4be3700712ecac4db375fdb85577ee9717333cb12220daef91f393a23033645d",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "对接前后均留在工作台上的辅助对接装置能否独立供电",
+        "answer": "1.辅助对接装置不可独立供电，只可通过机器人本体供电",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "S113"
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "kind": "clarification",
+        "focus": "辅助对接装置能否接入电源管理模块的 Gimbal 接口",
+        "answer": "2.允许接入Gimbal",
+        "targets": [
+          {
+            "book": "RMU",
+            "md5": "39175fdc1c263b10ec44727c5689c329",
+            "block": "p58.b5"
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "kind": "clarification",
+        "focus": "辅助对接装置热插拔是否会被判罚及由此造成的战损责任",
+        "answer": "3.不会判罚，但若因热插拔导致电管出现“通道过载”等常规战损问题，后果由参赛队自行承担",
+        "targets": [
+          {
+            "book": "RMUL",
+            "md5": "d75e932a7d69dd2fa53906dfc67512be",
+            "block": "p49.b10"
+          }
+        ]
+      }
+    ]
+  }
+}

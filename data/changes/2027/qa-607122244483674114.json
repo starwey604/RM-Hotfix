@@ -1,0 +1,38 @@
+{
+  "id": "qa-607122244483674114",
+  "status": "published",
+  "event": "RMUL",
+  "qa": {
+    "id": "607122244483674114",
+    "number": 859,
+    "created_at": "2026-12-31T17:17:22.882",
+    "question": "请问现在新装甲板已经出了，那拍摄完整形态时可以按旧装甲板来拍吗？（因为旧装甲板支架可以固定灯条，新装甲板不能固定灯条了），就是展示灯条的固定方式时，可以用旧装甲板支架的孔位来固定吗？",
+    "answer": "UL完整形态考核统一使用与AM02小装甲模块尺寸大小一致的装甲板或等价指示物、视觉特征不做要求；"
+  },
+  "qa_sha256": "35247790eee70fe000e11ad369136d517b451e4874c8c53f66b5918e89a48122",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "完整形态考核拍摄时，装甲板或等价指示物有哪些尺寸和视觉特征要求？",
+      "start": 0,
+      "answer": "UL完整形态考核统一使用与AM02小装甲模块尺寸大小一致的装甲板或等价指示物、视觉特征不做要求；",
+      "kind": "clarification",
+      "evidence": "UL完整形态考核统一使用与AM02小装甲模块尺寸大小一致的装甲板或等价指示物、视觉特征不做要求；",
+      "primary_target": {
+        "book": "RMULA",
+        "block": "p1970969.b13",
+        "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+        "target_sha256": "7b4418ddb8ec48267f9786add3aaca9a50e6cd1b430a80f127b67ca6d7acfdcb"
+      },
+      "related_targets": [
+        {
+          "book": "RMULA",
+          "block": "p1970940.b12",
+          "base_pdf_md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+          "target_sha256": "851f4b0c75f7e906f0466fe8f05132a42666f3a9633e1233d3092a91123517ff"
+        }
+      ]
+    }
+  ]
+}

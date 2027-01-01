@@ -1,0 +1,129 @@
+{
+  "id": "qa-607115355389669377",
+  "status": "published",
+  "event": "RMUC",
+  "qa": {
+    "id": "607115355389669377",
+    "number": 848,
+    "created_at": "2026-12-31T16:50:00.410",
+    "question": "依据《RoboMaster 2027 通信协议 V1.0.0》1.4 节，机器人可通过图传链路与自定义终端交换 0x0310 / 0x0311 数据。现有以下疑问：\n\n问题 1：指挥手向机库下达\"放飞某架空中机器人\"的指令，是否应当通过\"自定义终端 → 选手端 → 图传链路 → 机库图传模块（发送端）→ 机库运算平台\"这条路径，并以 0x0311 命令码传输？\n\n问题 2：若采用上述路径，机库运算平台是否通过图传模块的串口（921600）接收 0x0311 帧？该串口的物理接口形式与引脚定义是否有官方规定，还是由队伍自行连接？\n\n问题 3：机库的相机图传模块（发送端）是否可以正常收发 0x0311 / 0x0310 数据？规则答疑 #516 提到\"不会收到图像，能收发图传链路信息\"，是否包括 0x0311 的下行数据？\n\n问题 4：指挥手是否可以使用遥控器触发机库的放飞机构？答疑 #656 允许指挥手在比赛期间用遥控器控制机库开合，答疑 #359 禁止安全员通过遥控器发送自动起飞指令。两者应如何界定：遥控器是否只能控制机库的机械开合和紧急停桨，而\"放飞空中机器人\"的指令必须由机库运算平台自主发出？",
+    "answer": "1.可以通过此链路传输\n2.机库的图传串口与其他机器人上的数据收发方式并无不同\n3.可以正常收发0x0311\n4.指挥手可以，但安全员的遥控器能且仅能用于紧急停桨"
+  },
+  "qa_sha256": "08130abd3797d596460d27720bd041165cbc9eea062ed45baf7a633fd82ae4d3",
+  "units": [
+    {
+      "id": "u1",
+      "status": "published",
+      "focus": "指挥手能否通过自定义终端和图传链路向机库下达放飞指令",
+      "start": 0,
+      "answer": "1.可以通过此链路传输",
+      "kind": "clarification",
+      "evidence": "1.可以通过此链路传输",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p53.b4",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "b57c36b5f82c135b388c87df15a5487fe41e78797c3703c4a249ec5bcd571d62"
+      },
+      "related_targets": [
+        {
+          "book": "RMUP",
+          "block": "p8.b1",
+          "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+          "target_sha256": "3f924352608974ea7d62d2730d652a0df243307e5a644defe316ecd959b54115"
+        },
+        {
+          "book": "RMUP",
+          "block": "p39.b5",
+          "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+          "target_sha256": "3e19522f4db5947be13ed8575b39d39c29bf788c50433a11058f1bf6b56309f9"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "status": "published",
+      "focus": "机库图传模块的串口数据收发方式是否与其他机器人相同",
+      "start": 12,
+      "answer": "2.机库的图传串口与其他机器人上的数据收发方式并无不同",
+      "kind": "clarification",
+      "evidence": "2.机库的图传串口与其他机器人上的数据收发方式并无不同",
+      "primary_target": {
+        "book": "RMU",
+        "block": "p80.b2",
+        "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+        "target_sha256": "cd2e7c1d4113b4a306fde87d43c2b91ed0a23721427ea9b1e82fc2980b01c3f6"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "p36.b1",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "74e53010fb2a548cce8f3b8a870b697ae1f5a0c07f82a52b1fe1126dc41236e2"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "status": "published",
+      "focus": "机库的相机图传模块能否正常接收 0x0311 下行数据",
+      "start": 40,
+      "answer": "3.可以正常收发0x0311",
+      "kind": "clarification",
+      "evidence": "3.可以正常收发0x0311",
+      "primary_target": {
+        "book": "RMUP",
+        "block": "p8.b1",
+        "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+        "target_sha256": "3f924352608974ea7d62d2730d652a0df243307e5a644defe316ecd959b54115"
+      },
+      "related_targets": [
+        {
+          "book": "RMUP",
+          "block": "p53.b4",
+          "base_pdf_md5": "1ce2ec4322d6eb989122f6b651ef96a1",
+          "target_sha256": "b57c36b5f82c135b388c87df15a5487fe41e78797c3703c4a249ec5bcd571d62"
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "status": "published",
+      "focus": "指挥手能否使用遥控器触发机库的放飞机构",
+      "start": 55,
+      "answer": "4.指挥手可以，",
+      "kind": "clarification",
+      "evidence": "4.指挥手可以，",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R29",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "1b5ca533fd60cefd73473ffff63752aa8cfac1cdb3003cad82b2ccc8959e4454"
+      },
+      "related_targets": []
+    },
+    {
+      "id": "u5",
+      "status": "published",
+      "focus": "安全员能否使用遥控器发送空中机器人起飞指令",
+      "start": 63,
+      "answer": "但安全员的遥控器能且仅能用于紧急停桨",
+      "kind": "clarification",
+      "evidence": "但安全员的遥控器能且仅能用于紧急停桨",
+      "primary_target": {
+        "book": "RMUC",
+        "block": "R30",
+        "base_pdf_md5": "4ff71c2945d578c444ae5b9620e43dfb",
+        "target_sha256": "bc7dab27f9099450e0f1807bb08c5050ded0a5a55affb921eda9c3ec6d29e33e"
+      },
+      "related_targets": [
+        {
+          "book": "RMU",
+          "block": "S79",
+          "base_pdf_md5": "39175fdc1c263b10ec44727c5689c329",
+          "target_sha256": "cfe05d823f77962e1815b25aaad786de39459f6551cb82e4e9776852a7cd2d4e"
+        }
+      ]
+    }
+  ]
+}

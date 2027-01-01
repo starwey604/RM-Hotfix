@@ -1,0 +1,13 @@
+{
+  "notes": [
+    {
+      "tone": "condition",
+      "text": "自定义终端的 HEVC 图传码流不使用 B 帧，无固定的 GOP 结构。首帧为 I 帧，后续为 P 帧，若图像出现异常波动，则会再次发送 I 帧。",
+      "refs": [
+        "850.u1"
+      ]
+    }
+  ],
+  "omitted": [],
+  "fingerprint": "b51567715f7ee4df7f7b998e9e535220209706c72819b6e88a457b58b6d7afe0"
+}

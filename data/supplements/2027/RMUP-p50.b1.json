@@ -1,5 +1,5 @@
 {
-  "fingerprint": "4cb8f218d486fddcddef56c6947f874c756faa376c549f2a13110c6eaf7e6f1f",
+  "fingerprint": "fa908dbae00e870bb0982ad6321101db41bb59b23d43180d7c9144d689b105a8",
   "notes": [
     {
       "tone": "info",
@@ -20,6 +20,13 @@
       "text": "雷达可向自定义终端单向发送信息。",
       "refs": [
         "43.u1"
+      ]
+    },
+    {
+      "tone": "info",
+      "text": "RMUL 3V3 对抗赛中，自定义终端接入操作位网口后，可以通过 MQTT 订阅 CustomByteBlock，接收本方重装机器人经官方图传链路上传的 0x0310 数据。",
+      "refs": [
+        "864.u2"
       ]
     }
   ],

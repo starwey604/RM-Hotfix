@@ -1,0 +1,30 @@
+{
+  "season": 2027,
+  "source": "qa-607122201630470146",
+  "revision": 1,
+  "id": "2027-qa-607122201630470146-rev1",
+  "type": "qa.published",
+  "published_at": "2027-01-01T01:12:48Z",
+  "snapshot": {
+    "competition": "RMUL",
+    "number": 857,
+    "created_on": "2026-12-31",
+    "qa_sha256": "1e3b458985db71505c831f59e42989cd52204588da13b0697ba515b98c097041",
+    "answer_sha256": "d857dd76a9786bdc64d58cb8133cccf268396b09cc88f3d43fff9d6cf554ef83",
+    "units": [
+      {
+        "id": "u1",
+        "kind": "clarification",
+        "focus": "重装机器人自瞄项目中，全程禁止人工干预的起止时间是什么？",
+        "answer": "Q1：是的，从开始装配发射机构到最后项目完成全程不可人工干预；\nQ2和Q3：参考1194号答疑的反馈；",
+        "targets": [
+          {
+            "book": "RMULA",
+            "md5": "bce63b75dcb77d5431cc83b0a52cb1e0",
+            "block": "p1970940.b19"
+          }
+        ]
+      }
+    ]
+  }
+}

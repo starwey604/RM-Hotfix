@@ -1,6 +1,14 @@
 {
-  "fingerprint": "f29947507e820f0d8e2a775975a4a2457a5d973bb20cc4e94d7646adc029056e",
-  "notes": [],
+  "fingerprint": "1cd5a960e3081e33df3e7ff3a2e81592d806a0d0a0716d2aa456b7f05cf4f112",
+  "notes": [
+    {
+      "tone": "info",
+      "text": "自定义终端可通过图传链路正常发送 0x0311 自定义指令，机库的相机图传模块（发送端）可正常接收该指令。",
+      "refs": [
+        "848.u3"
+      ]
+    }
+  ],
   "omitted": [
     {
       "ref": "207.u2",

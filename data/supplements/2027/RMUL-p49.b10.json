@@ -1,0 +1,13 @@
+{
+  "notes": [
+    {
+      "tone": "risk",
+      "text": "辅助对接装置热插拔不会被判罚，但若因热插拔导致电源管理模块出现“通道过载”等常规战损问题，后果由参赛队自行承担。",
+      "refs": [
+        "865.u3"
+      ]
+    }
+  ],
+  "omitted": [],
+  "fingerprint": "8eabd8cadf70d23f05c3c22e979f7ef12488bb1fabac1204d3c4e44b2fa7cb57"
+}
